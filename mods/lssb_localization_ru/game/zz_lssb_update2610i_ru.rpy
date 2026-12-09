@@ -63,7 +63,8 @@ init 1172 python:
         name, label, current, top, target = m.groups()
         label = _lssb_progress_labels[label]
         if name:
-            label = _lssb_person_name(name) + ": " + label.lower()
+            # "Hero Sexperience 0 / 10" (Reona's story, DLC) counts the player's own stat.
+            label = ("Герой" if name == "Hero" else _lssb_person_name(name)) + ": " + label.lower()
         return "%s %s / %s%s" % (label, current, "макс. " if top else "", target)
 
     # The phone's call button for the PI, named as the phone's agenda names him; a plain "Investigator"

@@ -1412,10 +1412,6 @@ translate russian xmas_party_presents_98e90162:
 translate russian xmas_party_presents_f5baeb44:
     bree.say "И моё имя тоже!"
 
-# ch/harems/home/events/home_harem_xmas_party.rpy:688
-translate russian xmas_party_presents_10abe89d:
-    mike.say "Чтобы отдыхать и играть в видеоигры."
-
 # ch/harems/home/events/home_harem_xmas_party.rpy:690
 translate russian xmas_party_presents_a566d698:
     "[lssb_homexmas.bree_name()] радостно хихикает, а потом обнимает меня."

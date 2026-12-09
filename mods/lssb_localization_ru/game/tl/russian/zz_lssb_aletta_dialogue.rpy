@@ -880,10 +880,6 @@ translate russian aletta_love_0_male_26134064:
 translate russian aletta_love_0_male_8dd81922:
     mike.say "Курение совсем не подобает леди."
 
-# ch/aletta/chat.rpy:223
-translate russian aletta_love_1_male_6f42d703:
-    aletta.say "Что ты думаешь о женщинах, сосредоточенных на карьере?"
-
 # ch/aletta/chat.rpy:226
 translate russian aletta_love_1_male_f6ce1c5e:
     mike.say "Нам, мужчинам, нужны женщины, которые будут нами руководить."
@@ -1471,10 +1467,6 @@ translate russian aletta_mad_condom_4243360e:
 # ch/aletta/condom.rpy:138
 translate russian aletta_mad_condom_57284fb8:
     "Оставляя меня наедине с сексуальным разочарованием."
-
-# ch/aletta/date.rpy:2
-translate russian aletta_date_intro_valentine_male_321f7df4:
-    mike.say "С Днём святого Валентина, Алетта!"
 
 # ch/aletta/date.rpy:3
 translate russian aletta_date_intro_valentine_male_8b73821a:
@@ -2499,10 +2491,6 @@ translate russian aletta_halloween_arrival_f62e3518:
 # ch/aletta/date.rpy:385
 translate russian aletta_halloween_arrival_204dfb87:
     aletta.say "Верно, я пришла в образе Байолетты."
-
-# ch/aletta/date.rpy:386
-translate russian aletta_halloween_arrival_1c5b4d08:
-    aletta.say "У самой меня нет времени на видеоигры."
 
 # ch/aletta/date.rpy:387
 translate russian aletta_halloween_arrival_21fe8f9b:
@@ -8168,10 +8156,6 @@ translate russian aletta_kiss_me_61111bc7:
 translate russian aletta_kiss_me_cb941294:
     "Именно поэтому я совершенно ошеломлён, когда она начинает наклоняться ко мне, закрывая глаза и приоткрывая рот."
 
-# ch/aletta/events.rpy:2470
-translate russian aletta_kiss_me_d4ceaf7c:
-    "Она собирается накричать мне в лицо или даже боднуть за какую-то невысказанную обиду?"
-
 # ch/aletta/events.rpy:2473
 translate russian aletta_kiss_me_eddf1904:
     "И тут она целует меня, совершенно неожиданно."
@@ -9976,10 +9960,6 @@ translate russian aletta_event_01_6a471b29:
 translate russian aletta_event_01_2a3b49e6:
     aletta.say "Поэтому не читай мне лекций о том, что для меня полезно. Я сама решу."
 
-# ch/aletta/events.rpy:3202
-translate russian aletta_event_01_8e2c527b:
-    "Я не нахожу, чем возразить, и лишь пожимаю плечами."
-
 # ch/aletta/events.rpy:3205
 translate russian aletta_event_01_caad99af:
     "Мне захотелось испытать удачу. Если начальница курит в комнате отдыха, разве она всерьёз запретит это мне?"
@@ -10060,10 +10040,6 @@ translate russian aletta_event_01_bef06118:
 translate russian aletta_event_01_b1c2b92d:
     mike.say "Без проблем."
 
-# ch/aletta/events.rpy:3241
-translate russian aletta_event_01_91d425bb:
-    "Я смотрю, как её ухоженные ногти открывают банку, пока красные губы удерживают сигарету, а взгляд рассеянно направлен в окно."
-
 # ch/aletta/events.rpy:3242
 translate russian aletta_event_01_b3e67312:
     "Затем она вынимает сигарету изо рта и отпивает колу."
@@ -10099,10 +10075,6 @@ translate russian aletta_event_01_962803d3:
 # ch/aletta/events.rpy:3253
 translate russian aletta_event_01_503d1c46:
     aletta.say "Трое опоздали, двое заболели, сроки теперь невозможно соблюсти, а руководство имеет меня так, будто всё это моя вина?"
-
-# ch/aletta/events.rpy:3255
-translate russian aletta_event_01_d6038785:
-    "Сделав ещё одну затяжку, она качает головой."
 
 # ch/aletta/events.rpy:3256
 translate russian aletta_event_01_c8d79631:
@@ -10500,17 +10472,9 @@ translate russian aletta_event_02_e4410434:
 translate russian aletta_event_02_53035107:
     "Когда дверь закрывается, Алетта улыбается мне."
 
-# ch/aletta/events.rpy:3421
-translate russian aletta_event_02_d8ecf46b:
-    aletta.say "Похоже, наш перерыв закончился."
-
 # ch/aletta/events.rpy:3422
 translate russian aletta_event_02_57706876:
     aletta.say "Лучше вернуться к работе, пока сюда не вошёл кто-нибудь более наблюдательный."
-
-# ch/aletta/events.rpy:3424
-translate russian aletta_event_02_c32beaff:
-    "Она закрывает окно, а я с лёгким разочарованием смотрю, как она уходит."
 
 # ch/aletta/events.rpy:3434
 translate russian aletta_event_03_c453f230:
@@ -10551,14 +10515,6 @@ translate russian aletta_event_03_1bdd05d1:
 # ch/aletta/events.rpy:3444
 translate russian aletta_event_03_23603a54:
     "Вид её груди, выглядывающей из-под рубашки, заставляет сердце биться немного быстрее."
-
-# ch/aletta/events.rpy:3446
-translate russian aletta_event_03_3181f30f:
-    "Чего именно я жду от этой ночи? Правильно, ничего. Потому что она моя начальница. Нужно взять себя в руки."
-
-# ch/aletta/events.rpy:3447
-translate russian aletta_event_03_1c6a0022:
-    "В руки... хм, возможно, это не такая уж плохая идея."
 
 # ch/aletta/events.rpy:3448
 translate russian aletta_event_03_cc52ad1d:
@@ -11403,330 +11359,6 @@ translate russian aletta_event_04_93493f31:
 # ch/aletta/events.rpy:3815
 translate russian aletta_event_04_4d0753e5:
     "Наконец вопреки моей воле вырывается стон."
-
-# ch/aletta/events.rpy:3819
-translate russian aletta_event_04_sex_a5748b84:
-    "Стоя над Алеттой, которая просматривает документы на диване в своём кабинете, я прекрасно вижу ей под блузку. Член сразу начинает твердеть, и мне почти снова чудится её вкус на языке."
-
-# ch/aletta/events.rpy:3820
-translate russian aletta_event_04_sex_785ed18a:
-    mike.say "Алетта, ты выглядишь совершенно вымотанной, словно работаешь на износ. Может, я могу что-нибудь сделать для тебя... или с тобой... чтобы ты немного отдохнула?"
-
-# ch/aletta/events.rpy:3822
-translate russian aletta_event_04_sex_232cc5e6:
-    aletta.say "Ну-ну, [lssb_aletta.hero_name()], ты снова предлагаешь мне заниматься непристойностями в офисе?"
-
-# ch/aletta/events.rpy:3824
-translate russian aletta_event_04_sex_a418238d:
-    "Её взгляд скользит вниз по моему телу и останавливается на заметном очертании члена под тканью брюк. На моём лице появляется усмешка, будто я бросаю ей вызов."
-
-# ch/aletta/events.rpy:3827
-translate russian aletta_event_04_sex_d7cbf453:
-    "Алетта смеётся и встаёт с дивана."
-
-# ch/aletta/events.rpy:3829
-translate russian aletta_event_04_sex_19bd31bf:
-    "Не сводя с меня соблазнительного взгляда, она приподнимает юбку ровно настолько, чтобы зацепить большими пальцами трусики и стянуть их по ногам."
-
-# ch/aletta/events.rpy:3830
-translate russian aletta_event_04_sex_faea2945:
-    "Сердце бешено колотится, а член пульсирует от каждого её движения."
-
-# ch/aletta/events.rpy:3831
-translate russian aletta_event_04_sex_31971c74:
-    "Я не могу отвести от неё глаз."
-
-# ch/aletta/events.rpy:3833
-translate russian aletta_event_04_sex_870719df:
-    aletta.say "Видел бы ты своё лицо, [lssb_aletta.hero_name()]. Будто до сих пор не веришь в своё счастье."
-
-# ch/aletta/events.rpy:3834
-translate russian aletta_event_04_sex_9c6aeab7:
-    aletta.say "И правильно. Предложение разовое, и только потому, что ты заслужил немного моего времени."
-
-# ch/aletta/events.rpy:3836
-translate russian aletta_event_04_sex_6c3dc811:
-    "Она даёт мне прочувствовать эти слова и смотрит, как я смущаюсь, наслаждаясь своей властью не меньше, чем могла бы ласками моих рук или рта."
-
-# ch/aletta/events.rpy:3837
-translate russian aletta_event_04_sex_8f12f523:
-    "В этом вся Алетта. Даже вручая награду, она даёт ясно понять: только ей решать, дарить её или отнимать."
-
-# ch/aletta/events.rpy:3839
-translate russian aletta_event_04_sex_ffeb46a3:
-    "Смеясь, она бросает трусики на пол и опирается руками на стол рядом с диваном."
-
-# ch/aletta/events.rpy:3840
-translate russian aletta_event_04_sex_c13c0003:
-    "Киска едва прикрыта краем юбки, а она оглядывается на меня с похотливым взглядом, словно соблазняя."
-
-# ch/aletta/events.rpy:3841
-translate russian aletta_event_04_sex_a538ad6a:
-    "Она ещё шире раздвигает ноги, будто приглашая."
-
-# ch/aletta/events.rpy:3842
-translate russian aletta_event_04_sex_a1b32ae6:
-    aletta.say "Ну? Я разделась наполовину не для того, чтобы ты стоял и любовался видом, [lssb_aletta.hero_name()]."
-
-# ch/aletta/events.rpy:3843
-translate russian aletta_event_04_sex_253b65d4:
-    aletta.say "Опускайся сюда и займись делом. Когда закончишь со мной, мне ещё отчёт дописывать."
-
-# ch/aletta/events.rpy:3844
-translate russian aletta_event_04_sex_2e349f9b:
-    "В ней нет ни волнения, ни застенчивости, которую другие женщины проявляют в такие моменты. Она решила, что это случится, а я лишь выбранный ею инструмент."
-
-# ch/aletta/events.rpy:3845
-translate russian aletta_event_04_sex_b455a2cd:
-    "Даже согнувшись над собственным столом с задранной юбкой, здесь распоряжается она. Мы оба это знаем, и почему-то от этого у меня лишь сильнее стоит."
-
-# ch/aletta/events.rpy:3846
-translate russian aletta_event_04_sex_42a2769f:
-    "Я сглатываю, сердце колотится о рёбра, и делаю именно то, что мне велено."
-
-# ch/aletta/events.rpy:3849
-translate russian aletta_event_04_sex_7f2b5fd8:
-    "Медленно поднявшись, я глажу её ягодицы, затем беру подол юбки и задираю выше задницы."
-
-# ch/aletta/events.rpy:3850
-translate russian aletta_event_04_sex_ea72110e:
-    "Я смотрю на открывшееся зрелище, и оно невероятно прекрасно."
-
-# ch/aletta/events.rpy:3851
-translate russian aletta_event_04_sex_fc513763:
-    "Её губы уже влажные для меня."
-
-# ch/aletta/events.rpy:3852
-translate russian aletta_event_04_sex_bdfebac1:
-    "Я не спешу: медленно целую её поясницу, давая почувствовать, что не намерен торопиться с таким подарком."
-
-# ch/aletta/events.rpy:3853
-translate russian aletta_event_04_sex_d372ef6c:
-    aletta.say "Осторожнее, [lssb_aletta.hero_name()]. Будешь так бережен — я могу подумать, что ты и правда меня уважаешь."
-
-# ch/aletta/events.rpy:3854
-translate russian aletta_event_04_sex_64781e15:
-    "Усмешка в её голосе даёт понять: это в равной мере предупреждение и вызов."
-
-# ch/aletta/events.rpy:3860
-translate russian aletta_event_04_sex_0b1d3324:
-    "Я резко задираю юбку над задницей и сильно шлёпаю по правой ягодице, заставляя её ахнуть."
-
-# ch/aletta/events.rpy:3861
-translate russian aletta_event_04_sex_77dde2da:
-    "Она потрясённо оглядывается, но прижимается ко мне, будто хочет ещё."
-
-# ch/aletta/events.rpy:3862
-translate russian aletta_event_04_sex_79800066:
-    "Я быстро шлёпаю её снова, а затем перехожу к более интересному."
-
-# ch/aletta/events.rpy:3865
-translate russian aletta_event_04_sex_d95c20d5:
-    "Я медленно и дразняще провожу пальцами по её губам, а затем внезапно погружаю внутрь. Она стонет и подаётся назад, насаживаясь глубже."
-
-# ch/aletta/events.rpy:3866
-translate russian aletta_event_04_sex_29f0f69e:
-    aletta.say "М-м, вот так. Ты умеешь выполнять указания, если постараешься, [lssb_aletta.hero_name()]."
-
-# ch/aletta/events.rpy:3867
-translate russian aletta_event_04_sex_f442b300:
-    "Она подаётся назад, на мою руку, сама задавая ритм и ясно показывая: моё дело — поспевать за ней, а не вести."
-
-# ch/aletta/events.rpy:3868
-translate russian aletta_event_04_sex_30a26ddd:
-    "Всего через несколько минут её соки уже покрывают мои пальцы и грозят потечь по ногам."
-
-# ch/aletta/events.rpy:3869
-translate russian aletta_event_04_sex_92f8f6b3:
-    aletta.say "М-м... да. Согни их, вот там. Ты учишься, [lssb_aletta.hero_name()]."
-
-# ch/aletta/events.rpy:3870
-translate russian aletta_event_04_sex_5efe6da4:
-    "Она прижимается к моей руке, находя нужный угол, сама забирая удовольствие, а не ожидая, что я ей его подарю."
-
-# ch/aletta/events.rpy:3871
-translate russian aletta_event_04_sex_44b69e6f:
-    "Чтобы получить лучшую опору, она становится коленями на стол."
-
-# ch/aletta/events.rpy:3872
-translate russian aletta_event_04_sex_f14b730c:
-    "Это самое сексуальное зрелище в моей жизни."
-
-# ch/aletta/events.rpy:3873
-translate russian aletta_event_04_sex_5c002a69:
-    "Самая властная и непроницаемая женщина из всех, кого я знаю, стоит на коленях на собственном столе для совещаний — и всё равно умудряется смотреть на меня свысока."
-
-# ch/aletta/events.rpy:3874
-translate russian aletta_event_04_sex_8fdc4cd5:
-    "Я тоже опускаюсь на колени, чтобы лицо оказалось на одном уровне с её киской."
-
-# ch/aletta/events.rpy:3875
-translate russian aletta_event_04_sex_304d1bec:
-    "Мне нравится её запах, и я уверен, что вкус тоже понравится."
-
-# ch/aletta/events.rpy:3876
-translate russian aletta_event_04_sex_fc28660e:
-    aletta.say "М-м. Твои пальцы не совсем бесполезны, [lssb_aletta.hero_name()]. Но сейчас я хочу от тебя другого."
-
-# ch/aletta/events.rpy:3877
-translate russian aletta_event_04_sex_48d6e53b:
-    aletta.say "Поработай ртом. И как следует, иначе я найду в офисе того, кто умеет."
-
-# ch/aletta/events.rpy:3878
-translate russian aletta_event_04_sex_93ff7d3b:
-    "Эта угроза не должна была бы так меня возбуждать. Но ещё как возбуждает."
-
-# ch/aletta/events.rpy:3880
-translate russian aletta_event_04_sex_126377d0:
-    "Я наклоняюсь и медленно, намеренно провожу плоским языком вдоль неё, впервые по-настоящему смакуя её вкус."
-
-# ch/aletta/events.rpy:3881
-translate russian aletta_event_04_sex_e99b3df9:
-    "Она замирает, резко выдыхая сквозь зубы."
-
-# ch/aletta/events.rpy:3882
-translate russian aletta_event_04_sex_abc5a85c:
-    "Я погружаю язык внутрь, и она издаёт удивлённый, но полный удовольствия крик."
-
-# ch/aletta/events.rpy:3883
-translate russian aletta_event_04_sex_9a2b01dc:
-    aletta.say "О, [lssb_aletta.hero_name()]..."
-
-# ch/aletta/events.rpy:3884
-translate russian aletta_event_04_sex_b8db3534:
-    "На полсекунды броня деловой женщины трескается, и остаётся лишь женщина, задыхающаяся от моего языка."
-
-# ch/aletta/events.rpy:3885
-translate russian aletta_event_04_sex_0fae7fff:
-    "Затем она берёт себя в руки и сжимает мои волосы в кулаке, притягивая именно туда, куда ей нужно."
-
-# ch/aletta/events.rpy:3886
-translate russian aletta_event_04_sex_f503df79:
-    aletta.say "Раз уж ты явно знаешь, что делаешь, не заставляй меня ждать. Я хочу чувствовать твой язык, а не твою нерешительность."
-
-# ch/aletta/events.rpy:3887
-translate russian aletta_event_04_sex_d5a3515c:
-    "Её стон так сексуален, что я решаю наградить её: медленно массирую клитор круговыми движениями и одновременно продолжаю вылизывать."
-
-# ch/aletta/events.rpy:3888
-translate russian aletta_event_04_sex_e52a4a9f:
-    aletta.say "Там. Да, именно там. Держи этот темп и ничего не вздумай менять."
-
-# ch/aletta/events.rpy:3889
-translate russian aletta_event_04_sex_23831ac3:
-    "Впервые на моей памяти женщина, за которой всегда остаётся последнее слово, изо всех сил пытается его удержать."
-
-# ch/aletta/events.rpy:3890
-translate russian aletta_event_04_sex_3d444314:
-    "Я слышу, как её дыхание становится тяжёлым."
-
-# ch/aletta/events.rpy:3891
-translate russian aletta_event_04_sex_9015dcbd:
-    aletta.say "[lssb_aletta.hero_name()]... [lssb_aletta.hero_name()]... я... я сейчас..."
-
-# ch/aletta/events.rpy:3892
-translate russian aletta_event_04_sex_a479151b:
-    mike.say "Всё хорошо, Алетта. Просто отпусти себя и наслаждайся."
-
-# ch/aletta/events.rpy:3893
-translate russian aletta_event_04_sex_830d4e51:
-    "Я быстро заменяю язык пальцами, помогая ей дойти до конца, и она издаёт протяжный стон, обильно брызгая мне на лицо."
-
-# ch/aletta/events.rpy:3894
-translate russian aletta_event_04_sex_dfdbc18f:
-    "Её тепло обдаёт мне щёки и подбородок, и ещё ни одним своим достижением в этой компании я так не гордился."
-
-# ch/aletta/events.rpy:3899
-translate russian aletta_event_04_sex_0e023788:
-    "Понимая, что сейчас произойдёт, я заранее открываю рот, стараясь поймать как можно больше, а когда всё заканчивается, облизываю губы."
-
-# ch/aletta/events.rpy:3900
-translate russian aletta_event_04_sex_17ce6e31:
-    mike.say "М-м, Алетта, у тебя прекрасный вкус."
-
-# ch/aletta/events.rpy:3901
-translate russian aletta_event_04_sex_1ca8216e:
-    aletta.say "Конечно. Разве ты ожидал меньшего?"
-
-# ch/aletta/events.rpy:3902
-translate russian aletta_event_04_sex_6580d982:
-    "Даже раскрасневшаяся и запыхавшаяся, она уже готова с ответом, который снова ставит её выше меня."
-
-# ch/aletta/events.rpy:3910
-translate russian aletta_event_04_sex_2ef08be4:
-    "Понимая, что сейчас произойдёт, я быстро пытаюсь закрыть рот, но не успеваю вовремя отвернуться."
-
-# ch/aletta/events.rpy:3911
-translate russian aletta_event_04_sex_55dc9524:
-    "Я морщусь, но стараюсь не показывать ей."
-
-# ch/aletta/events.rpy:3914
-translate russian aletta_event_04_sex_1c252bf2:
-    "Продолжая двигать пальцами внутри, я начинаю сосать её клитор, а она подстраивается, открывая мне больше доступа, и из её рта вырываются всё более нуждающиеся, прерывистые стоны."
-
-# ch/aletta/events.rpy:3915
-translate russian aletta_event_04_sex_870c26dd:
-    aletta.say "Хорошо. Хороший мальчик. Вот... вот так здесь и отрабатывают свой хлеб."
-
-# ch/aletta/events.rpy:3916
-translate russian aletta_event_04_sex_fbb2edd0:
-    "Даже потеряв самообладание и дрожа, она напоминает, кто оценивает мою работу. Я решаю заставить её пожалеть, что она вообще ещё способна говорить."
-
-# ch/aletta/events.rpy:3918
-translate russian aletta_event_04_sex_3b878dc7:
-    "Я провожу языком от клитора до промежности и обратно, пока она старается сильнее прижаться киской к моему лицу."
-
-# ch/aletta/events.rpy:3919
-translate russian aletta_event_04_sex_2674f606:
-    "Она снова брызгает и, похоже, совершенно теряет контроль."
-
-# ch/aletta/events.rpy:3920
-translate russian aletta_event_04_sex_774b4427:
-    aletta.say "Не останавливайся, [lssb_aletta.hero_name()]. Я так близко, что готова закричать."
-
-# ch/aletta/events.rpy:3921
-translate russian aletta_event_04_sex_69771107:
-    "Я массирую стенки влагалища и одновременно ласкаю клитор ртом, не замедляясь, пока она сходит с ума от наслаждения."
-
-# ch/aletta/events.rpy:3922
-translate russian aletta_event_04_sex_59ce624e:
-    "Её бёдра дрожат вокруг моей головы, пальцы белеют от хватки за стол. Невозмутимая Алетта теряет голову от моего языка и всё ещё пытается звучать так, будто отдаёт приказы."
-
-# ch/aletta/events.rpy:3923
-translate russian aletta_event_04_sex_f1d32f1d:
-    "Она пытается произнести моё имя, но почти не способна говорить."
-
-# ch/aletta/events.rpy:3925
-translate russian aletta_event_04_sex_55f32414:
-    aletta.say "[lssb_aletta.hero_name()]!"
-
-# ch/aletta/events.rpy:3926
-translate russian aletta_event_04_sex_5bdd2fe9:
-    "Внезапно по её телу проходит дрожь, и она опускает голову на руки, переживая остатки оргазма."
-
-# ch/aletta/events.rpy:3927
-translate russian aletta_event_04_sex_4429127c:
-    "Несколько долгих секунд она просто дышит, положив лоб на сложенные руки, и её привычная резкость наконец смягчается."
-
-# ch/aletta/events.rpy:3928
-translate russian aletta_event_04_sex_f02a1a50:
-    "Затем, словно щёлкнув выключателем, она выпрямляется, поправляет юбку и смотрит на меня так холодно, будто ничего не произошло."
-
-# ch/aletta/events.rpy:3929
-translate russian aletta_event_04_sex_1038aa28:
-    aletta.say "Неплохо, [lssb_aletta.hero_name()]. Учту на следующей аттестации. А теперь выйди. Некоторым ещё работать надо."
-
-# ch/aletta/events.rpy:3930
-translate russian aletta_event_04_sex_aa4a540b:
-    "И вот начальница снова передо мной, а меня отпускают."
-
-# ch/aletta/events.rpy:3931
-translate russian aletta_event_04_sex_72f4800c:
-    "Поднявшись, я вытираю лицо салфеткой, затем краду её трусики и прячу в карман."
-
-# ch/aletta/events.rpy:3932
-translate russian aletta_event_04_sex_3ba662e2:
-    "Не думаю, что она по ним соскучится."
 
 # ch/aletta/events.rpy:3939
 translate russian aletta_event_04b_88f29a25:
@@ -12911,442 +12543,6 @@ translate russian aletta_event_05b_21cd70fc:
 # ch/aletta/events.rpy:4481
 translate russian aletta_event_05b_faba8702:
     "Чёрт возьми, она и правда собирается отсасывать, пока я должен из этой штуки стрелять!"
-
-# ch/aletta/events.rpy:4486
-translate russian aletta_event_05b_sex_38345879:
-    aletta.say "Не ожидала встретить здесь компанию... но раз уж ты пришёл, а снаряжение у меня с собой, давай устроим ещё один реванш. С теми же... «правилами», что и в прошлый раз?"
-
-# ch/aletta/events.rpy:4488
-translate russian aletta_event_05b_sex_526f40df:
-    "Я слегка краснею, пока Алетта снимает походную одежду, ни на секунду не разрывая зрительный контакт."
-
-# ch/aletta/events.rpy:4489
-translate russian aletta_event_05b_sex_7cdcd693:
-    aletta.say "О, я подумала, ты не будешь против, если я переоденусь во что-нибудь более подходящее для стрельбы..."
-
-# ch/aletta/events.rpy:4492
-translate russian aletta_event_05b_sex_b29b01a8:
-    aletta.say "Если правильно помню, тебе нужно потренироваться под давлением..."
-
-# ch/aletta/events.rpy:4494
-translate russian aletta_event_05b_sex_e2802255:
-    aletta.say "Давай, [lssb_aletta.hero_name()], ты знаешь, что делать..."
-
-# ch/aletta/events.rpy:4495
-translate russian aletta_event_05b_sex_98913df9:
-    "Она облизывает губы, передаёт мне пистолет и опускается на колени."
-
-# ch/aletta/events.rpy:4496
-translate russian aletta_event_05b_sex_ee660303:
-    "В лесной тишине звук молнии кажется оглушительным."
-
-# ch/aletta/events.rpy:4498
-translate russian aletta_event_05b_sex_8f66bb61:
-    "Когда Алетта впервые достаёт мой член, он не особенно возбуждён."
-
-# ch/aletta/events.rpy:4499
-translate russian aletta_event_05b_sex_2d29b35e:
-    "Но разве в таких обстоятельствах меня можно винить?!"
-
-# ch/aletta/events.rpy:4500
-translate russian aletta_event_05b_sex_ab1ded3a:
-    "Впрочем, её это почти не обескураживает."
-
-# ch/aletta/events.rpy:4502
-translate russian aletta_event_05b_sex_4eda4801:
-    "Я пытаюсь отвести взгляд, когда она начинает гладить ствол пальцами, время от времени подносит к губам и целует головку."
-
-# ch/aletta/events.rpy:4503
-translate russian aletta_event_05b_sex_6649f006:
-    "Я смотрю вдоль ствола пистолета и поражаюсь, насколько сильно он дрожит."
-
-# ch/aletta/events.rpy:4504
-translate russian aletta_event_05b_sex_c6b674ae:
-    "Одно я знаю точно: от происходящего у меня ничего не съёживается, если вы понимаете, о чём я."
-
-# ch/aletta/events.rpy:4505
-translate russian aletta_event_05b_sex_896827eb:
-    "Возможно, меня возбуждает опасность такого рискованного и безрассудного занятия прямо под открытым небом."
-
-# ch/aletta/events.rpy:4506
-translate russian aletta_event_05b_sex_803349ab:
-    "Возможно, извращённый прилив возбуждения вызывает мощное оружие, с которым я обращаюсь настолько легкомысленно."
-
-# ch/aletta/events.rpy:4507
-translate russian aletta_event_05b_sex_fa12b1d6:
-    "А может, Алетта просто настолько хорошо работает пальцами и губами, что я не могу не откликаться на ласки."
-
-# ch/aletta/events.rpy:4508
-translate russian aletta_event_05b_sex_441a1312:
-    "Когда я решаюсь взглянуть вниз, выглядит она определённо прекрасно."
-
-# ch/aletta/events.rpy:4509
-translate russian aletta_event_05b_sex_74b9ddce:
-    "Теперь у меня уже половина эрекции, и вскоре член встанет во весь рост."
-
-# ch/aletta/events.rpy:4511
-translate russian aletta_event_05b_sex_cf306873:
-    "Алетта смотрит снизу вверх, обхватывая мой член губами."
-
-# ch/aletta/events.rpy:4512
-translate russian aletta_event_05b_sex_f5e110e0:
-    "В больших голубых глазах пляшет озорство, а помада блестит на дневном солнце."
-
-# ch/aletta/events.rpy:4518
-translate russian aletta_event_05b_sex_f8411b73:
-    "Не задумываясь, я нажимаю на спуск, и пуля улетает далеко в сторону от цели."
-
-# ch/aletta/events.rpy:4519
-translate russian aletta_event_05b_sex_704b58c4:
-    "Я вздрагиваю от оглушительного звука, но Алетта каким-то образом остаётся неподвижной."
-
-# ch/aletta/events.rpy:4522
-translate russian aletta_event_05b_sex_5dfcb6cd:
-    "Даже резкое движение моего члена её не смущает: она с притворным удивлением расширяет глаза, когда я глубже вхожу в открытый рот."
-
-# ch/aletta/events.rpy:4523
-translate russian aletta_event_05b_sex_4ad686e8:
-    "После этого сосредоточиться на меткой стрельбе становится почти невозможно: всё внимание забирают действия Алетты."
-
-# ch/aletta/events.rpy:4524
-translate russian aletta_event_05b_sex_6d82b149:
-    "Можете назвать меня слабаком за то, что я не способен сосредоточиться на пистолете."
-
-# ch/aletta/events.rpy:4525
-translate russian aletta_event_05b_sex_d971315a:
-    "Но не стану скрывать: куда больше меня интересовали потрясающие вещи, которые, как выяснилось тем днём, Алетта умела вытворять языком."
-
-# ch/aletta/events.rpy:4526
-translate russian aletta_event_05b_sex_56eeb8f0:
-    "Я уже не помню, сколько именно патронов было в магазине."
-
-# ch/aletta/events.rpy:4532
-translate russian aletta_event_05b_sex_552aaebe:
-    "Помню лишь, что большинство из них я выпустил наугад в лес, совершенно не попадая по мишеням."
-
-# ch/aletta/events.rpy:4533
-translate russian aletta_event_05b_sex_f2c8dd29:
-    "Возможно, один выстрел лишь задел банку Алетты, а ещё я точно пальнул почти вертикально вверх."
-
-# ch/aletta/events.rpy:4534
-translate russian aletta_event_05b_sex_24be1c18:
-    "Часть меня ожидала, что эта пуля попадёт в пролетающую птицу, просто чтобы добавить ещё немного безумия ко всему происходящему."
-
-# ch/aletta/events.rpy:4538
-translate russian aletta_event_05b_sex_db333f59:
-    "Единственный раз, когда мне удалось попасть точно в цель, случился, когда я наконец кончил Алетте в рот."
-
-# ch/aletta/events.rpy:4539
-translate russian aletta_event_05b_sex_a2129c68:
-    "Она улыбнулась, выпустив меня, и без промедления проглотила, прекрасно понимая, чего сумела от меня добиться."
-
-# ch/aletta/events.rpy:4542
-translate russian aletta_event_05b_sex_ca4bb395:
-    "Странно, но в мысли о том, что Алетта делает мне минет, пока я стреляю из большого, по-мужски внушительного пистолета, есть нечто придающее сил."
-
-# ch/aletta/events.rpy:4543
-translate russian aletta_event_05b_sex_12f99d87:
-    "Возможно, это затрагивает какие-то первобытные части моего мозга, но происходящее внезапно возбуждает меня невероятно сильно."
-
-# ch/aletta/events.rpy:4544
-translate russian aletta_event_05b_sex_de4debf2:
-    "Главное следствие в том, что к моменту, когда Алетта достаёт мой член из брюк, я уже почти полностью возбуждён."
-
-# ch/aletta/events.rpy:4545
-translate russian aletta_event_05b_sex_105f7291:
-    "Увидев его, она улыбается и тихо посмеивается."
-
-# ch/aletta/events.rpy:4547
-translate russian aletta_event_05b_sex_e15aa2aa:
-    "Ей требуется совсем немного времени, чтобы привести меня в полную боевую готовность, поглаживая и лаская ствол."
-
-# ch/aletta/events.rpy:4548
-translate russian aletta_event_05b_sex_7035b096:
-    "Я прицеливаюсь в первую банку почти одновременно с тем, как она начинает осторожно облизывать кончик моего члена."
-
-# ch/aletta/events.rpy:4550
-translate russian aletta_event_05b_sex_2dcbaa95:
-    "Её губы смыкаются вокруг головки, когда я нажимаю на спуск."
-
-# ch/aletta/events.rpy:4555
-translate russian aletta_event_05b_sex_fc6e2d79:
-    "Под треск выстрела Алетта берёт меня в рот ещё глубже."
-
-# ch/aletta/events.rpy:4556
-translate russian aletta_event_05b_sex_f8d1d1fe:
-    "В яблочко! Первой банки и след простыл — её начисто снесло со стены."
-
-# ch/aletta/events.rpy:4559
-translate russian aletta_event_05b_sex_287da639:
-    "Теперь Алетта ускоряется, и я чувствую, как её пухлые губы скользят вверх и вниз, а язык неустанно работает."
-
-# ch/aletta/events.rpy:4564
-translate russian aletta_event_05b_sex_df616d31:
-    "Второй выстрел словно сам вырывается на волне этих ощущений, будто мне достаточно было подойти и столкнуть банку пальцем."
-
-# ch/aletta/events.rpy:4567
-translate russian aletta_event_05b_sex_e29bfc8b:
-    "Две банки сбиты, осталась одна."
-
-# ch/aletta/events.rpy:4568
-translate russian aletta_event_05b_sex_e4e85f20:
-    "К этому моменту Алетта работает надо мной как машина, ритмично двигая головой вперёд и назад."
-
-# ch/aletta/events.rpy:4569
-translate russian aletta_event_05b_sex_3db271e7:
-    "На мгновение я смотрю вниз на неё и едва не забываю о последнем выстреле."
-
-# ch/aletta/events.rpy:4570
-translate russian aletta_event_05b_sex_65871040:
-    "Глаза у неё закрыты, а лицо выглядит почти умиротворённым."
-
-# ch/aletta/events.rpy:4571
-translate russian aletta_event_05b_sex_9aac5f21:
-    "Солнечный свет пробивается сквозь листья и ветви над нами."
-
-# ch/aletta/events.rpy:4572
-translate russian aletta_event_05b_sex_8608f5e1:
-    "В пятнах света и тени она выглядит потрясающе."
-
-# ch/aletta/events.rpy:4573
-translate russian aletta_event_05b_sex_af6ac49d:
-    "Мне кажется, что я мог бы прямо сейчас полностью раствориться в одном лишь созерцании её."
-
-# ch/aletta/events.rpy:4574
-translate russian aletta_event_05b_sex_74f32a94:
-    "Но я решаю всё же выстрелить по последней банке, прежде чем она заставит меня кончить."
-
-# ch/aletta/events.rpy:4575
-translate russian aletta_event_05b_sex_c2b878b4:
-    "Я уже идеально навёлся, когда понимаю, насколько близко она успела меня подвести."
-
-# ch/aletta/events.rpy:4576
-translate russian aletta_event_05b_sex_b326d83a:
-    "Стараясь дышать ровно, я начинаю в последний раз нажимать на спуск."
-
-# ch/aletta/events.rpy:4583
-translate russian aletta_event_05b_sex_26950a28:
-    "И почти в тот же миг, когда раздаётся выстрел, Алетта доводит меня до предела."
-
-# ch/aletta/events.rpy:4585
-translate russian aletta_event_05b_sex_a127ffbb:
-    "Когда я кончаю, пистолет дёргается в руке, и мне едва удаётся не выпустить оставшиеся в магазине пули."
-
-# ch/aletta/events.rpy:4586
-translate russian aletta_event_05b_sex_659d5499:
-    "Алетта аккуратно доводит дело до конца, а затем вылизывает меня дочиста."
-
-# ch/aletta/events.rpy:4587
-translate russian aletta_event_05b_sex_f3e074a1:
-    "Когда она заканчивает, я решаюсь взглянуть на стену."
-
-# ch/aletta/events.rpy:4588
-translate russian aletta_event_05b_sex_a3e29626:
-    "Три выстрела и три попадания."
-
-# ch/aletta/events.rpy:4589
-translate russian aletta_event_05b_sex_37886182:
-    "Интересно, чья это заслуга в большей степени: моя или Алетты."
-
-# ch/aletta/events.rpy:4593
-translate russian aletta_event_05b_sex_7fb1be0a:
-    "Алетта смотрит через моё плечо на стену и улыбается как довольная кошка, видя доказательство моего результата."
-
-# ch/aletta/events.rpy:4594
-translate russian aletta_event_05b_sex_47d1889b:
-    "Похоже, она непомерно довольна тем, какое действие оказали на меня её ласки."
-
-# ch/aletta/events.rpy:4595
-translate russian aletta_event_05b_sex_d7776814:
-    aletta.say "Теперь моя очередь!"
-
-# ch/aletta/events.rpy:4596
-translate russian aletta_event_05b_sex_b5e0325f:
-    "Она забирает у меня пистолет, меняет магазин и убеждается, что он полностью заряжен."
-
-# ch/aletta/events.rpy:4598
-translate russian aletta_event_05b_sex_d002d8db:
-    "Затем принимает стрелковую стойку и смотрит на меня, приподняв брови."
-
-# ch/aletta/events.rpy:4599
-translate russian aletta_event_05b_sex_1b3627f3:
-    "Только тогда я понимаю, что она чего-то ждёт."
-
-# ch/aletta/events.rpy:4600
-translate russian aletta_event_05b_sex_980f330f:
-    "Точнее, ждёт, что я отвечу ей тем же, пока она будет стрелять!"
-
-# ch/aletta/events.rpy:4603
-translate russian aletta_event_05b_sex_55782b1b:
-    "Она что, считает это прогулкой эксгибиционистов по лесу?"
-
-# ch/aletta/events.rpy:4604
-translate russian aletta_event_05b_sex_9cf6d564:
-    "Конечно, я поражён тем, что Алетта сделала мне здесь минет."
-
-# ch/aletta/events.rpy:4605
-translate russian aletta_event_05b_sex_06bc46b8:
-    "Но я ведь её об этом не просил!"
-
-# ch/aletta/events.rpy:4606
-translate russian aletta_event_05b_sex_ae928a57:
-    "К тому же ей вовсе не нужна помощь, чтобы очистить разум или что-то в этом роде."
-
-# ch/aletta/events.rpy:4607
-translate russian aletta_event_05b_sex_92ff804d:
-    "Алетта и без того отлично стреляет!"
-
-# ch/aletta/events.rpy:4608
-translate russian aletta_event_05b_sex_f304c946:
-    mike.say "Чего ты ждёшь?"
-
-# ch/aletta/events.rpy:4609
-translate russian aletta_event_05b_sex_014449da:
-    mike.say "Стреляй!"
-
-# ch/aletta/events.rpy:4614
-translate russian aletta_event_05b_sex_eb2873e0:
-    "Несколько мгновений Алетта выглядит озадаченной, а затем понимает, что оральных ласк от меня в ближайшее время не дождётся."
-
-# ch/aletta/events.rpy:4615
-translate russian aletta_event_05b_sex_7e71746a:
-    "На её лице появляются раздражение и досада."
-
-# ch/aletta/events.rpy:4616
-translate russian aletta_event_05b_sex_67447ed6:
-    "Но затем она прячет эти эмоции под маской показного безразличия."
-
-# ch/aletta/events.rpy:4617
-translate russian aletta_event_05b_sex_b5f1aa5c:
-    "Часть меня считает, что давно пора вернуть себе хоть немного контроля в этих отношениях."
-
-# ch/aletta/events.rpy:4618
-translate russian aletta_event_05b_sex_26318b92:
-    "Из-за оружия, кожаных костюмов и мотоциклов мне порой кажется, что за рулём постоянно находится именно Алетта."
-
-# ch/aletta/events.rpy:4624
-translate russian aletta_event_05b_sex_0254bce0:
-    "С холодной эффективностью, причиной которой, полагаю, в основном стали мои действия, она быстро производит три выстрела."
-
-# ch/aletta/events.rpy:4625
-translate russian aletta_event_05b_sex_7e955063:
-    "Одна за другой все три её банки улетают в деревья, когда она поочерёдно поражает каждую."
-
-# ch/aletta/events.rpy:4628
-translate russian aletta_event_05b_sex_8a7ce8d8:
-    "Когда она поворачивается ко мне с довольно высокомерным видом, я улыбаюсь и хлопаю ей."
-
-# ch/aletta/events.rpy:4629
-translate russian aletta_event_05b_sex_75173a44:
-    "Пусть я только что и отказался поласкать её языком, похвала была искренней."
-
-# ch/aletta/events.rpy:4634
-translate russian aletta_event_05b_sex_47e81c73:
-    "И, похоже, Алетта это чувствует: она приподнимает бровь и отвечает едва заметной улыбкой."
-
-# ch/aletta/events.rpy:4635
-translate russian aletta_event_05b_sex_43755561:
-    "Если я прав, а я искренне на это надеюсь, возможно, мне действительно удалось добиться от неё хоть какого-то уважения."
-
-# ch/aletta/events.rpy:4636
-translate russian aletta_event_05b_sex_a67219ec:
-    "Пусть совсем немного."
-
-# ch/aletta/events.rpy:4638
-translate russian aletta_event_05b_sex_53602ef3:
-    "Что ж, справедливость есть справедливость!"
-
-# ch/aletta/events.rpy:4639
-translate russian aletta_event_05b_sex_3fb1d7f0:
-    "Да и разве так уж тяжело поиграть с такой девушкой, как Алетта?"
-
-# ch/aletta/events.rpy:4640
-translate russian aletta_event_05b_sex_151df509:
-    "Некоторые парни готовы были бы убить за такой шанс!"
-
-# ch/aletta/events.rpy:4641
-translate russian aletta_event_05b_sex_8f153758:
-    "Я охотно киваю, захожу ей за спину и расстёгиваю ширинку."
-
-# ch/aletta/events.rpy:4643
-translate russian aletta_event_05b_sex_1416ae01:
-    "Через мгновение её костюм уже раскрыт, и я стягиваю его до середины бёдер."
-
-# ch/aletta/events.rpy:4646
-translate russian aletta_event_05b_sex_ecb7e4a6:
-    "Несмотря на всю внешнюю уверенность, я уже чувствую, как её киска почти дрожит от моего прикосновения."
-
-# ch/aletta/events.rpy:4652
-translate russian aletta_event_05b_sex_95cde9f1:
-    "Одним пальцем я провожу вдоль её киски, а затем слышу грохот выстрела."
-
-# ch/aletta/events.rpy:4655
-translate russian aletta_event_05b_sex_4823674f:
-    "Взглянув через её плечо, я вижу, что Алетта даже не повернула головы, когда нажала на спуск, и пуля ушла далеко от цели."
-
-# ch/aletta/events.rpy:4656
-translate russian aletta_event_05b_sex_5c9d084d:
-    "Осознав промах, она качает головой и пытается сосредоточиться на задаче."
-
-# ch/aletta/events.rpy:4657
-translate russian aletta_event_05b_sex_9fd47d3f:
-    "И теперь я понимаю, что испытание предстоит и мне!"
-
-# ch/aletta/events.rpy:4660
-translate russian aletta_event_05b_sex_792efe62:
-    "Поглаживая пальцами ниже, между половыми губами Алетты, свободную руку я просовываю под её верх и начинаю массировать грудь."
-
-# ch/aletta/events.rpy:4666
-translate russian aletta_event_05b_sex_03a1b320:
-    "Она даже тихо стонет, но затем берёт себя в руки и делает выстрел, который, судя по звуку, попадает в цель."
-
-# ch/aletta/events.rpy:4669
-translate russian aletta_event_05b_sex_61e48ca6:
-    "В ответ я сжимаю один из её сосков и начинаю вводить пальцы в киску ещё глубже."
-
-# ch/aletta/events.rpy:4675
-translate russian aletta_event_05b_sex_db38299b:
-    "Алетта пытается успеть выстрелить ещё раз, прежде чем ощущения возьмут верх."
-
-# ch/aletta/events.rpy:4678
-translate russian aletta_event_05b_sex_f50b97b0:
-    "Но вскоре она уже почти плачет от того, что я делаю с её киской и грудью."
-
-# ch/aletta/events.rpy:4679
-translate russian aletta_event_05b_sex_08d7e9f0:
-    "Пальцы, ласкающие её грудь, скользят от пота, а те, что работают с клитором, уже сморщились от обилия её влаги."
-
-# ch/aletta/events.rpy:4685
-translate russian aletta_event_05b_sex_3968fdc9:
-    "Я почти перестаю замечать звуки выстрелов, больше не заботясь о том, кто победит в соревновании."
-
-# ch/aletta/events.rpy:4687
-translate russian aletta_event_05b_sex_5f0de023:
-    "В конце концов я смутно слышу, как Алетта роняет пистолет на землю, а затем обхватывает руками мою шею."
-
-# ch/aletta/events.rpy:4689
-translate russian aletta_event_05b_sex_ff9cf558:
-    "Когда она наконец кончает, мои пальцы всё ещё глубоко в её киске, и я чувствую каждое сокращение и подрагивание мышц."
-
-# ch/aletta/events.rpy:4690
-translate russian aletta_event_05b_sex_97d932be:
-    "После этого я вижу, что одна банка исчезла, другая лежит на боку, а третья осталась совершенно нетронутой."
-
-# ch/aletta/events.rpy:4691
-translate russian aletta_event_05b_sex_80236abc:
-    "Результат, которым я вполне могу гордиться."
-
-# ch/aletta/events.rpy:4700
-translate russian aletta_event_05b_sex_114c8d4b:
-    "Алетта убирает пистолет в сумку и берёт меня под руку, пока мы вместе идём обратно к дому."
-
-# ch/aletta/events.rpy:4701
-translate russian aletta_event_05b_sex_ed45883f:
-    "Не уверен, что когда-нибудь смогу полностью привыкнуть к такому сочетанию оружия и девушек."
-
-# ch/aletta/events.rpy:4702
-translate russian aletta_event_05b_sex_1d7195d2:
-    "Но ради неё старания определённо того стоили."
 
 # ch/aletta/events.rpy:4710
 translate russian aletta_event_06_0ea002a1:
@@ -26636,14 +25832,6 @@ translate russian aletta_give_male_723e8502:
 translate russian aletta_give_valentine_male_57c8b83f:
     "Алетта уверенно подходит ко мне."
 
-# ch/aletta/gift.rpy:40
-translate russian aletta_give_valentine_male_6fd637d4:
-    aletta.say "С Днём святого Валентина, [lssb_aletta.hero_name()]. Не придавай этому слишком много значения... Но я думала о тебе."
-
-# ch/aletta/gift.rpy:42
-translate russian aletta_give_valentine_male_b617c5e6:
-    aletta.say "С Днём святого Валентина, [lssb_aletta.hero_name()]..."
-
 # ch/aletta/gift.rpy:43
 translate russian aletta_give_valentine_male_02746431:
     "Алетта протягивает мне коробку конфет."
@@ -28115,10 +27303,6 @@ translate russian aletta_belly_caress_male_f439521d:
 # ch/aletta/reactions.rpy:404
 translate russian aletta_belly_caress_male_27324972:
     "Я лишь боюсь, что она не захочет, чтобы я привлекал к нему внимание."
-
-# ch/aletta/reactions.rpy:405
-translate russian aletta_belly_caress_male_72b783ec:
-    "Ведь она такая серьёзная и сосредоточена на важных вещах в жизни."
 
 # ch/aletta/reactions.rpy:407
 translate russian aletta_belly_caress_male_3873f972:

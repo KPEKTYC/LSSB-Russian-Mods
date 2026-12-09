@@ -275,7 +275,8 @@ screen choose_gift(exc=None):
                     mousewheel True
                     has vbox
                     for item in Gift.filtered_sort(
-                            filter=lambda x: x.name in hero.inventory,
+                            filter=lambda x: x.name in hero.inventory
+                                and (not x.recipient or x.recipient == active_girl.id),
                             key=lambda x: x.display_name,
                         ):
                         $ t = _lssb_inventory_text(item.display_name)

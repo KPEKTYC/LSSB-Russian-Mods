@@ -23,7 +23,7 @@ init 1017 python in lssb_alexis:
         return value
 
     def action_text(value):
-        return {'kissing':'целую','groping':'лапаю'}.get(value,value)
+        return {'kissing':'целую','groping':'лапаю','heading off to bed with':'увожу в постель'}.get(value,value)
 
     def caption(value):
         if engine.game.preferences.language != 'russian':return value
@@ -49,13 +49,30 @@ screen choice(items):
     style_prefix 'choice'
     $ all_refused = bool(items) and all(choice_refused(i) for i in items)
     $ can_leave = all_refused and SceneExit.possible()
-    vbox:
-        for i in items:
-            $ refuse = (i.kwargs or {}).get("refuse")
-            if refuse and not refuse[0].accepts_act(refuse[1]) and (can_leave or not all_refused):
-                $ refused_act = SexAct.get(refuse[1])
-                textbutton lssb_alexis.caption(i.caption) action (None if refused_act.refused_now(refuse[0]) else Function(refused_act.refuse, refuse[0]))
-            else:
-                textbutton lssb_alexis.caption(i.caption) action i.action
-        if can_leave:
-            textbutton _("Stop") action Function(SceneExit.leave)
+    $ choice_top = 120 if renpy.get_screen("overlay_ui") and not HIDE_UI else 10
+    fixed:
+        ypos choice_top
+        ysize 700 - 144 - 30 - 10 - choice_top
+        viewport:
+            viewport_xfill False
+            viewport_yfill False
+            xalign 0.5
+            yalign 0.5
+            scrollbars "vertical"
+            vscrollbar_base_bar Frame("gui/inv/vertical_idle_bar_long.png", 0, 10)
+            vscrollbar_thumb "gui/inv/vertical_idle_thumb.png"
+            vscrollbar_xsize 11
+            vscrollbar_unscrollable "hide"
+            spacing 10
+            mousewheel True
+            draggable True
+            has vbox
+            for i in items:
+                $ refuse = (i.kwargs or {}).get("refuse")
+                if refuse and not refuse[0].accepts_act(refuse[1]) and (can_leave or not all_refused):
+                    $ refused_act = SexAct.get(refuse[1])
+                    textbutton lssb_alexis.caption(i.caption) action (None if refused_act.refused_now(refuse[0]) else Function(refused_act.refuse, refuse[0]))
+                else:
+                    textbutton lssb_alexis.caption(i.caption) action i.action
+            if can_leave:
+                textbutton _("Stop") action Function(SceneExit.leave)

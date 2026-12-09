@@ -9292,10 +9292,6 @@ translate russian camila_event_11_904e2162:
 translate russian camila_event_11_3dce1def:
     "Я понятия не имею, каково это — получить пулю."
 
-# ch/camila/events.rpy:2338
-translate russian camila_event_11_1ae7875a:
-    "Мои представления ограничиваются фильмами, сериалами и видеоиграми!"
-
 # ch/camila/events.rpy:2339
 translate russian camila_event_11_7d1740c4:
     "Но я всё равно уверенно киваю."
@@ -12219,10 +12215,6 @@ translate russian camila_prison_visit_2_fe4debc4:
 # ch/camila/events.rpy:3580
 translate russian camila_prison_visit_2_97f7a9d9:
     "Всё это время я смотрю в камеру через плечо Камилы."
-
-# ch/camila/events.rpy:3581
-translate russian camila_prison_visit_2_f137fbf8:
-    "Поначалу Кайли ведёт себя как дикий зверь: колотит по решётке и ругается."
 
 # ch/camila/events.rpy:3582
 translate russian camila_prison_visit_2_b25258e4:
@@ -16420,10 +16412,6 @@ translate russian camila_event_02_alt_e28e924a:
 translate russian camila_event_02_alt_407facbe:
     camila.say "Вопросы есть?"
 
-# ch/camila/events.rpy:5118
-translate russian camila_event_02_alt_0065d615:
-    camila.say "Хороший вопрос, [lssb_camila.hero_name()]. Встреча должна быть небольшой: ты и, скорее всего, один из капо семьи, который передаст посылку."
-
 # ch/camila/events.rpy:5120
 translate russian camila_event_02_alt_b314d9b0:
     camila.say "И, вероятно, пара громил для устрашения."
@@ -16435,10 +16423,6 @@ translate russian camila_event_02_alt_54923b36:
 # ch/camila/events.rpy:5127
 translate russian camila_event_02_alt_dc3ba26f:
     camila.say "В том-то и вопрос. Ради пустяков Газетчика не вызывают. Возможно, документы, которые их изобличают, или новый наркотик, который они собираются продавать."
-
-# ch/camila/events.rpy:5129
-translate russian camila_event_02_alt_58c03ac2:
-    "Она пожимает плечами: что бы там ни было, нам это нужно."
 
 # ch/camila/events.rpy:5132
 translate russian camila_event_02_alt_5c2d22d9:
@@ -16516,10 +16500,6 @@ translate russian camila_event_02_alt_0c750cf2:
 translate russian camila_event_02_alt_73b41fad:
     "Мои глаза из серых становятся карими."
 
-# ch/camila/events.rpy:5168
-translate russian camila_event_02_alt_e7a8aa74:
-    "Но в линзах всё перед глазами расплывается."
-
 # ch/camila/events.rpy:5169
 translate russian camila_event_02_alt_dc14d90b:
     violaine.say "Других так быстро найти не удалось..."
@@ -16551,10 +16531,6 @@ translate russian camila_event_02_alt_9abdabdf:
 # ch/camila/events.rpy:5186
 translate russian camila_event_02_alt_b3342df2_1:
     "Нет уж, я в них ничего не вижу. Рискну остаться со своим цветом глаз."
-
-# ch/camila/events.rpy:5188
-translate russian camila_event_02_alt_1c5c0c45_1:
-    "Я снимаю карие контактные линзы."
 
 # ch/camila/events.rpy:5192
 translate russian camila_event_02_alt_45b239e9_1:
@@ -16592,10 +16568,6 @@ translate russian camila_event_02_alt_5f5065eb:
 translate russian camila_event_02_alt_e903e3ab:
     camila.say "Послушай, [lssb_camila.hero_name()], ты не обязан это делать. Я всё время буду рядом. Но..."
 
-# ch/camila/events.rpy:5209
-translate russian camila_event_02_alt_43a718fa:
-    camila.say "Не могу обещать, что риска нет. Ты всего лишь гражданский. Отступить не стыдно."
-
 # ch/camila/events.rpy:5211
 translate russian camila_event_02_alt_bf322cc5:
     "(Это последний шанс отказаться. Для работы под прикрытием настоятельно рекомендуется режим NG+ и высокие характеристики.)"
@@ -16603,10 +16575,6 @@ translate russian camila_event_02_alt_bf322cc5:
 # ch/camila/events.rpy:5214
 translate russian camila_event_02_alt_fe5b7b39:
     "Я отвечаю самой самоуверенной усмешкой, на какую способен."
-
-# ch/camila/events.rpy:5215
-translate russian camila_event_02_alt_8c65d3d8:
-    mike.say "Нет уж, детектив, ради вас я иду до конца."
 
 # ch/camila/events.rpy:5217
 translate russian camila_event_02_alt_7dd48036:
@@ -17064,10 +17032,6 @@ translate russian camila_event_03_alt_ab023807:
 translate russian camila_event_03_alt_bfdbfce4:
     "Похоже на проверку. Но, может, удастся выкрутиться блефом."
 
-# ch/camila/events.rpy:5451
-translate russian camila_event_03_alt_dfd4d5ee:
-    mike.say "Да, временами беспокоит. В дождь, как сегодня, сильнее, но ничего страшного, мэм."
-
 # ch/camila/events.rpy:5454
 translate russian camila_event_03_alt_d20662ba:
     "Несколько тяжёлых мгновений она изучает меня, затем расслабляет плечи."
@@ -17087,10 +17051,6 @@ translate russian camila_event_03_alt_d73afab4:
 # ch/camila/events.rpy:5460
 translate russian camila_event_03_alt_a4652f44:
     "Она поднимает взгляд, и наши глаза встречаются."
-
-# ch/camila/events.rpy:5461
-translate russian camila_event_03_alt_2cacb35b:
-    "Не разочаруй меня на этот раз, Лука..."
 
 # ch/camila/events.rpy:5463
 translate russian camila_event_03_alt_56910ed5:
@@ -17144,14 +17104,6 @@ translate russian camila_event_03_alt_c10bd508:
 translate russian camila_event_03_alt_ef6aaae5:
     "От одного взгляда ничего не случится. Камила никак не узнает..."
 
-# ch/camila/events.rpy:5488
-translate russian camila_event_03_alt_42af1e46:
-    "Молния легко поддаётся. Внутри виднеется малокалиберный пистолет-пулемёт."
-
-# ch/camila/events.rpy:5491
-translate russian camila_event_03_alt_27aef1dd_2:
-    "Выстрел звучит отдалённо, нереально."
-
 # ch/camila/events.rpy:5492
 translate russian camila_event_03_alt_c5d06041:
     "Они, должно быть, следили. Курьеру платят за то, чтобы он никогда..."
@@ -17204,10 +17156,6 @@ translate russian camila_event_03_alt_a264fc53:
 translate russian camila_event_03_alt_b6fd9271:
     camila.say "А остальные?"
 
-# ch/camila/events.rpy:5517
-translate russian camila_event_03_alt_7393b6e0:
-    mike.say "Двое здоровенных громил. Без суеты. Она велела приехать на склад 7 на Восьмой авеню, завтра в десять вечера."
-
 # ch/camila/events.rpy:5519
 translate russian camila_event_03_alt_0108f863:
     camila.say "Склад 7. Восьмая. Десять. Хорошо. У нас есть время."
@@ -17223,10 +17171,6 @@ translate russian camila_event_03_alt_f60388a5:
 # ch/camila/events.rpy:5525
 translate russian camila_event_03_alt_3ed52947:
     "Сумка открывается. Внутри компактный малокалиберный пистолет-пулемёт — гладкий и холодный."
-
-# ch/camila/events.rpy:5526
-translate russian camila_event_03_alt_8dabc383:
-    "Она на мгновение задумывается, касаясь пальцем губ."
 
 # ch/camila/events.rpy:5528
 translate russian camila_event_03_alt_48288174:
@@ -17256,10 +17200,6 @@ translate russian camila_event_03_alt_2f8a8ed8:
 translate russian camila_event_03_alt_a94e55de:
     "Рации трещат: команда отвечает и завершает работу."
 
-# ch/camila/events.rpy:5539
-translate russian camila_event_03_alt_54828972:
-    "Челюсть Камилы напряжена, даже её нетерпение сдержанно. На секунду она смотрит на меня с раздражением, облегчением и чем-то похожим на доверие. И уже планирует следующий шаг."
-
 # ch/camila/events.rpy:5541
 translate russian camila_event_03_alt_f15723a5:
     "Под её взглядом я опускаю руки в карманы и нащупываю пачку полученных денег."
@@ -17275,10 +17215,6 @@ translate russian camila_event_03_alt_cee95675:
 # ch/camila/events.rpy:5549
 translate russian camila_event_03_alt_2fbe877f:
     "Если спросит — отдам. Если нет — оставлю себе."
-
-# ch/camila/events.rpy:5550
-translate russian camila_event_03_alt_ef74f4ba:
-    "Команда организованно расходится, под треск раций сворачивая операцию. Пистолет-пулемёт лежит на капоте в лотке для улик — маленький и зловещий под светом фонаря."
 
 # ch/camila/events.rpy:5551
 translate russian camila_event_03_alt_562dc06c:
@@ -17356,10 +17292,6 @@ translate russian camila_event_03_alt_58fc5ce8:
 translate russian camila_event_03_alt_73e4d67a:
     camila.say "Склад 7, Восьмая авеню. Завтра в десять вечера. Сначала инструктаж в участке."
 
-# ch/camila/events.rpy:5586
-translate russian camila_event_03_alt_3de9f82f:
-    "Она улыбается и касается моей руки."
-
 # ch/camila/events.rpy:5588
 translate russian camila_event_03_alt_eb58a900:
     camila.say "Для меня это много значит. И зови меня Камилой: мы с тобой уже вместе побывали в бою."
@@ -17399,10 +17331,6 @@ translate russian camila_event_03_alt_718d9a3c:
 # ch/camila/events.rpy:5607
 translate russian camila_event_03_alt_519e799f:
     camila.say "Отдохни. Завтра будет хуже."
-
-# ch/camila/events.rpy:5608
-translate russian camila_event_03_alt_86f5070f:
-    "Она поворачивается к машине, но я успеваю заметить в её лице едва уловимый проблеск. Тревога? Или доверие? С Камилой трудно понять."
 
 # ch/camila/events.rpy:5609
 translate russian camila_event_03_alt_260f26ae:
@@ -22916,10 +22844,6 @@ translate russian camila_date_fuck_blowjob_9665fc7c:
 translate russian camila_give_valentine_male_1b6d7f03:
     "Камила уверенно направляется ко мне."
 
-# ch/camila/gift.rpy:30
-translate russian camila_give_valentine_male_1bf85294:
-    camila.say "С Днём святого Валентина, [lssb_camila.hero_name()]..."
-
 # ch/camila/gift.rpy:35
 translate russian camila_give_birthday_male_07aa9a87:
     "Камила подходит ко мне."
@@ -22979,10 +22903,6 @@ translate russian camila_christmas_gift_male_e9aec5f7:
 # ch/camila/gift.rpy:81
 translate russian camila_christmas_gift_male_315e0bad:
     camila.say "Спасибо!"
-
-# ch/camila/gift.rpy:87
-translate russian camila_valentine_gift_male_76c0aa4f:
-    mike.say "С Днём святого Валентина, Камила."
 
 # ch/camila/gift.rpy:88
 translate russian camila_valentine_gift_male_13df32c8:

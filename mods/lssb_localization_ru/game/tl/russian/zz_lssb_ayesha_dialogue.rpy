@@ -4208,10 +4208,6 @@ translate russian ayesha_date_play_arcade_intro_male_3c8c24d2:
 translate russian ayesha_date_play_arcade_intro_male_cc96d68a:
     ayesha.say "Я не уверена насчёт этого, [lssb_ayesha.hero_name()]."
 
-# ch/ayesha/date.rpy:897
-translate russian ayesha_date_play_arcade_intro_male_f53edbf7:
-    ayesha.say "Мне никогда особо не нравились видеоигры."
-
 # ch/ayesha/date.rpy:898
 translate russian ayesha_date_play_arcade_intro_male_8a190d74:
     "Не могу отвести глаз от Айши, как будто она собака, которой показали фокус с картами."
@@ -4227,10 +4223,6 @@ translate russian ayesha_date_play_arcade_intro_male_f0576ea8:
 # ch/ayesha/date.rpy:901
 translate russian ayesha_date_play_arcade_intro_male_85451378:
     mike.say "Ты не можешь быть серьёзной, Айша!"
-
-# ch/ayesha/date.rpy:902
-translate russian ayesha_date_play_arcade_intro_male_e89e4a22:
-    mike.say "Я думал, все играли в видеоигры в детстве?"
 
 # ch/ayesha/date.rpy:903
 translate russian ayesha_date_play_arcade_intro_male_0766d58d:
@@ -4404,10 +4396,6 @@ translate russian ayesha_date_play_arcade_win_male_ca1c01b8:
 translate russian ayesha_date_play_arcade_win_male_b5fa9d03:
     ayesha.say "Хочу реванш — в реальности!"
 
-# ch/ayesha/date.rpy:952
-translate russian ayesha_date_play_arcade_lose_male_76f3aa00:
-    "Только что Айша сказала мне, что никогда в жизни не играла в видеоигры."
-
 # ch/ayesha/date.rpy:953
 translate russian ayesha_date_play_arcade_lose_male_d523b92a:
     "Но каким-то образом она сразу же осваивает игру."
@@ -4483,10 +4471,6 @@ translate russian ayesha_date_play_arcade_lose_male_22c57739:
 # ch/ayesha/date.rpy:971
 translate russian ayesha_date_play_arcade_lose_male_dd6f2fa2:
     mike.say "Говори сама за себя, Айша."
-
-# ch/ayesha/date.rpy:972
-translate russian ayesha_date_play_arcade_lose_male_9d9524eb:
-    mike.say "Думаю, ты только что похоронила мою любовь к видеоиграм!"
 
 # ch/ayesha/date.rpy:973
 translate russian ayesha_date_play_arcade_lose_male_a70a97db:
@@ -10468,10 +10452,6 @@ translate russian ayesha_event_07_2255e23f:
 translate russian ayesha_event_07_332e253c:
     ayesha.say "Я думала, это делают только дети?"
 
-# ch/ayesha/events.rpy:1501
-translate russian ayesha_event_07_352384d7:
-    mike.say "Я не имею в виду, что я буду тусоваться и сравнивать покемонов с местными подростками, Айша!"
-
 # ch/ayesha/events.rpy:1502
 translate russian ayesha_event_07_4389194f:
     mike.say "Скорее, я хочу просто спокойно прогуляться там."
@@ -14756,14 +14736,6 @@ translate russian ayesha_sub_event_04_955d4fa1:
 translate russian ayesha_sub_event_04_8f1e3a3a:
     ayesha.say "Знаешь, я никогда не думала, что боль может быть такой приятной?"
 
-# ch/ayesha/events.rpy:2971
-translate russian ayesha_sub_event_04_d6f1c5c3:
-    mike.say "Разве один мудрец не сказал, что от боли до наслаждения один шаг?"
-
-# ch/ayesha/events.rpy:2972
-translate russian ayesha_sub_event_04_c54a06bd:
-    ayesha.say "[lssb_ayesha.hero_name()], ты серьёзно цитируешь Queen прямо сейчас?!"
-
 # ch/ayesha/events.rpy:2973
 translate russian ayesha_sub_event_04_3fd11b6b:
     "Айша смеётся и качает головой, давая мне понять, что она шутит."
@@ -14983,14 +14955,6 @@ translate russian ayesha_sub_event_05_955d4fa1:
 # ch/ayesha/events.rpy:3056
 translate russian ayesha_sub_event_05_8f1e3a3a:
     ayesha.say "Знаешь, я никогда не думала, что боль может быть такой приятной?"
-
-# ch/ayesha/events.rpy:3058
-translate russian ayesha_sub_event_05_d6f1c5c3:
-    mike.say "Разве один мудрец не сказал, что от боли до наслаждения один шаг?"
-
-# ch/ayesha/events.rpy:3059
-translate russian ayesha_sub_event_05_c54a06bd:
-    ayesha.say "[lssb_ayesha.hero_name()], ты серьёзно цитируешь Queen прямо сейчас?!"
 
 # ch/ayesha/events.rpy:3060
 translate russian ayesha_sub_event_05_3fd11b6b:
@@ -20268,10 +20232,6 @@ translate russian ayesha_fuck_date_cunnilingus_831d393d:
 translate russian ayesha_fuck_date_cunnilingus_dc88e730:
     "На мгновение я поднимаю глаза и вижу, что Айша смотрит на меня через плечо."
 
-# ch/ayesha/fuck.rpy:1334
-translate russian ayesha_fuck_date_cunnilingus_410febcd:
-    "Её взгляд сосредоточен только на мне."
-
 # ch/ayesha/fuck.rpy:1335
 translate russian ayesha_fuck_date_cunnilingus_9fda8606:
     "Я (Майк) думаю о том, что одна из её рук играет с её грудью, возможно, пытаясь повторить прикосновение моей руки."
@@ -25523,10 +25483,6 @@ translate russian ayesha_christmas_gift_male_a5ffc2a3:
 # ch/ayesha/gift.rpy:59
 translate russian ayesha_christmas_gift_male_1f9c5eb3:
     ayesha.say "Спасибо!"
-
-# ch/ayesha/gift.rpy:65
-translate russian ayesha_valentine_gift_male_52e02c87:
-    mike.say "С Днём святого Валентина, Айша."
 
 # ch/ayesha/gift.rpy:68
 translate russian ayesha_valentine_gift_male_c9130570:

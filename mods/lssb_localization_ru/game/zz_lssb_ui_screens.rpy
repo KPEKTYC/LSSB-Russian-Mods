@@ -15,6 +15,7 @@ screen smartphone(char=None, selected_screen="home"):
 
     $ phone_busy = bool(renpy.get_screen("say") or renpy.get_screen("choice"))
     if not phone_busy:
+        use no_rollback
         if phone_show_hero:
             add hero.layered_image() align (0.3, 1.0)
 
@@ -181,7 +182,7 @@ screen smartphone(char=None, selected_screen="home"):
                     add f"gui/icons/icon_stamina_small_{hero.gender}.png" pos (220, 75) matrixcolor SaturationMatrix(0)
                 if hero.flags.pill:
                     add "gui/icons/icon_pill_small.png" pos 190, 75
-                $ heroname_ui = f"{hero.name.upper()} {hero.family_name.upper()}"
+                $ heroname_ui = f"{heroname.upper()} {hero.family_name.upper()}"
                 label _lssb_ui_resize(heroname_ui, 222, style.smartphone_label_text.size) pos (26, 30) maximum (220, 20) text_layout "nobreak"
                 text f"{hero.age + hero.flags.age_increase}" size 18 pos (249, 41) alt ""
                 text _lssb_ui_status(hero) pos (30, 70) alt ""
@@ -294,6 +295,9 @@ screen smartphone(char=None, selected_screen="home"):
                                             $ character_self_voicing += f". Fertility: {hero.fertility}%"
                                     else:
                                         text "{b}Sex:{/b} Male" alt ""
+                                    for body_row in hero.measurements.wide_lines():
+                                        text BodyMeasurements.row_text([(_lssb_card_text(body_name), _lssb_card_value(body_value)) for body_name, body_value in body_row], "{b}", "{/b}") alt ""
+                                        $ character_self_voicing += ". " + BodyMeasurements.row_alt(body_row)
 
                                 vbox:
                                     yalign 1.0
@@ -400,6 +404,8 @@ screen smartphone(char=None, selected_screen="home"):
                         text ""
                         if game.flags.hirePI:
                             textbutton _lssb_ui_resize("Hire an Investigator", 270) action [ToggleScreen("smartphone"), Call("call_hire_PI")]
+                        if Band.has_studio():
+                            textbutton _lssb_ui_resize(_lssb_phone_translate("Manage the band"), 270) action [ToggleScreen("smartphone"), Call("band_manager")]
                         if not game.flags.houseowned:
                             textbutton _lssb_ui_resize("Buy the house", 270) action [ToggleScreen("smartphone"), Call("call_buy_house")]
                         else:
@@ -502,13 +508,17 @@ screen smartphone(char=None, selected_screen="home"):
                     textbutton "Back" action SetScreenVariable("smartphone_screen", "home") ypos 375 default_focus check_controller()
 
             else:
+                background ("gui/phone/phone_bg.png" if selected_char.family_name else "gui/phone/phone_bg_bar.png")
                 $ info_self_voicing = f"{selected_char.name} . age: {selected_char.age + selected_char.flags.age_increase}"
-                background "gui/phone/phone_bg_bar.png"
-                $ charname_ui = f"{_lssb_person_name(selected_char.name).upper()} {_lssb_person_name(selected_char.family_name).upper()}"[0:13]
-                label charname_ui pos (26, 30)
-                text f"{selected_char.age + selected_char.flags.age_increase}" pos (248, 38) alt ""
+                $ surname_size = int(style.smartphone_label_text.size * 0.75)
+                $ status_y = 70 + (16 if selected_char.family_name else 0)
+                label _lssb_person_name(selected_char.name).upper()[0:13] pos (26, 30)
+                if selected_char.family_name:
+                    label _lssb_person_name(selected_char.family_name).upper()[0:16] pos (26, 56) text_size surname_size
+                    add Crop((30, 74, 253, 2), "gui/phone/phone_bg_bar.png") pos (30, 84)
+                    $ info_self_voicing = f"{selected_char.name} {selected_char.family_name} . age: {selected_char.age + selected_char.flags.age_increase}"
                 if smartphone_screen != "job_change":
-                    text _lssb_ui_status(selected_char) pos (30, 70) alt ""
+                    text _lssb_ui_status(selected_char) pos (30, status_y) alt ""
                     $ info_self_voicing += f". Status: {selected_char.status}"
 
                 if smartphone_screen == "contact_hub":
@@ -517,28 +527,6 @@ screen smartphone(char=None, selected_screen="home"):
                         if selected_char.flags.pill and (selected_char.sub >= 75 or selected_char.love >= 75) and selected_char.sexperience > 1:
                             add "gui/icons/icon_pill_small.png" pos (250, 75)
                             $ info_self_voicing += ". Take contraceptives pill"
-                        if selected_char.flags.birthdayknown:
-                            hbox:
-                                spacing 4
-                                pos (30, 85)
-                                label "Birthday:" text_size 21 align (0.5, 0.5)
-                                text _lssb_ui_birthday(selected_char) align (0.5, 0.6) alt ""
-                            $ info_self_voicing += f". Birthday: {selected_char.birthday_display_name}"
-                    python:
-                        hub_reachable = selected_char not in Room.find(game.room).get_present_girls() and not selected_char.hidden
-                        hub_call = hub_reachable and ((not Conditioned.done_today("smartphone_call_" + selected_char.id)
-                            or not Conditioned.done_today("smartphone_booty_call_" + selected_char.id)
-                            and Room.has_tag(game.room, 'home'))
-                            and not bool(game.active_date))
-                        hub_buttons = []
-                        if hub_reachable and (((not Conditioned.done_today(f"smartphone_send_flirty_text_{selected_char.id}") and hero.charm.romantic >= 15
-                            or not Conditioned.done_today(f"smartphone_send_dirty_text_{selected_char.id}") and hero.charm.romantic >= 30
-                            or not Conditioned.done_today(f"smartphone_send_friendly_text_{selected_char.id}")
-                            and not bool(game.active_date)))):
-                            hub_buttons.append("text")
-                        hub_button_count = 1 + int(hub_call) + len(hub_buttons) + int(bool(selected_char.flags.managecareer))
-
-                        hub_stats_height = 500 - 4 - 39 * hub_button_count - 142
                     vbox:
                         yanchor "bottom"
                         ypos 500
@@ -547,59 +535,39 @@ screen smartphone(char=None, selected_screen="home"):
                             spacing 3
                             xpos 6
                             box_reverse True
-                            hbox:
-                                spacing 5
-                                ysize hub_stats_height
-                                viewport id "hub_stats":
-                                    xmaximum 274
-                                    ymaximum hub_stats_height
-                                    yinitial 1.0
-                                    mousewheel True
-                                    draggable True
-                                    has frame
-                                    style "invisible_frame"
-                                    yminimum hub_stats_height
-                                    vbox:
-                                        xpos 10
-                                        yalign 1.0
-                                        $ traits = ", ".join([_lssb_ui_translate(t.replace("_", " ").capitalize()) for t in sorted(selected_char.traits.known)])
-                                        if len(traits) > 0:
-                                            vbox:
-                                                xpos 10
-                                                xsize 220
-                                                spacing -7
-                                                label "Traits" text_size 21
-                                                text traits alt ""
-                                                $ info_self_voicing += f". Traits: {traits}"
-                                        null height 10
-                                        for attr in selected_char.get_attributes():
-                                            if attr.visible():
-                                                $ n = attr.scaled_val()
-                                                $ m = attr.max
-                                                $ mr = attr.scale
-                                                $ change_love_icon = isinstance(attr, Love) and bool(selected_char.get_attention_needed())
-                                                if change_love_icon:
-                                                    text "A date or a hot coffee should soften them up." size 13 italic True alt ""
-                                                hbox:
-                                                    yalign 1.0
-                                                    spacing 4
-                                                    frame:
-                                                        style "invisible_frame"
-                                                        xysize (30, 30)
-                                                        if change_love_icon:
-                                                            add "gui/icons/icon_love_angry.png" align (0.5, 0.5)
-                                                        else:
-                                                            add attr.get_icon() align (0.5, 0.5)
-                                                    frame:
-                                                        style "invisible_frame"
-                                                        xysize (220, 28)
-                                                        bar value n range 100 left_bar "gui/phone/bar_full.png" right_bar "gui/phone/bar_empty.png" ymaximum 21
-                                                        bar value m range mr left_bar "gui/phone/bar_thru.png" right_bar "gui/phone/bar_locked.png" ymaximum 21
-                                                        text "[n]%" align (0.5, 0.5) size 16 alt ""
-                                                        $ info_self_voicing += f". {replace_tags_alt(attr.get_icon())}: {n}% {' is Lock' if attr.is_max and n < 100 else ''}"
-                                                        if attr.is_max and n < 100:
-                                                            add "gui/icons/icon_lock.png" align (0.87, 0.5)
-                                vbar value YScrollValue("hub_stats") left_bar "gui/inv/vertical_idle_bar.png" thumb "gui/inv/vertical_idle_thumb.png" right_bar "gui/inv/vertical_idle_bar.png" xmaximum 11 ysize hub_stats_height thumb_offset 10 top_gutter 10.5 bottom_gutter 12.5 unscrollable "hide" alt "scroll "
+                            frame:
+                                style "invisible_frame"
+                                maximum (290, 370)
+                                vbox:
+                                    xpos 10
+                                    yalign 1.0
+                                    for attr in selected_char.get_attributes():
+                                        if attr.visible():
+                                            $ n = attr.scaled_val()
+                                            $ m = attr.max
+                                            $ mr = attr.scale
+                                            $ change_love_icon = isinstance(attr, Love) and bool(selected_char.get_attention_needed())
+                                            if change_love_icon:
+                                                text "A date or a hot coffee should soften them up." size 13 italic True alt ""
+                                            hbox:
+                                                yalign 1.0
+                                                spacing 4
+                                                frame:
+                                                    style "invisible_frame"
+                                                    xysize (30, 30)
+                                                    if change_love_icon:
+                                                        add "gui/icons/icon_love_angry.png" align (0.5, 0.5)
+                                                    else:
+                                                        add attr.get_icon() align (0.5, 0.5)
+                                                frame:
+                                                    style "invisible_frame"
+                                                    xysize (220, 28)
+                                                    bar value n range 100 left_bar "gui/phone/bar_full.png" right_bar "gui/phone/bar_empty.png" ymaximum 21
+                                                    bar value m range mr left_bar "gui/phone/bar_thru.png" right_bar "gui/phone/bar_locked.png" ymaximum 21
+                                                    text "[n]%" align (0.5, 0.5) size 16 alt ""
+                                                    $ info_self_voicing += f". {replace_tags_alt(attr.get_icon())}: {n}% {' is Lock' if attr.is_max and n < 100 else ''}"
+                                                    if attr.is_max and n < 100:
+                                                        add "gui/icons/icon_lock.png" align (0.87, 0.5)
                                 button:
                                     style "empty"
                                     action NullAction()
@@ -608,8 +576,18 @@ screen smartphone(char=None, selected_screen="home"):
                         vbox:
                             spacing 3
                             xpos 6
-                            if hub_call:
-                                textbutton "Call" action [SetScreenVariable("smartphone_screen", "call")] idle_background "gui/phone/empty_short_idle.png" hover_background "gui/phone/empty_short_hover.png" insensitive_background "gui/phone/empty_short_insensitive.png" xminimum 275
+                            $ hub_buttons = []
+                            if selected_char not in Room.find(game.room).get_present_girls() and not selected_char.hidden:
+                                if ((not Conditioned.done_today("smartphone_call_" + selected_char.id)
+                                    or not Conditioned.done_today("smartphone_booty_call_" + selected_char.id)
+                                    and Room.has_tag(game.room, 'home'))
+                                    and not bool(game.active_date)):
+                                    textbutton "Call" action [SetScreenVariable("smartphone_screen", "call")] idle_background "gui/phone/empty_short_idle.png" hover_background "gui/phone/empty_short_hover.png" insensitive_background "gui/phone/empty_short_insensitive.png" xminimum 275
+                                if (((not Conditioned.done_today(f"smartphone_send_flirty_text_{selected_char.id}") and hero.charm.romantic >= 15
+                                    or not Conditioned.done_today(f"smartphone_send_dirty_text_{selected_char.id}") and hero.charm.romantic >= 30
+                                    or not Conditioned.done_today(f"smartphone_send_friendly_text_{selected_char.id}")
+                                    and not bool(game.active_date)))):
+                                    $ hub_buttons.append("text")
                             for i in hub_buttons:
                                 textbutton i.capitalize() action [SetScreenVariable("smartphone_screen", i)]
                             if selected_char.flags.managecareer:
@@ -643,6 +621,60 @@ screen smartphone(char=None, selected_screen="home"):
                             if not Conditioned.done_today(f"smartphone_send_friendly_text_{selected_char.id}") and not selected_char.flags.noFriendlyText:
                                 textbutton _lssb_ui_resize("Send friendly text", 270) action [ToggleScreen("smartphone"), Call("smartphone_send_friendly_text", selected_char)]
                         textbutton "Back" action [SetScreenVariable("smartphone_screen", "contact_hub")] default_focus check_controller()
+                elif smartphone_screen == "info":
+                    $ char_factors = selected_char.factor_profile()
+                    $ char_traits = [_lssb_ui_translate(t.replace("_", " ").capitalize()) for t in sorted(selected_char.traits.known)] + ["???"] * len(set(selected_char.traits) - selected_char.traits.known)
+                    frame:
+                        style "invisible_frame"
+                        pos (1, 105)
+                        maximum (290, 370)
+                        hbox:
+                            xpos 10
+                            ysize 350
+                            viewport id "info":
+                                draggable True
+                                mousewheel True
+                                xysize (245, 350)
+                                has vbox
+                                spacing 2
+                                $ char_age = selected_char.age + selected_char.flags.age_increase
+                                $ char_birthday = _lssb_ui_birthday(selected_char) if selected_char.flags.birthdayknown else "???"
+                                label _lssb_card_text("Age") text_size 21
+                                text f"{char_age}" size 17 alt ""
+                                null height 6
+                                label _lssb_card_text("Birthday") text_size 21
+                                text char_birthday size 17 alt ""
+                                null height 6
+                                $ char_body = selected_char.measurements.lines()
+                                if char_body:
+                                    label _lssb_card_text("Body") text_size 21
+                                    for body_name, body_value in char_body:
+                                        text ("{b}" + _lssb_card_text(body_name) + ":{/b} " + _lssb_card_value(body_value)) size 17 alt ""
+                                    null height 6
+                                if char_traits:
+                                    label _lssb_card_text("Traits") text_size 21
+                                    for char_trait in char_traits:
+                                        text char_trait size 17 alt ""
+                                    null height 6
+                                for likes_key, likes_title in DesireFactors.sections:
+                                    if char_factors[likes_key]:
+                                        label _lssb_card_text(likes_title) text_size 21
+                                        for likes_line, likes_weight in char_factors[likes_key]:
+                                            hbox:
+                                                spacing 4
+                                                text _lssb_card_text(likes_line) size 17 alt ""
+                                                for likes_i in range(abs(likes_weight)):
+                                                    if likes_weight > 0:
+                                                        text "⭕" size 10 yalign 0.5 alt ""
+                                                    else:
+                                                        text "❌" size 10 yalign 0.5 alt ""
+                                        null height 6
+                                button:
+                                    style "empty"
+                                    action NullAction()
+                                    keyboard_focus False
+                            use scrollbar_phone("info")
+                        textbutton "Back" action [SetScreenVariable("smartphone_screen", "contact_hub")] ypos 355 default_focus check_controller()
 
                 elif smartphone_screen == "manage":
                     python:
@@ -752,152 +784,123 @@ screen smartphone(char=None, selected_screen="home"):
 
                             use scrollbar_phone("job_change")
                         textbutton "Back" action [SetScreenVariable("smartphone_screen", "manage")] ypos 370 default_focus check_controller()
+                if smartphone_screen != "info":
+                    textbutton "🔍" style "filter_title_select" text_size 20 pos (244, 55) action SetScreenVariable("smartphone_screen", "info") alt f"Info about {selected_char.name}"
 
 screen npc_info(girl, clear=False):
     variant "lssb_ui_ru_26_8_0d"
+    $ text_color = "#FFFFFF" if clear else gui.text_color
+    $ craving = Craving.of(girl)
+    python:
+        life_facts = []
+        if girl.status:
+            life_facts.append((_lssb_card_text("Status"), _lssb_ui_status(girl)))
+        life_facts.append((_lssb_card_text("Age"), girl.age + girl.flags.age_increase))
+        if girl.flags.birthdayknown:
+            life_facts.append((_lssb_card_text("Birthday"), _lssb_ui_birthday(girl)))
+        if girl.sexperience >= 1:
+            life_facts.append((_lssb_card_text("Sex count"), girl.sexperience))
+        if girl.flags.mikeBabies or girl.flags.otherBabies:
+            life_facts.append((_lssb_card_text("Babies"), girl.flags.mikeBabies + girl.flags.otherBabies))
+        if girl.is_female:
+            if (girl.sub >= 75 or girl.love >= 75) and girl.sexperience > 1:
+                life_facts.append((_lssb_card_text("Birth control"), _lssb_card_text("Yes" if girl.flags.pill else "No")))
+            if hero.has_skill("fertility_assessment"):
+                if girl.is_visibly_pregnant or girl.flags.toldpreg:
+                    life_facts.append((_lssb_card_text("Fertility"), _lssb_card_text("Pregnant")))
+                else:
+                    shown_fertility = min(int(girl.fertility * hero.fertility_modifier), 100) if hero.is_male else girl.fertility
+                    life_facts.append((_lssb_card_text("Fertility"), f"{shown_fertility}%"))
+        if girl.flags.job:
+            life_facts.append((_lssb_card_text("Job"), _lssb_ui_translate(JOBS[girl.flags.job].name)))
+        body_facts = [(_lssb_card_text(body_name), _lssb_card_value(body_value)) for row in girl.measurements.wide_lines() for body_name, body_value in row]
+        craving_lines = []
+        if craving:
+            craving_label = "{font=exo2_semibold}" + _lssb_card_text("Desire") + " (" + _lssb_card_text(Craving.kind_label(craving)) + "):{/font}"
+            craving_name = _lssb_card_desire(Craving.display_name(girl)) + (" {font=DejaVuSans.ttf}✔{/font}" if craving["done"] else "")
+            craving_lines = [f"{craving_label} {craving_name}"] if Craving.display_name(girl) == "???" else [craving_label, craving_name]
+        line_x, sheet_w, fact_columns = npc_info_layout(life_facts, body_facts, craving_lines)
+    $ fact_rows = max(len(life_facts), len(body_facts) + (1 + len(craving_lines) if craving_lines else 0))
+    $ fact_spacing = 4 if fact_rows <= 6 else (2 if fact_rows == 7 else 0)
+    $ traits = ", ".join([_lssb_ui_translate(t.replace("_", " ").capitalize()) for t in girl.traits.known] + ["\u200b???"] * sum(1 for t in girl.traits if t not in girl.traits.known))
+    $ chibi_path = f"gui/id_chibi/{girl.id}.png"
+    $ chibi_box = (npc_info_chibi_boxes.get(chibi_path) or npc_info_chibi_boxes.setdefault(chibi_path, tuple(renpy.load_surface(chibi_path).get_bounding_rect()))) if renpy.loadable(chibi_path) else None
     vbox:
         if persistent.new_ui:
             at npc_info
         else:
             at npc_info_old_ui
-        xsize 313
-        ypos 150
+        xsize sheet_w
+        xoffset 130
+        ypos 130
         spacing 5
-        frame:
-            $ text_displayed = 0
-            $ info_self_voicing = ""
-            background "gui/npc_info_bg.png"
-            xysize (313, 215)
-            add f"gui/id_chibi/{girl.id}.png" ypos 10 xpos 15
+        button:
+            style "empty"
+            action NullAction()
+            keyboard_focus False
+            has frame
+            background Frame("gui/character_sheet_box.png", 20, 210, 20, 30)
+            padding (0, 0)
+            xsize sheet_w
+            yminimum 246
             vbox:
-                xsize 313
-                hbox:
-                    ypos 5
-                    xalign 1.0
-                    xysize (200, 120)
-                    yfill True
-                    xfill True
-                    vbox:
-                        if clear:
-                            $ text_color = "#FFFFFF"
-                        else:
-                            $ text_color = gui.text_color
-                        spacing 2
-                        xfill True
-                        text _lssb_ui_translate("{b}Name:{/b} [girl.name]").replace("[girl.name]", _lssb_person_name(girl.name)) size 15 color text_color font "exo2_regular" alt ""
-                        $ info_self_voicing += f"{girl.name}. "
-                        $ text_displayed += 1
-                        if girl.status:
-                            text _lssb_ui_translate("{b}Status:{/b} ") + _lssb_ui_status(girl) size 15 color text_color font "exo2_regular" alt ""
-                            $ info_self_voicing += f"Status: {girl.status}. "
-                            $ text_displayed += 1
-                        text "{b}Age:{/b} [girl.age + girl.flags.age_increase]" size 15 color text_color font "exo2_regular" alt ""
-                        $ info_self_voicing += f"Age: {girl.age + girl.flags.age_increase}. "
-                        $ text_displayed += 1
-                        if girl.flags.birthdayknown:
-                            text "{b}Birthday:{/b} [girl.birthday[0]!tc]  [girl.birthday[1]]" size 15 color text_color font "exo2_regular" alt ""
-                            $ info_self_voicing += f"Birthday: {girl.birthday[0]} {girl.birthday[1]}. "
-                            $ text_displayed += 1
-                        if girl.is_female:
-                            if (girl.sub >= 75 or girl.love >= 75) and girl.sexperience > 1:
-                                if girl.flags.pill:
-                                    text "{b}Birth control:{/b} Yes" size 15 color text_color font "exo2_regular" alt ""
-                                    $ info_self_voicing += "Birth control: Yes. "
-                                else:
-                                    text "{b}Birth control:{/b} No" size 15 color text_color font "exo2_regular" alt ""
-                                    $ info_self_voicing += "Birth control: No. "
-                                $ text_displayed += 1
-                            if hero.has_skill("fertility_assessment"):
-                                if girl.is_visibly_pregnant or girl.flags.toldpreg:
-                                    text "{b}Fertility:{/b} Pregnant" size 15 color text_color font "exo2_regular" alt ""
-                                    $ info_self_voicing += f"Fertility: Pregnant. "
-                                else:
-                                    $ shown_fertility = min(int(girl.fertility * hero.fertility_modifier), 100) if hero.is_male else girl.fertility
-                                    text "{b}Fertility:{/b} [shown_fertility]%" size 15 color text_color font "exo2_regular" alt ""
-                                    $ info_self_voicing += f"Fertility: {shown_fertility}%. "
-                                $ text_displayed += 1
-                        if girl.sexperience >= 1:
-                            text "{b}Sex count:{/b} [girl.sexperience]" color text_color size 15 font "exo2_regular" alt ""
-                            $ info_self_voicing += f"Sex count: {girl.sexperience}. "
-                            $ text_displayed += 1
-
-                        if girl.flags.mikeBabies or girl.flags.otherBabies:
-                            $ babies = girl.flags.mikeBabies + girl.flags.otherBabies
-                            text "{b}Babies:{/b} [babies]" color text_color size 15 font "exo2_regular" alt ""
-                            $ info_self_voicing += f"Babies: {babies}. "
-                            $ text_displayed += 1
-                        $ job = girl.flags.job
-                        if job:
-                            text _lssb_ui_translate("{b}Job:{/b} ") + _lssb_ui_translate(JOBS[job].name) size 15 color text_color font "exo2_regular" alt ""
-                            $ info_self_voicing += f"Job: {JOBS[job].name}. "
-                            $ text_displayed += 1
-                if girl.traits.known:
-                    vbox:
-                        if text_displayed >= 7:
-                            ypos 11 + 20 * (text_displayed - 7)
-                        xpos 10
-                        xsize 303
-                        xfill True
-                        python:
-                            traits = ""
-                            line_limit = 39
-                            entries = remains = 0
-                            for trait in girl.traits.known:
-                                trait = _lssb_ui_translate(trait.replace("_", " ").capitalize()) + ", "
-                                if (len(traits) - entries) + len(trait) > (line_limit * (entries + 1)) - remains: 
-                                    traits += "\n" 
-                                    entries += 1 
-                                    remains += (line_limit * entries) - (len(traits) - entries)
-                                traits += trait
-                            traits = traits[:-2] 
-                        text "{b}Traits{/b}" size 15 color text_color font "exo2_regular" alt ""
-                        text traits size 15 color text_color font "exo2_regular" alt ""
-                        $ info_self_voicing += f"Traits: {traits}, "
-            button:
-                style "empty"
-                action NullAction()
-                keyboard_focus False
-                alt info_self_voicing
-
-        for attr in girl.get_attributes():
-            if attr.visible():
-                $ attr_bar_ui = attr.for_ui(girl)
                 fixed:
-                    xysize (313, 31)
-                    bar:
-                        value attr_bar_ui['vbar']['value']
-                        range attr_bar_ui['vbar']['range']
-                        left_bar "gui/bar_full_big.png"
-                        right_bar "gui/bar_empty_big.png"
-                    bar:
-                        value attr_bar_ui['lbar']['value']
-                        range attr_bar_ui['lbar']['range']
-                        left_bar f"gui/bar_{attr_bar_ui['lbar']['left']}_big.png"
-                        right_bar f"gui/bar_{attr_bar_ui['lbar']['right']}_big.png"
-                    add attr_bar_ui['icon'] align (0.25, 0.5)
-                    text attr_bar_ui['text'] align (0.5, 0.5) size 23 color "#ffffff" font "exo2_regular" alt ""
-                    if attr_bar_ui['lock']:
-                        add "gui/icons/icon_lock.png" align (0.87, 0.5)
-                    button:
-                        style "empty"
-                        action NullAction()
-                        keyboard_focus False
-                        tooltip attr_bar_ui.get("tooltip")
-                        alt replace_tags_alt(f"{attr_bar_ui['icon']} {attr_bar_ui['text']} {' is Lock' if attr_bar_ui['lock'] else ''}")
-
-        if game.active_date.on_date(girl.id):
-            hbox spacing 5 yalign 0.0:
-                $ score = game.active_date.score
-                if score > 100:
-                    $ score = 100
-                if score < -100:
-                    $ score = -100
+                    xsize sheet_w
+                    ysize 40
+                    text ("{b}" + _lssb_person_name(girl.name).upper() + "{/b}") align (0.5, 0.55) size 18 color text_color font "exo2_regular"
                 fixed:
-                    xysize (313, 31)
-                    bar value score range 100 left_bar "gui/bar_full_big.png" right_bar "gui/bar_empty_big.png"
-                    hbox spacing 10 xalign 0.5:
-                        add "gui/icons/icon_dating.png" yalign 1.0
-                        text str(score) + "%" yalign 0.5 size 23 color "#ffffff" font "exo2_regular" alt ""
+                    xsize sheet_w
+                    ysize 166
+                    if chibi_box:
+                        add Transform(chibi_path, crop=chibi_box, fit="contain", xysize=(78, 120)) xcenter 46 yalign 0.5
+                    add Solid("#4b9ebff3", xysize=(2, 142)) pos (line_x, 12)
+                    for column_x, column_w, name_w, column_facts in fact_columns:
+                        vbox:
+                            pos (column_x, 10)
+                            spacing fact_spacing
+                            for fact_name, fact_value in column_facts:
+                                hbox:
+                                    text f"{fact_name}:" style "npc_info_name" xsize name_w min_width name_w color text_color substitute False
+                                    text f"{fact_value}" style "npc_info_line" xsize column_w - name_w color text_color substitute False
+                            if craving_lines and column_facts is body_facts:
+                                null height 19
+                                for craving_line in craving_lines:
+                                    text craving_line style "npc_info_line" xsize column_w color text_color substitute False
+                null height 6
+                if traits:
+                    text ("{font=exo2_semibold}" + _lssb_card_text("Traits") + ":{/font} " + traits) style "npc_info_line" xpos 15 xsize sheet_w - 30 color text_color substitute False
+                null height 9
+        $ shown_attrs = [a for a in girl.get_attributes() if a.visible()]
+        for attr_index, attr in enumerate(shown_attrs):
+            $ attr_bar_ui = attr.for_ui(girl)
+            fixed:
+                xysize (sheet_w, 31)
+                bar:
+                    ysize 31
+                    value attr_bar_ui['vbar']['value']
+                    range attr_bar_ui['vbar']['range']
+                    left_bar Frame("gui/bar_full_big.png", 15, 0)
+                    right_bar Frame("gui/bar_empty_big.png", 15, 0)
+                bar:
+                    ysize 31
+                    value attr_bar_ui['lbar']['value']
+                    range attr_bar_ui['lbar']['range']
+                    left_bar Frame(f"gui/bar_{attr_bar_ui['lbar']['left']}_big.png", 15, 0)
+                    right_bar Frame(f"gui/bar_{attr_bar_ui['lbar']['right']}_big.png", 15, 0)
+                add attr_bar_ui['icon'] align (0.25, 0.5)
+                text attr_bar_ui['text'] align (0.5, 0.5) size 23 color "#ffffff" font "exo2_regular" alt ""
+                if attr_bar_ui.get('chevrons'):
+                    text attr_bar_ui['chevrons'] align (0.72, 0.5) yoffset -3 size 28 color "#ffffff" outlines [(2, "#11707e", 0, 0)] font "exo2_regular" alt ""
+                if attr_bar_ui['lock']:
+                    add "gui/icons/icon_lock.png" align (0.87, 0.5)
+                button:
+                    style "empty"
+                    xysize (sheet_w, 31)
+                    action NullAction()
+                    keyboard_focus False
+                    # The panel prints its text as it is, so the bar's tooltip is translated here.
+                    tooltip npc_bar_panel(_lssb_npc_bar_tooltip(attr_bar_ui.get("tooltip")), len(shown_attrs), attr_index, sheet_w)
+                    alt replace_tags_alt(f"{attr_bar_ui['icon']} {attr_bar_ui['text']} {' is Lock' if attr_bar_ui['lock'] else ''}")
 
 screen old_ui_helper(helper):
     variant "lssb_ui_ru_26_8_0d"
@@ -922,14 +925,22 @@ screen tooltip():
     $ keep_at_it = isinstance(tooltip, tuple) and len(tooltip) == 2 and tooltip[0] == "keep_at_it"
     if keep_at_it:
         $ tooltip = tooltip[1]
-    if tooltip:
-        $ (tooltip_title, tooltip_details) = _lssb_tooltip_parts(tooltip, bool(renpy.get_screen(["inventory"])), keep_at_it)
+    if isinstance(tooltip, HudPanel):
+        use hud_panel(tooltip)
+    elif tooltip:
+        if isinstance(tooltip, HudTooltip):
+            # A top bar tooltip (26.11.0) is plain text: the overlay copy sends it in Russian, the native one in English.
+            $ (tooltip_title, tooltip_details) = (_lssb_ui_translate(tooltip.title), _lssb_ui_translate(tooltip.details) or None)
+        else:
+            $ (tooltip_title, tooltip_details) = _lssb_tooltip_parts(tooltip, bool(renpy.get_screen(["inventory"])), keep_at_it)
         nearrect:
             at FadeInTransform
             focus "tooltip"
             style_prefix "tooltips"
             if isinstance(tooltip, Room):
                 preferred_side "top"
+            elif isinstance(tooltip, HudTooltip):
+                preferred_side "bottom"
             else:
                 preferred_side "right"
                 if isinstance(tooltip, (ItemBase, tuple, list, str)):
@@ -940,6 +951,10 @@ screen tooltip():
                 if isinstance(tooltip, Room):
                     xpos 50
                     xanchor 0.5
+                elif isinstance(tooltip, HudTooltip):
+                    xpos 0.5
+                    xanchor 0.5
+                    yoffset HUD_TOOLTIP_GAP
                 else:
                     ypos 30
                     yanchor 0.5
@@ -951,8 +966,10 @@ screen tooltip():
                         style "overlay_ui_frame"
                         xalign 0.5
                         padding (8, 5, 8, 5)
+                        xminimum TOOLTIP_DETAILS_MIN_SIZE[0]
+                        yminimum TOOLTIP_DETAILS_MIN_SIZE[1]
                         # Russian costs run longer; wrap at the width the native line reaches.
-                        text tooltip_details substitute False size 26 text_align 0.5 xmaximum 1000 layout "greedy" at Transform(zoom=0.5)
+                        text tooltip_details substitute False size 26 text_align 0.5 align (0.5, 0.5) xmaximum 1000 layout "greedy" at Transform(zoom=0.5)
 
 screen tooltip_old_ui():
 
@@ -1029,6 +1046,32 @@ screen tooltip_old_ui():
                 ypos 615
 
                 text " ".join(_lssb_ui_translate(part) for part in tooltip) substitute False color "#FFFFFF"
+
+        elif isinstance(tooltip, HudPanel):
+
+            use hud_panel(tooltip)
+
+        elif isinstance(tooltip, HudTooltip):
+
+            nearrect:
+
+                focus "tooltip"
+
+                style_prefix "tooltips"
+
+                preferred_side "bottom"
+
+                has frame
+
+                xpos 0.5
+
+                xanchor 0.5
+
+                yoffset HUD_TOOLTIP_GAP
+
+                xpadding 20
+
+                text (_lssb_ui_translate(tooltip.title) + ("\n" + _lssb_ui_translate(tooltip.details) if tooltip.details else "")) substitute False
 
 
 screen shopping(items=[], clerk=None):
@@ -1267,7 +1310,8 @@ screen choose_gift(exc=None):
                     mousewheel True
                     has vbox
                     for item in Gift.filtered_sort(
-                            filter=lambda x: x.name in hero.inventory,
+                            filter=lambda x: x.name in hero.inventory
+                                and (not x.recipient or x.recipient == active_girl.id),
                             key=lambda x: x.display_name,
                         ):
                         $ t = item.display_name
@@ -1355,8 +1399,8 @@ screen get_start_date_screen():
         textbutton _("DONE") action Return tooltip "" style "game_menu_return_button"
 
 screen story_tracker():
-
     variant "lssb_ui_ru_26_8_0d"
+    use no_rollback
 
     key ["K_ESCAPE", "mouseup_3", "pad_b_press"] action Hide("story_tracker")
 
@@ -1469,7 +1513,7 @@ screen story_tracker():
 
                                 $ folded = "Generic" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Generic":
-                                    action ToggleSetMembership(persistent.story_folded, "Generic")
+                                    action ToggleStoryFold("Generic")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Generic"
 
                                 for key, story in ({} if folded else generic_stories).items():
@@ -1494,7 +1538,7 @@ screen story_tracker():
 
                                 $ folded = "Npc" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Npc":
-                                    action ToggleSetMembership(persistent.story_folded, "Npc")
+                                    action ToggleStoryFold("Npc")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Npc"
 
                                 for key, story in ({} if folded else npc_stories).items():
@@ -1529,7 +1573,7 @@ screen story_tracker():
 
                                 $ folded = "Cupid" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Cupid":
-                                    action ToggleSetMembership(persistent.story_folded, "Cupid")
+                                    action ToggleStoryFold("Cupid")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Cupid"
 
                                 for key, story in ({} if folded else cupid_stories).items():
@@ -1554,7 +1598,7 @@ screen story_tracker():
 
                                 $ folded = "Harems" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Harems":
-                                    action ToggleSetMembership(persistent.story_folded, "Harems")
+                                    action ToggleStoryFold("Harems")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Harems"
 
                                 for key, story in ({} if folded else harems_stories).items():
@@ -1951,6 +1995,11 @@ screen preferences():
                         xysize (230, 60)
                         use text_tooltip(_lssb_ui_resize(_("Force update check"), 215, 22), _("Force the check for new version"), "lspref_label_text")
                         textbutton _("Force update") action [SetVariable("persistent._update_last_checked", {}), SetVariable("persistent._update_version", {})]
+                    vbox:
+                        xysize (230, 60)
+                        use text_tooltip(_lssb_ui_resize("Единицы измерения", 215, 22), "Единицы измерения для данных о теле в карточках персонажей.", "lspref_label_text")
+                        textbutton "Имперские" action SetField(persistent, "measurement_units", "imperial")
+                        textbutton "Метрические" action SetField(persistent, "measurement_units", "metric")
                     if renpy.android:
                         if config.basedir.endswith('base'):
 
@@ -1997,6 +2046,11 @@ screen preferences():
                             use text_tooltip(_lssb_ui_resize(_("Animations"), 215, 22), _("Enable/Disable sprites animations"), "lspref_label_text")
                             textbutton _("On") action [SetField(persistent, 'live2d_on', True), If(live2d_declared, NullAction(), Notify(_("Animations will be on at the next launch")))]
                             textbutton _("Off") action SetField(persistent, 'live2d_on', False)
+                        vbox:
+                            xysize (230, 60)
+                            use text_tooltip(_lssb_ui_resize("Синхронизация губ", 215, 22), "Включить/выключить движение губ у анимированных спрайтов во время речи", "lspref_label_text")
+                            textbutton _("On") action SetField(persistent, 'lipsync', True)
+                            textbutton _("Off") action SetField(persistent, 'lipsync', False)
                     if 'lively' in DLCS:
                         vbox:
                             xysize (230, 60)

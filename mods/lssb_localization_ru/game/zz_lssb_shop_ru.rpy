@@ -116,14 +116,22 @@ screen tooltip():
     $ keep_at_it = isinstance(tooltip, tuple) and len(tooltip) == 2 and tooltip[0] == "keep_at_it"
     if keep_at_it:
         $ tooltip = tooltip[1]
-    if tooltip:
-        $ (tooltip_title, tooltip_details) = _lssb_tooltip_parts(tooltip, bool(renpy.get_screen(["inventory"])), keep_at_it)
+    if isinstance(tooltip, HudPanel):
+        use hud_panel(tooltip)
+    elif tooltip:
+        if isinstance(tooltip, HudTooltip):
+            # A top bar tooltip (26.11.0) is plain text: the overlay copy sends it in Russian, the native one in English.
+            $ (tooltip_title, tooltip_details) = (_lssb_ui_translate(tooltip.title), _lssb_ui_translate(tooltip.details) or None)
+        else:
+            $ (tooltip_title, tooltip_details) = _lssb_tooltip_parts(tooltip, bool(renpy.get_screen(["inventory"])), keep_at_it)
         nearrect:
             at FadeInTransform
             focus "tooltip"
             style_prefix "tooltips"
             if isinstance(tooltip, Room):
                 preferred_side "top"
+            elif isinstance(tooltip, HudTooltip):
+                preferred_side "bottom"
             else:
                 preferred_side "right"
                 if isinstance(tooltip, (ItemBase, tuple, list, str)):
@@ -134,6 +142,10 @@ screen tooltip():
                 if isinstance(tooltip, Room):
                     xpos 50
                     xanchor 0.5
+                elif isinstance(tooltip, HudTooltip):
+                    xpos 0.5
+                    xanchor 0.5
+                    yoffset HUD_TOOLTIP_GAP
                 else:
                     ypos 30
                     yanchor 0.5
@@ -145,8 +157,10 @@ screen tooltip():
                         style "overlay_ui_frame"
                         xalign 0.5
                         padding (8, 5, 8, 5)
+                        xminimum TOOLTIP_DETAILS_MIN_SIZE[0]
+                        yminimum TOOLTIP_DETAILS_MIN_SIZE[1]
                         # Russian costs run longer; wrap at the width the native line reaches.
-                        text tooltip_details substitute False size 26 text_align 0.5 xmaximum 1000 layout "greedy" at Transform(zoom=0.5)
+                        text tooltip_details substitute False size 26 text_align 0.5 align (0.5, 0.5) xmaximum 1000 layout "greedy" at Transform(zoom=0.5)
 
 screen tooltip_old_ui():
 
@@ -223,5 +237,31 @@ screen tooltip_old_ui():
                 ypos 615
 
                 text " ".join(_lssb_ui_translate(part) for part in tooltip) substitute False color "#FFFFFF"
+
+        elif isinstance(tooltip, HudPanel):
+
+            use hud_panel(tooltip)
+
+        elif isinstance(tooltip, HudTooltip):
+
+            nearrect:
+
+                focus "tooltip"
+
+                style_prefix "tooltips"
+
+                preferred_side "bottom"
+
+                has frame
+
+                xpos 0.5
+
+                xanchor 0.5
+
+                yoffset HUD_TOOLTIP_GAP
+
+                xpadding 20
+
+                text (_lssb_ui_translate(tooltip.title) + ("\n" + _lssb_ui_translate(tooltip.details) if tooltip.details else "")) substitute False
 
 

@@ -896,10 +896,6 @@ translate russian kleio_love_1_male_ff5db230:
 translate russian kleio_love_1_male_d72d3918:
     kleio.say "Фу. Забудь. Момент испорчен."
 
-# ch/kleio/chat.rpy:146
-translate russian kleio_love_2_male_e4e6b9c0:
-    kleio.say "Ты что, в World of Warcraft играешь?"
-
 # ch/kleio/chat.rpy:148
 translate russian kleio_love_2_male_62c059b4:
     kleio.say "Блядь, как скучно."
@@ -1328,10 +1324,6 @@ translate russian kleio_mad_condom_a2aa12d2:
 translate russian kleio_mad_condom_f7590dbd:
     "И ничем её, похоже, не переубедить."
 
-# ch/kleio/date.rpy:3
-translate russian kleio_date_intro_valentine_male_04ee46e3:
-    mike.say "С Днём святого Валентина, Клео."
-
 # ch/kleio/date.rpy:4
 translate russian kleio_date_intro_valentine_male_0ec4d51e:
     "Клео поглаживает округлившийся живот и иронично смотрит на меня."
@@ -1356,10 +1348,6 @@ translate russian kleio_date_intro_valentine_male_defe354d:
 translate russian kleio_date_intro_valentine_male_2d406870:
     kleio.say "С Днём святого Валентина, балбес."
 
-# ch/kleio/date.rpy:14
-translate russian kleio_date_intro_valentine_male_04ee46e3_1:
-    mike.say "С Днём святого Валентина, Клео."
-
 # ch/kleio/date.rpy:15
 translate russian kleio_date_intro_valentine_male_4fe09740:
     mike.say "Сегодня я не хотел бы видеть своей валентинкой никого, кроме тебя."
@@ -1367,10 +1355,6 @@ translate russian kleio_date_intro_valentine_male_4fe09740:
 # ch/kleio/date.rpy:16
 translate russian kleio_date_intro_valentine_male_e6346055:
     "Клео разражается смехом."
-
-# ch/kleio/date.rpy:18
-translate russian kleio_date_intro_valentine_male_a056451c:
-    kleio.say "Со мной День святого Валентина может быть с перчинкой!"
 
 # ch/kleio/date.rpy:19
 translate russian kleio_date_intro_valentine_male_7544b338:
@@ -1388,10 +1372,6 @@ translate russian kleio_date_intro_valentine_male_cf13e9ca:
 translate russian kleio_date_intro_valentine_male_defe354d_1:
     kleio.say "С Днём святого Валентина, [lssb_kleio.hero_name()]."
 
-# ch/kleio/date.rpy:26
-translate russian kleio_date_intro_valentine_male_04ee46e3_2:
-    mike.say "С Днём святого Валентина, Клео."
-
 # ch/kleio/date.rpy:27
 translate russian kleio_date_intro_valentine_male_4fe09740_1:
     mike.say "Сегодня я не хотел бы видеть своей валентинкой никого, кроме тебя."
@@ -1399,10 +1379,6 @@ translate russian kleio_date_intro_valentine_male_4fe09740_1:
 # ch/kleio/date.rpy:28
 translate russian kleio_date_intro_valentine_male_488534b0:
     "Клео фыркает и закатывает глаза, но не уходит."
-
-# ch/kleio/date.rpy:29
-translate russian kleio_date_intro_valentine_male_24bc8507:
-    kleio.say "День святого Валентина, да? День, когда лохам впаривают розы втридорога."
 
 # ch/kleio/date.rpy:31
 translate russian kleio_date_intro_valentine_male_174cb45c:
@@ -3332,14 +3308,6 @@ translate russian kleio_event_01_9c2faf84:
 translate russian kleio_event_01_dab3b21c:
     "Бродим по магазину. Клео молча берёт альбомы и изучает их почти как коллекционер."
 
-# ch/kleio/events.rpy:776
-translate russian kleio_event_01_bff08143:
-    "Несмотря на почти неизменно хмурое лицо, она так красива, когда перебирает пластинки."
-
-# ch/kleio/events.rpy:777
-translate russian kleio_event_01_2c740ad6:
-    "Любоваться её фигурой настолько приятно, что я совсем не против здесь находиться."
-
 # ch/kleio/events.rpy:778
 translate russian kleio_event_01_9b66f3e7:
     "Но вскоре она прерывает мои мечтания, снова спрашивая совета."
@@ -3347,10 +3315,6 @@ translate russian kleio_event_01_9b66f3e7:
 # ch/kleio/events.rpy:779
 translate russian kleio_event_01_abae253c:
     kleio.say "А из этих двух? Какой тебе больше нравится?"
-
-# ch/kleio/events.rpy:782
-translate russian kleio_event_01_7a6e9ff8:
-    mike.say "Э-э, наверное, Элвис. Он великолепен."
 
 # ch/kleio/events.rpy:783
 translate russian kleio_event_01_2386c3a1:
@@ -3484,10 +3448,6 @@ translate russian kleio_event_01_ded270fb:
 translate russian kleio_event_01_4750a98a:
     mike.say "Да, конечно. Пойдём."
 
-# ch/kleio/events.rpy:831
-translate russian kleio_event_01_b266250f:
-    "Снова молча проходим через почти пустой торговый центр и выходим той же дверью. Наконец Клео заговаривает."
-
 # ch/kleio/events.rpy:833
 translate russian kleio_event_01_007d39e1:
     kleio.say "Прости, что сегодня была такой отстранённой. У меня... кое-что происходит. Хотелось отвлечься."
@@ -3535,10 +3495,6 @@ translate russian kleio_event_01_1fc74461:
 # ch/kleio/events.rpy:848
 translate russian kleio_event_01_62a1fa72:
     mike.say "Надеюсь."
-
-# ch/kleio/events.rpy:850
-translate russian kleio_event_01_b1c94c39:
-    "Молча доходим до входа в её дом. Немного неловко стоим, прежде чем она нарушает тишину."
 
 # ch/kleio/events.rpy:851
 translate russian kleio_event_01_31d2aa54:
@@ -3628,10 +3584,6 @@ translate russian kleio_event_01_e396f33f:
 translate russian kleio_event_01_119d76ba:
     "Сейчас это кажется правильным, и она не возражает."
 
-# ch/kleio/events.rpy:880
-translate russian kleio_event_01_bbd24d7a:
-    "Наконец доходим до её дома, и она высвобождает ладонь."
-
 # ch/kleio/events.rpy:881
 translate russian kleio_event_01_2787fe1c:
     "Неловко стоим, не зная, что делать."
@@ -3687,10 +3639,6 @@ translate russian kleio_event_01_9b357ffe:
 # ch/kleio/events.rpy:899
 translate russian kleio_event_01_3d199b7c:
     "Я улыбаюсь и провожаю её взглядом, пока она не теряется в толпе."
-
-# ch/kleio/events.rpy:901
-translate russian kleio_event_01_722ddeef:
-    "Всё ещё улыбаясь и вспоминая поцелуй, иду к своему дому. Пора спать. Уже знаю, кто сегодня будет мне сниться."
 
 # ch/kleio/events.rpy:903
 translate russian kleio_event_01_6d09089b:
@@ -3756,10 +3704,6 @@ translate russian kleio_event_02_80f2c952:
 translate russian kleio_event_02_6438c905:
     "На миг у меня сердце уходит в пятки."
 
-# ch/kleio/events.rpy:936
-translate russian kleio_event_02_8e5ec88f:
-    "Да, мы с Клео сблизились, но если она предлагает парные татуировки, это поезд в безумие, на который я садиться не хочу."
-
 # ch/kleio/events.rpy:937
 translate russian kleio_event_02_596f110d:
     mike.say "Э-э, Клео, я рад, что мы друзья, но..."
@@ -3803,10 +3747,6 @@ translate russian kleio_event_02_ddb905c3:
 # ch/kleio/events.rpy:951
 translate russian kleio_event_02_ceaac117:
     "Вместо приветствия сразу садится в машину и жестом зовёт за собой, а затем мчится к салону."
-
-# ch/kleio/events.rpy:959
-translate russian kleio_event_02_f69bc632:
-    "Она несётся, лавируя в потоке. Музыка орёт так, что приходится кричать, чтобы поговорить. Её это ничуть не смущает."
 
 # ch/kleio/events.rpy:960
 translate russian kleio_event_02_c676d25b:
@@ -3852,10 +3792,6 @@ translate russian kleio_event_02_a3c0e79d:
 translate russian kleio_event_02_6d483c4f:
     kleio.say "Правда? Я с детства об этом думала. Просто раньше всё никак не получалось сделать."
 
-# ch/kleio/events.rpy:978
-translate russian kleio_event_02_bdaaf76f:
-    mike.say "Тогда лови, блядь, момент, Клео! Обзаводись ангельскими крыльями."
-
 # ch/kleio/events.rpy:979
 translate russian kleio_event_02_ae080066:
     kleio.say "А знаешь, так и сделаю. Спасибо, [lssb_kleio.hero_name()]."
@@ -3884,10 +3820,6 @@ translate russian kleio_event_02_e7eab7e9:
 translate russian kleio_event_02_6717145c:
     "Не успеваю опомниться, как мы уже у тату-салона."
 
-# ch/kleio/events.rpy:994
-translate russian kleio_event_02_8b2c406f:
-    "Неоновая вывеска слепит, а искусные рисунки до ужаса вычурны. Меня пробирает дрожь, когда она затаскивает меня внутрь, явно чувствуя себя в своей стихии."
-
 # ch/kleio/events.rpy:998
 translate russian kleio_event_02_73a5922a:
     "Здесь её знают: она улыбается почти каждому встречному."
@@ -3912,25 +3844,9 @@ translate russian kleio_event_02_26cd5e35:
 translate russian kleio_event_02_46da3ee9:
     "К счастью, интересное происходит довольно скоро."
 
-# ch/kleio/events.rpy:1004
-translate russian kleio_event_02_a9368541:
-    "Клео как ни в чём не бывало скрещивает руки на талии и непринуждённо снимает футболку."
-
-# ch/kleio/events.rpy:1008
-translate russian kleio_event_02_8b5157bb:
-    "Чувствую её взгляд, но не могу не любоваться. У неё великолепная грудь. Представляю, каково было бы накрыть её ладонями..."
-
 # ch/kleio/events.rpy:1009
 translate russian kleio_event_02_6cc97bde:
     "Мои мечтания прерывает резкий смех Клео."
-
-# ch/kleio/events.rpy:1015
-translate russian kleio_event_02_4c5c877c:
-    "Она тут же ложится грудью вниз, скрываясь от моего взгляда и подставляя спину под иглу."
-
-# ch/kleio/events.rpy:1016
-translate russian kleio_event_02_bd27f99b:
-    "Я пытаюсь привести мысли в порядок, пока комнату наполняет жужжание машинки."
 
 # ch/kleio/events.rpy:1017
 translate russian kleio_event_02_394f1b96:
@@ -3943,10 +3859,6 @@ translate russian kleio_event_02_8f53bcfa:
 # ch/kleio/events.rpy:1019
 translate russian kleio_event_02_56db2ee0:
     "Мы с Клео лишь неловко переглядываемся каждые несколько минут, пока игла погружается в её кожу и выходит обратно."
-
-# ch/kleio/events.rpy:1024
-translate russian kleio_event_02_e7d0b4d3:
-    "Примерно через час мастер наконец выходит ненадолго попить воды."
 
 # ch/kleio/events.rpy:1025
 translate russian kleio_event_02_d2159c8f:
@@ -4100,18 +4012,6 @@ translate russian kleio_event_02_3f65fa01:
 translate russian kleio_event_02_52c9560d:
     "Мастер тату" "Хорошо. Это тоже недолго. Закончу с Клео, и пройдём вместе."
 
-# ch/kleio/events.rpy:1086
-translate russian kleio_event_02_92586f65:
-    "Мастер улыбается и ещё несколько минут заканчивает работу, пока я с тревогой жду своей участи."
-
-# ch/kleio/events.rpy:1087
-translate russian kleio_event_02_326bb286:
-    "Он заканчивает быстрее, чем я ожидал, убирает инструменты и непринуждённо объясняет Клео, как ухаживать за татуировкой."
-
-# ch/kleio/events.rpy:1090
-translate russian kleio_event_02_3ecbcc19:
-    "Она с улыбкой подходит, берёт меня под руку и тащит в дальний кабинет."
-
 # ch/kleio/events.rpy:1092
 translate russian kleio_event_02_84707aee:
     "Мастер тату" "Ну что, определился?"
@@ -4119,10 +4019,6 @@ translate russian kleio_event_02_84707aee:
 # ch/kleio/events.rpy:1093
 translate russian kleio_event_02_1ca4262e:
     "Подбодрённый Клео, указываю на выбранный рисунок. Для первого раза ничего слишком вычурного."
-
-# ch/kleio/events.rpy:1094
-translate russian kleio_event_02_3b4bd079:
-    "Мастер одобрительно кивает. Словно во сне я оказываюсь в кресле и слушаю жужжание машинки."
 
 # ch/kleio/events.rpy:1096
 translate russian kleio_event_02_e5e7ce7c:
@@ -4135,18 +4031,6 @@ translate russian kleio_event_02_ef58db9e:
 # ch/kleio/events.rpy:1098
 translate russian kleio_event_02_9a6cefcb:
     "Какое-то время мы остаёмся так. Рядом с Клео о тупой ноющей боли легко забыть."
-
-# ch/kleio/events.rpy:1099
-translate russian kleio_event_02_3a49b9bb:
-    "Не успеваю заметить, как татуировка готова. Мастер откидывается назад и довольно любуется своей работой."
-
-# ch/kleio/events.rpy:1100
-translate russian kleio_event_02_8e16405a:
-    "Он привычно объясняет, как за ней ухаживать. Я с трудом слушаю: тёплое тело Клео прижимается ко мне всё теснее."
-
-# ch/kleio/events.rpy:1101
-translate russian kleio_event_02_289d4c42:
-    "Надеюсь, я всё сделал правильно. Мы выходим из салона почти опьянённые радостью и любуемся новыми татуировками."
 
 # ch/kleio/events.rpy:1103
 translate russian kleio_event_02_f5c268f2:
@@ -4471,10 +4355,6 @@ translate russian kleio_event_03_6b019231:
 # ch/kleio/events.rpy:1262
 translate russian kleio_event_03_9ebd316a:
     "Личный вопрос её удивляет, но не злит."
-
-# ch/kleio/events.rpy:1263
-translate russian kleio_event_03_8421a2f3:
-    "Она набирает воздух, ненадолго задерживает дыхание и тяжело вздыхает. В этом вздохе есть что-то мне непонятное."
 
 # ch/kleio/events.rpy:1264
 translate russian kleio_event_03_14e33715:
@@ -10371,10 +10251,6 @@ translate russian kleio_birthday_date_male_9b18c132:
 # ch/kleio/events.rpy:3375
 translate russian kleio_birthday_date_male_43efddb2:
     mike.say "Может, я не такой фанат моторов, как ты, Клео."
-
-# ch/kleio/events.rpy:3376
-translate russian kleio_birthday_date_male_e75df850:
-    mike.say "Зато в видеоиграх, по-моему, разбираюсь чуть лучше."
 
 # ch/kleio/events.rpy:3377
 translate russian kleio_birthday_date_male_c3869769:
@@ -22160,10 +22036,6 @@ translate russian kleio_give_male_005603f1:
 translate russian kleio_give_valentine_male_70b52623:
     "Клео нерешительно подходит ко мне."
 
-# ch/kleio/gift.rpy:51
-translate russian kleio_give_valentine_male_088aee83:
-    kleio.say "С Днём святого Валентина, [lssb_kleio.hero_name()]."
-
 # ch/kleio/gift.rpy:52
 translate russian kleio_give_valentine_male_b67cd4d8:
     "Вместо того чтобы бросить коробку, она вкладывает её мне в руки. Другая её ладонь лежит на округлившемся животе."
@@ -22171,10 +22043,6 @@ translate russian kleio_give_valentine_male_b67cd4d8:
 # ch/kleio/gift.rpy:53
 translate russian kleio_give_valentine_male_fb5525a5:
     kleio.say "Ничего не выдумывай. Просто в этом году мне не захотелось притворяться, будто мне плевать."
-
-# ch/kleio/gift.rpy:55
-translate russian kleio_give_valentine_male_1da2136d:
-    kleio.say "С Днём святого Валентина, [lssb_kleio.hero_name()]..."
 
 # ch/kleio/gift.rpy:56
 translate russian kleio_give_valentine_male_10cefa19:
@@ -22187,10 +22055,6 @@ translate russian kleio_give_valentine_male_e28602ea:
 # ch/kleio/gift.rpy:59
 translate russian kleio_give_valentine_male_3d8c77ec:
     kleio.say "И убери эту самодовольную рожу, [lssb_kleio.hero_name()]. Я серьёзно."
-
-# ch/kleio/gift.rpy:61
-translate russian kleio_give_valentine_male_6db657c8:
-    kleio.say "С Днём святого Валентина, [lssb_kleio.hero_name()]..."
 
 # ch/kleio/gift.rpy:62
 translate russian kleio_give_valentine_male_f3d4e336:
@@ -23360,10 +23224,6 @@ translate russian kleio_piercing_head_reaction_male_47cba1da:
 translate russian kleio_piercing_nose_reaction_male_f8b00b20:
     kleio.say "Да, вот это настоящий рок-н-ролл!"
 
-# ch/kleio/reactions.rpy:260
-translate russian kleio_piercing_nose_reaction_male_5896fe33:
-    kleio.say "Чувствую себя участницей грёбаных Sex Pistols!"
-
 # ch/kleio/reactions.rpy:265
 translate russian kleio_movie_disliked_reaction_male_7b831c9a:
     kleio.say "Боже правый, ну и куча дерьма!"
@@ -23431,10 +23291,6 @@ translate russian kleio_belly_kiss_male_d486c9a5:
 # ch/kleio/reactions.rpy:295
 translate russian kleio_belly_kiss_male_376b48ad:
     mike.say "О том, о ком постоянно думаю?"
-
-# ch/kleio/reactions.rpy:297
-translate russian kleio_belly_kiss_male_ad2cf64e:
-    "Теперь глаза Клео нацелены на меня, словно два лазера."
 
 # ch/kleio/reactions.rpy:298
 translate russian kleio_belly_kiss_male_9d6b4bd0:
@@ -23944,10 +23800,6 @@ translate russian kleio_talk_love_male_0cf8d8f2:
 translate russian kleio_talk_love_male_64898dc2:
     "Я сдерживаю смех и невольно тянусь к её руке."
 
-# ch/kleio/talk.rpy:53
-translate russian kleio_talk_love_male_f52d56cc:
-    mike.say "Выходит, «Битлз» ошибались? Одной любви недостаточно."
-
 # ch/kleio/talk.rpy:55
 translate russian kleio_talk_love_male_94b7e066:
     "Она улыбается, глядя на наши руки. На миг по её лицу пробегает непонятное выражение, затем возвращается привычная усмешка."
@@ -24244,17 +24096,9 @@ translate russian kleio_talk_food_male_f5b361d1:
 translate russian kleio_talk_food_male_1d502f5d:
     kleio.say "Трейлерная нищета — так нас, наверное, можно назвать."
 
-# ch/kleio/talk.rpy:173
-translate russian kleio_talk_food_male_22a8b487:
-    kleio.say "Поэтому в детстве я в основном ела «Макдоналдс» или что-то ещё быстрое, дешёвое и доступное."
-
 # ch/kleio/talk.rpy:175
 translate russian kleio_talk_food_male_1724f471:
     kleio.say "Но иногда по особым случаям мама варила потрясающий суп."
-
-# ch/kleio/talk.rpy:176
-translate russian kleio_talk_food_male_daded708:
-    kleio.say "Он назывался «Три сестры». Я думала, в честь нас с сёстрами, но оказалось, это традиционное индейское блюдо, которому её научила бабушка."
 
 # ch/kleio/talk.rpy:177
 translate russian kleio_talk_food_male_02101a83:
@@ -24311,10 +24155,6 @@ translate russian kleio_talk_food_male_3307fa68:
 # ch/kleio/talk.rpy:198
 translate russian kleio_talk_food_male_aa3685d7:
     "Я вздыхаю и протягиваю мизинец ей навстречу."
-
-# ch/kleio/talk.rpy:199
-translate russian kleio_talk_food_male_45091e66:
-    mike.say "От всего сердца обещаю на мизинчиках: однажды постараюсь приготовить тебе суп «Три сестры» не хуже твоей мамы."
 
 # ch/kleio/talk.rpy:200
 translate russian kleio_talk_food_male_c8521b32:

@@ -5040,10 +5040,6 @@ translate russian shower_ffm_8d3f8ab6:
 translate russian shower_ffm_198deec9:
     "Как бы ни были приятны ласки ртов моих сучек, я хочу кончить в более сокровенное отверстие."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:2632
-translate russian shower_ffm_604512b5:
-    "Короткий рывок каждого поводка даёт понять: Саша и [lssb_homepair.bree_name()] должны прекратить нынешние ласки, пора сменить занятие."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2634
 translate russian shower_ffm_ebb3a6fb:
     "Но раз мы приближаемся к пику и сбавлять темп не собираемся, объяснять, чего я хочу дальше, не нужно."
@@ -5164,10 +5160,6 @@ translate russian bree_sasha_alternative_creation_346935bc:
 translate russian bree_sasha_alternative_creation_a2f40c69:
     "Я думал, здесь уже никогда не будет как прежде, что это место перестанет быть тем домом, которым было."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:2681
-translate russian bree_sasha_alternative_creation_5333b990:
-    "Ну... возможно, дело было скорее в отъезде Сэм, чем Райана, но суть вы поняли, да?"
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2682
 translate russian bree_sasha_alternative_creation_024def9e:
     "Однако с тех пор, как въехали [lssb_homepair.bree_name()] и Саша, что-то понемногу менялось."
@@ -5191,10 +5183,6 @@ translate russian bree_sasha_alternative_creation_5f005b45:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2690
 translate russian bree_sasha_alternative_creation_e8d83daf:
     "Никто ничем особенным не занят — сидим и болтаем обо всём подряд."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:2691
-translate russian bree_sasha_alternative_creation_7b41a99b:
-    "И вдруг меня словно поражает молния вдохновения."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2695
 translate russian bree_sasha_alternative_creation_6ced2347:
@@ -5444,10 +5432,6 @@ translate russian bree_sasha_alternative_creation_159b89a7:
 translate russian bree_sasha_alternative_creation_58721637:
     sasha.say "Надеюсь, на вкус это так же хорошо, как пахнет, [lssb_common.hero_name()]!"
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:2796
-translate russian bree_sasha_alternative_creation_4c8d2f3a:
-    "На глазах у девушек я раскладываю приготовленную еду на три тарелки."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2797
 translate russian bree_sasha_alternative_creation_f92d98b1:
     "Ставлю по тарелке перед каждой и сажусь со своей."
@@ -5691,10 +5675,6 @@ translate russian bree_sasha_alternative_creation_7f1876e5:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2862
 translate russian bree_sasha_alternative_creation_0c777cb4:
     bree.say "Ну же, давайте начнём."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:2867
-translate russian bree_sasha_alternative_creation_79be0e1b:
-    "Еда ещё толком не успела улечься в желудках, а [lssb_homepair.bree_name()] уже вскакивает."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2869
 translate russian bree_sasha_alternative_creation_9be417b2:
@@ -6008,10 +5988,6 @@ translate russian bree_sasha_alternative_creation_c62756c4:
 translate russian bree_sasha_alternative_creation_040709d5:
     mike.say "Саша предлагает мне принести гитару."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:2982
-translate russian bree_sasha_alternative_creation_719a52dd:
-    sasha.say "А я схожу за басом."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2983
 translate russian bree_sasha_alternative_creation_b21ae56d:
     sasha.say "И тогда сыграем, блядь, по-настоящему!"
@@ -6032,10 +6008,6 @@ translate russian bree_sasha_alternative_creation_ff4e3b24:
 translate russian bree_sasha_alternative_creation_42e5af95:
     bree.say "Прямо здесь, в гостиной?"
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:2992
-translate russian bree_sasha_alternative_creation_29dcfb92:
-    "Саша кивает и спешит за бас-гитарой."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:2994
 translate russian bree_sasha_alternative_creation_bacee03e:
     "Я тоже бегу за своей гитарой."
@@ -6044,17 +6016,9 @@ translate russian bree_sasha_alternative_creation_bacee03e:
 translate russian bree_sasha_alternative_creation_e8af3662:
     "Через считаные минуты мы оба возвращаемся и надеваем ремни инструментов."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3001
-translate russian bree_sasha_alternative_creation_7e729e54:
-    "А [lssb_homepair.bree_name()] всё это время смотрит на нас с нетерпеливым ожиданием."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3003
 translate russian bree_sasha_alternative_creation_5b4ce8f6:
     mike.say "И какой план?"
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3006
-translate russian bree_sasha_alternative_creation_e025ea81:
-    "Вместо ответа Саша проводит по струнам бас-гитары."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3007
 translate russian bree_sasha_alternative_creation_d002d943:
@@ -6096,10 +6060,6 @@ translate russian bree_sasha_alternative_creation_83366d6e:
 translate russian bree_sasha_alternative_creation_b838fca8:
     "Она, кажется, по-настоящему слушает, что играю я."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3019
-translate russian bree_sasha_alternative_creation_c9eed3f4:
-    "И умело вплетает в мою партию свою басовую линию."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3020
 translate russian bree_sasha_alternative_creation_6ed580bb:
     "Благодаря этому я тоже слышу, куда она ведёт."
@@ -6128,10 +6088,6 @@ translate russian bree_sasha_alternative_creation_db9a6760:
 translate russian bree_sasha_alternative_creation_9bb0cf4a:
     "Знаю, звучит безумно, но я чувствую, как мы сближаемся."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3031
-translate russian bree_sasha_alternative_creation_a293c3c2:
-    "Словно музыка, которую мы создаём на ходу, связывает нас."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3032
 translate russian bree_sasha_alternative_creation_ff878363:
     "Наконец наша игра естественно достигает крещендо."
@@ -6151,38 +6107,6 @@ translate russian bree_sasha_alternative_creation_070e555d:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3040
 translate russian bree_sasha_alternative_creation_9cbb7360:
     "Поэтому я просто довожу крещендо до конца и завершаю всё последним звонким аккордом."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3044
-translate russian bree_sasha_alternative_creation_a875a60e:
-    "Саша удерживает мой взгляд ещё мгновение после того, как стихает музыка."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3045
-translate russian bree_sasha_alternative_creation_340d09e6:
-    "Потом выдыхает и улыбается, словно ничего не случилось."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3046
-translate russian bree_sasha_alternative_creation_50f17fc6:
-    sasha.say "Неплохо, [lssb_common.hero_name()]. Совсем неплохо."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3051
-translate russian bree_sasha_alternative_creation_718d6f86:
-    bree.say "Это было ПОТРЯСАЮЩЕ! Давайте каждую неделю?"
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3052
-translate russian bree_sasha_alternative_creation_6c8aa24f:
-    bree.say "Ужин, игры, личный концерт... Лучшие соседи на свете!"
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3053
-translate russian bree_sasha_alternative_creation_543ef07d:
-    "Мы с Сашей переглядываемся поверх её головы и оба смеёмся."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3054
-translate russian bree_sasha_alternative_creation_e20817cb:
-    "Что бы сейчас чуть не произошло, оно остаётся в музыке."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3055
-translate russian bree_sasha_alternative_creation_914b4aa4:
-    "А здесь по-прежнему уютно, как дома. Мне этого более чем достаточно."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3059
 translate russian bree_sasha_alternative_creation_a0cf0cf8:
@@ -6716,10 +6640,6 @@ translate russian bree_sasha_alternative_creation_60a17cd0:
 translate russian bree_sasha_alternative_creation_fa4f2ac0:
     "Но едва убеждаюсь, что с Сашей всё хорошо, на миг совершенно о ней забываю."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3254
-translate russian bree_sasha_alternative_creation_b4cefff4:
-    "Всё моё внимание занимает [lssb_homepair.bree_name()], раскинувшаяся на диване."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3255
 translate russian bree_sasha_alternative_creation_7ff29a5e:
     "После секса с Сашей я всё ещё на взводе, хотя обычно был бы уже совершенно вымотан."
@@ -6935,10 +6855,6 @@ translate russian bree_sasha_alternative_creation_f200c010:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3331
 translate russian bree_sasha_alternative_creation_83bd8f10:
     "И теперь кажется, будто [lssb_homepair.bree_name()] окутывает меня своим всепоглощающим желанием."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3332
-translate russian bree_sasha_alternative_creation_cbf55410:
-    "Словно жар, которым она наполнилась, наблюдая за нами, теперь захватывает и меня."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3333
 translate russian bree_sasha_alternative_creation_940c6c10:

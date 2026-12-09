@@ -138,6 +138,11 @@ screen preferences():
                         xysize (230, 60)
                         use text_tooltip(text_tag_resize(_("Force update check"), 230, 30), _("Force the check for new version"), "lspref_label_text")
                         textbutton _("Force update") action [SetVariable("persistent._update_last_checked", {}), SetVariable("persistent._update_version", {})]
+                    vbox:
+                        xysize (230, 60)
+                        use text_tooltip(text_tag_resize(_("Units"), 230, 30), _("Units for the body data on character cards."), "lspref_label_text")
+                        textbutton _("Imperial") action SetField(persistent, "measurement_units", "imperial")
+                        textbutton _("Metric") action SetField(persistent, "measurement_units", "metric")
                     if renpy.android:
                         if config.basedir.endswith('base'):
 
@@ -184,6 +189,11 @@ screen preferences():
                             use text_tooltip(text_tag_resize(_("Animations"), 230, 30), _("Enable/Disable sprites animations"), "lspref_label_text")
                             textbutton _("On") action [SetField(persistent, 'live2d_on', True), If(live2d_declared, NullAction(), Notify(_("Animations will be on at the next launch")))]
                             textbutton _("Off") action SetField(persistent, 'live2d_on', False)
+                        vbox:
+                            xysize (230, 60)
+                            use text_tooltip(text_tag_resize(_("Lip sync"), 230, 30), _("Enable/Disable the mouth movements of animated sprites when they speak"), "lspref_label_text")
+                            textbutton _("On") action SetField(persistent, 'lipsync', True)
+                            textbutton _("Off") action SetField(persistent, 'lipsync', False)
                     if 'lively' in DLCS:
                         vbox:
                             xysize (230, 60)
@@ -406,6 +416,11 @@ screen preferences():
                         xysize (230, 60)
                         use text_tooltip(_lssb_ui_resize(_("Force update check"), 215, 22), _("Force the check for new version"), "lspref_label_text")
                         textbutton _("Force update") action [SetVariable("persistent._update_last_checked", {}), SetVariable("persistent._update_version", {})]
+                    vbox:
+                        xysize (230, 60)
+                        use text_tooltip(_lssb_ui_resize("Единицы измерения", 215, 22), "Единицы измерения для данных о теле в карточках персонажей.", "lspref_label_text")
+                        textbutton "Имперские" action SetField(persistent, "measurement_units", "imperial")
+                        textbutton "Метрические" action SetField(persistent, "measurement_units", "metric")
                     if renpy.android:
                         if config.basedir.endswith('base'):
 
@@ -452,6 +467,11 @@ screen preferences():
                             use text_tooltip(_lssb_ui_resize(_("Animations"), 215, 22), _("Enable/Disable sprites animations"), "lspref_label_text")
                             textbutton _("On") action [SetField(persistent, 'live2d_on', True), If(live2d_declared, NullAction(), Notify(_("Animations will be on at the next launch")))]
                             textbutton _("Off") action SetField(persistent, 'live2d_on', False)
+                        vbox:
+                            xysize (230, 60)
+                            use text_tooltip(_lssb_ui_resize("Синхронизация губ", 215, 22), "Включить/выключить движение губ у анимированных спрайтов во время речи", "lspref_label_text")
+                            textbutton _("On") action SetField(persistent, 'lipsync', True)
+                            textbutton _("Off") action SetField(persistent, 'lipsync', False)
                     if 'lively' in DLCS:
                         vbox:
                             xysize (230, 60)

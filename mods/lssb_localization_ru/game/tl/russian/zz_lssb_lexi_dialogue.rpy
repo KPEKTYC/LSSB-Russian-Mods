@@ -1676,10 +1676,6 @@ translate russian lexi_love_1_male_b3293c46:
 translate russian lexi_love_1_male_aece5927:
     lexi.say "Рада, что встретила тебя. Для такого ботана ты очень даже милый."
 
-# ch/lexi/chat.rpy:82
-translate russian lexi_love_2_male_17130517:
-    lexi.say "Так ты в World of Warcraft рубишься или как?"
-
 # ch/lexi/chat.rpy:84
 translate russian lexi_love_2_male_bb906cd3:
     lexi.say "Бля, как скучно."
@@ -2071,10 +2067,6 @@ translate russian lexi_drugs_condom_8db91a9b:
 # ch/lexi/date.rpy:40
 translate russian lexi_date_intro_valentine_male_3b641f09:
     lexi.say "М-м-м..."
-
-# ch/lexi/date.rpy:42
-translate russian lexi_date_intro_valentine_male_9c9fccf1:
-    lexi.say "С Днём святого Валентина, [lssb_lexi.hero_name()]."
 
 # ch/lexi/date.rpy:44
 translate russian lexi_date_intro_valentine_male_fd7ef4b8:
@@ -6120,10 +6112,6 @@ translate russian lexi_date_mall_weed_b98e2ecb:
 translate russian lexi_date_mall_weed_711bc3c9:
     "Мы заканчиваем прогулку по торговому центру без дальнейших происшествий."
 
-# ch/lexi/events.rpy:825
-translate russian lexi_start_43b37f6c:
-    "С ночными клубами никогда не угадаешь."
-
 # ch/lexi/events.rpy:826
 translate russian lexi_start_9c92db14:
     "Одни роскошные и стоят усилий, потраченных на вход. Можно даже пересечься с какой-нибудь знаменитостью."
@@ -7264,10 +7252,6 @@ translate russian lexi_event_02_e6852be9:
 translate russian lexi_event_02_1f260247:
     "С досадой я иду к входной двери и впускаю её."
 
-# ch/lexi/events.rpy:1235
-translate russian lexi_event_02_9b5ac5c0:
-    "Я хмуро веду её на кухню и прислоняюсь к островку, мысленно готовясь к тому, что она опять начнёт спорить."
-
 # ch/lexi/events.rpy:1237
 translate russian lexi_event_02_f2417b46:
     lexi.say "О-о, значит, ты достаточно богат, чтобы позволить себе дом? Может, всё-таки стоило воспользоваться твоими карточками..."
@@ -7419,10 +7403,6 @@ translate russian lexi_event_02_81ba95c3:
 # ch/lexi/events.rpy:1308
 translate russian lexi_event_02_98e6f778:
     mike.say "Да, такого трудно забыть."
-
-# ch/lexi/events.rpy:1310
-translate russian lexi_event_02_4a714430:
-    lexi.say "Ну, он бандит. Я должна ему, вернее, всей его банде, так что приходится... слушаться, иначе..."
 
 # ch/lexi/events.rpy:1312
 translate russian lexi_event_02_68b54004:
@@ -7619,14 +7599,6 @@ translate russian lexi_event_02_308cd0fa:
 # ch/lexi/events.rpy:1393
 translate russian lexi_event_02_0e898b65:
     lexi.say "Ого... ты и правда это сделал."
-
-# ch/lexi/events.rpy:1394
-translate russian lexi_event_02_9e40800b:
-    mike.say "Ну... решил, это лучше, чем неловко стоять и ждать, пока ты вылезешь."
-
-# ch/lexi/events.rpy:1395
-translate russian lexi_event_02_58155010:
-    mike.say "И оденешься."
 
 # ch/lexi/events.rpy:1396
 translate russian lexi_event_02_07dafaf6:
@@ -18676,10 +18648,6 @@ translate russian lexi_dwayne_event_41b07089:
 translate russian lexi_dwayne_event_0d189b60:
     lexi.say "Надо же, сегодня ты прямо важный бизнесмен!"
 
-# ch/lexi/events.rpy:5514
-translate russian lexi_dwayne_event_7e311872:
-    "Не сразу поняв, что обращаются ко мне, я рассеянно оглядываюсь в поисках говорящей."
-
 # ch/lexi/events.rpy:5516
 translate russian lexi_dwayne_event_51f54f05:
     "Сразу узнаю Лекси — далеко не благопристойную девушку, которая недавно внесла столько хаоса в мою жизнь."
@@ -18775,10 +18743,6 @@ translate russian lexi_dwayne_event_ab423199:
 # ch/lexi/events.rpy:5546
 translate russian lexi_dwayne_event_da5e87a7:
     "Он улыбается привычной улыбкой: дорогие зубы и самодовольная уверенность."
-
-# ch/lexi/events.rpy:5547
-translate russian lexi_dwayne_event_bbbd0b23:
-    dwayne.say "Просто прочитал язык ваших тел: вы инстинктивно наклонялись друг к другу, ну и всякое такое."
 
 # ch/lexi/events.rpy:5548
 translate russian lexi_dwayne_event_07939875:
@@ -19659,10 +19623,6 @@ translate russian lexi_dwayne_event_4efe9ec2:
 # ch/lexi/events.rpy:5845
 translate russian lexi_dwayne_event_08cd67f8:
     "Она раздевается с такой скоростью и охотой, что Алетта на её фоне бледнеет, а затем так же раздевает меня."
-
-# ch/lexi/events.rpy:5846
-translate russian lexi_dwayne_event_3c8e4aed:
-    "Дуэйн почти презрительно усмехается, толкает Алетту на диван и без предупреждения задирает ей ноги."
 
 # ch/lexi/events.rpy:5847
 translate russian lexi_dwayne_event_c0b3b9d6:
@@ -24359,322 +24319,6 @@ translate russian lexi_fuck_nightclub_ebb366af:
 # ch/lexi/fuck.rpy:568
 translate russian lexi_fuck_nightclub_cc397d60:
     lexi.say "Уж я позабочусь, чтобы ты не заснул."
-
-# ch/lexi/fuck.rpy:570
-translate russian lexi_fuck_nightclub_ed779f88:
-    "Она встаёт и крепко берёт меня за руку, явно не собираясь принимать отказ."
-
-# ch/lexi/fuck.rpy:571
-translate russian lexi_fuck_nightclub_5e06e5ef:
-    mike.say "Куда мы идём?"
-
-# ch/lexi/fuck.rpy:572
-translate russian lexi_fuck_nightclub_4ed804e0:
-    lexi.say "Просто иди за мной, и скоро сам увидишь."
-
-# ch/lexi/fuck.rpy:573
-translate russian lexi_fuck_nightclub_9e9de707:
-    "Лекси ведёт меня через танцпол в угол клуба, где находятся туалеты."
-
-# ch/lexi/fuck.rpy:578
-translate russian lexi_fuck_nightclub_2fb494dc:
-    "Рядом никого нет, а те, кто подальше, не смотрят в нашу сторону, так что она без церемоний толкает ближайшую дверь туалета."
-
-# ch/lexi/fuck.rpy:579
-translate russian lexi_fuck_nightclub_16a0c11e:
-    "Пока Лекси заталкивает меня в пустую кабинку, я даже не понимаю, в мужской мы уборной или в женской."
-
-# ch/lexi/fuck.rpy:580
-translate russian lexi_fuck_nightclub_95fe2dfa:
-    "Лекси торопливо задвигает засов за нашими спинами и усаживает меня на унитаз."
-
-# ch/lexi/fuck.rpy:582
-translate russian lexi_fuck_nightclub_d1f70802:
-    "Она опускается на колени на далеко не стерильный кафель, совершенно не заботясь об обстановке."
-
-# ch/lexi/fuck.rpy:583
-translate russian lexi_fuck_nightclub_d8a40b0c:
-    "Её рвение и расползающаяся по лицу улыбка, когда она начинает расстёгивать мою ширинку, говорят сами за себя."
-
-# ch/lexi/fuck.rpy:584
-translate russian lexi_fuck_nightclub_0a4b5228:
-    "Брать инициативу на себя и ублажать парня в таком общественном месте явно в духе Лекси."
-
-# ch/lexi/fuck.rpy:585
-translate russian lexi_fuck_nightclub_2a12d39c:
-    "Наверное, риск, что нас застукают или что на кабинку всё это время направлена камера, лишь добавляет остроты."
-
-# ch/lexi/fuck.rpy:586
-translate russian lexi_fuck_nightclub_01f77638:
-    "Впрочем, вполне естественная тревога из-за минета в таких опасных условиях ничуть не мешает мне откликаться на её ласки."
-
-# ch/lexi/fuck.rpy:587
-translate russian lexi_fuck_nightclub_3a5800c4:
-    "Едва она просовывает руку мне в штаны и нащупывает член, чтобы вытащить его, как он начинает оживать."
-
-# ch/lexi/fuck.rpy:588
-translate russian lexi_fuck_nightclub_bb4fab11:
-    "Когда он показывается наполовину, то уже почти стоит, из-за чего достать его становится весьма непросто."
-
-# ch/lexi/fuck.rpy:589
-translate russian lexi_fuck_nightclub_2aa1d123:
-    "Наконец Лекси вытаскивает его, сперва высвобождая ствол; головка на миг цепляется, а затем тоже выскальзывает."
-
-# ch/lexi/fuck.rpy:593
-translate russian lexi_fuck_nightclub_dc90c6c3:
-    "Из-за этого член покачивается в её руке, когда она начинает водить ею вверх и вниз."
-
-# ch/lexi/fuck.rpy:594
-translate russian lexi_fuck_nightclub_8c848967:
-    lexi.say "Я думала, он выскочит со звуком «боинг», как в мультике!"
-
-# ch/lexi/fuck.rpy:595
-translate russian lexi_fuck_nightclub_0fabc1c3:
-    "Я нервно смеюсь, но начинаю по-настоящему расслабляться, когда Лекси находит своему рту другое применение."
-
-# ch/lexi/fuck.rpy:596
-translate russian lexi_fuck_nightclub_8e1b46d9:
-    "Она наклоняется и лижет мой член чуть выше мошонки."
-
-# ch/lexi/fuck.rpy:597
-translate russian lexi_fuck_nightclub_166f1d3f:
-    "Лекси закрывает глаза и, кажется, сосредоточивается только на этом, подключая губы и почти лакая у основания."
-
-# ch/lexi/fuck.rpy:598
-translate russian lexi_fuck_nightclub_19657aae:
-    "Затем она возвращает язык туда, откуда начала, и медленно ведёт им вверх."
-
-# ch/lexi/fuck.rpy:599
-translate russian lexi_fuck_nightclub_20a05227:
-    "Она часто останавливается, превращая движение языка в короткий поцелуй, а затем снова лижет, поднимаясь всё выше."
-
-# ch/lexi/fuck.rpy:600
-translate russian lexi_fuck_nightclub_0ccc7f67:
-    "Когда она добирается до головки, я уже тяжело дышу и стараюсь не начать задыхаться от ощущений."
-
-# ch/lexi/fuck.rpy:601
-translate russian lexi_fuck_nightclub_89ac7a3b:
-    "Лекси не раз хвасталась мне, что делает это исключительно хорошо."
-
-# ch/lexi/fuck.rpy:602
-translate russian lexi_fuck_nightclub_963cdac2:
-    "Но до сих пор я, возможно, ошибочно считал её слова простым хвастовством."
-
-# ch/lexi/fuck.rpy:605
-translate russian lexi_fuck_nightclub_1f772e87:
-    "Головка раздвигает её губы, и Лекси впервые берёт мой член в рот целиком."
-
-# ch/lexi/fuck.rpy:606
-translate russian lexi_fuck_nightclub_7116485d:
-    "Она нарочно продвигается медленно, растягивая каждую секунду, чтобы сделать ощущения как можно ярче."
-
-# ch/lexi/fuck.rpy:607
-translate russian lexi_fuck_nightclub_834f7cfa:
-    "Я чувствую, как зубы слегка задевают кончик, когда он проходит между ними, а затем его обвивает язык."
-
-# ch/lexi/fuck.rpy:610
-translate russian lexi_fuck_nightclub_9172e434:
-    "Лекси словно точно знает, что делает, и мне совершенно не на что жаловаться."
-
-# ch/lexi/fuck.rpy:611
-translate russian lexi_fuck_nightclub_3b0a3b20:
-    "Я откидываюсь назад и позволяю ей заняться моим членом, чувствуя, как усталость за день начинает таять."
-
-# ch/lexi/fuck.rpy:613
-translate russian lexi_fuck_nightclub_adcca32d:
-    "Пока она мастерски сосёт и лижет, я невольно вспоминаю, как видел Лекси с леденцом на палочке."
-
-# ch/lexi/fuck.rpy:614
-translate russian lexi_fuck_nightclub_9de8e8a7:
-    "Не верится, что эта очевидная связь пришла мне в голову только сейчас."
-
-# ch/lexi/fuck.rpy:615
-translate russian lexi_fuck_nightclub_daaddded:
-    "Теперь, испытав это на себе, я больше не смогу смотреть, как она ест леденец, и не возбуждаться до предела."
-
-# ch/lexi/fuck.rpy:616
-translate russian lexi_fuck_nightclub_cc07f651:
-    "Губы Лекси скользят по стволу вверх-вниз; она смотрит мне в глаза, и в её больших голубых глазах светится неподдельное удовольствие."
-
-# ch/lexi/fuck.rpy:617
-translate russian lexi_fuck_nightclub_5537432b:
-    "Она ускоряется и тяжело дышит, раз за разом принимая меня в рот и выпуская обратно."
-
-# ch/lexi/fuck.rpy:618
-translate russian lexi_fuck_nightclub_d5be906f:
-    "Кажется, она почти ненасытна, будто никогда не сможет остановиться."
-
-# ch/lexi/fuck.rpy:619
-translate russian lexi_fuck_nightclub_ab8ee029:
-    "Но я уже чувствую, как во мне нарастает желание кончить."
-
-# ch/lexi/fuck.rpy:620
-translate russian lexi_fuck_nightclub_a70ff013:
-    "Лекси тоже это замечает и удваивает усилия, стараясь подарить мне как можно более бурный оргазм."
-
-# ch/lexi/fuck.rpy:623
-translate russian lexi_fuck_nightclub_fddc2ff9:
-    "Раз Лекси вечно хвастается, что она королева минета, решаю пропустить прелюдию и сразу перейти к глубокому минету."
-
-# ch/lexi/fuck.rpy:625
-translate russian lexi_fuck_nightclub_50105e75:
-    "Едва кончик моего члена оказывается у неё во рту, я хватаю её за волосы и уверенно тяну вниз."
-
-# ch/lexi/fuck.rpy:626
-translate russian lexi_fuck_nightclub_715621fd:
-    "Лекси явно либо не собиралась брать глубоко, либо ещё не была готова."
-
-# ch/lexi/fuck.rpy:627
-translate russian lexi_fuck_nightclub_b302d0d5:
-    "Но она удивительно быстро приспосабливается и ни разу не давится, пока головка и ствол скользят ей в горло."
-
-# ch/lexi/fuck.rpy:628
-translate russian lexi_fuck_nightclub_7f8b2da7:
-    "Я слышал, что при достаточной практике можно избавиться от рвотного рефлекса, и, похоже, Лекси именно это и удалось."
-
-# ch/lexi/fuck.rpy:629
-translate russian lexi_fuck_nightclub_bad35fb3:
-    "Она может двигаться лишь на несколько сантиметров в каждую сторону, но это неважно: ощущения уже невероятные."
-
-# ch/lexi/fuck.rpy:630
-translate russian lexi_fuck_nightclub_6b68228c:
-    "И тут она начинает делать что-то мышцами горла, совершенно заставая меня врасплох."
-
-# ch/lexi/fuck.rpy:631
-translate russian lexi_fuck_nightclub_eb121869:
-    "Сперва я пугаюсь, что у неё какие-то спазмы и она давится моим членом: горло сжимается снова и снова."
-
-# ch/lexi/fuck.rpy:633
-translate russian lexi_fuck_nightclub_7f3c0c4a:
-    "Но, не увидев на её лице ни намёка на панику, понимаю свою ошибку."
-
-# ch/lexi/fuck.rpy:634
-translate russian lexi_fuck_nightclub_716909cd:
-    "И тогда до меня доходит: она, должно быть, напрягает мышцы горла специально."
-
-# ch/lexi/fuck.rpy:635
-translate russian lexi_fuck_nightclub_d908725f:
-    "Эти сжатия не похожи ни на что, что я чувствовал прежде, и от оргазма меня отделяют считаные секунды."
-
-# ch/lexi/fuck.rpy:636
-translate russian lexi_fuck_nightclub_790d0f39:
-    "Я понимаю, что больше не могу сдерживаться ни мгновения, и меня внезапно охватывает оргазм."
-
-# ch/lexi/fuck.rpy:637
-translate russian lexi_fuck_nightclub_14eb2472:
-    "Остаётся не больше секунды, чтобы решить, где окажется мой член, когда это произойдёт."
-
-# ch/lexi/fuck.rpy:641
-translate russian lexi_fuck_nightclub_7bfc894f:
-    "Язык и губы Лекси так приятно обхватывают мой член, что меньше всего мне хочется сейчас его вынимать."
-
-# ch/lexi/fuck.rpy:644
-translate russian lexi_fuck_nightclub_96f64a9e:
-    "Я чувствую, что кончаю, а она всё это время удерживает меня во рту."
-
-# ch/lexi/fuck.rpy:646
-translate russian lexi_fuck_nightclub_6a200a58:
-    "Лекси принимает всё как настоящий профессионал: не отстраняется и ничем не выдаёт неудобства, пока я теряю голову, всё ещё окружённый её губами."
-
-# ch/lexi/fuck.rpy:648
-translate russian lexi_fuck_nightclub_c45149b0:
-    "Она не отводит взгляда, спокойно принимая происходящее и даже одобрительно постанывая, насколько позволяет член во рту."
-
-# ch/lexi/fuck.rpy:649
-translate russian lexi_fuck_nightclub_45bcc4f0:
-    "Закончив, я отстраняюсь и выскальзываю из её рта, за мной тянутся нити слюны, смешанной со спермой."
-
-# ch/lexi/fuck.rpy:652
-translate russian lexi_fuck_nightclub_caf62dba:
-    "Лекси открывает рот, чтобы я хорошо видел сперму, собравшуюся у неё на языке."
-
-# ch/lexi/fuck.rpy:655
-translate russian lexi_fuck_nightclub_82c616d4:
-    "А потом с довольным выражением лица проглатывает всё разом."
-
-# ch/lexi/fuck.rpy:659
-translate russian lexi_fuck_nightclub_d96dbde0:
-    "Честно говоря, я сам не знаю, что заставляет меня вытащить член из такого приятного ротика Лекси."
-
-# ch/lexi/fuck.rpy:660
-translate russian lexi_fuck_nightclub_af6efd60:
-    "Может, дело в том, что она вечно такая дерзкая сучка — ушлая и самоуверенная."
-
-# ch/lexi/fuck.rpy:661
-translate russian lexi_fuck_nightclub_ff1b838d:
-    "Возможно, именно поэтому мне так хочется увидеть её лицо, забрызганное моей спермой?"
-
-# ch/lexi/fuck.rpy:665
-translate russian lexi_fuck_nightclub_c88427ee:
-    "Лекси шумно выдыхает, когда я вынимаю член из её рта, впервые с начала получая возможность нормально вздохнуть."
-
-# ch/lexi/fuck.rpy:667
-translate russian lexi_fuck_nightclub_b018e48c:
-    "Но прежде чем она успевает восстановить дыхание и собраться, я кончаю, держа член в паре сантиметров от её лица."
-
-# ch/lexi/fuck.rpy:669
-translate russian lexi_fuck_nightclub_1e7ab710:
-    "Под таким углом член от напора дёргается вверх, и сперма сперва попадает Лекси на волосы и лоб."
-
-# ch/lexi/fuck.rpy:671
-translate russian lexi_fuck_nightclub_b03aaadc:
-    "Оттуда она брызгает в глаза, заставляя её хмуриться и щуриться, на время лишившись зрения."
-
-# ch/lexi/fuck.rpy:674
-translate russian lexi_fuck_nightclub_e0672c9c:
-    "Наконец сперма стекает по щекам и носу, попадает в всё ещё открытый рот и в конце концов капает с подбородка."
-
-# ch/lexi/fuck.rpy:681
-translate russian lexi_fuck_nightclub_8510648b:
-    "После минета я чувствую себя не опустошённым, а, напротив, испытываю какой-то странный кратковременный прилив сил."
-
-# ch/lexi/fuck.rpy:682
-translate russian lexi_fuck_nightclub_bbea61b3:
-    "Впервые за весь вечер я полон энергии и готов наконец насладиться атмосферой клуба."
-
-# ch/lexi/fuck.rpy:684
-translate russian lexi_fuck_nightclub_79ea94a1:
-    "А вот Лекси выглядит растрёпанной и измотанной: волосы слиплись от пота, а лицо покрыто спермой."
-
-# ch/lexi/fuck.rpy:686
-translate russian lexi_fuck_nightclub_d185ae62:
-    "А вот Лекси выглядит растрёпанной и измотанной, с волосами, слипшимися от пота."
-
-# ch/lexi/fuck.rpy:687
-translate russian lexi_fuck_nightclub_fb44dd24:
-    mike.say "Ты права: самому находить себе развлечения — лучшее лекарство от скуки."
-
-# ch/lexi/fuck.rpy:688
-translate russian lexi_fuck_nightclub_748bb1fc:
-    mike.say "Пойдём потанцуем... и, может, возьмём по энергетику?"
-
-# ch/lexi/fuck.rpy:689
-translate russian lexi_fuck_nightclub_0450b9cb:
-    mike.say "Тебе, похоже, не помешает!"
-
-# ch/lexi/fuck.rpy:691
-translate russian lexi_fuck_nightclub_f1f14d45:
-    "Лекси крутит головой и стонет с явным отвращением."
-
-# ch/lexi/fuck.rpy:692
-translate russian lexi_fuck_nightclub_ef4adfc6:
-    lexi.say "Ты издеваешься!"
-
-# ch/lexi/fuck.rpy:693
-translate russian lexi_fuck_nightclub_694dcd7e:
-    mike.say "Ну, не будь занудой!"
-
-# ch/lexi/fuck.rpy:695
-translate russian lexi_fuck_nightclub_cf77905b:
-    lexi.say "Да пошёл ты!"
-
-# ch/lexi/fuck.rpy:696
-translate russian lexi_fuck_nightclub_1c0dc73c:
-    "Я стараюсь не рассмеяться, пока мы, пошатываясь, выбираемся из кабинки, затем из туалета и возвращаемся в клуб."
-
-# ch/lexi/fuck.rpy:698
-translate russian lexi_fuck_nightclub_d4b4ad16:
-    "И всё думаю: можно ли сказать «ударить лицом в сперму» по аналогии с «ударить лицом в грязь»?"
 
 # ch/lexi/fuck.rpy:742
 translate russian lexi_fuck_date_intro_male_55ee132c:

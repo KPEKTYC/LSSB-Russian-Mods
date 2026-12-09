@@ -800,10 +800,6 @@ translate russian shiori_desire_2_male_cea77e20:
 translate russian shiori_desire_2_male_10866f00:
     mike.say "В архиве смотрела?"
 
-# ch/shiori/chat.rpy:41
-translate russian shiori_desire_2_male_8d0473c0:
-    mike.say "Не трать время на поиски: всё равно не найдёшь. Лучше спроси Алетту."
-
 # ch/shiori/chat.rpy:44
 translate russian shiori_desire_2_male_a07d85ef:
     mike.say "Сегодня я ещё буду работать над этим делом, Сиори. Сам найду документы."
@@ -1631,10 +1627,6 @@ translate russian shiori_mad_condom_edd23fad:
 # ch/shiori/condom.rpy:93
 translate russian shiori_mad_condom_6341b2cd:
     "А я остаюсь один и проклинаю себя."
-
-# ch/shiori/date.rpy:2
-translate russian shiori_date_intro_valentine_male_497d1e4b:
-    mike.say "С Днём святого Валентина, Сиори."
 
 # ch/shiori/date.rpy:3
 translate russian shiori_date_intro_valentine_male_870a1f7d:
@@ -4111,10 +4103,6 @@ translate russian shiori_event_01_9ae8e42d:
 # ch/shiori/events.rpy:700
 translate russian shiori_event_01_b143ae87:
     "Начинаю я, собираясь с духом перед тем, на что собираюсь намекнуть."
-
-# ch/shiori/events.rpy:701
-translate russian shiori_event_01_b45cdf14:
-    mike.say "...пусть это хотя бы будет что-то не столь важное. Я не хочу ПО-НАСТОЯЩЕМУ разозлиться и принять..."
 
 # ch/shiori/events.rpy:702
 translate russian shiori_event_01_3f373411:
@@ -15595,214 +15583,6 @@ translate russian shiori_fuck_beach_e88fffa8:
 # ch/shiori/fuck.rpy:109
 translate russian shiori_fuck_beach_3f76c93c:
     "У Сиори перехватывает дыхание, а за робкой улыбкой вспыхивает нетерпение."
-
-# ch/shiori/fuck.rpy:113
-translate russian shiori_fuck_beach_3137b4eb:
-    "Она переворачивается на живот и поднимает попку."
-
-# ch/shiori/fuck.rpy:114
-translate russian shiori_fuck_beach_282352b5:
-    "Одной рукой отодвигает купальник между ног, открываясь мне."
-
-# ch/shiori/fuck.rpy:115
-translate russian shiori_fuck_beach_18425006:
-    shiori.say "Всё хорошо, нас никто не увидит!"
-
-# ch/shiori/fuck.rpy:116
-translate russian shiori_fuck_beach_bf91e76c:
-    "Господи, чего же я жду?!"
-
-# ch/shiori/fuck.rpy:117
-translate russian shiori_fuck_beach_87d85c2f:
-    "Сорвав шорты, я почти набрасываюсь на попку Сиори."
-
-# ch/shiori/fuck.rpy:118
-translate russian shiori_fuck_beach_2d1373af:
-    "От моей стремительности она удивлённо вскрикивает."
-
-# ch/shiori/fuck.rpy:121
-translate russian shiori_fuck_beach_adc6eba0:
-    "И ещё раз, когда я направляю член между её ягодицами."
-
-# ch/shiori/fuck.rpy:122
-translate russian shiori_fuck_beach_9884b4b4:
-    "Одно ясно: пока мы разглядывали друг друга, не я один думал об этом."
-
-# ch/shiori/fuck.rpy:125
-translate russian shiori_fuck_beach_188f7144:
-    "Губы Сиори уже мокрые и скользкие, когда головка трётся о них."
-
-# ch/shiori/fuck.rpy:126
-translate russian shiori_fuck_beach_5ea83c27:
-    "Она ахает, а когда я продвигаюсь дальше, вздох переходит в протяжный стон."
-
-# ch/shiori/fuck.rpy:127
-translate russian shiori_fuck_beach_0a63febf:
-    "Нужно лишь мгновение, чтобы член скользнул внутрь и продолжил путь."
-
-# ch/shiori/fuck.rpy:128
-translate russian shiori_fuck_beach_36c41dc2:
-    "И я именно так и делаю, пока не вхожу в киску Сиори по самые яйца."
-
-# ch/shiori/fuck.rpy:129
-translate russian shiori_fuck_beach_d4677b3b:
-    shiori.say "Ах! Ох... ты правда это делаешь..."
-
-# ch/shiori/fuck.rpy:130
-translate russian shiori_fuck_beach_34b804fd:
-    shiori.say "Я хотела этого с той минуты, как мы сели. Прости, правда хотела..."
-
-# ch/shiori/fuck.rpy:131
-translate russian shiori_fuck_beach_d46158cf:
-    mike.say "Тогда перестань извиняться, Сиори, и позволь мне о тебе позаботиться."
-
-# ch/shiori/fuck.rpy:132
-translate russian shiori_fuck_beach_184d8473:
-    "Она отчаянно кивает, уткнувшись в полотенце, и подаётся бёдрами навстречу."
-
-# ch/shiori/fuck.rpy:133
-translate russian shiori_fuck_beach_cf8e6a3b:
-    "Мой вес вдавливает её в песок, и я уже вижу углубления от её груди."
-
-# ch/shiori/fuck.rpy:134
-translate russian shiori_fuck_beach_433c58a4:
-    "Пальцы Сиори зарываются в песок, будто она надеется найти в сыпучих песчинках опору."
-
-# ch/shiori/fuck.rpy:135
-translate russian shiori_fuck_beach_5406cac0:
-    shiori.say "О-ох... [lssb_shiori.hero_name()], ты так глубоко..."
-
-# ch/shiori/fuck.rpy:136
-translate russian shiori_fuck_beach_c0dc38e5:
-    shiori.say "Прости, я не могу молчать... слишком хорошо!"
-
-# ch/shiori/fuck.rpy:137
-translate russian shiori_fuck_beach_6c069d5d:
-    "Она прижимается щекой к полотенцу, приглушая стон, который всё равно прорывается."
-
-# ch/shiori/fuck.rpy:138
-translate russian shiori_fuck_beach_12e86165:
-    mike.say "Не сдерживайся, Сиори. Кроме меня, тебя никто не услышит."
-
-# ch/shiori/fuck.rpy:139
-translate russian shiori_fuck_beach_1448e8e8:
-    shiori.say "Тогда... пожалуйста, не останавливайся!"
-
-# ch/shiori/fuck.rpy:141
-translate russian shiori_fuck_beach_3f417b51:
-    "Я продолжаю вколачиваться в неё, всё крепче прижимая к песку."
-
-# ch/shiori/fuck.rpy:142
-translate russian shiori_fuck_beach_ce439772:
-    "Всё ещё тяжело дыша, Сиори оглядывается. От моих толчков её голова покачивается."
-
-# ch/shiori/fuck.rpy:144
-translate russian shiori_fuck_beach_878a5288:
-    "Рот приоткрыт, глаза широко раскрыты, взгляд почти стеклянный."
-
-# ch/shiori/fuck.rpy:145
-translate russian shiori_fuck_beach_9335b3fe:
-    "Невольно мне кажется, что, пока я её трахаю, она становится почти животным."
-
-# ch/shiori/fuck.rpy:146
-translate russian shiori_fuck_beach_c74781a5:
-    "Этот отсутствующий взгляд и низкие, почти звериные звуки."
-
-# ch/shiori/fuck.rpy:147
-translate russian shiori_fuck_beach_54bbbae5:
-    "Но тогда и я животное, ведь могу думать только о продолжении."
-
-# ch/shiori/fuck.rpy:148
-translate russian shiori_fuck_beach_6ff0c242:
-    shiori.say "Да... да, вот так!"
-
-# ch/shiori/fuck.rpy:149
-translate russian shiori_fuck_beach_65c72bab:
-    shiori.say "Хочу быть твоей хорошей девочкой, [lssb_shiori.hero_name()]. Обещаю, буду..."
-
-# ch/shiori/fuck.rpy:150
-translate russian shiori_fuck_beach_fa582838:
-    "Каждый толчок обрывает слова, превращая их в невнятное бормотание в песок."
-
-# ch/shiori/fuck.rpy:151
-translate russian shiori_fuck_beach_72eb158b:
-    "Всё её тело напрягается подо мной, и я чувствую, как она сжимается вокруг члена."
-
-# ch/shiori/fuck.rpy:153
-translate russian shiori_fuck_beach_cc15ec4c:
-    "Теперь шлепки моих бёдер о ягодицы Сиори громче наших криков."
-
-# ch/shiori/fuck.rpy:154
-translate russian shiori_fuck_beach_ff947338:
-    "И я понимаю, что долго в таком темпе не продержусь."
-
-# ch/shiori/fuck.rpy:155
-translate russian shiori_fuck_beach_72865386:
-    shiori.say "Я... я сейчас... ох, [lssb_shiori.hero_name()]!"
-
-# ch/shiori/fuck.rpy:156
-translate russian shiori_fuck_beach_5936f309:
-    "Сиори вскрикивает, голос срывается, пальцы впиваются в полотенце, и она кончает."
-
-# ch/shiori/fuck.rpy:157
-translate russian shiori_fuck_beach_b938de62:
-    "На миг она застывает, затем обмякает, дрожащая, словно лишившаяся костей."
-
-# ch/shiori/fuck.rpy:158
-translate russian shiori_fuck_beach_59008386:
-    "Когда я кончаю, не знаю, почувствовала ли Сиори, что это близко."
-
-# ch/shiori/fuck.rpy:160
-translate russian shiori_fuck_beach_18c6e44d:
-    "Но по её вскрикам, когда я в последний миг вынимаю член, думаю, что нет."
-
-# ch/shiori/fuck.rpy:162
-translate russian shiori_fuck_beach_d7f2b7d4:
-    "Сперма брызжет на внушительное расстояние, долетая до затылка Сиори."
-
-# ch/shiori/fuck.rpy:165
-translate russian shiori_fuck_beach_8c451647:
-    "Попадая на купальник, она впитывается, оставляя тёмные пятна."
-
-# ch/shiori/fuck.rpy:167
-translate russian shiori_fuck_beach_6dcd11c0:
-    "А по коже стекает вниз, подчиняясь силе тяжести."
-
-# ch/shiori/fuck.rpy:168
-translate russian shiori_fuck_beach_6bf897dd:
-    "Сиори закрывает глаза и опускает голову на скрещённые руки."
-
-# ch/shiori/fuck.rpy:169
-translate russian shiori_fuck_beach_90fc31f7:
-    "Она лежит совершенно молча, удовлетворённая и почти безмятежная."
-
-# ch/shiori/fuck.rpy:170
-translate russian shiori_fuck_beach_425a49ac:
-    shiori.say "М-м-м... [lssb_shiori.hero_name()]..."
-
-# ch/shiori/fuck.rpy:171
-translate russian shiori_fuck_beach_2a830461:
-    shiori.say "Прости, что я так испортила тебе отдых..."
-
-# ch/shiori/fuck.rpy:172
-translate russian shiori_fuck_beach_d91be8d9:
-    "Она оглядывается, со щеки не осыпался песок, и я невольно смеюсь."
-
-# ch/shiori/fuck.rpy:173
-translate russian shiori_fuck_beach_7e0247b5:
-    mike.say "Поверь, Сиори, именно такого отдыха я и хотел."
-
-# ch/shiori/fuck.rpy:174
-translate russian shiori_fuck_beach_72c00dc9:
-    "Она прячет лицо в руках, но я вижу, как уши розовеют от удовольствия."
-
-# ch/shiori/fuck.rpy:175
-translate russian shiori_fuck_beach_33f04f24:
-    "И приходится признать: она была права."
-
-# ch/shiori/fuck.rpy:176
-translate russian shiori_fuck_beach_cabecc6b:
-    "Здесь она сняла мой стресс гораздо лучше, чем когда-либо удавалось в офисе."
 
 # ch/shiori/fuck.rpy:183
 translate russian shiori_hottub_sex_male_70f17d34:

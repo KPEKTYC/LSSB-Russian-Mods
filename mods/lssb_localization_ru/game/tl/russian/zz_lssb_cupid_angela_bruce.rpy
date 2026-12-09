@@ -726,9 +726,6 @@ translate russian cupid_angela_bruce_event_02_d4a1bb61:
 translate russian cupid_angela_bruce_event_02_5b629c2f:
     "Dylan" "Ох уж эта молодёжь..."
 
-translate russian cupid_angela_bruce_event_02_979381e2:
-    "Dylan" "Всё витаете в облаках со своими видеоиграми и мобильниками."
-
 translate russian cupid_angela_bruce_event_02_9a449435:
     "Dylan" "Не понимаете, что надо думать о важных вещах."
 
@@ -1941,26 +1938,17 @@ translate russian cupid_angela_bruce_event_04_99cf250c:
 translate russian cupid_angela_bruce_event_04_e0b8da46:
     mike.say "Это ещё одна твоя ложь!"
 
-translate russian cupid_angela_bruce_event_04_8460ea06:
-    mike.say "Может, сообщение и набирала мама..."
-
 translate russian cupid_angela_bruce_event_04_71484f59:
     mike.say "Но ты стоял у неё над душой."
 
 translate russian cupid_angela_bruce_event_04_a93951c5:
     mike.say "Наверняка продиктовал каждое слово!"
 
-translate russian cupid_angela_bruce_event_04_04d9b416:
-    mike.say "Может, сообщение и набирала мама..."
-
 translate russian cupid_angela_bruce_event_04_b6aa5c79:
     mike.say "Но в тот момент она была под твоим контролем."
 
 translate russian cupid_angela_bruce_event_04_a60bf0ea:
     mike.say "Ты управлял ею, как марионеткой!"
-
-translate russian cupid_angela_bruce_event_04_ac5c1aae:
-    mike.say "Это сообщение написала не мама."
 
 translate russian cupid_angela_bruce_event_04_04225200:
     mike.say "Ты загипнотизировал её и заставил всё забыть."
@@ -2538,9 +2526,6 @@ translate russian cupid_angela_bruce_event_05_b4069543:
 translate russian cupid_angela_bruce_event_05_ebf97de8:
     "Dylan" "Ещё раз мой старый фокус с гипнозом!"
 
-translate russian cupid_angela_bruce_event_05_41e5b2d8:
-    "Когда папа протягивает зажигалку, мы с мамой отшатываемся."
-
 translate russian cupid_angela_bruce_event_05_f68755d6:
     angela.say "Дилан, не надо!"
 
@@ -2708,9 +2693,6 @@ translate russian cupid_angela_bruce_event_05_6d4f817f:
 
 translate russian cupid_angela_bruce_event_05_abce73d9:
     angela.say "Да, тот самый лысый."
-
-translate russian cupid_angela_bruce_event_05_1b41e808:
-    "Через мгновение мама заканчивает разговор."
 
 translate russian cupid_angela_bruce_event_05_2053d069:
     angela.say "Он говорит, они уже едут."

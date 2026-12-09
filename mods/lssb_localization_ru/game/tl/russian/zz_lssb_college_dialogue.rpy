@@ -216,10 +216,6 @@ translate russian science_project_01_e2c93846:
 translate russian science_project_01_0b35cc44:
     bree.say "Зато победителю достаётся очень крутой приз, как раз для гика."
 
-# ch/harems_full/college/events.rpy:162
-translate russian science_project_01_3c54ccc0:
-    bree.say "Раньше, например, давали видеоигры, книги и всё такое."
-
 # ch/harems_full/college/events.rpy:164
 translate russian science_project_01_251b8cf9:
     mike.say "Так в чём проблема?"

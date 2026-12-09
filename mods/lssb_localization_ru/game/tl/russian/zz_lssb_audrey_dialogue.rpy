@@ -2132,10 +2132,6 @@ translate russian audrey_mad_condom_2276e0da:
 translate russian audrey_mad_condom_e4ceb663:
     "Оставив меня наблюдать, как мой член опускается от разочарования."
 
-# ch/audrey/date.rpy:27
-translate russian audrey_date_intro_valentine_male_69de1983:
-    mike.say "Счастливого Дня святого Валентина, Одри."
-
 # ch/audrey/date.rpy:28
 translate russian audrey_date_intro_valentine_male_35c529a2:
     mike.say "Ты выглядишь потрясающе, и я так рад, что ты моя валентинка!"
@@ -2624,10 +2620,6 @@ translate russian audrey_date_play_arcade_intro_male_eb86e7d4:
 translate russian audrey_date_play_arcade_intro_male_eb9f2084:
     "И не в первый раз я задаюсь вопросом, правильно ли я поступил."
 
-# ch/audrey/date.rpy:237
-translate russian audrey_date_play_arcade_intro_male_9e6219ef:
-    "Я думал, что всем нравятся видеоигры, верно?"
-
 # ch/audrey/date.rpy:238
 translate russian audrey_date_play_arcade_intro_male_95213f0d:
     "Поэтому пригласить Одри пойти со мной в игровой зал — это была отличная идея."
@@ -2639,10 +2631,6 @@ translate russian audrey_date_play_arcade_intro_male_bbe5c12c:
 # ch/audrey/date.rpy:242
 translate russian audrey_date_play_arcade_intro_male_ace8f25d:
     mike.say "Что не так, Одри?"
-
-# ch/audrey/date.rpy:243
-translate russian audrey_date_play_arcade_intro_male_0f8f34cd:
-    mike.say "Тебе не нравятся видеоигры?"
 
 # ch/audrey/date.rpy:244
 translate russian audrey_date_play_arcade_intro_male_2af463c5:
@@ -2663,14 +2651,6 @@ translate russian audrey_date_play_arcade_intro_male_1cce8a09:
 # ch/audrey/date.rpy:248
 translate russian audrey_date_play_arcade_intro_male_9641c4a3:
     "Поэтому я стараюсь спасти её единственным способом, который у меня есть."
-
-# ch/audrey/date.rpy:250
-translate russian audrey_date_play_arcade_intro_male_47040cc2:
-    mike.say "Да, но тебе необязательно любить видеоигры, Тои."
-
-# ch/audrey/date.rpy:252
-translate russian audrey_date_play_arcade_intro_male_c01461f8:
-    mike.say "Да, но тебе необязательно любить видеоигры, Одри."
 
 # ch/audrey/date.rpy:253
 translate russian audrey_date_play_arcade_intro_male_af6f6b96:
@@ -2959,10 +2939,6 @@ translate russian audrey_date_play_arcade_lose_male_39957360:
 # ch/audrey/date.rpy:345
 translate russian audrey_date_play_arcade_lose_male_028a72be:
     audrey.say "Ну не дуйся, [lssb_audrey.hero_name()]. Потом я позволю тебе победить в чём-нибудь другом."
-
-# ch/audrey/date.rpy:346
-translate russian audrey_date_play_arcade_lose_male_68273b93:
-    "По её подмигиванию совершенно ясно, что речь не о видеоиграх."
 
 # ch/audrey/date.rpy:354
 translate russian audrey_dick_reactions_2dade44a:
@@ -9383,10 +9359,6 @@ translate russian audrey_event_07_5dcd8ce6:
 # ch/audrey/events.rpy:2220
 translate russian audrey_event_07_cd9ccace:
     "На обратной стороне маркером выведено «Угадай, кто?». Буквы нарочито искажены, чтобы нельзя было узнать почерк автора."
-
-# ch/audrey/events.rpy:2221
-translate russian audrey_event_07_440fcf7e:
-    "Сегодня не День святого Валентина и не 1 апреля, поэтому это больше похоже на грязный розыгрыш."
 
 # ch/audrey/events.rpy:2225
 translate russian audrey_event_07_422e8151:
@@ -27456,10 +27428,6 @@ translate russian audrey_fuck_audreybedroom_blowjob_ac945aef:
 translate russian audrey_fuck_audreybedroom_blowjob_64f5f679:
     "Затем она опускается на колени, чтобы подобраться ещё ближе."
 
-# ch/audrey/fuck.rpy:4623
-translate russian audrey_fuck_audreybedroom_blowjob_5c5a61a9:
-    "Все это время её глаза сосредоточены исключительно на моей... э-э... «части»."
-
 # ch/audrey/fuck.rpy:4624
 translate russian audrey_fuck_audreybedroom_blowjob_cbea1c01:
     "В том, как Одри смотрит на мой член, есть благоговение, которого я не ожидал."
@@ -29475,10 +29443,6 @@ translate russian audrey_give_male_4fcd4a2e:
 # ch/audrey/gift.rpy:73
 translate russian audrey_give_valentine_male_69f491d2:
     "Одри нерешительно подходит ко мне."
-
-# ch/audrey/gift.rpy:76
-translate russian audrey_give_valentine_male_fec72f9f:
-    audrey.say "Счастливого дня святого Валентина, [lssb_audrey.hero_name()]..."
 
 # ch/audrey/gift.rpy:77
 translate russian audrey_give_valentine_male_2ab67005:

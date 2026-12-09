@@ -24,6 +24,53 @@ init 1000 python:
     def _lssb_visual_go_to(name):
         return renpy.translation.translate_string("Go to [helper_name!t]").replace("[helper_name!t]", _lssb_visual_ui_translate(name))
 
+    # Top bar tooltips of 26.11.0. The game prints them as they are (substitute False),
+    # so the bar builds them translated. "Date" alone is another word in the game's strings.
+    _lssb_visual_hud_ru = {
+        "Smartphone": "Телефон", "Story tracker": "Отслеживание сюжета",
+        "Time and date": "Время и дата", "Season: ": "Время года: ",
+        "Alarm clock": "Будильник", "Wakes you at {}:00.": "Разбудит тебя в {}:00.",
+        "Sick": "Болезнь", "Days left before you feel better.": "Сколько дней осталось до выздоровления.",
+        "Injured": "Травма", "Days left before you heal.": "Сколько дней осталось до заживления.",
+        "Money": "Деньги",
+        "How close the band is to its next step up.": "Насколько группа близка к следующей ступени.",
+        "Date": "Свидание", "How well the date is going.": "Насколько удачно проходит свидание.",
+        "Rehearsal": "Репетиция", "How far the band practice has got.": "Насколько продвинулась репетиция группы.",
+        "Chores": "Домашние дела", "How much of the housework is done.": "Какая часть работы по дому сделана.",
+        "Investigation": "Расследование", "How far the investigation has got.": "Насколько продвинулось расследование.",
+        "Career": "Карьера", "Your progress toward the next promotion.": "Твой прогресс до следующего повышения.",
+        "No promotion left in this job.": "На этой работе повышений больше нет.",
+        "Energy": "Энергия", "Grooming": "Ухоженность", "Hunger": "Голод", "Fun": "Веселье",
+        "Fitness": "Фитнес", "Knowledge": "Знания", "Charm": "Обаяние",
+        "Activities tire you out; sleep restores it.": "Занятия отнимают силы; сон их восстанавливает.",
+        "Wears off through the day; a shower restores it.": "Падает в течение дня; восстанавливается в душе.",
+        "Wears off through the day; eating restores it.": "Падает в течение дня; восстанавливается едой.",
+        "Wears off through the day; fun activities restore it.": "Падает в течение дня; восстанавливается развлечениями.",
+        "Raised by training and swimming. Opens physical choices and wins sporty challenges.":
+            "Растёт от тренировок и плавания. Открывает силовые варианты и помогает побеждать в спортивных состязаниях.",
+        "Raised by studying. Opens clever choices and some stories.":
+            "Растут от учёбы. Открывают умные варианты и некоторые истории.",
+        "Raised by tanning, the hot tub, parties and stylish clothes. Helps you flirt, make a move and date.":
+            "Растёт от загара, джакузи, вечеринок и стильной одежды. Помогает флиртовать, делать первый шаг и ходить на свидания.",
+    }
+    _lssb_visual_hud_seasons = {"spring": "весна", "summer": "лето", "fall": "осень", "autumn": "осень", "winter": "зима"}
+
+    def _lssb_visual_hud(value):
+        if renpy.game.preferences.language == "russian" and value in _lssb_visual_hud_ru:
+            return _lssb_visual_hud_ru[value]
+        return renpy.translation.translate_string(value)
+
+    def _lssb_visual_hud_season(name):
+        if renpy.game.preferences.language == "russian":
+            return _lssb_visual_hud_seasons.get(str(name).lower(), _lssb_visual_ui_translate(str(name)))
+        return name
+
+    # Native hud_stat_line(): a need's or attribute's name and what it is about.
+    def _lssb_visual_hud_stat_line(stat):
+        details = HUD_STAT_DETAILS.get(stat.name)
+        line = "{b}" + _lssb_visual_hud(stat.name) + "{/b}"
+        return line + ("\n{size=-3}" + _lssb_visual_hud(details) + "{/size}" if details else "")
+
     class _LssbVisualLabelBackground(renpy.Displayable):
         # Render a single SVG at the final caption dimensions. Slicing an SVG
         # Frame produces independently pixel-aligned pieces on the GL renderer.
@@ -274,6 +321,7 @@ screen overlay_ui():
                 has imagebutton auto "lssb_visual_quality/ui/smart_%s.svg"
 
                 align (0.5, 0.5)
+                tooltip HudTooltip(_lssb_visual_hud("Smartphone"))
 
                 if renpy.get_screen(["room", "smartphone", "map", "housemap", "mallmap"]):
 
@@ -304,58 +352,61 @@ screen overlay_ui():
                     vbox:
 
                         spacing 0
+                        fixed xysize (218, 47):
 
-                        frame:
+                            frame:
 
-                            xfill True
+                                xfill True
 
-                            ysize 47
+                                ysize 47
 
-                            padding (14, 9)
+                                padding (14, 9)
 
-                            if game.calendar.is_day:
+                                if game.calendar.is_day:
 
-                                background "lssb_visual_quality/ui/date_day.svg"
+                                    background "lssb_visual_quality/ui/date_day.svg"
 
-                            else:
+                                else:
 
-                                background "lssb_visual_quality/ui/date_night.svg"
+                                    background "lssb_visual_quality/ui/date_night.svg"
 
-                            python:
+                                python:
 
-                                hour = f"{game.calendar.hour_of_day}:00"
+                                    hour = f"{game.calendar.hour_of_day}:00"
 
-                                day = game.calendar.day_of_week_short_name.capitalize()
+                                    day = game.calendar.day_of_week_short_name.capitalize()
 
-                                date = str(game.calendar.day_of_season)
+                                    date = str(game.calendar.day_of_season)
 
-                                icon = f"gui/icons/icon_{game.calendar.season_name}.png"
+                                    icon = f"gui/icons/icon_{game.calendar.season_name}.png"
 
-                            hbox:
+                                hbox:
 
-                                align (1.0, 0.5)
+                                    align (1.0, 0.5)
 
-                                spacing 5
+                                    spacing 5
 
-                                style_prefix "ui"
+                                    style_prefix "ui"
 
-                                text hour alt ""
+                                    text hour alt ""
 
-                                text day alt ""
+                                    text day alt ""
 
-                                text date alt ""
+                                    text date alt ""
 
-                                add icon
+                                    add icon
 
                             button:
 
                                 style "empty"
+                                xysize (218, 47)
 
                                 action NullAction()
 
                                 keyboard_focus False
 
                                 alt self_voicing_date
+                                tooltip HudPanel(218, ["{b}" + _lssb_visual_hud("Time and date") + "{/b}\n{size=-3}" + _lssb_visual_hud("Season: ") + _lssb_visual_hud_season(game.calendar.season_name) + "{/size}"])
 
                         if game.flags.alarm_clock and game.room == "bedroom1":
 
@@ -384,8 +435,8 @@ screen overlay_ui():
                                     action NullAction()
 
                                     keyboard_focus False
-
-                                    alt "Sickness for [game.timers.sick] day"
+                                    alt "Alarm at [game.flags.alarm_time]:00"
+                                    tooltip HudTooltip(_lssb_visual_hud("Alarm clock"), _lssb_visual_hud("Wakes you at {}:00.").format(game.flags.alarm_time))
 
                     if not renpy.get_screen(["smartphone", "story_tracker", "smartphone_choice", "inventory", "shopping"]):
 
@@ -410,6 +461,7 @@ screen overlay_ui():
                                 keyboard_focus False
 
                                 alt "Sickness for [game.timers.sick] day"
+                                tooltip HudTooltip(_lssb_visual_hud("Sick"), _lssb_visual_hud("Days left before you feel better."))
 
                         if is_injured:
 
@@ -432,16 +484,18 @@ screen overlay_ui():
                                 keyboard_focus False
 
                                 alt "Injured for [game.timers.injured] day"
+                                tooltip HudTooltip(_lssb_visual_hud("Injured"), _lssb_visual_hud("Days left before you heal."))
 
                         use keep_at_it_status
 
                 if game.room != "map" or persistent.new_ui:
 
+                    $ needs = sorted(hero.get_needs(), key=lambda x: x.name)
+
                     frame xysize (297, 47) style "lssb_visual_ui_frame":
 
                         has hbox align (0.5, 0.5) spacing 5
-
-                        for need in sorted(hero.get_needs(), key=lambda x: x.name):
+                        for need_index, need in enumerate(needs):
 
                             frame xysize (64, 40):
 
@@ -472,6 +526,7 @@ screen overlay_ui():
                                 button:
 
                                     style "empty"
+                                    xysize (64, 40)
 
                                     action NullAction()
 
@@ -479,35 +534,158 @@ screen overlay_ui():
 
                                     alt need.name + str(need)
 
+                                    tooltip hud_bar_panel(297, len(needs), need_index, 64, 5, _lssb_visual_hud_stat_line(need))
+
+                    $ attrs = [a for a in sorted(hero.get_attributes(), key=lambda x: x.name) if a.name != "Morality"]
+
                     frame xysize (297, 47) style "lssb_visual_ui_frame":
 
                         has hbox align (0.5, 0.5) spacing 9
+                        for attr_index, attr in enumerate(attrs):
 
-                        for attr in sorted(hero.get_attributes(), key=lambda x: x.name):
+                            frame xysize (77, 40):
 
-                            if attr.name != "Morality":
+                                style "empty"
 
-                                frame xysize (77, 40):
+                                yalign 0.5
 
-                                    style "empty"
+                                fixed xysize (32, 32):
 
                                     yalign 0.5
 
-                                    fixed xysize (32, 32):
+                                    xpos 0
 
-                                        yalign 0.5
+                                    add attr.get_icon() align (0.5, 0.5)
 
-                                        xpos 0
+                                if attr.is_at_maximum_cap:
 
-                                        add attr.get_icon() align (0.5, 0.5)
+                                    text "{size=*1.5}∞{/size}" alt "" xpos 39 yalign 0.5 style "ui_text"
 
-                                    if attr.is_at_maximum_cap:
+                                else:
 
-                                        text "{size=*1.5}∞{/size}" alt "" xpos 39 yalign 0.5 style "ui_text"
+                                    text str(attr.val) alt "" xpos 39 yalign 0.5 style "ui_text"
 
-                                    else:
+                                button:
 
-                                        text str(attr.val) alt "" xpos 39 yalign 0.5 style "ui_text"
+                                    style "empty"
+                                    xysize (77, 40)
+
+                                    action NullAction()
+
+                                    keyboard_focus False
+
+                                    alt attr.name + str(attr)
+                                    tooltip hud_bar_panel(297, len(attrs), attr_index, 77, 9, _lssb_visual_hud_stat_line(attr))
+
+                    fixed xysize (150, 90):
+
+                        frame xysize (150, 47) style "lssb_visual_ui_frame":
+
+                            add hero.money.icon yalign 0.5
+
+                            $ money = str(hero.money)
+                            $ full_money = "{:,}".format(hero.money.val)
+
+                            label money alt "" align (1.0, 0.5) text_style "ui_text"
+
+                        button:
+
+                            style "empty"
+                            xysize (150, 47)
+
+                            action NullAction()
+
+                            keyboard_focus False
+                            alt "money " + full_money
+                            tooltip HudPanel(150, ["{b}" + _lssb_visual_hud("Money") + "{/b}" + ("" if money == str(hero.money.val) else "\n{size=-3}" + full_money + "{/size}")])
+
+                        if (
+
+                            game.active_date or
+                            (game.room in ["studio"] and (game.flags.bandpractice or game.flags.band_reputation)) or
+
+                            (Room.has_tag(game.room, 'home') and game.flags.chores < 100 and not game.flags.cleaningservices) or
+
+                            (Room.has_tag(game.room, 'work') and (game.flags.worksatisfaction or game.flags.underinvestigation)) or
+
+                            (game.room == 'bedroom1' and game.flags.alarm_clock)
+
+                            ) and IN_EVENT_WITH != "tuto":
+                            vbox align (1.0, 1.0) spacing 2:
+                                if game.room in ["studio"] and game.flags.band_reputation:
+                                    yoffset 39
+
+                                default self_voicing_progressbar = ""
+                                default progress_tooltip = None
+                                if game.room in ["studio"] and game.flags.band_reputation:
+                                    fixed xysize (218, 31):
+                                        $ band_pct = Band.tier_progress()
+                                        $ band_tier_voicing = BandTier.current().display + ": " + str(band_pct) + "%"
+                                        $ self_voicing_progressbar = band_tier_voicing + ". "
+                                        use percentile(band_pct, "gui/icons/icon_star_big.png")
+                                        button:
+                                            style "empty"
+                                            action NullAction()
+                                            keyboard_focus False
+                                            alt band_tier_voicing
+                                            tooltip HudTooltip(_lssb_visual_hud(BandTier.current().display), _lssb_visual_hud("How close the band is to its next step up."))
+                                fixed xysize (218, 31):
+
+                                    if game.active_date:
+
+                                        $ self_voicing_progressbar = "date: " + str(game.active_date.score) + "%"
+                                        $ progress_tooltip = HudTooltip(_lssb_visual_hud("Date"), _lssb_visual_hud("How well the date is going."))
+
+                                        use percentile(game.active_date.score, "gui/icons/icon_dating.png", lower_bound=-100)
+
+                                    elif game.room in ["studio"] and game.flags.bandpractice:
+                                        $ self_voicing_progressbar += "rehearsal: " + str(game.flags.bandpractice) + "%"
+                                        $ progress_tooltip = HudTooltip(_lssb_visual_hud("Rehearsal"), _lssb_visual_hud("How far the band practice has got."))
+
+                                        use percentile(game.flags.bandpractice, "gui/icons/icon_guitar.png")
+
+                                    elif Room.has_tag(game.room, 'home') and game.flags.chores < 100 and not game.flags.cleaningservices:
+
+                                        $ self_voicing_progressbar = "chores: " + str(game.flags.chores) + "%"
+                                        $ progress_tooltip = HudTooltip(_lssb_visual_hud("Chores"), _lssb_visual_hud("How much of the housework is done."))
+
+                                        use percentile(game.flags.chores, "gui/icons/icon_chores.png")
+
+                                    elif Room.has_tag(game.room, 'work') and game.flags.underinvestigation:
+
+                                        $ self_voicing_progressbar = "investigation" + str(game.flags.workinvestigation) + "%"
+                                        $ progress_tooltip = HudTooltip(_lssb_visual_hud("Investigation"), _lssb_visual_hud("How far the investigation has got."))
+
+                                        use percentile(game.flags.workinvestigation, "gui/icons/icon_investigation.png")
+
+                                    elif Room.has_tag(game.room, 'hospital') and game.flags.angelainvestigation and not game.flags.angela_test_results:
+
+                                        $ self_voicing_progressbar = "investigation" + str(game.flags.angelainvestigation) + "%"
+                                        $ progress_tooltip = HudTooltip(_lssb_visual_hud("Investigation"), _lssb_visual_hud("How far the investigation has got."))
+
+                                        use percentile(game.flags.angelainvestigation, "gui/icons/icon_investigation.png")
+
+                                    elif Room.has_tag(game.room, 'work') and game.flags.worksatisfaction and not game.flags.capped_promotion:
+
+                                        $ val = game.flags.worksatisfaction if not game.flags.promoted else game.flags.worksatisfaction * 100 // game.get_promotion_cost()
+
+                                        $ self_voicing_progressbar = "career: " + str(val) + "%"
+                                        $ progress_tooltip = HudTooltip(_lssb_visual_hud("Career"), _lssb_visual_hud("Your progress toward the next promotion."))
+
+                                        use percentile(val, "gui/icons/icon_career.png")
+
+                                    elif Room.has_tag(game.room, 'work') and game.flags.capped_promotion:
+
+                                        bar value StaticValue(100/100.) style "overlay_ui_bar"
+
+                                        hbox spacing 10 xalign 0.5:
+
+                                            add "gui/icons/icon_career.png" yalign 0.5
+
+                                            text "Max" alt "" yalign 0.5 style "ui_text"
+
+                                        $ self_voicing_progressbar = "career: " + "Max"
+                                        $ progress_tooltip = HudTooltip(_lssb_visual_hud("Career"), _lssb_visual_hud("No promotion left in this job."))
 
                                     button:
 
@@ -517,105 +695,8 @@ screen overlay_ui():
 
                                         keyboard_focus False
 
-                                        alt attr.name + str(attr)
-
-                    fixed xysize (150, 90):
-
-                        frame xysize (150, 47) style "lssb_visual_ui_frame":
-
-                            add hero.money.icon yalign 0.5
-
-                            $ money = str(hero.money)
-
-                            label money alt "" align (1.0, 0.5) text_style "ui_text"
-
-                            button:
-
-                                style "empty"
-
-                                action NullAction()
-
-                                keyboard_focus False
-
-                                alt "money" + money
-
-                        if (
-
-                        game.active_date or
-
-                        (game.room in ["studio"] and game.flags.bandpractice) or
-
-                        (Room.has_tag(game.room, 'home') and game.flags.chores < 100 and not game.flags.cleaningservices) or
-
-                        (Room.has_tag(game.room, 'work') and (game.flags.worksatisfaction or game.flags.underinvestigation)) or
-
-                        (game.room == 'bedroom1' and game.flags.alarm_clock)
-
-                        ) and IN_EVENT_WITH != "tuto":
-
-                            fixed xysize (218, 31) align (1.0, 1.0):
-
-                                default self_voicing_progressbar = ""
-
-                                if game.active_date:
-
-                                    $ self_voicing_progressbar = "date: " + str(game.active_date.score) + "%"
-
-                                    use percentile(game.active_date.score, "gui/icons/icon_dating.png", lower_bound=-100)
-
-                                elif game.room in ["studio"] and game.flags.bandpractice:
-
-                                    $ self_voicing_progressbar = "rehearsal: " + str(game.flags.bandpractice) + "%"
-
-                                    use percentile(game.flags.bandpractice, "gui/icons/icon_guitar.png")
-
-                                elif Room.has_tag(game.room, 'home') and game.flags.chores < 100 and not game.flags.cleaningservices:
-
-                                    $ self_voicing_progressbar = "chores: " + str(game.flags.chores) + "%"
-
-                                    use percentile(game.flags.chores, "gui/icons/icon_chores.png")
-
-                                elif Room.has_tag(game.room, 'work') and game.flags.underinvestigation:
-
-                                    $ self_voicing_progressbar = "investigation" + str(game.flags.workinvestigation) + "%"
-
-                                    use percentile(game.flags.workinvestigation, "gui/icons/icon_investigation.png")
-
-                                elif Room.has_tag(game.room, 'hospital') and game.flags.angelainvestigation and not game.flags.angela_test_results:
-
-                                    $ self_voicing_progressbar = "investigation" + str(game.flags.angelainvestigation) + "%"
-
-                                    use percentile(game.flags.angelainvestigation, "gui/icons/icon_investigation.png")
-
-                                elif Room.has_tag(game.room, 'work') and game.flags.worksatisfaction and not game.flags.capped_promotion:
-
-                                    $ val = game.flags.worksatisfaction if not game.flags.promoted else game.flags.worksatisfaction * 100 // game.get_promotion_cost()
-
-                                    $ self_voicing_progressbar = "career: " + str(val) + "%"
-
-                                    use percentile(val, "gui/icons/icon_career.png")
-
-                                elif Room.has_tag(game.room, 'work') and game.flags.capped_promotion:
-
-                                    bar value StaticValue(100/100.) style "overlay_ui_bar"
-
-                                    hbox spacing 10 xalign 0.5:
-
-                                        add "gui/icons/icon_career.png" yalign 0.5
-
-                                        text "Max" alt "" yalign 0.5 style "ui_text"
-
-                                    $ self_voicing_progressbar = "career: " + "Max"
-
-                                button:
-
-                                    style "empty"
-
-                                    action NullAction()
-
-                                    keyboard_focus False
-
-                                    alt self_voicing_progressbar
+                                        alt self_voicing_progressbar
+                                        tooltip progress_tooltip
 
                 else:
 
@@ -684,6 +765,7 @@ screen overlay_ui():
                     imagebutton auto "lssb_visual_quality/ui/story_%s.svg":
 
                         align (0.5, 0.5)
+                        tooltip HudTooltip(_lssb_visual_hud("Story tracker"))
 
                         if renpy.get_screen(["room", "story_tracker", "map", "housemap", "mallmap"]):
 

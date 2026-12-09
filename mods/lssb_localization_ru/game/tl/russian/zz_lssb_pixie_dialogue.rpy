@@ -2300,33 +2300,17 @@ translate russian morgan_kleio_event_05_b26ef587:
 translate russian morgan_kleio_event_05_49565506:
     morgan.say "Сразу к делу, [lssb_common.hero_name()]."
 
-# ch/harems_full/pixie/events.rpy:1136
-translate russian morgan_kleio_event_05_ea87151d:
-    morgan.say "Помнишь, как мы напились и потрахались?"
-
 # ch/harems_full/pixie/events.rpy:1138
 translate russian morgan_kleio_event_05_9b38526f:
     morgan.say "Вот в чём дело, [lssb_common.hero_name()]..."
-
-# ch/harems_full/pixie/events.rpy:1139
-translate russian morgan_kleio_event_05_e0e32401:
-    morgan.say "Помнишь, как мы все... ну, сделали это вместе?"
 
 # ch/harems_full/pixie/events.rpy:1141
 translate russian morgan_kleio_event_05_3ef50cd5:
     morgan.say "Даже не знаю, как сказать, [lssb_common.hero_name()]."
 
-# ch/harems_full/pixie/events.rpy:1142
-translate russian morgan_kleio_event_05_71fbb328:
-    morgan.say "Но помнишь, как мы все... кое-чем вместе занимались?"
-
 # ch/harems_full/pixie/events.rpy:1143
 translate russian morgan_kleio_event_05_7ffd12fc:
     mike.say "Конечно, помню!"
-
-# ch/harems_full/pixie/events.rpy:1144
-translate russian morgan_kleio_event_05_fe61edcb:
-    mike.say "Разве такую ночь забудешь?!"
 
 # ch/harems_full/pixie/events.rpy:1147
 translate russian morgan_kleio_event_05_c2fecf94:
@@ -3624,10 +3608,6 @@ translate russian pixie_second_threesome_73b43dc5:
 translate russian pixie_second_threesome_ebb2fb02:
     "И все трое целиком и полностью хотим того, что собираемся делать."
 
-# ch/harems_full/pixie/events.rpy:1703
-translate russian pixie_second_threesome_12c72ac0:
-    "Но я всё ещё не могу поверить, что это действительно происходит со мной."
-
 # ch/harems_full/pixie/events.rpy:1704
 translate russian pixie_second_threesome_cef0e71e:
     "Оттого и нервы."
@@ -3771,14 +3751,6 @@ translate russian pixie_second_threesome_9cbc5a3f:
 # ch/harems_full/pixie/events.rpy:1761
 translate russian pixie_second_threesome_c9484cc7:
     mike.say "Просто..."
-
-# ch/harems_full/pixie/events.rpy:1762
-translate russian pixie_second_threesome_85e5d068:
-    mike.say "Ну... вы-то уже делали это раньше."
-
-# ch/harems_full/pixie/events.rpy:1763
-translate russian pixie_second_threesome_290e566b:
-    mike.say "А я тут всё ещё новичок, понимаете?"
 
 # ch/harems_full/pixie/events.rpy:1764
 translate russian pixie_second_threesome_56d45ef5:

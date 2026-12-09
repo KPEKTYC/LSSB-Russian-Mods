@@ -2116,10 +2116,6 @@ translate russian morgan_mad_condom_8bc662ec:
 translate russian morgan_mad_condom_ff21ea13:
     "Она выскальзывает из-под меня и начинает искать одежду. Настроение испорчено окончательно."
 
-# ch/morgan/date.rpy:2
-translate russian morgan_date_intro_valentine_male_7f492627:
-    mike.say "С Днём святого Валентина, Морган."
-
 # ch/morgan/date.rpy:3
 translate russian morgan_date_intro_valentine_male_1f3dd852:
     mike.say "Ты готова к нашему свиданию?"
@@ -7708,10 +7704,6 @@ translate russian morgan_event_05_bb102f10:
 translate russian morgan_event_05_b2f0d1a9:
     mike.say "Знаю, глупее не придумаешь, да?"
 
-# ch/morgan/events.rpy:1696
-translate russian morgan_event_05_64890b1c:
-    mike.say "Наверное, всё ещё вижу в нас детей, которым нужны только фастфуд и видеоигры!"
-
 # ch/morgan/events.rpy:1697
 translate russian morgan_event_05_847ee44f:
     mike.say "Но теперь мы взрослые, и ты наверняка постоянно ешь в таких местах."
@@ -8016,10 +8008,6 @@ translate russian morgan_event_04_a06a0f19:
 translate russian morgan_event_04_5ae58948:
     "К счастью, со временем и с новыми порциями выпивки именно так и происходит."
 
-# ch/morgan/events.rpy:1790
-translate russian morgan_event_04_f5e3baca:
-    "Мы делаем то же, что почти все старые друзья, наконец встретившиеся после долгой разлуки."
-
 # ch/morgan/events.rpy:1791
 translate russian morgan_event_04_96949405:
     "Пьём и вспоминаем прошлое, общих знакомых и знакомые места."
@@ -8323,10 +8311,6 @@ translate russian morgan_event_02_e05cf48e:
 # ch/morgan/events.rpy:1887
 translate russian morgan_event_02_2c55da1c:
     mike.say "Ни за что не угадаешь, кого я встретил у кинотеатра на днях!"
-
-# ch/morgan/events.rpy:1889
-translate russian morgan_event_02_6c965932:
-    jack.say "Не говори... Оззи Осборна?"
 
 # ch/morgan/events.rpy:1890
 translate russian morgan_event_02_df25a3de:
@@ -13028,10 +13012,6 @@ translate russian morgan_birthday_date_tomboy_b8e728b0_1:
 translate russian morgan_birthday_date_tomboy_cd30a3e9:
     "Но мой мозг уже ищет, где применить игровые знания."
 
-# ch/morgan/events.rpy:3451
-translate russian morgan_birthday_date_tomboy_6d672448:
-    "Я пытаюсь вспомнить, как проходил трассы во всех этих видеоиграх."
-
 # ch/morgan/events.rpy:3452
 translate russian morgan_birthday_date_tomboy_1678dd98:
     "И едва замечаю знакомую ситуацию, тут же действую."
@@ -17183,258 +17163,6 @@ translate russian morgan_fuck_nightclub_527ccc79:
 # ch/morgan/fuck.rpy:261
 translate russian morgan_fuck_nightclub_4ef11711:
     morgan.say "Хочешь кое-что для меня сделать, [lssb_morgan.hero_name()]?"
-
-# ch/morgan/fuck.rpy:263
-translate russian morgan_fuck_nightclub_e17ce199:
-    "Я охотно киваю и позволяю Морган увести себя с танцпола."
-
-# ch/morgan/fuck.rpy:264
-translate russian morgan_fuck_nightclub_7ef02032:
-    "И не сопротивляюсь, даже когда понимаю, что она направляется в туалет."
-
-# ch/morgan/fuck.rpy:268
-translate russian morgan_fuck_nightclub_2d5b2cb6:
-    "Внутри она торопливо заталкивает меня в свободную кабинку."
-
-# ch/morgan/fuck.rpy:269
-translate russian morgan_fuck_nightclub_f4d9e3e8:
-    "Затем захлопывает дверь и крепко запирает её."
-
-# ch/morgan/fuck.rpy:271
-translate russian morgan_fuck_nightclub_30e74fc5:
-    mike.say "Эм..."
-
-# ch/morgan/fuck.rpy:272
-translate russian morgan_fuck_nightclub_cdb126fb:
-    mike.say "Ладно, Морган..."
-
-# ch/morgan/fuck.rpy:273
-translate russian morgan_fuck_nightclub_d2b9e10d:
-    mike.say "Что именно ты хотела, чтобы я сделал?"
-
-# ch/morgan/fuck.rpy:274
-translate russian morgan_fuck_nightclub_1d9d7828:
-    "Вместо ответа Морган улыбается и протискивается мимо меня."
-
-# ch/morgan/fuck.rpy:275
-translate russian morgan_fuck_nightclub_d4a20484:
-    "Затем встаёт перед унитазом, взявшись за пояс."
-
-# ch/morgan/fuck.rpy:277
-translate russian morgan_fuck_nightclub_9dfc826e:
-    "Она смело спускает трусики, обнажаясь передо мной."
-
-# ch/morgan/fuck.rpy:278
-translate russian morgan_fuck_nightclub_3514622a:
-    "Садится на крышку и раздвигает ноги."
-
-# ch/morgan/fuck.rpy:281
-translate russian morgan_fuck_nightclub_e133150e:
-    morgan.say "Хочу, чтобы ты меня вылизал, ясно?"
-
-# ch/morgan/fuck.rpy:282
-translate russian morgan_fuck_nightclub_e42a6541:
-    morgan.say "Хочу твой язык вот здесь!"
-
-# ch/morgan/fuck.rpy:284
-translate russian morgan_fuck_nightclub_f3bf54d7:
-    morgan.say "Я... хочу, чтобы ты поласкал меня ртом, [lssb_morgan.hero_name()]!"
-
-# ch/morgan/fuck.rpy:285
-translate russian morgan_fuck_nightclub_c6c18402:
-    morgan.say "Прямо здесь и сейчас!"
-
-# ch/morgan/fuck.rpy:288
-translate russian morgan_fuck_nightclub_2110c33c:
-    morgan.say "М... можешь поработать языком, [lssb_morgan.hero_name()]?"
-
-# ch/morgan/fuck.rpy:289
-translate russian morgan_fuck_nightclub_11c10912:
-    morgan.say "Ну... у меня там?"
-
-# ch/morgan/fuck.rpy:290
-translate russian morgan_fuck_nightclub_0713d840:
-    "Я киваю ещё до того, как она заканчивает вопрос."
-
-# ch/morgan/fuck.rpy:291
-translate russian morgan_fuck_nightclub_a6384d0a:
-    "Конечно, я сейчас же поласкаю её ртом."
-
-# ch/morgan/fuck.rpy:300
-translate russian morgan_fuck_nightclub_fcb6d5de:
-    "Произнося эти слова, я уже опускаюсь на колени."
-
-# ch/morgan/fuck.rpy:301
-translate russian morgan_fuck_nightclub_7f0d95de:
-    "И одновременно смотрю на Морган снизу вверх."
-
-# ch/morgan/fuck.rpy:302
-translate russian morgan_fuck_nightclub_941ca753:
-    "Она кивает, прикусив губу; в глазах предвкушение."
-
-# ch/morgan/fuck.rpy:303
-translate russian morgan_fuck_nightclub_9fe8ef63:
-    "У меня явное ощущение, что ей не терпится перейти к делу!"
-
-# ch/morgan/fuck.rpy:305
-translate russian morgan_fuck_nightclub_24a71b85:
-    "Я наклоняюсь и закрываю глаза."
-
-# ch/morgan/fuck.rpy:306
-translate russian morgan_fuck_nightclub_1ebe2569:
-    "Теперь верх берут остальные чувства."
-
-# ch/morgan/fuck.rpy:307
-translate russian morgan_fuck_nightclub_4744e750:
-    "Я вдыхаю мускусный запах её киски."
-
-# ch/morgan/fuck.rpy:308
-translate russian morgan_fuck_nightclub_0932c3eb:
-    "Он говорит мне, что она уже очень возбуждена."
-
-# ch/morgan/fuck.rpy:310
-translate russian morgan_fuck_nightclub_f8df67e5:
-    "Прикоснувшись губами к её половым губам, я убеждаюсь в этом."
-
-# ch/morgan/fuck.rpy:311
-translate russian morgan_fuck_nightclub_90cb430d:
-    "Мгновение спустя касаюсь их кончиком языка."
-
-# ch/morgan/fuck.rpy:312
-translate russian morgan_fuck_nightclub_34a4e827:
-    "И ощущаю вкус её соков."
-
-# ch/morgan/fuck.rpy:313
-translate russian morgan_fuck_nightclub_aaa9a110:
-    "Это подстёгивает меня, и я высовываю язык."
-
-# ch/morgan/fuck.rpy:314
-translate russian morgan_fuck_nightclub_080b4780:
-    "Слышу, как Морган начинает тихонько постанывать."
-
-# ch/morgan/fuck.rpy:315
-translate russian morgan_fuck_nightclub_c3106738:
-    "И от этого становлюсь ещё смелее."
-
-# ch/morgan/fuck.rpy:325
-translate russian morgan_fuck_nightclub_9c76446f:
-    "Мой язык исследует складки по краям."
-
-# ch/morgan/fuck.rpy:326
-translate russian morgan_fuck_nightclub_feaab01c:
-    "Прохожусь повсюду, не оставляя без внимания ни одного участка."
-
-# ch/morgan/fuck.rpy:338
-translate russian morgan_fuck_nightclub_74d5b3b0:
-    "И всё время чувствую, как это действует на неё."
-
-# ch/morgan/fuck.rpy:339
-translate russian morgan_fuck_nightclub_dc59dc14:
-    "Сидящая передо мной Морган вздрагивает и извивается."
-
-# ch/morgan/fuck.rpy:340
-translate russian morgan_fuck_nightclub_ed287217:
-    "Я слышу, как она упирается в стенки кабинки."
-
-# ch/morgan/fuck.rpy:341
-translate russian morgan_fuck_nightclub_ce69dce1:
-    "Остаётся надеяться, что никто этого не услышит."
-
-# ch/morgan/fuck.rpy:342
-translate russian morgan_fuck_nightclub_c61876e8:
-    "Или решит, что у кого-то тут просто очень непростое свидание с унитазом!"
-
-# ch/morgan/fuck.rpy:343
-translate russian morgan_fuck_nightclub_675044a0:
-    "Понимая, насколько рискованно наше положение, я действую напористее."
-
-# ch/morgan/fuck.rpy:355
-translate russian morgan_fuck_nightclub_4fce7ea5:
-    "Но на качестве моих стараний это не сказывается."
-
-# ch/morgan/fuck.rpy:356
-translate russian morgan_fuck_nightclub_de2910c8:
-    "Я начинаю глубже погружать язык в киску Морган."
-
-# ch/morgan/fuck.rpy:357
-translate russian morgan_fuck_nightclub_6ac4068f:
-    "Поворачиваю голову, чтобы добраться дальше, и слышу её реакцию."
-
-# ch/morgan/fuck.rpy:360
-translate russian morgan_fuck_nightclub_be6efebe:
-    morgan.say "О да, блядь!"
-
-# ch/morgan/fuck.rpy:363
-translate russian morgan_fuck_nightclub_68569b00:
-    morgan.say "Ох, [lssb_morgan.hero_name()]..."
-
-# ch/morgan/fuck.rpy:366
-translate russian morgan_fuck_nightclub_4f637831_1:
-    morgan.say "Ах..."
-
-# ch/morgan/fuck.rpy:367
-translate russian morgan_fuck_nightclub_aa85894a:
-    morgan.say "Ах, [lssb_morgan.hero_name()]..."
-
-# ch/morgan/fuck.rpy:368
-translate russian morgan_fuck_nightclub_41330e55:
-    morgan.say "Какой ты развратник!"
-
-# ch/morgan/fuck.rpy:369
-translate russian morgan_fuck_nightclub_fa5788a9:
-    "От этой похвалы я улыбаюсь."
-
-# ch/morgan/fuck.rpy:370
-translate russian morgan_fuck_nightclub_3fd63df8:
-    "Но ни на мгновение не останавливаюсь."
-
-# ch/morgan/fuck.rpy:394
-translate russian morgan_fuck_nightclub_f53e7b4e:
-    "Продвигая язык ещё глубже, я зарываюсь лицом между её бёдер."
-
-# ch/morgan/fuck.rpy:395
-translate russian morgan_fuck_nightclub_674158e1:
-    "Она поднимает ноги над полом, открывая мне полный доступ."
-
-# ch/morgan/fuck.rpy:396
-translate russian morgan_fuck_nightclub_9469d113:
-    "Чувствую, как всё её тело начинает дрожать."
-
-# ch/morgan/fuck.rpy:397
-translate russian morgan_fuck_nightclub_2c370f54:
-    "И с явным облегчением понимаю, что она вот-вот кончит."
-
-# ch/morgan/fuck.rpy:402
-translate russian morgan_fuck_nightclub_53e7bd9b:
-    "Когда это наконец происходит, Морган издаёт сдавленный крик удовольствия."
-
-# ch/morgan/fuck.rpy:403
-translate russian morgan_fuck_nightclub_9951bc37:
-    "Ей приходится прикусить собственную руку, но всё равно выходит чертовски громко!"
-
-# ch/morgan/fuck.rpy:404
-translate russian morgan_fuck_nightclub_658a00d6:
-    "А я приподнимаюсь, жадно хватая воздух."
-
-# ch/morgan/fuck.rpy:408
-translate russian morgan_fuck_nightclub_178251c3:
-    "Как только может, Морган хватает трусики."
-
-# ch/morgan/fuck.rpy:409
-translate russian morgan_fuck_nightclub_babbf027:
-    "Натягивает их и встаёт на дрожащие ноги."
-
-# ch/morgan/fuck.rpy:410
-translate russian morgan_fuck_nightclub_511a5961:
-    "Мы спешим из туалета, стараясь выглядеть невинно."
-
-# ch/morgan/fuck.rpy:411
-translate russian morgan_fuck_nightclub_fb22e259:
-    "Надеюсь лишь, никто не станет слишком пристально рассматривать её улыбку."
-
-# ch/morgan/fuck.rpy:412
-translate russian morgan_fuck_nightclub_5ecce531:
-    "Потому что сейчас на её лице написано полное сексуальное удовлетворение!"
 
 # ch/morgan/fuck.rpy:452
 translate russian morgan_fuck_date_intro_male_59478413:
@@ -23052,10 +22780,6 @@ translate russian morgan_give_male_005603f1:
 translate russian morgan_give_valentine_male_150a6b59:
     "Морган нерешительно подходит ко мне."
 
-# ch/morgan/gift.rpy:45
-translate russian morgan_give_valentine_male_7ee872b7:
-    morgan.say "С Днём святого Валентина, [lssb_morgan.hero_name()]..."
-
 # ch/morgan/gift.rpy:47
 translate russian morgan_give_valentine_male_66176c2a:
     mike.say "Спасибо, Морган."
@@ -25323,10 +25047,6 @@ translate russian morgan_talk_travels_male_29edd982:
 # ch/morgan/talk.rpy:110
 translate russian morgan_talk_travels_male_14499008:
     morgan.say "Уверена, можно и с культурой познакомиться, и на пляже позагорать!"
-
-# ch/morgan/talk.rpy:113
-translate russian morgan_talk_travels_male_aae8864d:
-    morgan.say "О, в парижском Диснейленде столько всего интересного!"
 
 # ch/morgan/talk.rpy:119
 translate russian morgan_talk_tv_male_cf739752:

@@ -880,10 +880,6 @@ translate russian battle_of_the_bands_lose_a14f321f:
 translate russian battle_of_the_bands_lose_7bc12c0d:
     anna.say "Да, Саша! Один за всех и все за одного."
 
-# ch/gen_full/battle_of_the_bands.rpy:451
-translate russian battle_of_the_bands_lose_abbeebc5:
-    anna.say "Слушайте... это не из песни Оззи?"
-
 # ch/gen_full/battle_of_the_bands.rpy:453
 translate russian battle_of_the_bands_lose_469786c6:
     "Клео качает головой: нравоучение её явно не убедило."
@@ -3391,10 +3387,6 @@ translate russian battle_of_the_bands_round_one_74d6154c:
 # ch/gen_full/battle_of_the_bands.rpy:1414
 translate russian battle_of_the_bands_round_one_500b5aef:
     "Не знаю, считают меня женщиной или переодетым парнем, но в любом случае публика в восторге."
-
-# ch/gen_full/battle_of_the_bands.rpy:1419
-translate russian battle_of_the_bands_round_one_f23f0470:
-    "Я невольно вспоминаю движения Ангуса Янга, Слэша и, возможно, даже Найджела Тафнела."
 
 # ch/gen_full/battle_of_the_bands.rpy:1420
 translate russian battle_of_the_bands_round_one_9f56806b:
@@ -7692,10 +7684,6 @@ translate russian office_party_7921b7a8:
 translate russian office_party_550ea632:
     mike.say "Эм, да. Похоже на то."
 
-# ev/general_events.rpy:638
-translate russian office_party_8225586c:
-    "Я смотрю в свой бокал, потом по сторонам. Несколько секунд тишины — и она продолжает."
-
 # ev/general_events.rpy:639
 translate russian office_party_7adfd9e3:
     aletta.say "В общем, я хотела сказать: в последнее время ты отлично работаешь."
@@ -7736,14 +7724,6 @@ translate russian office_party_2967ee75:
 translate russian office_party_507fbb87:
     "Я просто киваю и делаю глоток."
 
-# ev/general_events.rpy:657
-translate russian office_party_3baee723:
-    aletta.say "И ещё я подошла предупредить: на следующей неделе в старой копировальной комнате поставят камеры. Стали пропадать расходные материалы, так что..."
-
-# ev/general_events.rpy:658
-translate russian office_party_ae83cb59:
-    "Представляешь, как неловко попасть на запись, занимаясь с коллегой чем-нибудь... личным..."
-
 # ev/general_events.rpy:659
 translate russian office_party_bbe15165:
     "Я едва не давлюсь напитком."
@@ -7756,10 +7736,6 @@ translate russian office_party_cf0d0da9:
 translate russian office_party_5fef51fa:
     aletta.say "Ничего говорить не нужно. Я ничего не видела, не слышала и не говорила. Просто подумала, тебе стоит знать."
 
-# ev/general_events.rpy:662
-translate russian office_party_c5ab80cf:
-    "Она отпивает из бокала, а я чувствую, что начинаю потеть. Здесь стало жарче?"
-
 # ev/general_events.rpy:663
 translate russian office_party_ab688e45:
     aletta.say "Пойдём, хочу тебя кое с кем познакомить. Она недавно в компании. Весь вечер строит тебе глазки."
@@ -7767,10 +7743,6 @@ translate russian office_party_ab688e45:
 # ev/general_events.rpy:664
 translate russian office_party_21c5905c:
     "Вот это привлекает моё внимание."
-
-# ev/general_events.rpy:665
-translate russian office_party_2dd3d23e:
-    mike.say "Правда? Кто?"
 
 # ev/general_events.rpy:666
 translate russian office_party_7edc9e9e:
@@ -7811,10 +7783,6 @@ translate russian office_party_ea20c298:
 # ev/general_events.rpy:677
 translate russian office_party_62697c60:
     mike.say "Твоё лицо кажется знакомым. Мы уже встречались?"
-
-# ev/general_events.rpy:678
-translate russian office_party_75eef103:
-    "Лавиш" "Ой... Ну, не совсем. Просто пересекались."
 
 # ev/general_events.rpy:679
 translate russian office_party_739804f5:
@@ -8011,10 +7979,6 @@ translate russian alexis_event_01_2db5bce8:
 # ev/general_events.rpy:775
 translate russian alexis_event_01_74b3a087:
     mike.say "О, спасибо!"
-
-# ev/general_events.rpy:776
-translate russian alexis_event_01_3cf7c1a3:
-    "Вообще-то, снова услышать её приятно. Но нужно кое-что выяснить."
 
 # ev/general_events.rpy:777
 translate russian alexis_event_01_2311f011:
@@ -8904,10 +8868,6 @@ translate russian harmony_event_02_b47f1360:
 translate russian harmony_event_01_387bc147:
     "Ожидая начала службы, я уже с трудом вспоминаю, зачем опять сюда пришёл."
 
-# ev/general_events.rpy:1036
-translate russian harmony_event_01_d2899508:
-    "Нарядная одежда колется, в ней жарко. К тому же я проспал, проснулся с серьёзной личной проблемой и не успел с ней разобраться."
-
 # ev/general_events.rpy:1037
 translate russian harmony_event_01_ce754624:
     "В этих брюках она не особо заметна, но мне всё равно не терпится вернуться домой и заняться ею."
@@ -8919,14 +8879,6 @@ translate russian harmony_event_01_0be9798f:
 # ev/general_events.rpy:1039
 translate russian harmony_event_01_1e13ef54:
     "Насколько виноватым я буду себя чувствовать, если подрочу в церковном туалете?"
-
-# ev/general_events.rpy:1040
-translate russian harmony_event_01_e06ba534:
-    "Смотрю вперёд, что-то привлекает внимание — и у меня отвисает челюсть."
-
-# ev/general_events.rpy:1042
-translate russian harmony_event_01_1ce3e210:
-    "Красивая... Нет, роскошная невысокая рыжеволосая девушка с пышной фигурой подошла к хору и раздаёт ноты."
 
 # ev/general_events.rpy:1043
 translate russian harmony_event_01_582d5060:
@@ -8948,17 +8900,9 @@ translate russian harmony_event_01_b710749e:
 translate russian harmony_event_01_833261e7:
     "Ничего не могу с собой поделать."
 
-# ev/general_events.rpy:1051
-translate russian harmony_event_01_c5a83b7f:
-    "Но у единственного укромного туалета меня ждёт досада: на двери табличка «Не работает»."
-
 # ev/general_events.rpy:1052
 translate russian harmony_event_01_a800834c:
     "Я громко стону."
-
-# ev/general_events.rpy:1053
-translate russian harmony_event_01_c8e72208:
-    "Не пойду же я через всю церковь на виду у всех со стояком, чтобы подрочить в другом туалете."
 
 # ev/general_events.rpy:1054
 translate russian harmony_event_01_6122decb:
@@ -8979,10 +8923,6 @@ translate russian harmony_event_01_0e92bc52:
 # ev/general_events.rpy:1058
 translate russian harmony_event_01_0c964417:
     "Не знаю, что в этой девушке такого, но она меня ужасно заводит."
-
-# ev/general_events.rpy:1061
-translate russian harmony_event_01_dd4e22c7:
-    "Я представляю, как её милый рот без помады обхватывает мой член, двигаясь вверх-вниз."
 
 # ev/general_events.rpy:1062
 translate russian harmony_event_01_31a980b6:
@@ -9008,37 +8948,17 @@ translate russian harmony_event_01_c99ffba2:
 translate russian harmony_event_01_0b196af4:
     "Это так приятно, что я не могу остановиться."
 
-# ev/general_events.rpy:1069
-translate russian harmony_event_01_958d98da:
-    "Вдруг слышу поворот дверной ручки. Меня накрывает паника: сейчас кто-то увидит, как я дрочу со скоростью света."
-
 # ev/general_events.rpy:1070
 translate russian harmony_event_01_40029a19:
     "Девушка" "Здесь кто-то есть? Всё в порядке?"
-
-# ev/general_events.rpy:1072
-translate russian harmony_event_01_f5676cb6:
-    "Дверь открывается. К моему ужасу, на пороге та самая рыжеволосая девушка с веснушками, которой я любовался."
 
 # ev/general_events.rpy:1074
 translate russian harmony_event_01_2fc26784:
     "Её вид окончательно меня добивает. Я не успеваю ни остановиться, ни отвернуться: кончаю, и часть спермы попадает ей на невинное лицо."
 
-# ev/general_events.rpy:1075
-translate russian harmony_event_01_5721c324:
-    "Она в ужасе смотрит на меня, касается спермы на лице, снова переводит взгляд на меня и наконец отворачивается."
-
-# ev/general_events.rpy:1076
-translate russian harmony_event_01_91b4157b:
-    "Девушка" "Я... Я так виновата, что помешала вам, сэр!"
-
 # ev/general_events.rpy:1077
 translate russian harmony_event_01_5a5f7ca9:
     "Девушка" "Я... я не знала!"
-
-# ev/general_events.rpy:1079
-translate russian harmony_event_01_25c1581e:
-    "И с этими словами она убегает."
 
 # ev/general_events.rpy:1080
 translate russian harmony_event_01_59f309a6:
@@ -9776,10 +9696,6 @@ translate russian ayesha_teaser_052c9d41:
 translate russian ayesha_teaser_97e6cb42:
     "На ней чёрные облегающие шорты и спортивный топ. Тёмно-коричневая кожа блестит от пота, а чёрные косы хлещут из стороны в сторону в такт движениям."
 
-# ev/general_events.rpy:1337
-translate russian ayesha_teaser_251c4574:
-    "Я заворожённо смотрю, как она разбирается с грозным противником, шаг за шагом сокрушая его."
-
 # ev/general_events.rpy:1341
 translate russian ayesha_teaser_e87dff29:
     hanna.say "Словно львица играет с будущим обедом, правда?"
@@ -9819,10 +9735,6 @@ translate russian ayesha_teaser_166cebe0:
 # ev/general_events.rpy:1351
 translate russian ayesha_teaser_346f593a:
     hanna.say "Она начала здесь заниматься неделю или две назад."
-
-# ev/general_events.rpy:1352
-translate russian ayesha_teaser_e1d309c4:
-    hanna.say "В раздевалке говорят, что большинство качков уже боится выходить с ней на ринг!"
 
 # ev/general_events.rpy:1353
 translate russian ayesha_teaser_c19dec53:
@@ -9984,14 +9896,6 @@ translate russian ayesha_teaser_0058adbe:
 translate russian ayesha_teaser_1c69a5e6:
     ayesha.say "Подумай, крутой парень!"
 
-# ev/general_events.rpy:1405
-translate russian ayesha_teaser_e1c5bd3a:
-    "С этими словами она спокойно проходит мимо к женской раздевалке."
-
-# ev/general_events.rpy:1406
-translate russian ayesha_teaser_cae7d043:
-    "Я тру затылок, недоумевая от внезапной перемены."
-
 # ev/general_events.rpy:1407
 translate russian ayesha_teaser_c036627a:
     "Она правда так разозлилась? Или просто проверяла, могу ли я за себя постоять?"
@@ -10056,10 +9960,6 @@ translate russian ayesha_teaser_ac28c13e:
 translate russian ayesha_teaser_f7d762da:
     "Я отчаянно киваю. Она отвечает одним кивком."
 
-# ev/general_events.rpy:1426
-translate russian ayesha_teaser_aec2e4f2:
-    "Договорив, проходит мимо к женской раздевалке."
-
 # ev/general_events.rpy:1427
 translate russian ayesha_teaser_8c6f1bca:
     "Приняв душ и переодевшись, спешу из зала, надеясь больше не столкнуться с Айшей."
@@ -10100,10 +10000,6 @@ translate russian ayesha_teaser_5214d69d:
 translate russian ayesha_teaser_c2218dc4:
     "Но есть ли у меня вообще выбор, идти на шоу или нет?"
 
-# ev/general_events.rpy:1446
-translate russian ayesha_teaser_2_8970065d:
-    "Билеты на рестлинг-шоу, которые дала Айша, меня тревожили. Я никак не мог решить, стоит ли идти."
-
 # ev/general_events.rpy:1447
 translate russian ayesha_teaser_2_7bbed7c6:
     "Плюсы, конечно, были: билеты бесплатные, а шоу проходит в том же зале, где я занимаюсь."
@@ -10127,10 +10023,6 @@ translate russian ayesha_teaser_2_48703e4a:
 # ev/general_events.rpy:1452
 translate russian ayesha_teaser_2_b53621d4:
     "Сразу подумал о Джеке. Я знал, что он любит рестлинг, да и вполне подходит под мой образ типичного фаната борьбы."
-
-# ev/general_events.rpy:1453
-translate russian ayesha_teaser_2_cb55e617:
-    "Проблема лишь в том, что рядом с ним и я автоматически выглядел бы таким же."
 
 # ev/general_events.rpy:1454
 translate russian ayesha_teaser_2_66bcfb1b:
@@ -10575,10 +10467,6 @@ translate russian ayesha_teaser_2_c0db4939:
 # ev/general_events.rpy:1584
 translate russian ayesha_teaser_2_e3864a70:
     "Так что домой мы бредём слегка побитые и эмоционально выжатые."
-
-# ev/general_events.rpy:1585
-translate russian ayesha_teaser_2_8cc23310:
-    "Оба молчим. Но можно не сомневаться: [bree.name] думает об Айше не меньше моего."
 
 # ev/general_events.rpy:1589
 translate russian ayesha_teaser_2_630c62a6:

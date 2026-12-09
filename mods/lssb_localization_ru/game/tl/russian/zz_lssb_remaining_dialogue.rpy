@@ -117,9 +117,6 @@ translate russian morgan_fuck_nightclub_58879229:
 translate russian morgan_fuck_nightclub_e43ae97e:
     "Морган удивлена моим признанием."
 
-translate russian morgan_fuck_nightclub_55ad220e:
-    "Отказаться было бы просто невежливо!"
-
 translate russian morgan_fuck_date_cunnilingus_5b0144b9:
     morgan.say "Это было..."
 

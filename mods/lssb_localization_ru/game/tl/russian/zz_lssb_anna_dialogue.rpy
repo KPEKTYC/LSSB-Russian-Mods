@@ -3188,10 +3188,6 @@ translate russian anna_event_01_e42cfb90:
 translate russian anna_event_01_26065de6:
     anna.say "«Но лучше поторопись и приезжай скорее!» — говорит Анна Майку."
 
-# ch/anna/events.rpy:450
-translate russian anna_event_01_87ab1e2c:
-    "Она отправила мне сообщение с идеально написанным адресом, быстрее, чем я ожидал от пьяного человека."
-
 # ch/anna/events.rpy:451
 translate russian anna_event_01_ddeb6a0c:
     "Я внезапно понимаю, что этот бар находится всего в нескольких кварталах от моего дома."
@@ -3292,10 +3288,6 @@ translate russian anna_event_01_3bee0aed:
 translate russian anna_event_01_8fb13572:
     "Перешагнув через небольшой забор террасы, я подхожу к ней и слегка касаюсь её плеча."
 
-# ch/anna/events.rpy:487
-translate russian anna_event_01_9c55fb16:
-    "Она шатко поворачивается, спотыкается о собственные ноги и падает прямо в мои объятия. Когда она приходит в себя, она смотрит на меня вверх, а затем на её лице появляется самая широкая улыбка."
-
 # ch/anna/events.rpy:489
 translate russian anna_event_01_7f337f80:
     anna.say "[lssb_anna.hero_name()]! Ты здесь!"
@@ -3348,10 +3340,6 @@ translate russian anna_event_01_a57e9d54:
 translate russian anna_event_01_d5021555:
     "Хотя мне не могу удержаться от смеха, когда она пытается произнести «Battle of the Bands» уже в восьмой раз, моя тревога за её самочувствие постоянно растёт."
 
-# ch/anna/events.rpy:509
-translate russian anna_event_01_e3920090:
-    "Она совершенно пьяна, и её друзьям это, похоже, совсем неважно. Они тоже пьяны и вполне довольны тем, что просто оставят её одну."
-
 # ch/anna/events.rpy:510
 translate russian anna_event_01_5130b720:
     "Я не могу сказать то же самое о себе."
@@ -3371,14 +3359,6 @@ translate russian anna_event_01_3dc4ef2e:
 # ch/anna/events.rpy:521
 translate russian anna_event_01_e9b88b55:
     mike.say "Ты уверена, дорогая? Кажется, ты совсем не в себе. Дай я тебе принесу воды, хотя бы."
-
-# ch/anna/events.rpy:522
-translate russian anna_event_01_6f84970d:
-    "На мгновение я боюсь, что она отвергнет мою заботу, её глаза сужаются, когда она наконец-то выпрямляется."
-
-# ch/anna/events.rpy:524
-translate russian anna_event_01_6bc0d81f:
-    "Затем она оседает на стул, который я освободил для неё, и машет рукой."
 
 # ch/anna/events.rpy:525
 translate russian anna_event_01_033d0aa3:
@@ -3468,57 +3448,21 @@ translate russian anna_event_01_96f1d650:
 translate russian anna_event_01_b952522a:
     mike.say "Ну, может быть, я слишком много думаю, но она, кажется, не очень рада твоему возвращению."
 
-# ch/anna/events.rpy:558
-translate russian anna_event_01_b65fd10b:
-    "Незнакомец выглядит неловко от этих слов и отворачивается от нас."
-
 # ch/anna/events.rpy:559
 translate russian anna_event_01_34060936:
     "Подозрительный тип" "Ну, может быть. Я просто подумал, что она тебе нравится. Извини, приятель."
-
-# ch/anna/events.rpy:560
-translate russian anna_event_01_4f6e7a4e:
-    "Он бросил последний взгляд на Анну и заговорил через плечо, уходя."
 
 # ch/anna/events.rpy:561
 translate russian anna_event_01_a94d7027:
     "Подозрительный тип" "Пока, Анна. Ещё раз извини."
 
-# ch/anna/events.rpy:563
-translate russian anna_event_01_50113f97:
-    "Обернувшись к Анне, она не смогла сказать почти ничего, но просто посмотрела на меня и обняла, её глаза выражали больше, чем любые слова."
-
 # ch/anna/events.rpy:564
 translate russian anna_event_01_5f245d09:
     "Я обнимаю её в ответ, наслаждаясь моментом, а затем снова помогаю ей выпить воду."
 
-# ch/anna/events.rpy:567
-translate russian anna_event_01_04f325a0:
-    "Я остаюсь рядом, просматривая все свои разговоры с Анной, чтобы узнать, есть ли у неё парень, о котором я не знаю."
-
-# ch/anna/events.rpy:568
-translate russian anna_event_01_7ecb7cef:
-    "В конце концов, я не хочу быть тем парнем, особенно если у неё уже есть парень."
-
 # ch/anna/events.rpy:569
 translate russian anna_event_01_1871f445:
     "Мужчина приближается к Анне, проводя рукой по её бедру, расставляя пальцы и касаясь каждой свободной части её кожи."
-
-# ch/anna/events.rpy:570
-translate russian anna_event_01_2acaea16:
-    "У него едва слюни не текут, голодный взгляд обшаривает её всю. Я отчасти понимаю: Анна невероятно горяча. Но что-то в этой ситуации не так."
-
-# ch/anna/events.rpy:571
-translate russian anna_event_01_9b6f3835:
-    "Я не могу понять это чувство, но что-то внутри меня приковало меня к полу, я не могу отвести взгляд, но и не могу заставить себя двигаться вперёд."
-
-# ch/anna/events.rpy:572
-translate russian anna_event_01_8badc560:
-    "Мужчина становится всё ближе к Анне, его губы почти касаются её, а она изо всех сил пытается держать глаза открытыми."
-
-# ch/anna/events.rpy:573
-translate russian anna_event_01_38bdad54:
-    "Наконец-то кто-то ещё заметил Анну, одну из её подруг, у которой на лице было то же выражение растерянности, что и у меня."
 
 # ch/anna/events.rpy:574
 translate russian anna_event_01_6405a703:
@@ -3528,10 +3472,6 @@ translate russian anna_event_01_6405a703:
 translate russian anna_event_01_7b9a5ecf:
     "Она подходит к этому мужчине с достаточной дозой пьяной бравады, чтобы отпугнуть его."
 
-# ch/anna/events.rpy:576
-translate russian anna_event_01_81165f0b:
-    "Мужчина выглядит виноватым и смущённым, словно он понимал, что делает не то, и я внезапно осознал, что мог бы сделать больше."
-
 # ch/anna/events.rpy:577
 translate russian anna_event_01_0ad3933d:
     "Я мог бы ей помочь, но вместо этого всё, что я мог делать, это смотреть и бояться."
@@ -3539,10 +3479,6 @@ translate russian anna_event_01_0ad3933d:
 # ch/anna/events.rpy:578
 translate russian anna_event_01_30b98da4:
     "С чувством стыда я тихонько подхожу к Анне, стараясь крепко её обнять, когда доберусь до неё."
-
-# ch/anna/events.rpy:580
-translate russian anna_event_01_ebb3da70:
-    "Анна, казалось, успокоилась после воды и нежно прислонилась головой к моему плечу."
 
 # ch/anna/events.rpy:582
 translate russian anna_event_01_a107c321:
@@ -3592,17 +3528,9 @@ translate russian anna_event_01_485dd421:
 translate russian anna_event_01_080a07ab:
     "Это был долгий, тихий путь домой, нарушаемый лишь краткими звуками оживлённой улицы."
 
-# ch/anna/events.rpy:599
-translate russian anna_event_01_300db383:
-    "Анна молчит, спотыкается, едва связно говорит. Я изо всех сил старался помочь ей идти, молясь, чтобы дверь моего дома была совсем скоро."
-
 # ch/anna/events.rpy:603
 translate russian anna_event_01_28b79fbd:
     "Наконец, когда я уже думал, что Анна больше не сможет сделать ни шагу, мы добрались до моей двери. Стараясь ступать как можно тише, я впустил её в мой дом."
-
-# ch/anna/events.rpy:610
-translate russian anna_event_01_5e59f59d:
-    "Почти сразу же она упала на мой диван и заснула быстрее, чем я мог себе представить."
 
 # ch/anna/events.rpy:611
 translate russian anna_event_01_454d5472:
@@ -3611,10 +3539,6 @@ translate russian anna_event_01_454d5472:
 # ch/anna/events.rpy:612
 translate russian anna_event_01_dfd993d3:
     "Она выглядит такой спокойной, спящей на диване, что я на мгновение просто смотрю на неё, свернувшуюся в одеяло, с поднимающимся и опускающимся грудным отделом, что говорит о её глубоком сне."
-
-# ch/anna/events.rpy:613
-translate russian anna_event_01_26d55fc5:
-    "Она была такой красивой, такой беззаботной, пока спала."
 
 # ch/anna/events.rpy:615
 translate russian anna_event_01_2ed27172:
@@ -7059,10 +6983,6 @@ translate russian anna_event_12_3dbd4641:
 # ch/anna/events.rpy:1793
 translate russian anna_event_12_dc6a5553:
     "К счастью, я ветеран толкучек и могу это доказать шрамами!"
-
-# ch/anna/events.rpy:1794
-translate russian anna_event_12_bcdd3c7f:
-    "Ещё до того, как второе тело ударится обо меня, я уже двигаюсь и увожу Анну с собой."
 
 # ch/anna/events.rpy:1795
 translate russian anna_event_12_d282c7f2:
@@ -16351,10 +16271,6 @@ translate russian anna_give_male_005603f1:
 # ch/anna/gift.rpy:40
 translate russian anna_give_valentine_male_2c3c77ac:
     "Анна нерешительно подходит ко мне."
-
-# ch/anna/gift.rpy:43
-translate russian anna_give_valentine_male_13b674b6:
-    anna.say "С Днём святого Валентина, [lssb_anna.hero_name()]..."
 
 # ch/anna/gift.rpy:44
 translate russian anna_give_valentine_male_085263f4:

@@ -44,10 +44,6 @@ translate russian sasha_masturbation_d787926d:
 translate russian sasha_masturbation_f3c31525:
     "Ну, ещё заглянуть на кухню и перекусить. Больше ничего."
 
-# ch/sasha/base.rpy:114
-translate russian sasha_masturbation_51ea8d96:
-    "Но на полпути через верхний коридор я слышу звук за дверью спальни Саши."
-
 # ch/sasha/base.rpy:115
 translate russian sasha_masturbation_f7d2fb3d:
     "Ну и что, скажете вы? Из комнат девушек наверняка постоянно что-нибудь доносится, когда они дома."
@@ -55,10 +51,6 @@ translate russian sasha_masturbation_f7d2fb3d:
 # ch/sasha/base.rpy:116
 translate russian sasha_masturbation_e635e4b7:
     "Только это такие интригующие звуки, что мало кто пройдёт мимо."
-
-# ch/sasha/base.rpy:117
-translate russian sasha_masturbation_6cb73e28:
-    "Я слышу глубокие вздохи и стоны, которые с каждой секундой становятся всё громче."
 
 # ch/sasha/base.rpy:118
 translate russian sasha_masturbation_d4e72274:
@@ -92,10 +84,6 @@ translate russian sasha_masturbation_fd38714e:
 translate russian sasha_masturbation_36f46fff:
     "Голова повёрнута набок, так что мне видно её почти одурманенное лицо. Рот приоткрыт, она тяжело дышит и стонет."
 
-# ch/sasha/base.rpy:127
-translate russian sasha_masturbation_58b68dd9:
-    "Если мне ещё нужны подтверждения, чем она занимается, вокруг неё на кровати разбросаны секс-игрушки и покрытые смазкой фаллоимитаторы."
-
 # ch/sasha/base.rpy:128
 translate russian sasha_masturbation_71864f7b:
     "Левую руку Саша завела за спину и раздвигает ягодицы как можно шире."
@@ -107,10 +95,6 @@ translate russian sasha_masturbation_8b8d1bca:
 # ch/sasha/base.rpy:130
 translate russian sasha_masturbation_7bead8e0:
     "Даже если бы я смог собраться с мыслями и осознать, в какой интимный момент подглядываю, оторваться от скважины всё равно бы не получилось."
-
-# ch/sasha/base.rpy:131
-translate russian sasha_masturbation_5e8549a5:
-    "Немного жаль, что я пропустил, как Саша довела эти игрушки до такого восхитительно грязного состояния."
 
 # ch/sasha/base.rpy:132
 translate russian sasha_masturbation_dbbcce32:
@@ -127,10 +111,6 @@ translate russian sasha_masturbation_49d23d30:
 # ch/sasha/base.rpy:135
 translate russian sasha_masturbation_df6e78f9:
     "Смазка вместе с её собственным соком делают киску совсем скользкой, облегчая ласки."
-
-# ch/sasha/base.rpy:136
-translate russian sasha_masturbation_641c73d4:
-    "Даже внутренние стороны бёдер блестят: струйки той же вязкой жидкости стекают на постель."
 
 # ch/sasha/base.rpy:137
 translate russian sasha_masturbation_fe97b997:
@@ -1672,14 +1652,6 @@ translate russian sasha_ask_date_sasha_audrey_be3dbb81:
 translate russian sasha_ask_date_sasha_audrey_5e1254d3:
     sasha.say "Если смогу напомнить Одри, что не она одна знает, что тебе нравится."
 
-# ch/sasha/base.rpy:852
-translate russian sasha_ask_date_sasha_palla_bab075fc:
-    mike.say "Ещё раз заглянем в магазин к Палле после закрытия?"
-
-# ch/sasha/base.rpy:853
-translate russian sasha_ask_date_sasha_palla_28531fb4:
-    sasha.say "Этой заносчивой сучке всё ещё нужно напоминать, кто там на самом деле главный. Я в деле."
-
 # ch/sasha/base.rpy:866
 translate russian sasha_ask_date_alone_male_f10720e5:
     mike.say "Саша, сходишь со мной на свидание?"
@@ -1843,10 +1815,6 @@ translate russian sasha_desire_1_male_59e95146:
 # ch/sasha/chat.rpy:49
 translate russian sasha_desire_1_male_b16d0f00:
     mike.say "Моя реплика вызывает у неё отвращение, и она уходит."
-
-# ch/sasha/chat.rpy:52
-translate russian sasha_desire_1_male_45a61e18:
-    mike.say "Ты смотрела последнюю серию «Игры престолов»?"
 
 # ch/sasha/chat.rpy:53
 translate russian sasha_desire_1_male_14ae7994:
@@ -2964,10 +2932,6 @@ translate russian sasha_mad_condom_5e6783b5:
 translate russian sasha_mad_condom_db911ab7:
     "Затем она вылетает из комнаты, оставив меня одного — злого и неудовлетворённого."
 
-# ch/sasha/date.rpy:2
-translate russian sasha_date_intro_valentine_male_b9236088:
-    sasha.say "С днём святого Валентина, [lssb_sasha.hero_name()]."
-
 # ch/sasha/date.rpy:3
 translate russian sasha_date_intro_valentine_male_3a9fecee:
     sasha.say "И я просто хочу сказать..."
@@ -3216,10 +3180,6 @@ translate russian sasha_date_play_arcade_intro_male_29ba8ba3:
 translate russian sasha_date_play_arcade_intro_male_e70afdac:
     sasha.say "Не знаю, [lssb_sasha.hero_name()]."
 
-# ch/sasha/date.rpy:117
-translate russian sasha_date_play_arcade_intro_male_1b521962:
-    sasha.say "Видеоигры никогда особо меня не увлекали!"
-
 # ch/sasha/date.rpy:118
 translate russian sasha_date_play_arcade_intro_male_e576ce94:
     "На мгновение отвлекаюсь от огней и звуков игровых автоматов."
@@ -3235,10 +3195,6 @@ translate russian sasha_date_play_arcade_intro_male_aa918d01:
 # ch/sasha/date.rpy:121
 translate russian sasha_date_play_arcade_intro_male_69066041:
     mike.say "Ну, тебе ведь нравятся всякие мрачные, жёсткие штуки."
-
-# ch/sasha/date.rpy:122
-translate russian sasha_date_play_arcade_intro_male_8aa1fc8d:
-    mike.say "А в видеоиграх этого полно!"
 
 # ch/sasha/date.rpy:123
 translate russian sasha_date_play_arcade_intro_male_2b5acf79:
@@ -10468,10 +10424,6 @@ translate russian sasha_band_event_01_d3266f71:
 translate russian sasha_band_event_01_378b551a:
     "Внутри стоят две девушки, одна более дерзкая, чем другая, нерешительно настраивающие свои инструменты."
 
-# ch/sasha/events/events_male.rpy:2280
-translate russian sasha_band_event_01_0878e592:
-    "Первая — блондинка, руки покрыты татуировками, её фигура почти мальчишеская, и если бы не её огромная грудь, я бы подумал, что это мальчик."
-
 # ch/sasha/events/events_male.rpy:2281
 translate russian sasha_band_event_01_f6fa3b4d:
     "Вторая — меньше ростом, почти девчачья, с короткой розовой причёской и восхитительно пышной фигурой, несмотря на её небольшой рост."
@@ -10803,10 +10755,6 @@ translate russian sasha_band_event_01_4e62dc57:
 # ch/sasha/events/events_male.rpy:2449
 translate russian sasha_band_event_01_4592334c:
     sasha.say "Что, если мы просто позволим ему присоединиться, только на «Битве групп»? Если он докажет, что достоин, он может остаться после этого."
-
-# ch/sasha/events/events_male.rpy:2450
-translate russian sasha_band_event_01_2fb71676:
-    sasha.say "Если нет, мы его выгоним, без всяких «если» и «но», ясно?"
 
 # ch/sasha/events/events_male.rpy:2454
 translate russian sasha_band_event_01_5d669a37:
@@ -12836,10 +12784,6 @@ translate russian sasha_scottie_talk_cdb85242:
 translate russian sasha_scottie_talk_0844f7ac:
     sasha.say "Хм... что, [lssb_sasha.hero_name()]?"
 
-# ch/sasha/events/events_male.rpy:3315
-translate russian sasha_scottie_talk_0af4170d:
-    mike.say "Я просто подумал, что ты выглядишь так, будто у тебя что-то на уме."
-
 # ch/sasha/events/events_male.rpy:3316
 translate russian sasha_scottie_talk_ed960ee4:
     mike.say "Если ты хочешь об этом поговорить, я готов выслушать."
@@ -12975,14 +12919,6 @@ translate russian sasha_scottie_talk_b7ef5b9e:
 # ch/sasha/events/events_male.rpy:3366
 translate russian sasha_scottie_talk_0efecc39:
     "Саша качает головой, что, кажется, возвращает её к реальности, а затем пожимает плечами."
-
-# ch/sasha/events/events_male.rpy:3368
-translate russian sasha_scottie_talk_412eac5f:
-    sasha.say "Я не знаю... наверное, он просто был таким бессердечным и тупым иногда, понимаешь — просто полный идиот."
-
-# ch/sasha/events/events_male.rpy:3370
-translate russian sasha_scottie_talk_c64d2539:
-    "Этот парень звучит как классический случай — тело за миллион долларов, а мозги на десять центов."
 
 # ch/sasha/events/events_male.rpy:3372
 translate russian sasha_scottie_talk_0fd7aa89:
@@ -19663,170 +19599,6 @@ translate russian sasha_fuck_beach_3f8382ca:
 # ch/sasha/fuck.rpy:620
 translate russian sasha_fuck_beach_6012f224:
     mike.say "Это то, к чему у меня всегда есть аппетит, Саша!"
-
-# ch/sasha/fuck.rpy:622
-translate russian sasha_fuck_beach_6becb8de:
-    "Саша улыбается в ответ на мой энтузиазм и манит меня ближе."
-
-# ch/sasha/fuck.rpy:623
-translate russian sasha_fuck_beach_cdd1582b:
-    "Она прижимает меня к полу, склоняется надо мной и кладёт руки мне на плечи."
-
-# ch/sasha/fuck.rpy:624
-translate russian sasha_fuck_beach_cb9bfb21:
-    "Первое, что я замечаю, это то, насколько тёплым кажется все её тело."
-
-# ch/sasha/fuck.rpy:625
-translate russian sasha_fuck_beach_ed459002:
-    "Кажется, она сохранила каждый кусочек солнечного тепла, который коснулся её кожи."
-
-# ch/sasha/fuck.rpy:627
-translate russian sasha_fuck_beach_d8964ee7:
-    "Я тянусь вниз и начинаю расстёгивать трусики Саши."
-
-# ch/sasha/fuck.rpy:630
-translate russian sasha_fuck_beach_48ab9bda:
-    "Конечно, моему члену не потребовалось никаких побуждений, чтобы стать твёрдым, как палка."
-
-# ch/sasha/fuck.rpy:631
-translate russian sasha_fuck_beach_16290aba:
-    "Но меня удивляет то, насколько скользким кажется пизда Саши, когда кончик касается её губ впервые."
-
-# ch/sasha/fuck.rpy:632
-translate russian sasha_fuck_beach_61f20d2c:
-    "Она не могла быть такой мокрой всего за несколько коротких минут с тех пор, как она открыла глаза и захотела пошалить."
-
-# ch/sasha/fuck.rpy:633
-translate russian sasha_fuck_beach_768980a2:
-    "Значит, она, должно быть, была в сознании какое-то время до этого, возбуждаясь от мысли о том, чтобы сделать именно это."
-
-# ch/sasha/fuck.rpy:634
-translate russian sasha_fuck_beach_e8ff8a66:
-    "Как обычно, знание того, насколько она похотлива, делает меня ещё более возбуждённым."
-
-# ch/sasha/fuck.rpy:637
-translate russian sasha_fuck_beach_b9562786:
-    "И чтобы не терять ни минуты, я притягиваю её к себе одним плавным движением."
-
-# ch/sasha/fuck.rpy:638
-translate russian sasha_fuck_beach_e3dcf2be:
-    "Кажется, Саша так же готова и желает этого, как и её пизда сейчас."
-
-# ch/sasha/fuck.rpy:639
-translate russian sasha_fuck_beach_073d1ede:
-    "Я вхожу в неё без малейшего намёка на сопротивление, проникая настолько глубоко, что мои яйца оказываются внутри."
-
-# ch/sasha/fuck.rpy:640
-translate russian sasha_fuck_beach_cc235016:
-    "Кажется, все её тело подчиняется мне точно так же."
-
-# ch/sasha/fuck.rpy:641
-translate russian sasha_fuck_beach_0ff58aaf:
-    "Ноги раздвинуты, живот и грудь прижаты ко мне, губы влажные у моего горла."
-
-# ch/sasha/fuck.rpy:642
-translate russian sasha_fuck_beach_ebed86a1:
-    "Может быть, это из-за жары и того факта, что мы лежим под палящим солнцем."
-
-# ch/sasha/fuck.rpy:643
-translate russian sasha_fuck_beach_c9d0982f:
-    "Или, может быть, я просто хочу насладиться каждым моментом этой близости с Сашей."
-
-# ch/sasha/fuck.rpy:644
-translate russian sasha_fuck_beach_4c7835e2:
-    "Но в любом случае, я двигаюсь медленно, начиная двигаться взад и вперёд внутри неё."
-
-# ch/sasha/fuck.rpy:645
-translate russian sasha_fuck_beach_f37681a4:
-    "Тело Саши кажется таким мягким надо мной, а ощущение освобождения, когда я внутри неё, — это то, на что стоит потратить время."
-
-# ch/sasha/fuck.rpy:647
-translate russian sasha_fuck_beach_f8c7b5e1:
-    "И, кажется, у неё точно такое же настроение, как и у меня."
-
-# ch/sasha/fuck.rpy:648
-translate russian sasha_fuck_beach_6c2d8209:
-    "Потому что всё, что я слышу от Саши, когда я делаю долгие, нежные движения, — это стоны удовольствия."
-
-# ch/sasha/fuck.rpy:649
-translate russian sasha_fuck_beach_f6ac40a7:
-    "К этому моменту становится трудно сказать, от чего влажная поверхность моих бёдер: от пота или от самой Саши."
-
-# ch/sasha/fuck.rpy:650
-translate russian sasha_fuck_beach_c61109c6:
-    "Но, безусловно, пот заставляет её грудь скользить и перекатываться надо мной."
-
-# ch/sasha/fuck.rpy:652
-translate russian sasha_fuck_beach_830b4dee:
-    "Эти огромные соски зажаты между нашими грудями."
-
-# ch/sasha/fuck.rpy:653
-translate russian sasha_fuck_beach_4bd4457f:
-    "Из-за этого я чувствую, что лежу под парой упругих, покачивающихся шаров."
-
-# ch/sasha/fuck.rpy:655
-translate russian sasha_fuck_beach_d3610bf8:
-    "Эти соски размером с ладонь постоянно давят на меня."
-
-# ch/sasha/fuck.rpy:656
-translate russian sasha_fuck_beach_37eddafe:
-    "И я чувствую, как твёрдые соски трутся обо меня."
-
-# ch/sasha/fuck.rpy:658
-translate russian sasha_fuck_beach_b7451c33:
-    sasha.say "Оставайся здесь, [lssb_sasha.hero_name()]. Наполни меня. Я твоя, чтобы ты завёл от меня ребёнка на этом пляже, если хочешь."
-
-# ch/sasha/fuck.rpy:660
-translate russian sasha_fuck_beach_1ae2466e:
-    sasha.say "Не останавливайся...я буду такой хорошей для тебя, просто, пожалуйста, не останавливайся, [lssb_sasha.hero_name()]."
-
-# ch/sasha/fuck.rpy:662
-translate russian sasha_fuck_beach_77adbe5e:
-    sasha.say "Медленнее. Именно там. Ты двигаешься, когда я тебе говорю, а не секундой раньше, [lssb_sasha.hero_name()]."
-
-# ch/sasha/fuck.rpy:664
-translate russian sasha_fuck_beach_4d615932:
-    sasha.say "Мм, это темп. Заставь меня почувствовать, что ты заслужил это, [lssb_sasha.hero_name()]."
-
-# ch/sasha/fuck.rpy:666
-translate russian sasha_fuck_beach_a31ce711:
-    sasha.say "Не говори ничего...просто останься во мне ещё немного, [lssb_sasha.hero_name()]."
-
-# ch/sasha/fuck.rpy:668
-translate russian sasha_fuck_beach_36752084:
-    sasha.say "Только ты сможешь сделать так, чтобы я была такой...чувственной на этом пляже, [lssb_sasha.hero_name()]. Не делай это странным."
-
-# ch/sasha/fuck.rpy:670
-translate russian sasha_fuck_beach_07c4369f:
-    "Её живот нежно и плотно прижимается ко мне между медленными движениями её бёдер, и она на мгновение отпускает бдительность."
-
-# ch/sasha/fuck.rpy:672
-translate russian sasha_fuck_beach_ea144a16:
-    "В её словах есть мягкость, такая, какую она использует только в редкие моменты, когда забывает быть жёсткой."
-
-# ch/sasha/fuck.rpy:673
-translate russian sasha_fuck_beach_445f462c:
-    "Но, насколько приятен этот момент, он не может длиться вечно."
-
-# ch/sasha/fuck.rpy:674
-translate russian sasha_fuck_beach_27bf9fbd:
-    "И слишком скоро я чувствую, что вот-вот произойдёт эякуляция."
-
-# ch/sasha/fuck.rpy:677
-translate russian sasha_fuck_beach_387bab1c:
-    "Это происходит так же нежно и глубоко, как и всё остальное в этой встрече, Саша отвечает взаимностью."
-
-# ch/sasha/fuck.rpy:679
-translate russian sasha_fuck_beach_2c1d1c5c:
-    "Мы заканчиваем, не сказав ни слова, наши тела покрыты потом друг друга."
-
-# ch/sasha/fuck.rpy:680
-translate russian sasha_fuck_beach_81f83b8f:
-    "После этого, больше делать нечего, кроме как лечь на одеяло."
-
-# ch/sasha/fuck.rpy:681
-translate russian sasha_fuck_beach_ecf9375b:
-    "И мы именно это и делаем, радуясь тому, что солнце и тёплый морской бриз сушат наши обнажённые тела."
 
 # ch/sasha/fuck.rpy:692
 translate russian sasha_fuck_bathroom_23a7d644:
@@ -29572,10 +29344,6 @@ translate russian sasha_give_male_005603f1:
 translate russian sasha_give_valentine_male_19e5adea:
     "Саша уверенно подходит ко мне."
 
-# ch/sasha/gift.rpy:65
-translate russian sasha_give_valentine_male_d83fdcbd:
-    sasha.say "С Днём святого Валентина, [lssb_sasha.hero_name()]..."
-
 # ch/sasha/gift.rpy:70
 translate russian sasha_give_birthday_male_b9478b13:
     "Саша подходит ко мне."
@@ -29615,10 +29383,6 @@ translate russian sasha_christmas_gift_male_e56b836b:
 # ch/sasha/gift.rpy:99
 translate russian sasha_christmas_gift_male_06a77844:
     sasha.say "Спасибо!"
-
-# ch/sasha/gift.rpy:105
-translate russian sasha_valentine_gift_male_4a342ac3:
-    mike.say "С Днём святого Валентина, Саша."
 
 # ch/sasha/gift.rpy:106
 translate russian sasha_valentine_gift_male_836f1c06:
@@ -31588,10 +31352,6 @@ translate russian sasha_talk_tv_male_099da6b8:
 translate russian sasha_talk_sports_male_6628529c:
     mike.say "Проблема зимних видов спорта в том... следи за мыслью... что ими обычно занимаются зимой."
 
-# ch/sasha/talk.rpy:160
-translate russian sasha_talk_fashion_male_d00aad42:
-    sasha.say "Нельзя быть слишком хорошо одетой или слишком образованной."
-
 # ch/sasha/talk.rpy:163
 translate russian sasha_talk_fashion_male_c811dcce:
     sasha.say "Девушка должна быть элегантной и сногсшибательной."
@@ -31683,10 +31443,6 @@ translate russian sasha_talk_music_male_d4d51b38:
 # ch/sasha/talk.rpy:235
 translate russian sasha_talk_music_male_b56b6ad3:
     sasha.say "Выбирают разные улицы, районы, почтовые индексы."
-
-# ch/sasha/talk.rpy:238
-translate russian sasha_talk_music_male_821dead1:
-    sasha.say "Без Led Zeppelin хеви-метала бы не было. А если бы и был, то хреновый."
 
 # ch/sasha/talk.rpy:246
 translate russian sasha_talk_birthday_male_68260502:

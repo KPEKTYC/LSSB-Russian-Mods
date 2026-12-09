@@ -3200,10 +3200,6 @@ translate russian harmony_mad_condom_dc12186f:
 translate russian harmony_mad_condom_c19a2b3b:
     harmony.say "И если Господь сегодня благословит меня ребёнком, так тому и быть!"
 
-# ch/harmony/date.rpy:2
-translate russian harmony_date_intro_valentine_male_4464f16f:
-    mike.say "С Днём святого Валентина, Хармони!"
-
 # ch/harmony/date.rpy:3
 translate russian harmony_date_intro_valentine_male_7d6060d7:
     mike.say "Я так рад, что сегодня у меня свидание с тобой."
@@ -3739,10 +3735,6 @@ translate russian harmony_date_play_arcade_intro_male_1448acda:
 # ch/harmony/date.rpy:246
 translate russian harmony_date_play_arcade_intro_male_d68fd200:
     "Я знал, что приглашать Хармони в зал игровых автоматов — риск."
-
-# ch/harmony/date.rpy:247
-translate russian harmony_date_play_arcade_intro_male_baec2b68:
-    "Раньше она никогда особо не интересовалась видеоиграми."
 
 # ch/harmony/date.rpy:248
 translate russian harmony_date_play_arcade_intro_male_4a74f740:

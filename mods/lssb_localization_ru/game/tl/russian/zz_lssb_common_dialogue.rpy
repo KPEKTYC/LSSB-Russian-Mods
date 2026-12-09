@@ -988,10 +988,6 @@ translate russian date_park_random_events_dialogues_13_male_29f17bc9:
 translate russian date_park_random_events_dialogues_14_male_2f3fb656:
     mike.say "Знаешь, в таких местах всегда завышают цены."
 
-# ch/mc/generic_dialogues/dates_dialogues.rpy:192
-translate russian date_park_random_events_dialogues_14_male_4fffb49c:
-    mike.say "Может, разогреем хот-дог?"
-
 # ch/mc/generic_dialogues/dates_dialogues.rpy:196
 translate russian date_park_random_events_dialogues_15_male_154051ce:
     mike.say "Я ещё никогда не видел спектакля под открытым небом."

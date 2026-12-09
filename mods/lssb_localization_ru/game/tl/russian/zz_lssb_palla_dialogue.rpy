@@ -4404,10 +4404,6 @@ translate russian palla_ask_date_electronic_foursome_884604ec:
 translate russian palla_ask_date_electronic_foursome_9e25e592:
     palla.say "М-м. Мне понравилось, когда эти двое оказались ровно там, где я хотела."
 
-# ch/palla/base.rpy:496
-translate russian palla_ask_date_palla_sasha_8ab413fa:
-    mike.say "Как насчёт ещё одного визита в магазин Саши после закрытия?"
-
 # ch/palla/base.rpy:497
 translate russian palla_ask_date_palla_sasha_9aa66351:
     palla.say "Снова снизойти до продавщицы? М-м... Пожалуй, своё место она уже знает."
@@ -9395,10 +9391,6 @@ translate russian palla_date_play_arcade_lose_male_cad0b78f:
 # ch/palla/date.rpy:714
 translate russian palla_date_play_arcade_lose_male_02fe0436:
     "А то, что Палла легко меня обыграла, настроения не добавляет."
-
-# ch/palla/date.rpy:715
-translate russian palla_date_play_arcade_lose_male_2f5acd97:
-    palla.say "Почему ты не сказал, что видеоигры бывают такими, [lssb_palla.hero_name()]?"
 
 # ch/palla/date.rpy:716
 translate russian palla_date_play_arcade_lose_male_57299e3c:
@@ -14651,10 +14643,6 @@ translate russian palla_event_04b_99b687c7:
 # ch/palla/events.rpy:2255
 translate russian palla_event_04b_5fb20302:
     palla.say "Будь у тебя хоть полмозга, не пришлось бы, блядь, спрашивать!"
-
-# ch/palla/events.rpy:2256
-translate russian palla_event_04b_a60e6873:
-    mike.say "Ладно, считай, что и полмозга нет, и объясни. Читать твои мысли — как впервые смотреть «Игру престолов» сразу с шестого сезона. Ни хрена не понимаю, что там происходит."
 
 # ch/palla/events.rpy:2258
 translate russian palla_event_04b_64c4681e:
@@ -21168,10 +21156,6 @@ translate russian palla_male_ending_8d8b6df9:
 translate russian palla_male_ending_cb2be54c:
     palla.say "А в итоге я с парнем, который работает в офисе."
 
-# ch/palla/events.rpy:4813
-translate russian palla_male_ending_8efc910d:
-    palla.say "И ещё играет в видеоигры в свободное время!"
-
 # ch/palla/events.rpy:4814
 translate russian palla_male_ending_665d0c5a:
     palla.say "Знаете, что самое странное?"
@@ -23412,10 +23396,6 @@ translate russian palla_apartment_sex_f873437d:
 translate russian palla_apartment_sex_47a0a08c:
     "Едва она берёт меня за руки, я вскакиваю, готовый принять предложение. Она тут же ведёт меня в коридор."
 
-# ch/palla/events.rpy:5820
-translate russian palla_apartment_sex_6ec43beb:
-    palla.say "Пожалуй, безопаснее всего будет у меня в спальне."
-
 # ch/palla/events.rpy:5821
 translate russian palla_apartment_sex_5179c32d:
     palla.say "Или, если хочется приключений..."
@@ -23744,10 +23724,6 @@ translate russian palla_apartment_sex_15d3dc37_2:
 translate russian palla_apartment_sex_87854f3a:
     "Сдёрнув остатки одежды, я направляюсь прямо к Палле."
 
-# ch/palla/events.rpy:5986
-translate russian palla_apartment_sex_12955e68:
-    "Часть меня всё ещё не верит, что она так отдаётся мне. Но первобытные инстинкты целиком сосредоточены на награде, виднеющейся между её ягодиц."
-
 # ch/palla/events.rpy:5992
 translate russian palla_apartment_sex_178ee032:
     "Сейчас я хочу от Паллы только одного, и каждый её поворот, позволяющий это увидеть, укрепляет моё желание."
@@ -23883,10 +23859,6 @@ translate russian palla_apartment_sex_94cadb48_2:
 # ch/palla/events.rpy:6057
 translate russian palla_apartment_sex_87854f3a_1:
     "Сдёрнув остатки одежды, я направляюсь прямо к Палле."
-
-# ch/palla/events.rpy:6058
-translate russian palla_apartment_sex_12955e68_1:
-    "Часть меня всё ещё не верит, что она так отдаётся мне. Но первобытные инстинкты целиком сосредоточены на награде, виднеющейся между её ягодиц."
 
 # ch/palla/events.rpy:6061
 translate russian palla_apartment_sex_178ee032_1:
@@ -24144,10 +24116,6 @@ translate russian palla_apartment_sex_0bcd1246_1:
 translate russian palla_apartment_sex_87854f3a_2:
     "Сдёрнув остатки одежды, я направляюсь прямо к Палле."
 
-# ch/palla/events.rpy:6171
-translate russian palla_apartment_sex_12955e68_2:
-    "Часть меня всё ещё не верит, что она так отдаётся мне. Но первобытные инстинкты целиком сосредоточены на награде, виднеющейся между её ягодиц."
-
 # ch/palla/events.rpy:6172
 translate russian palla_apartment_sex_d3ad1ab3:
     "Я тут же прижимаю её к панорамным окнам."
@@ -24291,10 +24259,6 @@ translate russian palla_apartment_sex_94cadb48_7:
 # ch/palla/events.rpy:6242
 translate russian palla_apartment_sex_87854f3a_3:
     "Сдёрнув остатки одежды, я направляюсь прямо к Палле."
-
-# ch/palla/events.rpy:6243
-translate russian palla_apartment_sex_12955e68_3:
-    "Часть меня всё ещё не верит, что она так отдаётся мне. Но первобытные инстинкты целиком сосредоточены на награде, виднеющейся между её ягодиц."
 
 # ch/palla/events.rpy:6244
 translate russian palla_apartment_sex_d3ad1ab3_1:

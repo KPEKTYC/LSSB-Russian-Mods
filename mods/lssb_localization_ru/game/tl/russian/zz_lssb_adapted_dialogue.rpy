@@ -166,26 +166,6 @@ translate russian morgan_fuck_nightclub_298b39d9:
     morgan.say "Хочешь исполнить одну мою мечту?"
 
 # Direct translation.
-translate russian morgan_fuck_nightclub_879df797:
-    "После такого признания как я могу ей отказать?"
-
-# Direct translation.
-translate russian morgan_fuck_nightclub_011e52cc:
-    mike.say "Я знаю, что прошлого уже не вернуть, Морган."
-
-# Non-graphic adaptation.
-translate russian morgan_fuck_nightclub_cedc7e0b:
-    mike.say "Но мне так жаль, что тогда я не понимал твоих чувств."
-
-# Direct translation.
-translate russian morgan_fuck_nightclub_48dc917e:
-    mike.say "Так что расслабься и позволь мне наверстать упущенное, ладно?"
-
-# Direct translation.
-translate russian morgan_fuck_nightclub_7e39d4cb:
-    morgan.say "Я об этом мечтала!"
-
-# Direct translation.
 translate russian morgan_fuck_date_cunnilingus_d251b5bc:
     morgan.say "Ну, это было одной из тех вещей, о которых я раньше думала."
 

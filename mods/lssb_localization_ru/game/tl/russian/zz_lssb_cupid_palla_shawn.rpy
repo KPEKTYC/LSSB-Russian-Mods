@@ -261,9 +261,6 @@ translate russian cupid_palla_shawn_event_01_be370506:
 translate russian cupid_palla_shawn_event_01_48f8a04c:
     mike.say "Ты знаешь, я обожаю эту игру."
 
-translate russian cupid_palla_shawn_event_01_6c6267f2:
-    mike.say "И видеоигры по ней..."
-
 translate russian cupid_palla_shawn_event_01_53143766:
     mike.say "И книги, и графические романы..."
 

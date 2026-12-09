@@ -624,10 +624,6 @@ translate russian home_harem_compare_bellies_939b91e4:
 translate russian home_harem_compare_bellies_ddb42fac:
     "Почему мне ничего из этого не приходило в голову раньше?"
 
-# ch/harems/home/events/home_harem_common.rpy:308
-translate russian home_harem_compare_bellies_a3edfff4:
-    "Почему-то я решил, что раз в отношениях нас больше двух, то и хлопот будет меньше."
-
 # ch/harems/home/events/home_harem_common.rpy:309
 translate russian home_harem_compare_bellies_51a42d1f:
     "Но если все девушки родят примерно одновременно, всё, конечно, будет ровно наоборот."
@@ -748,10 +744,6 @@ translate russian home_harem_compare_bellies_f717d2d9:
 translate russian home_harem_compare_bellies_7496dad5:
     samantha.say "Но я бы ничего не стала менять!"
 
-# ch/harems/home/events/home_harem_common.rpy:359
-translate russian home_harem_compare_bellies_42fee2af:
-    "И с этими словами они снова заливаются слезами, уткнувшись друг другу в плечи."
-
 # ch/harems/home/events/home_harem_common.rpy:360
 translate russian home_harem_compare_bellies_c2a14bd5:
     "Всё, что я могу придумать, — похлопать каждую по плечу и сказать несколько банальных утешений."
@@ -771,10 +763,6 @@ translate russian home_harem_compare_bellies_2af8c9e2:
 # ch/harems/home/events/home_harem_common.rpy:374
 translate russian bree_lexi_minami_samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:375
-translate russian bree_lexi_minami_samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:376
 translate russian bree_lexi_minami_samantha_sasha_propose_male_a4798f50:
@@ -1176,10 +1164,6 @@ translate russian bree_lexi_minami_samantha_sasha_propose_male_bcb879fe:
 translate russian bree_lexi_minami_samantha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:545
-translate russian bree_lexi_minami_samantha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:546
 translate russian bree_lexi_minami_samantha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -1552,10 +1536,6 @@ translate russian bree_lexi_minami_samantha_propose_male_bcb879fe:
 translate russian lexi_minami_samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:697
-translate russian lexi_minami_samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:698
 translate russian lexi_minami_samantha_sasha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -1927,10 +1907,6 @@ translate russian lexi_minami_samantha_sasha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:848
 translate russian bree_lexi_samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:849
-translate russian bree_lexi_samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:850
 translate russian bree_lexi_samantha_sasha_propose_male_a4798f50:
@@ -2324,10 +2300,6 @@ translate russian bree_lexi_samantha_sasha_propose_male_bcb879fe:
 translate russian bree_lexi_minami_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:1001
-translate russian bree_lexi_minami_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:1002
 translate russian bree_lexi_minami_sasha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -2695,10 +2667,6 @@ translate russian bree_lexi_minami_sasha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:1151
 translate russian bree_minami_samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:1152
-translate russian bree_minami_samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:1153
 translate russian bree_minami_samantha_sasha_propose_male_a4798f50:
@@ -3072,10 +3040,6 @@ translate russian bree_minami_samantha_sasha_propose_male_bcb879fe:
 translate russian lexi_minami_samantha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:1304
-translate russian lexi_minami_samantha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:1305
 translate russian lexi_minami_samantha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -3419,10 +3383,6 @@ translate russian lexi_minami_samantha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:1437
 translate russian bree_lexi_samantha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:1438
-translate russian bree_lexi_samantha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:1439
 translate russian bree_lexi_samantha_propose_male_a4798f50:
@@ -3788,10 +3748,6 @@ translate russian bree_lexi_samantha_propose_male_bcb879fe:
 translate russian lexi_samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:1572
-translate russian lexi_samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:1573
 translate russian lexi_samantha_sasha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -4156,10 +4112,6 @@ translate russian lexi_samantha_sasha_propose_male_bcb879fe:
 translate russian bree_lexi_minami_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:1708
-translate russian bree_lexi_minami_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:1709
 translate russian bree_lexi_minami_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -4496,10 +4448,6 @@ translate russian bree_lexi_minami_propose_male_bcb879fe:
 translate russian lexi_minami_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:1840
-translate russian lexi_minami_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:1841
 translate russian lexi_minami_sasha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -4835,10 +4783,6 @@ translate russian lexi_minami_sasha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:1973
 translate russian bree_lexi_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:1974
-translate russian bree_lexi_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:1975
 translate russian bree_lexi_sasha_propose_male_a4798f50:
@@ -5196,10 +5140,6 @@ translate russian bree_lexi_sasha_propose_male_bcb879fe:
 translate russian bree_minami_samantha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:2107
-translate russian bree_minami_samantha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:2108
 translate russian bree_minami_samantha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -5539,10 +5479,6 @@ translate russian bree_minami_samantha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:2239
 translate russian minami_samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:2240
-translate russian minami_samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:2241
 translate russian minami_samantha_sasha_propose_male_a4798f50:
@@ -5887,10 +5823,6 @@ translate russian minami_samantha_sasha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:2374
 translate russian bree_samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:2375
-translate russian bree_samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:2376
 translate russian bree_samantha_sasha_propose_male_a4798f50:
@@ -6256,10 +6188,6 @@ translate russian bree_samantha_sasha_propose_male_bcb879fe:
 translate russian bree_minami_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:2509
-translate russian bree_minami_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:2510
 translate russian bree_minami_sasha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -6595,10 +6523,6 @@ translate russian bree_minami_sasha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:2640
 translate russian lexi_samantha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:2641
-translate russian lexi_samantha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:2642
 translate russian lexi_samantha_propose_male_a4798f50:
@@ -6936,10 +6860,6 @@ translate russian lexi_samantha_propose_male_bcb879fe:
 translate russian lexi_minami_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:2759
-translate russian lexi_minami_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:2760
 translate russian lexi_minami_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -7247,10 +7167,6 @@ translate russian lexi_minami_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:2873
 translate russian bree_lexi_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:2874
-translate russian bree_lexi_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:2875
 translate russian bree_lexi_propose_male_a4798f50:
@@ -7580,10 +7496,6 @@ translate russian bree_lexi_propose_male_bcb879fe:
 translate russian lexi_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:2988
-translate russian lexi_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:2989
 translate russian lexi_sasha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -7912,10 +7824,6 @@ translate russian lexi_sasha_propose_male_bcb879fe:
 translate russian minami_samantha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:3102
-translate russian minami_samantha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:3103
 translate russian minami_samantha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -8231,10 +8139,6 @@ translate russian minami_samantha_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:3217
 translate russian bree_samantha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:3218
-translate russian bree_samantha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:3219
 translate russian bree_samantha_propose_male_a4798f50:
@@ -8572,10 +8476,6 @@ translate russian bree_samantha_propose_male_bcb879fe:
 translate russian samantha_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:3335
-translate russian samantha_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:3336
 translate russian samantha_sasha_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -8912,10 +8812,6 @@ translate russian samantha_sasha_propose_male_bcb879fe:
 translate russian bree_minami_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
 
-# ch/harems/home/events/home_harem_common.rpy:3454
-translate russian bree_minami_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
-
 # ch/harems/home/events/home_harem_common.rpy:3455
 translate russian bree_minami_propose_male_a4798f50:
     "Может, когда-нибудь я свыкнусь с мыслью, и всё перестанет казаться таким невероятным."
@@ -9223,10 +9119,6 @@ translate russian bree_minami_propose_male_bcb879fe:
 # ch/harems/home/events/home_harem_common.rpy:3570
 translate russian minami_sasha_propose_male_d12fa97f:
     "Я знаю, что постоянно твержу, как невероятно здорово встречаться со своими соседками."
-
-# ch/harems/home/events/home_harem_common.rpy:3571
-translate russian minami_sasha_propose_male_f4c7dc45:
-    "Но вам придётся привыкнуть слышать от меня именно это."
 
 # ch/harems/home/events/home_harem_common.rpy:3572
 translate russian minami_sasha_propose_male_a4798f50:

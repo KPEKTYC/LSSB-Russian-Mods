@@ -892,10 +892,6 @@ translate russian alexis_propose_male_e3f5c444:
 translate russian alexis_propose_male_e5029dd2:
     "Хотя знаю, что выгляжу жалко, словно умоляю Алексис."
 
-# ch/alexis/base.rpy:429
-translate russian alexis_propose_male_1fcca822:
-    "Впрочем... я и правда её умоляю!"
-
 # ch/alexis/base.rpy:430
 translate russian alexis_propose_male_230f746f:
     "Я просто не могу остановиться."
@@ -1116,10 +1112,6 @@ translate russian alexis_desire_1_male_a04cb167:
 translate russian alexis_desire_1_male_7e9a606d:
     mike.say "Н... нет... вовсе нет, Алексис..."
 
-# ch/alexis/chat.rpy:27
-translate russian alexis_desire_1_male_0eedaf85:
-    mike.say "По-моему, он очень... тебе идёт!"
-
 # ch/alexis/chat.rpy:30
 translate russian alexis_desire_1_male_361b62e7:
     mike.say "Раз уж ты упомянула, Алексис."
@@ -1183,10 +1175,6 @@ translate russian alexis_desire_3_male_d358613c:
 # ch/alexis/chat.rpy:65
 translate russian alexis_desire_3_male_d3b405c7:
     mike.say "Неудивительно, что Кайли так легко идёт по жизни, Алексис."
-
-# ch/alexis/chat.rpy:66
-translate russian alexis_desire_3_male_31a8b9db:
-    mike.say "Особенно если учесть, что именно ей из вас двоих досталась вся красота!"
 
 # ch/alexis/chat.rpy:72
 translate russian alexis_desire_4_male_42048b0e:
@@ -1287,10 +1275,6 @@ translate russian alexis_love_0_male_b1af3c3f:
 # ch/alexis/chat.rpy:125
 translate russian alexis_love_0_male_d8a05243:
     mike.say "Да, помню."
-
-# ch/alexis/chat.rpy:126
-translate russian alexis_love_0_male_76b133e1:
-    mike.say "Единственное, что могло бы выглядеть глупее тебя, танцующей его тогда, — это ты, танцующая его сейчас!"
 
 # ch/alexis/chat.rpy:129
 translate russian alexis_love_0_male_090e5c1c:
@@ -1747,10 +1731,6 @@ translate russian alexis_mad_condom_d6aa8a95:
 # ch/alexis/condom.rpy:58
 translate russian alexis_mad_condom_368f60f1:
     "Прежняя Алексис после такой выходки ушла бы навсегда. Нынешней нужна лишь ночь, чтобы остыть. Но она всё ещё в ярости. И всё ещё права."
-
-# ch/alexis/date.rpy:2
-translate russian alexis_date_intro_valentine_male_b9fa2bd8:
-    mike.say "С Днём святого Валентина, Алексис!"
 
 # ch/alexis/date.rpy:3
 translate russian alexis_date_intro_valentine_male_1a52dbd2:
@@ -2319,10 +2299,6 @@ translate russian alexis_date_play_arcade_win_male_60ff0178:
 # ch/alexis/date.rpy:232
 translate russian alexis_date_play_arcade_win_male_f4e987f4:
     "И я уже понимаю, что наше время в игровом зале закончилось."
-
-# ch/alexis/date.rpy:233
-translate russian alexis_date_play_arcade_win_male_6e0fd2be:
-    alexis.say "Это напомнило мне, что видеоигры — отстой."
 
 # ch/alexis/date.rpy:234
 translate russian alexis_date_play_arcade_win_male_84e99b36:
@@ -4124,618 +4100,6 @@ translate russian alexis_event_02_17c9f7ba:
 translate russian alexis_event_02_e11a874a:
     "И, может быть, если повторять это достаточно долго, я сам в это поверю!"
 
-# ch/alexis/events.rpy:636
-translate russian alexis_event_02_a5f1e7dc:
-    "Если я нервничал, входя в ресторан и ожидая увидеть там Алексис, то представьте, как запаниковал, обнаружив, что её нигде нет."
-
-# ch/alexis/events.rpy:637
-translate russian alexis_event_02_9380cd7e:
-    "Я смотрю на часы и оглядываюсь в надежде её заметить, но без толку: она не прячется ни за декоративными растениями, ни за колоннами."
-
-# ch/alexis/events.rpy:638
-translate russian alexis_event_02_db485fdc:
-    "Не придумав ничего лучше, я подхожу к метрдотелю, стараясь не выглядеть слишком неловко и неуместно."
-
-# ch/alexis/events.rpy:639
-translate russian alexis_event_02_ee637bec:
-    "Да блин, это настолько серьёзное заведение, что здесь есть чёртов метрдотель!"
-
-# ch/alexis/events.rpy:640
-translate russian alexis_event_02_f16f3db4:
-    "После нескольких сухих фраз с метрдотелем, который своим высокомерным тоном заставляет меня почувствовать себя полным идиотом, всё начинает проясняться."
-
-# ch/alexis/events.rpy:641
-translate russian alexis_event_02_9d3b4f67:
-    "Оказывается, молодая леди, на имя которой забронирован столик, заранее позвонила и предупредила, что опаздывает."
-
-# ch/alexis/events.rpy:642
-translate russian alexis_event_02_2b45c369:
-    "Она распорядилась, чтобы джентльмена, с которым ужинает, проводили к столу и попросили дождаться её."
-
-# ch/alexis/events.rpy:643
-translate russian alexis_event_02_9fd28fe9:
-    "Когда меня усаживают, мне приходит в голову, что Алексис могла бы с тем же успехом сообщить об опоздании и мне."
-
-# ch/alexis/events.rpy:644
-translate russian alexis_event_02_e49a0d56:
-    "Она уже умудрилась выбить меня из равновесия, хотя я её ещё даже не увидел."
-
-# ch/alexis/events.rpy:645
-translate russian alexis_event_02_fdd57079:
-    "Мне очень хочется верить, что это просто честная ошибка."
-
-# ch/alexis/events.rpy:646
-translate russian alexis_event_02_641efcf2:
-    "Но всё это слишком уж напоминает ту Алексис, которую я когда-то знал..."
-
-# ch/alexis/events.rpy:647
-translate russian alexis_event_02_3af65fd5:
-    "Сначала внезапный звонок, а теперь ещё и это!"
-
-# ch/alexis/events.rpy:648
-translate russian alexis_event_02_d6137034:
-    "Я решаю, что когда она наконец соизволит появиться, нужно что-нибудь сказать и восстановить равновесие."
-
-# ch/alexis/events.rpy:649
-translate russian alexis_event_02_ebde429b:
-    "Я не собираюсь устраивать грандиозный скандал или что-то столь драматичное."
-
-# ch/alexis/events.rpy:650
-translate russian alexis_event_02_248e0e04:
-    "Просто буду твёрдым и установлю несколько основных правил, потому что не хочу, чтобы наша встреча закончилась так же, как прежние отношения."
-
-# ch/alexis/events.rpy:652
-translate russian alexis_event_02_ce620107:
-    "Но стоит поднять взгляд и увидеть, как она непринуждённо входит в ресторан и ищет меня, все остальные мысли исчезают."
-
-# ch/alexis/events.rpy:653
-translate russian alexis_event_02_b929aa19:
-    "Кажется, я вскользь упоминал, что в те годы Алексис была довольно милой."
-
-# ch/alexis/events.rpy:654
-translate russian alexis_event_02_21676326:
-    "Что ж, похоже, я неправильно её запомнил."
-
-# ch/alexis/events.rpy:655
-translate russian alexis_event_02_2bd52972:
-    "Алексис была потрясающей... и остаётся такой сейчас."
-
-# ch/alexis/events.rpy:656
-translate russian alexis_event_02_91262fa4:
-    "Если подростком она была горячей, то теперь превратилась в ещё более горячую женщину."
-
-# ch/alexis/events.rpy:657
-translate russian alexis_event_02_74b5bc09:
-    "Я помню медово-светлые волосы, огромные глаза и полные губы."
-
-# ch/alexis/events.rpy:658
-translate russian alexis_event_02_02a2d613:
-    "Но если раньше у неё было тело девушки, которая ещё не расцвела, то сейчас красное платье облегает изгибы великолепной женственной фигуры."
-
-# ch/alexis/events.rpy:659
-translate russian alexis_event_02_cc41678c:
-    "На мгновение она прижимает к груди дорогую на вид чёрную сумочку и осматривает зал."
-
-# ch/alexis/events.rpy:661
-translate russian alexis_event_02_69c4a0ff:
-    "Затем замечает меня и машет рукой."
-
-# ch/alexis/events.rpy:662
-translate russian alexis_event_02_7e10d447:
-    "Прежде чем успеваю себя остановить, я уже стою, машу в ответ и улыбаюсь как дурак."
-
-# ch/alexis/events.rpy:664
-translate russian alexis_event_02_becb7764:
-    "Она подходит к столу, и по кафельному полу разносится цокот её каблуков."
-
-# ch/alexis/events.rpy:665
-translate russian alexis_event_02_d769ed7b:
-    "Я стараюсь сохранять здравомыслие, но сейчас она выглядит словно героиня чёртова фильма."
-
-# ch/alexis/events.rpy:667
-translate russian alexis_event_02_5040d78f:
-    alexis.say "Привет, [lssb_alexis.hero_name()], как же приятно снова тебя видеть."
-
-# ch/alexis/events.rpy:670
-translate russian alexis_event_02_ea4d808b:
-    alexis.say "Честно говоря, я ждала этого сильнее, чем мне хотелось бы признать."
-
-# ch/alexis/events.rpy:672
-translate russian alexis_event_02_b2d04112:
-    alexis.say "Не смотри так изумлённо! Девушка имеет право передумать насчёт бывшей любви."
-
-# ch/alexis/events.rpy:674
-translate russian alexis_event_02_8cae2701:
-    mike.say "Д-да... мне тоже очень приятно, Алексис."
-
-# ch/alexis/events.rpy:675
-translate russian alexis_event_02_8c73c482:
-    "Я собираюсь сесть, но Алексис слегка кашляет и кивает в сторону своего стула."
-
-# ch/alexis/events.rpy:676
-translate russian alexis_event_02_ff72b017:
-    "Сначала я не понимаю жест, а затем осознаю, что она ждёт, чтобы я отодвинул для неё стул."
-
-# ch/alexis/events.rpy:679
-translate russian alexis_event_02_8bce2784:
-    "Да, это немного старомодно, но место всё-таки довольно роскошное."
-
-# ch/alexis/events.rpy:681
-translate russian alexis_event_02_3accffae:
-    "Кивнув, что понял, я спешу обойти стол, отодвигаю стул Алексис и помогаю ей удобно устроиться."
-
-# ch/alexis/events.rpy:682
-translate russian alexis_event_02_3543d328:
-    "Она одобрительно улыбается, явно довольная таким джентльменским обращением."
-
-# ch/alexis/events.rpy:686
-translate russian alexis_event_02_a5fee7f2:
-    "Господи, я просто ужинаю с бывшей девушкой в двадцать первом веке."
-
-# ch/alexis/events.rpy:687
-translate russian alexis_event_02_376d916f:
-    "А не ухаживаю за будущей невестой во время первого рейса «Титаника»!"
-
-# ch/alexis/events.rpy:688
-translate russian alexis_event_02_3dc6ef1d:
-    "Я делаю вид, что не понял намёка Алексис, и просто сажусь."
-
-# ch/alexis/events.rpy:690
-translate russian alexis_event_02_3f5f2599:
-    "По её лицу видно, что на мгновение она неприятно удивлена."
-
-# ch/alexis/events.rpy:692
-translate russian alexis_event_02_d44c5144:
-    "Но чтобы возмутиться, ей пришлось бы выглядеть стервой, поэтому она предпочитает проигнорировать всё и садится сама."
-
-# ch/alexis/events.rpy:695
-translate russian alexis_event_02_a0344dd2:
-    "Когда приносят меню, я понимаю, что здесь настолько много стиля и мало содержания, что даже не могу угадать, какую кухню подают, и мы пытаемся поддерживать светскую беседу."
-
-# ch/alexis/events.rpy:696
-translate russian alexis_event_02_8f4c944f:
-    mike.say "Полагаю, сегодня произошла небольшая путаница со временем?"
-
-# ch/alexis/events.rpy:698
-translate russian alexis_event_02_df023b45:
-    "Алексис улыбается поверх меню и лёгким жестом отмахивается от замечания."
-
-# ch/alexis/events.rpy:699
-translate russian alexis_event_02_4252cc4e:
-    alexis.say "Ой, [lssb_alexis.hero_name()], всё нормально... не нужно извиняться!"
-
-# ch/alexis/events.rpy:700
-translate russian alexis_event_02_814716ef:
-    "Что?.. Она только что простила мне то, что сама же и сделала?!"
-
-# ch/alexis/events.rpy:701
-translate russian alexis_event_02_45db4f99:
-    "Я открываю рот, чтобы возразить, но меня перебивает официант, пришедший принять заказ."
-
-# ch/alexis/events.rpy:702
-translate russian alexis_event_02_a778cc84:
-    "Не имея возможности высказать Алексис всё при постороннем, я вынужден остыть и притвориться, что меня не раздражает её выходка."
-
-# ch/alexis/events.rpy:703
-translate russian alexis_event_02_2bae82dd:
-    "К этому моменту я уже взвинчен и рассеян, поэтому почти случайно выбираю что-то из меню и возвращаю его ожидающему официанту."
-
-# ch/alexis/events.rpy:704
-translate russian alexis_event_02_86b1ae57:
-    alexis.say "Очень мило с твоей стороны согласиться на эту встречу, [lssb_alexis.hero_name()]."
-
-# ch/alexis/events.rpy:705
-translate russian alexis_event_02_9ae8e7aa:
-    alexis.say "Я знаю, мы расстались не на лучших условиях..."
-
-# ch/alexis/events.rpy:706
-translate russian alexis_event_02_42d2876b:
-    "Вот уж настоящее преуменьшение."
-
-# ch/alexis/events.rpy:708
-translate russian alexis_event_02_69cc6cbe:
-    alexis.say "Мы оба тогда совершали ошибки..."
-
-# ch/alexis/events.rpy:709
-translate russian alexis_event_02_b89784f0:
-    "Мы оба? Серьёзно?"
-
-# ch/alexis/events.rpy:710
-translate russian alexis_event_02_2b601140:
-    "Хотел бы я увидеть список претензий ко мне за те времена!"
-
-# ch/alexis/events.rpy:711
-translate russian alexis_event_02_a829e97b:
-    alexis.say "Но это было так давно."
-
-# ch/alexis/events.rpy:712
-translate russian alexis_event_02_3f619b14:
-    "Я чувствую, как сжимаю зубы, и дипломатично отвечаю."
-
-# ch/alexis/events.rpy:713
-translate russian alexis_event_02_52a1a048:
-    mike.say "Теперь всё это в прошлом, Алексис."
-
-# ch/alexis/events.rpy:714
-translate russian alexis_event_02_3272543a:
-    mike.say "Мне хочется думать, что с тех пор мы стали другими людьми."
-
-# ch/alexis/events.rpy:715
-translate russian alexis_event_02_df60bf4e:
-    "Похоже, именно такого ответа Алексис и ждала, и с этого момента атмосфера начинает становиться легче."
-
-# ch/alexis/events.rpy:717
-translate russian alexis_event_02_435e69fd:
-    "Мы съедаем пару блюд с неприлично завышенной ценой и выпиваем бутылку вина, которое, наверное, должно быть хорошим, раз стоит столько денег."
-
-# ch/alexis/events.rpy:718
-translate russian alexis_event_02_3d993a42:
-    "Разговор переходит к школьным воспоминаниям, и мы оба осторожно избегаем болезненных тем."
-
-# ch/alexis/events.rpy:719
-translate russian alexis_event_02_2bf08c9a:
-    "Я почти забываю обо всём, чем Алексис успела меня сегодня раздражить."
-
-# ch/alexis/events.rpy:720
-translate russian alexis_event_02_72be76b9:
-    "Пока в наш момент не вторгается глубокий и невероятно мужественный голос."
-
-# ch/alexis/events.rpy:721
-translate russian alexis_event_02_50c53aa4:
-    "Подозрительный тип" "Чёрт, детка, ты просто нечто!"
-
-# ch/alexis/events.rpy:724
-translate russian alexis_event_02_af82b6f5:
-    "Я поднимаю взгляд и вижу возвышающегося надо мной парня, от которого едва не подпрыгиваю на стуле."
-
-# ch/alexis/events.rpy:725
-translate russian alexis_event_02_5744fee3:
-    "Он значительно выше шести футов, сложен как профессиональный спортсмен и улыбается Алексис с грубоватой привлекательностью."
-
-# ch/alexis/events.rpy:726
-translate russian alexis_event_02_3ddab15b:
-    "Она уже отвечает ему улыбкой, купаясь в восхищении этого темнокожего полубога, решившего вмешаться в наш личный ужин."
-
-# ch/alexis/events.rpy:728
-translate russian alexis_event_02_8e3e4dd2:
-    alexis.say "Ой... как мило с твоей стороны!"
-
-# ch/alexis/events.rpy:730
-translate russian alexis_event_02_3907782e:
-    alexis.say "Скажи, ты тренируешься?"
-
-# ch/alexis/events.rpy:731
-translate russian alexis_event_02_0074dc40:
-    alexis.say "Ты выглядишь так, будто занимаешься каким-то игровым спортом, да?"
-
-# ch/alexis/events.rpy:732
-translate russian alexis_event_02_54f41580:
-    "Не могу поверить, что она действительно флиртует с этим парнем прямо при мне!"
-
-# ch/alexis/events.rpy:733
-translate russian alexis_event_02_9df1f32a:
-    "Да, мы вроде бы условились, что это не совсем свидание."
-
-# ch/alexis/events.rpy:734
-translate russian alexis_event_02_2504ad59:
-    "Но оба понимаем, что на самом деле это всё-таки почти свидание!"
-
-# ch/alexis/events.rpy:738
-translate russian alexis_event_02_7de2f55c:
-    mike.say "Эй, не могли бы вы двое флиртовать в своё чёртово время?!"
-
-# ch/alexis/events.rpy:739
-translate russian alexis_event_02_a18ab652:
-    "Мои сердитые слова разрушают приятную атмосферу, быстро возникшую между Алексис и незнакомцем."
-
-# ch/alexis/events.rpy:740
-translate russian alexis_event_02_522cffdc:
-    "Она смотрит на меня, едва скрывая раздражение."
-
-# ch/alexis/events.rpy:741
-translate russian alexis_event_02_f8322bb5:
-    "Но, надо отдать ему должное, парень, похоже, впервые замечает меня."
-
-# ch/alexis/events.rpy:742
-translate russian alexis_event_02_4c3dbd3a:
-    "Подозрительный тип" "Эй, расслабься, братан, всё нормально."
-
-# ch/alexis/events.rpy:743
-translate russian alexis_event_02_d606fb14:
-    "Подозрительный тип" "Я не знал, что мешаю твоим планам... не нужно злиться."
-
-# ch/alexis/events.rpy:745
-translate russian alexis_event_02_5e7fee31:
-    "Он поднимает руку, показывая, что отступает и считает вопрос закрытым."
-
-# ch/alexis/events.rpy:746
-translate russian alexis_event_02_bc120eee:
-    "Пока парень уходит, Алексис молчит, но происшествие уже безвозвратно испортило остаток вечера."
-
-# ch/alexis/events.rpy:748
-translate russian alexis_event_02_9f885740:
-    "Оставшуюся еду мы доедаем в холодной почти полной тишине, а затем расходимся."
-
-# ch/alexis/events.rpy:756
-translate russian alexis_event_02_a052aa7c:
-    "Я мог бы вмешаться, но это ведь якобы не совсем свидание."
-
-# ch/alexis/events.rpy:757
-translate russian alexis_event_02_b396ac67:
-    "У меня нет настоящего права запрещать Алексис разговаривать с кем она захочет."
-
-# ch/alexis/events.rpy:758
-translate russian alexis_event_02_4629dc32:
-    "Подозрительный тип" "Верно, я квотербек. А вы очень наблюдательная девушка, знаете?"
-
-# ch/alexis/events.rpy:759
-translate russian alexis_event_02_84e4c93e:
-    alexis.say "Скажем так, у меня большой опыт в распознавании породистых спортсменов!"
-
-# ch/alexis/events.rpy:760
-translate russian alexis_event_02_5b05f64c:
-    "Незнакомец сияет от комплимента, но затем словно впервые замечает меня."
-
-# ch/alexis/events.rpy:761
-translate russian alexis_event_02_b1b17bf9:
-    "Подозрительный тип" "Ой, прошу прощения... Не заметил твоего парня."
-
-# ch/alexis/events.rpy:762
-translate russian alexis_event_02_2cc67784:
-    alexis.say "Кого, [lssb_alexis.hero_name()]?"
-
-# ch/alexis/events.rpy:763
-translate russian alexis_event_02_a62f6b56:
-    alexis.say "А, всё нормально. Мы старые друзья, вспоминаем былое."
-
-# ch/alexis/events.rpy:764
-translate russian alexis_event_02_e93e3b11:
-    "Подозрительный тип" "Это круто... но не забудь оставить немного места и для НОВЫХ друзей."
-
-# ch/alexis/events.rpy:765
-translate russian alexis_event_02_f4ff4043:
-    "Подозрительный тип" "Понимаешь, о чём я?"
-
-# ch/alexis/events.rpy:767
-translate russian alexis_event_02_63b04d7a:
-    "С этими словами он уходит, снова оставляя нас наедине."
-
-# ch/alexis/events.rpy:768
-translate russian alexis_event_02_16a1bb9d:
-    "Мы продолжаем есть, но разговор теперь гораздо сдержаннее."
-
-# ch/alexis/events.rpy:769
-translate russian alexis_event_02_d6d46852:
-    "Я мог бы попытаться снова оживить его, но после столь открытого флирта Алексис при мне не вижу смысла."
-
-# ch/alexis/events.rpy:770
-translate russian alexis_event_02_86e874c3:
-    "Одной этой выходкой она практически дала понять, что встреча вовсе не является отчаянной попыткой всё между нами исправить."
-
-# ch/alexis/events.rpy:771
-translate russian alexis_event_02_c84ff0f9:
-    "Возможно, максимум, на что я могу рассчитывать, — выйти отсюда целым и сохранить её в качестве платонической знакомой, с которой легко будет больше никогда не встречаться."
-
-# ch/alexis/events.rpy:773
-translate russian alexis_event_02_235e26a3:
-    "Незадолго до десерта Алексис извиняется и уходит в туалет."
-
-# ch/alexis/events.rpy:775
-translate russian alexis_event_02_af0384d3:
-    "Я замечаю, насколько долго её нет, лишь когда официант во второй раз спрашивает, готовы ли мы заказать."
-
-# ch/alexis/events.rpy:776
-translate russian alexis_event_02_a8f8b58b:
-    "Попросив его вернуться через пять минут, я начинаю гадать, что задерживает Алексис."
-
-# ch/alexis/events.rpy:784
-translate russian alexis_event_02_a48acd06:
-    "Я стараюсь незаметно встать и спешу к туалетам."
-
-# ch/alexis/events.rpy:785
-translate russian alexis_event_02_4761539f:
-    "Лишь тогда понимаю, что понятия не имею, как проверить Алексис в женском туалете."
-
-# ch/alexis/events.rpy:786
-translate russian alexis_event_02_1f0ecbb2:
-    "Я не могу колотить в дверь или кричать её имя, а просто войти внутрь тоже невозможно."
-
-# ch/alexis/events.rpy:787
-translate russian alexis_event_02_38ade962:
-    "В конце концов я захожу в мужской туалет, надеясь, что стена между ними достаточно тонкая и я услышу происходящее с другой стороны."
-
-# ch/alexis/events.rpy:788
-translate russian alexis_event_02_95d9c055:
-    "Но едва войдя, я пугаю одного из официантов, который подпрыгивает при виде меня и быстро убегает."
-
-# ch/alexis/events.rpy:789
-translate russian alexis_event_02_23e237d7:
-    "Несколько мгновений я ничего не понимаю, ведь обычно для персонала в ресторанах есть отдельные туалеты."
-
-# ch/alexis/events.rpy:790
-translate russian alexis_event_02_5d91d79e:
-    "Лишь услышав звуки из последней кабинки, я начинаю понимать, чем он на самом деле здесь занимался."
-
-# ch/alexis/events.rpy:791
-translate russian alexis_event_02_ce88b5b3:
-    "Стоны и хрипы за запертой дверью могут означать только одно."
-
-# ch/alexis/events.rpy:792
-translate russian alexis_event_02_87776fdf:
-    "И, честно говоря, я уже решил, что увижу, ещё до того, как вошёл в предпоследнюю кабинку и встал на унитаз, чтобы заглянуть поверх перегородки."
-
-# ch/alexis/events.rpy:794
-translate russian alexis_event_02_af28fee1:
-    "Там находится незнакомец, который меньше двадцати минут назад останавливался у нашего стола."
-
-# ch/alexis/events.rpy:796
-translate russian alexis_event_02_b8a81265:
-    "И там же Алексис, скачущая на нём словно от этого зависит её жизнь."
-
-# ch/alexis/events.rpy:799
-translate russian alexis_event_02_80d8f5e7:
-    "Я мог бы смириться с тем, что она клеит другого парня, даже при мне."
-
-# ch/alexis/events.rpy:800
-translate russian alexis_event_02_e7d48202:
-    "Но терпеть подобное дерьмо уже слишком."
-
-# ch/alexis/events.rpy:801
-translate russian alexis_event_02_bb3008c5:
-    "Это неопровержимое доказательство того, что Алексис ничуть не изменилась со времён наших давних отношений."
-
-# ch/alexis/events.rpy:802
-translate russian alexis_event_02_74af4446:
-    "Я спрыгиваю с унитаза и вылетаю из мужского туалета, не заботясь о том, услышат ли меня."
-
-# ch/alexis/events.rpy:804
-translate russian alexis_event_02_0abd03ca:
-    "Официант видит, как я хватаю пальто, и спешит убедиться, что кто-нибудь оплатит счёт."
-
-# ch/alexis/events.rpy:805
-translate russian alexis_event_02_4cd4f173:
-    "Я презрительно усмехаюсь его притворной вежливости и прямо говорю, что счёт за сегодняшний ужин оплатит дама."
-
-# ch/alexis/events.rpy:806
-translate russian alexis_event_02_5fd5b825:
-    "Как мне кажется, Алексис уже заставила меня заплатить более чем одним способом."
-
-# ch/alexis/events.rpy:812
-translate russian alexis_event_02_d645474e:
-    "Мне следует уйти или хотя бы набраться смелости и прервать их."
-
-# ch/alexis/events.rpy:814
-translate russian alexis_event_02_740d184b:
-    "Но вместо этого я чувствую непреодолимое желание молча остаться и смотреть, как они трахаются в соседней кабинке."
-
-# ch/alexis/events.rpy:815
-translate russian alexis_event_02_3b6d40ee:
-    "Я не вижу всего, потому что явно застал их уже в самом разгаре."
-
-# ch/alexis/events.rpy:817
-translate russian alexis_event_02_f87f4b24:
-    "Они оба полностью раздеты: незнакомец сидит верхом на унитазе, а Алексис оседлала его внушительные бёдра."
-
-# ch/alexis/events.rpy:818
-translate russian alexis_event_02_e6426cf7:
-    "Они не разговаривают и стараются вести себя как можно тише, хотя получается не очень."
-
-# ch/alexis/events.rpy:819
-translate russian alexis_event_02_35fa957c:
-    "Наверное, вас не удивит, что член этого парня просто огромен."
-
-# ch/alexis/events.rpy:820
-translate russian alexis_event_02_9a7444a3:
-    "Он стоит прямо и гордо, примерно в дюйме под киской Алексис, пока мужчина буквально держит её над ним."
-
-# ch/alexis/events.rpy:822
-translate russian alexis_event_02_e0958a90:
-    "Хотя её обнажённое тело открыто мне полностью, мой взгляд постоянно возвращается к лицу Алексис, которую медленно опускают на ожидающий член."
-
-# ch/alexis/events.rpy:823
-translate russian alexis_event_02_f4b71440:
-    "Я никогда раньше не видел у неё такого выражения: отчаянного, жаждущего и почти... почти постыдного."
-
-# ch/alexis/events.rpy:825
-translate russian alexis_event_02_47ec13df:
-    "Я смотрю, как она кусает губу, будто вот-вот прокусит её до крови, пытаясь не издать звук, пока насаживается на огромный член."
-
-# ch/alexis/events.rpy:826
-translate russian alexis_event_02_80f1e803:
-    "Это не долгий и нежный акт любви."
-
-# ch/alexis/events.rpy:828
-translate russian alexis_event_02_e7303f0e:
-    "Это просто двое незнакомцев, которые трахаются в туалете ради острых ощущений."
-
-# ch/alexis/events.rpy:829
-translate russian alexis_event_02_82d41498:
-    "Незнакомец держит Алексис под бёдрами, чтобы легче поднимать и опускать её на свой член."
-
-# ch/alexis/events.rpy:830
-translate russian alexis_event_02_c69efd98:
-    "С каждым толчком она ахает всё громче, лицо всё сильнее краснеет, а глаза становятся отстранёнными и холодными."
-
-# ch/alexis/events.rpy:832
-translate russian alexis_event_02_11eb9583:
-    "Вскоре парень кончает внутрь, наполняя Алексис настолько, что сперма начинает вытекать ещё до того, как он вынимает член из её растянутой киски."
-
-# ch/alexis/events.rpy:834
-translate russian alexis_event_02_86721da8:
-    "Но он ещё не закончил: он снова приподнимает Алексис и вонзает член прямо ей в задницу."
-
-# ch/alexis/events.rpy:835
-translate russian alexis_event_02_2214b0b8:
-    "К этому времени она уже почти потерялась от того, как с ней обращались."
-
-# ch/alexis/events.rpy:837
-translate russian alexis_event_02_2480a22e:
-    "Её голова болтается, как у куклы с перерезанными нитями, а язык высунут из открытого рта."
-
-# ch/alexis/events.rpy:839
-translate russian alexis_event_02_c585d3af:
-    "Почувствовав, что финал близок, я как можно тише спрыгиваю и спешу обратно к столу."
-
-# ch/alexis/events.rpy:840
-translate russian alexis_event_02_78eb2aa1:
-    "Когда через несколько минут Алексис возвращается, я стараюсь не замечать следов беспорядка, которые ей не удалось скрыть."
-
-# ch/alexis/events.rpy:841
-translate russian alexis_event_02_bc42e4e1:
-    "После этого разговор становится приглушённым, но я подыгрываю её оправданию усталостью."
-
-# ch/alexis/events.rpy:842
-translate russian alexis_event_02_5fc4c219:
-    "Мы заканчиваем ужин, продолжая притворяться, что ничего не произошло."
-
-# ch/alexis/events.rpy:843
-translate russian alexis_event_02_a7cc7882:
-    "Но всё это время мой разум мчится из-за увиденного и возможных последствий."
-
-# ch/alexis/events.rpy:851
-translate russian alexis_event_02_bb9e9eb7:
-    "Алексис словно целую вечность заканчивает дела в туалете и возвращается к столу."
-
-# ch/alexis/events.rpy:853
-translate russian alexis_event_02_16708649:
-    "Когда она садится, выглядит немного потрёпанной, но уверяет, что просто устала и беспокоиться не о чём."
-
-# ch/alexis/events.rpy:854
-translate russian alexis_event_02_2c6c0427:
-    "Я пытаюсь забыть об этом и сосредоточиться на заказе десерта, но понимающая ухмылка официанта всё равно меня тревожит."
-
-# ch/alexis/events.rpy:856
-translate russian alexis_event_02_f7ca26a8:
-    "Остаток ужина проходит довольно приятно и без происшествий."
-
-# ch/alexis/events.rpy:858
-translate russian alexis_event_02_c04a4056:
-    "Лишь когда приносят счёт и Алексис улыбается официанту, я чувствую, как возвращаются старые раздражающие привычки."
-
-# ch/alexis/events.rpy:859
-translate russian alexis_event_02_b96f05f7:
-    alexis.say "Счёт оплатит мой спутник."
-
-# ch/alexis/events.rpy:860
-translate russian alexis_event_02_d20b76ac:
-    "Мои глаза едва не вылезают из орбит, ведь весь вечер я примерно подсчитывал расходы."
-
-# ch/alexis/events.rpy:861
-translate russian alexis_event_02_12fb0970:
-    "К счастью, Алексис всё ещё смотрит на официанта, и к моменту, когда она поворачивается, я успеваю придать лицу подобие беззаботной улыбки."
-
-# ch/alexis/events.rpy:862
-translate russian alexis_event_02_a08ac573:
-    alexis.say "Как мило с твоей стороны согласиться так меня побаловать!"
-
-# ch/alexis/events.rpy:863
-translate russian alexis_event_02_85f194f3:
-    "Она хлопает ресницами, пока я позволяю официанту обчистить меня до нитки."
-
-# ch/alexis/events.rpy:864
-translate russian alexis_event_02_68a3629d:
-    "Надеюсь, это просто недоразумение, а не доказательство того, что Алексис — охотница за деньгами, выбравшая меня новой целью."
-
 # ch/alexis/events.rpy:873
 translate russian alexis_event_03_00d461fb:
     "Сегодня один из тех дней, когда всё словно складывается в мою пользу."
@@ -5992,10 +5356,6 @@ translate russian alexis_event_04_153d078e_1:
 translate russian alexis_event_04_52033f0d_1:
     alexis.say "Эй, соня!"
 
-# ch/alexis/events.rpy:1335
-translate russian alexis_event_04_560d1e25_1:
-    mike.say "А... какого чёрта..."
-
 # ch/alexis/events.rpy:1337
 translate russian alexis_event_04_2af15933_1:
     "Алексис громко смеётся, очевидно поверив в мою игру."
@@ -6575,10 +5935,6 @@ translate russian alexis_event_05_944be8b8:
 # ch/alexis/events.rpy:1569
 translate russian alexis_event_05_f59ee4a0:
     "Клянусь, этот член не более чем на дюйм находится у неё во рту."
-
-# ch/alexis/events.rpy:1570
-translate russian alexis_event_05_8dd05ca6:
-    "А насчёт другого... я бы предпочёл не знать, как далеко он зашёл, прежде чем остановился."
 
 # ch/alexis/events.rpy:1571
 translate russian alexis_event_05_8b29237c:
@@ -20204,17 +19560,9 @@ translate russian alexis_male_ending_86df0300:
 translate russian alexis_male_ending_06a1312d:
     "Хотя путь к этому был довольно сложным, прошлое было вытащено на свет."
 
-# ch/alexis/events.rpy:6485
-translate russian alexis_male_ending_89481d97:
-    "Я думаю, что всё хорошо... На самом деле, я уверен, что мы справились со всем, что Алексис делала раньше."
-
 # ch/alexis/events.rpy:6486
 translate russian alexis_male_ending_da384f4a:
     "Или... если быть честным... я просто смирился с этим и закрываю на это глаза!"
-
-# ch/alexis/events.rpy:6487
-translate russian alexis_male_ending_a54e4e39:
-    "Я знаю в глубине души, что не должен позволять Алексис избежать наказания за её...проступки."
 
 # ch/alexis/events.rpy:6488
 translate russian alexis_male_ending_92784298:
@@ -20295,10 +19643,6 @@ translate russian alexis_male_ending_bf3c8483:
 # ch/alexis/events.rpy:6511
 translate russian alexis_male_ending_32274286:
     "Нет... нет, она не флиртует со священником!"
-
-# ch/alexis/events.rpy:6512
-translate russian alexis_male_ending_e31913a2:
-    "Я просто накручиваю себя, вот и всё... Наверное, нервы... просто нервы!"
 
 # ch/alexis/events.rpy:6513
 translate russian alexis_male_ending_b55da655:
@@ -20407,10 +19751,6 @@ translate russian alexis_male_ending_af1870d2:
 # ch/alexis/events.rpy:6541
 translate russian alexis_male_ending_727d5844:
     "Священник" "Хм... я так и думал."
-
-# ch/alexis/events.rpy:6542
-translate russian alexis_male_ending_e4bb0b2c:
-    "Священник" "А вам, Алексис, действительно хотите взять этого... этого мужчину своим мужем?"
 
 # ch/alexis/events.rpy:6543
 translate russian alexis_male_ending_86c60559:
@@ -24032,10 +23372,6 @@ translate russian alexis_repeatable_cinema_event_aad5b4ee:
 translate russian alexis_repeatable_cinema_event_8526b38e:
     "Она думает, я ничего не заметил. Всегда так думает, а я не разубеждаю."
 
-# ch/alexis/fuck.rpy:103
-translate russian alexis_repeatable_cinema_event_b96fcfab:
-    alexis.say "Не жди меня, сердцеед. Я уже выбрала себе место на вечер."
-
 # ch/alexis/fuck.rpy:104
 translate russian alexis_repeatable_cinema_event_409d8b57:
     "Она всё решила. И никто не сомневался, что я просто откинусь на спинку и позволю ей получить желаемое."
@@ -24443,10 +23779,6 @@ translate russian alexis_repeatable_cinema_event_5a311272:
 # ch/alexis/fuck.rpy:245
 translate russian alexis_repeatable_cinema_event_b4d7f7dd:
     "На её лице ни тени стыда. Только то ленивое сияние довольства, которое появляется, когда она получила именно то, чего хотела."
-
-# ch/alexis/fuck.rpy:246
-translate russian alexis_repeatable_cinema_event_ef00753d:
-    alexis.say "Понравилось представление, сердцеед?"
 
 # ch/alexis/fuck.rpy:247
 translate russian alexis_repeatable_cinema_event_9479f471:
@@ -25255,10 +24587,6 @@ translate russian alexis_repeatable_beach_event_1fa3fdc6:
 # ch/alexis/fuck.rpy:578
 translate russian alexis_repeatable_beach_event_93aa2432:
     "Вместо того чтобы краснеть или смущаться, Алексис лукаво ухмыляется, радуясь, что я всё видел."
-
-# ch/alexis/fuck.rpy:579
-translate russian alexis_repeatable_beach_event_565ac7ef:
-    alexis.say "Тогда ты точно знаешь, как мне всё ещё хочется пить, сердцеед."
 
 # ch/alexis/fuck.rpy:581
 translate russian alexis_repeatable_beach_event_e1d6770e:
@@ -28939,10 +28267,6 @@ translate russian alexis_give_male_d01514c5:
 # ch/alexis/gift.rpy:40
 translate russian alexis_give_valentine_male_762ec91b:
     "Алексис нерешительно подходит ко мне."
-
-# ch/alexis/gift.rpy:43
-translate russian alexis_give_valentine_male_a5dceb6f:
-    alexis.say "Счастливого дня святого Валентина, [lssb_alexis.hero_name()]..."
 
 # ch/alexis/gift.rpy:44
 translate russian alexis_give_valentine_male_a71dab3b:

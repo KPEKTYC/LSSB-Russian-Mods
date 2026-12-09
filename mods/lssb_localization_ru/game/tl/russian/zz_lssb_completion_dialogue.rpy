@@ -368,10 +368,6 @@ translate russian scottie_love_0_male_edb1025e:
 translate russian scottie_love_1_male_e217c823:
     scottie.say "Даже не пытайся подходить ко мне ближе!"
 
-# ch/scottie/chat.rpy:42
-translate russian scottie_love_2_male_7a2f67f2:
-    scottie.say "Эй, [bree.name], не знаешь, где тут Одри?"
-
 # ch/scottie/chat.rpy:47
 translate russian scottie_love_3_male_c4647575:
     scottie.say "Эта Одри только о тебе и трещит."

@@ -328,10 +328,6 @@ translate russian bree_kat_threesome_9d288ca5:
 translate russian bree_kat_threesome_ac87ceab:
     "Но она всё же набирается смелости объясниться."
 
-# ch/harems_full/gaming/events.rpy:173
-translate russian bree_kat_threesome_f0672014:
-    kat.say "Я... я просто увидела, что вы играете в видеоигры."
-
 # ch/harems_full/gaming/events.rpy:174
 translate russian bree_kat_threesome_dc6e3def:
     kat.say "И подумала: может, вы не против, если я присоединюсь?"
@@ -596,10 +592,6 @@ translate russian gaming_harem_event_03_fuck_b5085517:
 translate russian gaming_harem_event_03_fuck_8e678d7d:
     mike.say "Что именно мы делаем?"
 
-# ch/harems_full/gaming/events.rpy:284
-translate russian gaming_harem_event_03_fuck_ee854c03:
-    mike.say "Я-то думал, просто играем в видеоигры!"
-
 # ch/harems_full/gaming/events.rpy:285
 translate russian gaming_harem_event_03_fuck_5772e664:
     "Кэт качает головой."
@@ -723,10 +715,6 @@ translate russian gaming_harem_event_03_fuck_accd0270:
 # ch/harems_full/gaming/events.rpy:327
 translate russian gaming_harem_event_03_fuck_19155a80:
     "А под любимой мешковатой одеждой — сексуальная фигурка."
-
-# ch/harems_full/gaming/events.rpy:328
-translate russian gaming_harem_event_03_fuck_1a826fcd:
-    mike.say "Ну, к видеоиграм мы её уже допустили."
 
 # ch/harems_full/gaming/events.rpy:329
 translate russian gaming_harem_event_03_fuck_566f50c3:

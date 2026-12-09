@@ -3407,8 +3407,6 @@ translate russian angela_bj_bruce_ed1c03c0:
 
     "Но вы знаете, как это бывает — стоит мне услышать эти слова, моя голова поворачивается."
 
-translate russian angela_bj_bruce_eee30080:
-
     "Ничего особенного не происходит, пока моя мама не встаёт со своего места и не уходит."
 
 translate russian angela_bj_bruce_f62e86a5:
@@ -3922,8 +3920,6 @@ translate russian ayesha_kylie_male_ending_b6b86ea1:
 translate russian bathroom_broken_c0a68a21:
 
     "Это ванная на первом этаже, но она уже целую вечность не работает..."
-
-translate russian bathroom_broken_db29d36f:
 
     "Мне нужно 5000{image=gui/icons/icon_money.png}, чтобы её починить."
 
@@ -4818,8 +4814,6 @@ translate russian bj3_porn_af107b7a:
 translate russian bj3_porn_b2745158:
 
     bree.say "Полностью согласна."
-
-translate russian bj3_porn_be52683a:
 
     "Возбуждение охватывает всех..."
 
@@ -9967,19 +9961,13 @@ translate russian mow_the_lawn_ba1a72de:
 
     "Я стригу газон."
 
-translate russian naked_gig_3f8382ca:
-
     mike.say "Ого..."
-
-translate russian naked_gig_4dda1c6b:
 
     mike.say "Что..."
 
 translate russian naked_gig_86d07102:
 
     mike.say "А..."
-
-translate russian naked_gig_de2ad759:
 
     mike.say "Что ты..."
 
@@ -11039,8 +11027,6 @@ translate russian reona_teaser_3ca6b858:
 
     mike.say "Эти идиоты чуть меня не ударили, я не хотел..."
 
-translate russian reona_teaser_3e98bb5d:
-
     "В уголке её губ появляется кокетливая улыбка. Она снова вводит головку леденца между губ и на мгновение проводит языком вдоль стержня, прежде чем продолжить."
 
 translate russian reona_teaser_3fb7f4d9:
@@ -11078,8 +11064,6 @@ translate russian reona_teaser_4e3c3f25:
 translate russian reona_teaser_0f120951:
 
     "Она потрясающая, хотя выглядит почти карикатурой на ту модную субкультуру, о которой я слышал... гангуро или гяру?"
-
-translate russian reona_teaser_50d85cc7:
 
     "На ней яркие и, откровенно говоря, безвкусные аксессуары, сильно осветлённые волосы и густой тёмный макияж, подчёркивающий симпатичные черты."
 
@@ -13954,8 +13938,6 @@ translate russian tv_bj_bree_samantha_sasha_30e74fc5:
 translate russian tv_bj_bree_samantha_sasha_30e74fc5_1:
 
     mike.say "Эм..."
-
-translate russian tv_bj_bree_samantha_sasha_30e74fc5_2:
 
     mike.say "Эм..."
 

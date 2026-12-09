@@ -83,8 +83,8 @@ init 1002 python:
             config.language_callbacks[_lssb_story_language].append(_lssb_story_leave)
 
 screen story_tracker():
-
     variant "lssb_story_ru_26_8_0d"
+    use no_rollback
 
     key ["K_ESCAPE", "mouseup_3", "pad_b_press"] action Hide("story_tracker")
 
@@ -198,7 +198,7 @@ screen story_tracker():
 
                                 $ folded = "Generic" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Общие":
-                                    action ToggleSetMembership(persistent.story_folded, "Generic")
+                                    action ToggleStoryFold("Generic")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Общие"
 
                                 for key, story in ({} if folded else generic_stories).items():
@@ -223,7 +223,7 @@ screen story_tracker():
 
                                 $ folded = "Npc" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Персонажи":
-                                    action ToggleSetMembership(persistent.story_folded, "Npc")
+                                    action ToggleStoryFold("Npc")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Персонажи"
 
                                 for key, story in ({} if folded else npc_stories).items():
@@ -258,7 +258,7 @@ screen story_tracker():
 
                                 $ folded = "Cupid" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Купидон":
-                                    action ToggleSetMembership(persistent.story_folded, "Cupid")
+                                    action ToggleStoryFold("Cupid")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Купидон"
 
                                 for key, story in ({} if folded else cupid_stories).items():
@@ -283,7 +283,7 @@ screen story_tracker():
 
                                 $ folded = "Harems" in persistent.story_folded
                                 textbutton ("+ " if folded else "- ") + "Гаремы":
-                                    action ToggleSetMembership(persistent.story_folded, "Harems")
+                                    action ToggleStoryFold("Harems")
                                     alt (("Показать " if folded else "Скрыть ") if _preferences.language == "russian" else ("Show " if folded else "Hide ")) + "Гаремы"
 
                                 for key, story in ({} if folded else harems_stories).items():

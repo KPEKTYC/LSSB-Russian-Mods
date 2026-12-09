@@ -239,6 +239,7 @@ init 1171 python:
         "Home": "Дом", "Maid cafe": "Мейд-кафе", "Mall": "Торговый центр", "Nightclub": "Ночной клуб",
         "Park": "Парк", "Fancy restaurant": "Дорогой ресторан", "Water park": "Аквапарк", "Cinema": "Кинотеатр",
         "Nudist beach": "Нудистский пляж", "Pub": "Паб", "Strip club": "Стрип-клуб",
+        "Amusement park": "Парк аттракционов",
     }
 
     def _lssb_select_text(value):

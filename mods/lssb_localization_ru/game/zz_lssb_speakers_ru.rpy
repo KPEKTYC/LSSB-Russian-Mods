@@ -28,6 +28,27 @@ init 1180 python in lssb_speakers:
         "Guy in the crowd": "Парень из толпы", "Woman at the bus stop": "Женщина на остановке",
         "Man at the bus stop": "Мужчина на остановке", "Woman in the crowd": "Женщина из толпы",
         "Kitchen porter": "Посудомойщик", "Girl in the crowd": "Девушка из толпы", "Officer": "Полицейский",
+        # Added for the DLC (For A Few Waifus More, For A Fistful Of Waifu, BreeMC).
+        "Father McGuire": "Отец Макгуайр", "Customer": "Клиент", "DJ": "Диджей", "Pornstar": "Порноактёр",
+        "Drunk": "Пьяный", "Patron": "Посетитель", "Patron 1": "Первый посетитель", "Patron 2": "Второй посетитель",
+        "Bear": "Медведь", "Nurse": "Медсестра", "Dog owner": "Хозяин собаки", "Newsreader": "Ведущий новостей",
+        "bartender": "Бармен", "Mugger": "Грабитель", "Metallikea Guy": "Парень из Metallikea", "Security": "Охранник",
+        "Organiser": "Организатор", "Elf": "Эльф", "Barman": "Бармен", "Staff member": "Сотрудник",
+        "Punter": "Клиент", "Bartender": "Бармен", "Waitress": "Официантка", "Employee 1": "Первый сотрудник",
+        "Employee 2": "Второй сотрудник", "Employee 3": "Третий сотрудник", "Old Woman": "Старушка", "Old Man": "Старик",
+        "Barkeeper": "Бармен", "[hero.name] & Shawn": "[hero.name] и Шон", "Shelter staff": "Сотрудник приюта", "Josie": "Джози",
+        "Neighbour": "Соседка", "Anna and Kat": "Анна и Кэт", "Emma and Kat": "Эмма и Кэт", "fan1": "Первый поклонник",
+        "fan2": "Второй поклонник", "Random guy": "Незнакомец", "Elderly": "Пожилая дама", "Mrs. Chen": "Миссис Чен",
+        "Some guy": "Какой-то парень", "Other guy": "Другой парень", "Alan": "Алан", "Crystal": "Кристал",
+        "Unknown caller": "Неизвестный номер", "Sgt Foglio": "Сержант Фольо", "Hector": "Гектор", "Adam": "Адам",
+        "Riley": "Райли", "Kid": "Мальчишка", "Lily": "Лили", "guest1": "Первый гость",
+        "guest2": "Второй гость", "guest3": "Третий гость", "Arthur": "Артур", "Cherie, Claire & Kiara": "Шери, Клэр и Киара",
+        "Claire, Cherie & Kiara": "Клэр, Шери и Киара", "Donnie": "Донни", "Salesman": "Продавец", "Loud guy": "Громкий тип",
+        "Bollock": "Боллок", "Waiter": "Официант", "Doorman": "Охранник", "MC": "Ведущий",
+        "Policeman": "Полицейский", "News anchor": "Ведущий новостей",
+        # Added for game 26.11.
+        "Fan": "Поклонник", "Voice": "Голос", "Nick": "Ник", "Lavish": "Лавиш",
+        "Crime Boss": "Криминальный босс", "[bree.name]'s dad": "Отец [bree.name]", "[kylie.name]'s mom": "Мама [kylie.name]",
     }
     renamed = 0
 
@@ -52,7 +73,7 @@ init 1180 python in lssb_speakers:
         "Cherie": "Шери", "Claire": "Клэр", "Danny": "Дэнни", "Dwayne": "Дуэйн", "Emma": "Эмма",
         "Hanna": "Ханна", "Harmony": "Хармони", "Jack": "Джек", "Kat": "Кэт", "Kiara": "Киара",
         "Kleio": "Клео", "Kylie": "Кайли", "Lavish": "Лавиш", "Lexi": "Лекси", "Master": "Мастер",
-        "Minami": "Минами", "Morgan": "Морган", "Natalie": "Натали", "Palla": "Палла", "Reona": "Реона",
+        "Mike": "Майк", "Minami": "Минами", "Morgan": "Морган", "Natalie": "Натали", "Palla": "Палла", "Reona": "Реона",
         "Ryan": "Райан", "Samantha": "Саманта", "Sasha": "Саша", "Scottie": "Скотти", "Shawn": "Шон",
         "Shiori": "Сиори", "Victor": "Виктор", "Violaine": "Виолен",
         "Applebaum": "Эпплбаум", "Cheese": "Чиз", "Foglio": "Фольо", "Jackson": "Джексон", "Yaga": "Яга",

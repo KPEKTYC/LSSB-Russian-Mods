@@ -2912,10 +2912,6 @@ translate russian jack_event_05_7cfccb8b:
 translate russian jack_event_05_d309a67b:
     bree.say "Господи!"
 
-# ch/jack/events.rpy:1151
-translate russian jack_event_05_38f79d73:
-    bree.say "Я думала, вы просто в видеоигры собрались поиграть?"
-
 # ch/jack/events.rpy:1153
 translate russian jack_event_05_1deaeaa8:
     "Мы с Джеком одновременно оборачиваемся: [bree.name] стоит, прислонившись к дверному косяку."
@@ -3011,10 +3007,6 @@ translate russian jack_event_05_07fbcc05:
 # ch/jack/events.rpy:1186
 translate russian jack_event_05_45151906:
     mike.say "Да... нет... то есть..."
-
-# ch/jack/events.rpy:1187
-translate russian jack_event_05_cb21bc51:
-    mike.say "Слушай, давай просто поиграем в видеоигры?"
 
 # ch/jack/events.rpy:1188
 translate russian jack_event_05_75a348cf:
@@ -3324,10 +3316,6 @@ translate russian jack_event_05_bbf25616:
 translate russian jack_event_05_cc0cb61c:
     minami.say "О-о..."
 
-# ch/jack/events.rpy:1306
-translate russian jack_event_05_88f90dec:
-    minami.say "Видеоигры! Круто!"
-
 # ch/jack/events.rpy:1307
 translate russian jack_event_05_c99cfe40:
     "Услышав голос Минами, Джек сразу переключается на неё."
@@ -3468,10 +3456,6 @@ translate russian jack_event_05_be946dca:
 translate russian jack_event_05_7d34d23d:
     mike.say "У нас дома так поздравляют с победой!"
 
-# ch/jack/events.rpy:1362
-translate russian jack_event_05_0caf7a3a:
-    lexi.say "О, вы опять в видеоигры играете?"
-
 # ch/jack/events.rpy:1363
 translate russian jack_event_05_82a294ad:
     lexi.say "Можно посмотреть?"
@@ -3604,10 +3588,6 @@ translate russian jack_event_05_17c62ec8:
 translate russian jack_event_05_8a0afb1c:
     samantha.say "О..."
 
-# ch/jack/events.rpy:1413
-translate russian jack_event_05_2c98a438:
-    samantha.say "Не знала, что вы играете в видеоигры!"
-
 # ch/jack/events.rpy:1414
 translate russian jack_event_05_8f7299a3:
     samantha.say "Пойду займусь чем-нибудь в другой комнате, ладно?"
@@ -3659,10 +3639,6 @@ translate russian jack_event_05_b939f9a5:
 # ch/jack/events.rpy:1427
 translate russian jack_event_05_6d73475b:
     mike.say "Оставайся, посмотри, как мы играем друг с другом..."
-
-# ch/jack/events.rpy:1428
-translate russian jack_event_05_5fd1497e:
-    mike.say "Я... то есть в видеоигры!"
 
 # ch/jack/events.rpy:1430
 translate russian jack_event_05_0e42a2cf:

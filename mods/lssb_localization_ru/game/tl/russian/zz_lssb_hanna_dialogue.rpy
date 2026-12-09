@@ -1588,10 +1588,6 @@ translate russian hanna_date_play_arcade_intro_male_36e30f35:
 translate russian hanna_date_play_arcade_intro_male_e39b30b6:
     mike.say "Да, Ханна, я знаю, ты любишь активный отдых."
 
-# ch/hanna/date.rpy:181
-translate russian hanna_date_play_arcade_intro_male_761e4754:
-    mike.say "Но в видеоигры играют не только жирные лентяи, знаешь ли."
-
 # ch/hanna/date.rpy:182
 translate russian hanna_date_play_arcade_intro_male_d1d0baaf:
     mike.say "В некоторых нужно танцевать или бегать."
@@ -3699,10 +3695,6 @@ translate russian hanna_event_03_91d69f6f:
 # ch/hanna/events.rpy:809
 translate russian hanna_event_03_d4a70493:
     hanna.say "Ну, [lssb_hanna.hero_name()], посмотрим, так ли хороша твоя выносливость, как физическая форма."
-
-# ch/hanna/events.rpy:810
-translate russian hanna_event_03_f6f7120d:
-    "Она наклоняется, обдавая мою кожу горячим дыханием."
 
 # ch/hanna/events.rpy:813
 translate russian hanna_event_03_3fd37835:
@@ -18216,10 +18208,6 @@ translate russian hanna_give_male_005603f1:
 translate russian hanna_give_valentine_male_13b5d325:
     "Ханна нерешительно подходит ко мне."
 
-# ch/hanna/gift.rpy:42
-translate russian hanna_give_valentine_male_05c8be2b:
-    hanna.say "С Днём святого Валентина, [lssb_hanna.hero_name()]..."
-
 # ch/hanna/gift.rpy:43
 translate russian hanna_give_valentine_male_ecfab682:
     "Она вручает мне коробку шоколадных конфет."
@@ -20200,10 +20188,6 @@ translate russian hanna_talk_books_male_3b8d8ed2:
 translate russian hanna_talk_books_male_066741b7:
     mike.say "Ну, если у тебя много свободного времени, сейчас очень популярна одна фэнтезийная эпопея."
 
-# ch/hanna/talk.rpy:239
-translate russian hanna_talk_books_male_68e9093b:
-    mike.say "От первой до двенадцатой книги там сто тысяч стра..."
-
 # ch/hanna/talk.rpy:241
 translate russian hanna_talk_books_male_4595b7ee:
     hanna.say "Уф, нет уж, спасибо! Я столько не усидела бы на месте. И одновременно читать и бежать на дорожке нельзя."
@@ -20219,10 +20203,6 @@ translate russian hanna_talk_books_male_f25e9e8c:
 # ch/hanna/talk.rpy:246
 translate russian hanna_talk_books_male_b2e8c793:
     hanna.say "Наверное, было бы неплохо. Не то чтобы я уже не знала всё, что можно."
-
-# ch/hanna/talk.rpy:249
-translate russian hanna_talk_books_male_87868a11:
-    mike.say "Может, попробуешь любовные романы?"
 
 # ch/hanna/talk.rpy:250
 translate russian hanna_talk_books_male_0dbd7631:

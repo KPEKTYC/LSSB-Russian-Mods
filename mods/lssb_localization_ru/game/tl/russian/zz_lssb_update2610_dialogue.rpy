@@ -1296,294 +1296,6 @@ translate russian aletta_street_fuck_c2ce38bf:
 translate russian aletta_street_fuck_6883600f:
     "Она сама ловит такси и всю дорогу держит руку высоко у меня на бедре."
 
-# ch/aletta/events.rpy:7887
-translate russian aletta_street_fuck_4596c6d0:
-    mike.say "На колени, Алетта."
-
-# ch/aletta/events.rpy:7888
-translate russian aletta_street_fuck_dfa61f16:
-    "Она опускается без единого слова, прямо на мокрый тротуар."
-
-# ch/aletta/events.rpy:7889
-translate russian aletta_street_fuck_1284aae2:
-    "Потом заводит руки за спину, расстёгивает молнию на платье и стягивает его до талии."
-
-# ch/aletta/events.rpy:7893
-translate russian aletta_street_fuck_92d0ae98:
-    "Я едва успеваю расстегнуть ремень, как она уже зажимает меня между грудей."
-
-# ch/aletta/events.rpy:7894
-translate russian aletta_street_fuck_54846fab:
-    "Улица ещё мокрая после дождя. Я слышу, как вода хлюпает у неё под коленями всякий раз, когда она шевелится."
-
-# ch/aletta/events.rpy:7896
-translate russian aletta_street_fuck_35c63ccc:
-    "Passer-by" "Охренеть... они что, реально...?"
-
-# ch/aletta/events.rpy:7897
-translate russian aletta_street_fuck_1e8648ff:
-    "Woman" "Никому не звони. Снимай."
-
-# ch/aletta/events.rpy:7900
-translate russian aletta_street_fuck_715fa2ec:
-    "В паре метров поднимается первый телефон. Потом ещё три."
-
-# ch/aletta/events.rpy:7901
-translate russian aletta_street_fuck_173f8615:
-    "Алетта их видит. На секунду её руки замирают."
-
-# ch/aletta/events.rpy:7903
-translate russian aletta_street_fuck_945f5646:
-    aletta.say "Они меня снимают..."
-
-# ch/aletta/events.rpy:7904
-translate russian aletta_street_fuck_c8265849:
-    aletta.say "Это может увидеть кто угодно, [lssb_aletta.hero_name()]. Вообще кто угодно."
-
-# ch/aletta/events.rpy:7906
-translate russian aletta_street_fuck_c02971e9:
-    "А потом она плотнее сжимает меня грудями и не останавливается."
-
-# ch/aletta/events.rpy:7908
-translate russian aletta_street_fuck_8def3ef3:
-    "Вокруг нас поднимаются телефоны. Алетта на них даже не смотрит."
-
-# ch/aletta/events.rpy:7909
-translate russian aletta_street_fuck_e817d501:
-    "Она просто выгибает спину для камер и не сводит глаз с меня."
-
-# ch/aletta/events.rpy:7910
-translate russian aletta_street_fuck_bd63c37a:
-    "Она двигается медленно, сжимая груди и скользя ими до самого низа, а потом обратно вверх."
-
-# ch/aletta/events.rpy:7912
-translate russian aletta_street_fuck_dc4f5cb3:
-    "Каждый раз, когда головка моего члена достигает её губ, она приоткрывает их, обдаёт его дыханием и отстраняется."
-
-# ch/aletta/events.rpy:7914
-translate russian aletta_street_fuck_56e49c8f:
-    "Guy" "Везучий ублюдок."
-
-# ch/aletta/events.rpy:7915
-translate russian aletta_street_fuck_53841bad:
-    "Кто-то смеётся. Кто-то свистит."
-
-# ch/aletta/events.rpy:7916
-translate russian aletta_street_fuck_452d46b4:
-    aletta.say "Пусть смотрят. Я твоя. Пусть смотрят, как ты меня используешь."
-
-# ch/aletta/events.rpy:7917
-translate russian aletta_street_fuck_25fc5c69:
-    "Вино смягчило её голос. И всё равно это звучит как приказ."
-
-# ch/aletta/events.rpy:7920
-translate russian aletta_street_fuck_ea26d320:
-    "Долго я не продержусь — не тогда, когда половина улицы смотрит, как она это делает."
-
-# ch/aletta/events.rpy:7921
-translate russian aletta_street_fuck_3ab5264e:
-    mike.say "Алетта... я почти."
-
-# ch/aletta/events.rpy:7923
-translate russian aletta_street_fuck_96ba61d8:
-    aletta.say "Тогда стреляй в меня, как в мишень. У них всех на глазах."
-
-# ch/aletta/events.rpy:7926
-translate russian aletta_street_fuck_54a89d79:
-    "Я кончаю ей между грудей, и сперма выстреливает ей на грудь и подбородок."
-
-# ch/aletta/events.rpy:7929
-translate russian aletta_street_fuck_277724c8:
-    "Толпа взрывается, будто только что забили гол."
-
-# ch/aletta/events.rpy:7930
-translate russian aletta_street_fuck_c96d7519:
-    "Алетта остаётся стоять на коленях посреди всего этого — раскрасневшаяся, вся в каплях и очень довольная собой."
-
-# ch/aletta/events.rpy:7935
-translate russian aletta_street_fuck_898f9d59:
-    "У обочины припаркована машина — длинная, низкая, капот ещё усеян каплями дождя."
-
-# ch/aletta/events.rpy:7936
-translate russian aletta_street_fuck_5b90c486:
-    "Я поднимаю Алетту за запястье, и она позволяет мне подвести её прямо к машине."
-
-# ch/aletta/events.rpy:7937
-translate russian aletta_street_fuck_7b1762d3:
-    "Она садится на капот, сбрасывает платье с лодыжек и откидывается назад."
-
-# ch/aletta/events.rpy:7938
-translate russian aletta_street_fuck_88b66b74:
-    "Woman" "Боже мой, это ведь даже не их машина."
-
-# ch/aletta/events.rpy:7945
-translate russian aletta_street_fuck_23ecba1f:
-    "Она насквозь мокрая. Я одним толчком вхожу в неё до упора, и она ахает, глядя в небо."
-
-# ch/aletta/events.rpy:7947
-translate russian aletta_street_fuck_f8d72cce:
-    "Металл скрипит под ней при каждом моём движении."
-
-# ch/aletta/events.rpy:7949
-translate russian aletta_street_fuck_2c1a28de:
-    aletta.say "Сильнее, [lssb_aletta.hero_name()]. Покажи им."
-
-# ch/aletta/events.rpy:7952
-translate russian aletta_street_fuck_12c0da47:
-    "Passer-by" "Кто-нибудь это остановит? Нет? Ну ладно."
-
-# ch/aletta/events.rpy:7953
-translate russian aletta_street_fuck_234ec067:
-    "Толпа перестала делать вид, что проходит мимо. Люди стоят полукругом вокруг машины, подняв телефоны, освещённые уличными фонарями."
-
-# ch/aletta/events.rpy:7955
-translate russian aletta_street_fuck_a4e33e37:
-    "Она притягивает меня за воротник и целует — жадно, будто ей нужно за что-то держаться, пока все они смотрят."
-
-# ch/aletta/events.rpy:7956
-translate russian aletta_street_fuck_da5bb140:
-    "Каждый раз, когда кто-то подбадривает нас, она сжимается вокруг меня."
-
-# ch/aletta/events.rpy:7959
-translate russian aletta_street_fuck_088b091b:
-    aletta.say "Они все узнают... завтра они все узнают..."
-
-# ch/aletta/events.rpy:7961
-translate russian aletta_street_fuck_183f3c6a:
-    mike.say "Не понимаю чего?"
-
-# ch/aletta/events.rpy:7963
-translate russian aletta_street_fuck_aa824b3d:
-    aletta.say "Что я твоя. Не останавливайся."
-
-# ch/aletta/events.rpy:7967
-translate russian aletta_street_fuck_ae9621dd:
-    aletta.say "Их больше... сегодня их больше..."
-
-# ch/aletta/events.rpy:7969
-translate russian aletta_street_fuck_333df7dd:
-    "Судя по голосу, её это приводит в восторг."
-
-# ch/aletta/events.rpy:7971
-translate russian aletta_street_fuck_8a575736:
-    "Я хватаю её за бёдра и вколачиваюсь в неё, и машина раскачивается на рессорах."
-
-# ch/aletta/events.rpy:7977
-translate russian aletta_street_fuck_e2f3dbfe:
-    aletta.say "А... а... [lssb_aletta.hero_name()]... я не могу... они смотрят на меня..."
-
-# ch/aletta/events.rpy:7978
-translate russian aletta_street_fuck_602d0acd:
-    "Её глаза закатываются, язык высовывается, и слова у неё кончаются совсем."
-
-# ch/aletta/events.rpy:7979
-translate russian aletta_street_fuck_83a6603b:
-    aletta.say "Не... не останавливайся... пожалуйста... пожалуйста..."
-
-# ch/aletta/events.rpy:7980
-translate russian aletta_street_fuck_920e4c8a:
-    "Кто-то в первых рядах толпы даже отступает на шаг."
-
-# ch/aletta/events.rpy:7984
-translate russian aletta_street_fuck_18ccae08:
-    "Алетта смотрит мимо меня, на толпу."
-
-# ch/aletta/events.rpy:7985
-translate russian aletta_street_fuck_919e0d0f:
-    aletta.say "Он уже вошёл? Я едва чувствую."
-
-# ch/aletta/events.rpy:7986
-translate russian aletta_street_fuck_d720c9b1:
-    "Несколько человек смеются. Она их не останавливает."
-
-# ch/aletta/events.rpy:7989
-translate russian aletta_street_fuck_8aae830b:
-    "Алетта издаёт долгий, громкий стон — по большей части для телефонов."
-
-# ch/aletta/events.rpy:7991
-translate russian aletta_street_fuck_f3e5be10:
-    "Хорошее представление. Толпа, по крайней мере, верит."
-
-# ch/aletta/events.rpy:7994
-translate russian aletta_street_fuck_a9ff720c:
-    "Её стоны становятся громче и теряют форму, пока она не начинает вскрикивать при каждом толчке."
-
-# ch/aletta/events.rpy:7995
-translate russian aletta_street_fuck_a90f0518:
-    "А потом она кончает — прямо на капоте, на глазах у всей улицы."
-
-# ch/aletta/events.rpy:8001
-translate russian aletta_street_fuck_5fdd3843:
-    "В последний момент я выхожу и кончаю ей на живот и грудь."
-
-# ch/aletta/events.rpy:8003
-translate russian aletta_street_fuck_9ff76534:
-    "Толпа ликует. Алетта лежит и позволяет им заснять каждую каплю."
-
-# ch/aletta/events.rpy:8009
-translate russian aletta_street_fuck_8fb29034:
-    "Я не выхожу. Я кончаю глубоко в неё, и она хватает меня за запястье слишком поздно."
-
-# ch/aletta/events.rpy:8012
-translate russian aletta_street_fuck_c4228740:
-    aletta.say "[lssb_aletta.hero_name()]! Не внутрь, не здесь, я же не..."
-
-# ch/aletta/events.rpy:8013
-translate russian aletta_street_fuck_03d70855:
-    "Она так и не заканчивает фразу. Толпа всё равно слишком шумит."
-
-# ch/aletta/events.rpy:8017
-translate russian aletta_street_fuck_0ac47929:
-    "Алетта скрещивает лодыжки у меня за спиной и удерживает меня, пока я кончаю в неё."
-
-# ch/aletta/events.rpy:8019
-translate russian aletta_street_fuck_af0ba707:
-    "Всё это время она смотрит мне в глаза, будто толпы вовсе нет."
-
-# ch/aletta/events.rpy:8022
-translate russian aletta_street_fuck_0c4c2b67:
-    "Я кончаю глубоко в неё, и она обвивает меня ногами, чтобы удержать."
-
-# ch/aletta/events.rpy:8024
-translate russian aletta_street_fuck_fb0e83c3:
-    "Толпа ревёт. Она, кажется, этого даже не слышит."
-
-# ch/aletta/events.rpy:8026
-translate russian aletta_street_fuck_4e8015e0:
-    "Какое-то время никто из нас не шевелится."
-
-# ch/aletta/events.rpy:8029
-translate russian aletta_street_fuck_cf9ac611:
-    "Где-то дальше по улице коротко взвывает сирена."
-
-# ch/aletta/events.rpy:8030
-translate russian aletta_street_fuck_31c90f9c:
-    "Толпа разбегается, и мы тоже."
-
-# ch/aletta/events.rpy:8035
-translate russian aletta_street_fuck_f6c46be4:
-    "Через два квартала Алетта уже босиком: туфли в одной руке, а другой она придерживает платье."
-
-# ch/aletta/events.rpy:8038
-translate russian aletta_street_fuck_7f56be1a:
-    aletta.say "Будут видео, [lssb_aletta.hero_name()]."
-
-# ch/aletta/events.rpy:8040
-translate russian aletta_street_fuck_eddb6e5b:
-    mike.say "Наверное, много."
-
-# ch/aletta/events.rpy:8042
-translate russian aletta_street_fuck_4665ce59:
-    aletta.say "Хорошо."
-
-# ch/aletta/events.rpy:8046
-translate russian aletta_street_fuck_1e811ae3:
-    aletta.say "В следующий раз я хочу толпу побольше."
-
-# ch/aletta/events.rpy:8048
-translate russian aletta_street_fuck_ac8e2c71:
-    "Не могу понять, шутит она или нет."
-
 # ch/aletta/fuck.rpy:446
 translate russian aletta_fuck_date_assplay_aaba0dba:
     "Я вынимаю палец из её киски и вставляю на его место вибратор."
@@ -8180,10 +7892,6 @@ translate russian bree_love_2_male_d01b5582:
 translate russian bree_love_4_male_9b743333:
     mike.say "Мне надо кое в чём признаться, [bree.callname]..."
 
-# ch/bree/chat.rpy:454
-translate russian bree_good_sweet_talk_male_75b66eef:
-    mike.say "Обожаю играть с тобой в видеоигры, [bree.callname]."
-
 # ch/bree/chat.rpy:459
 translate russian bree_good_sweet_talk_male_876b8350:
     mike.say "Отлично выглядишь сегодня, [bree.callname]. Очень сексуально!"
@@ -8223,10 +7931,6 @@ translate russian bree_mad_condom_d028409c:
 # ch/bree/condom.rpy:108
 translate russian bree_mad_condom_c9f6b3a2:
     mike.say "Серьёзно, [bree.callname]?"
-
-# ch/bree/date.rpy:2
-translate russian bree_date_intro_valentine_male_667daab7:
-    mike.say "Счастливого Дня святого Валентина, [bree.callname]!"
 
 # ch/bree/date.rpy:8
 translate russian bree_date_intro_valentine_male_c52b4395:
@@ -9495,10 +9199,6 @@ translate russian bree_fuck_date_beach_4f1db9fb:
 # ch/bree/fuck.rpy:420
 translate russian bree_fuck_date_beach_5fdf7a85:
     "Как будто тона её голоса было мало, чтобы до меня дошёл истинный смысл её слов, [bree.name] протягивает руку и гладит мой стояк, который к этому моменту мучительно хорошо виден всему пляжу."
-
-# ch/bree/fuck.rpy:443
-translate russian bree_fuck_date_beach_8f6c09c1:
-    "Она берёт мой член и резко пригибает его вниз, а потом отпускает, и он пружинит обратно."
 
 # ch/bree/fuck.rpy:517
 translate russian bree_hottub_sex_male_74d8a8dc:
@@ -13308,82 +13008,6 @@ translate russian cassidy_fuck_beach_c1f9eb4f:
 translate russian cassidy_fuck_beach_027326c8:
     "Но, просидев рядом с голой Кэссиди всё утро, я только о сексе и думаю!"
 
-# ch/cassidy/fuck.rpy:346
-translate russian cassidy_fuck_beach_a23978b0:
-    "Снимать нам обоим нечего, так что я просто перекатываюсь по полотенцу и тянусь к ней."
-
-# ch/cassidy/fuck.rpy:378
-translate russian cassidy_fuck_beach_0c1ce32b:
-    "В лунном свете она иногда превращается в один лишь силуэт."
-
-# ch/cassidy/fuck.rpy:379
-translate russian cassidy_fuck_beach_a3fc503d:
-    "Но тут за её спиной волна ловит отблеск, и я снова её вижу."
-
-# ch/cassidy/fuck.rpy:399
-translate russian cassidy_fuck_beach_70a14c70:
-    cassidy.say "Луна... я не вижу... это ты... везде только ты..."
-
-# ch/cassidy/fuck.rpy:401
-translate russian cassidy_fuck_beach_2bf846f2:
-    cassidy.say "Солнце... я не вижу... это ты... везде только ты..."
-
-# ch/cassidy/fuck.rpy:402
-translate russian cassidy_fuck_beach_2e1dd58c:
-    "Она покачивается на мне, будто её несёт прилив, рот приоткрыт, она хватает ртом воздух, глядя в небо."
-
-# ch/cassidy/fuck.rpy:409
-translate russian cassidy_fuck_beach_3c501967:
-    cassidy.say "Я могла бы сейчас быть в клубе. Даже море делает для меня больше, чем ты."
-
-# ch/cassidy/fuck.rpy:411
-translate russian cassidy_fuck_beach_f141cb84:
-    cassidy.say "Я могла бы сейчас быть в клубе. Даже солнцезащитный крем делает для меня больше, чем ты."
-
-# ch/cassidy/fuck.rpy:412
-translate russian cassidy_fuck_beach_ebc81a54:
-    "Она скрещивает руки на груди и ждёт, когда я закончу."
-
-# ch/cassidy/fuck.rpy:414
-translate russian cassidy_fuck_beach_f826e9ec:
-    cassidy.say "Чудесно. Очень живописно."
-
-# ch/cassidy/fuck.rpy:415
-translate russian cassidy_fuck_beach_832be0e2:
-    "Всё это время она не сводит глаз с моря."
-
-# ch/cassidy/fuck.rpy:417
-translate russian cassidy_fuck_beach_8c82b3a1:
-    cassidy.say "О, как же... чудесно... здесь... с тобой..."
-
-# ch/cassidy/fuck.rpy:418
-translate russian cassidy_fuck_beach_975f7dec:
-    "Говоря это, она любуется горизонтом."
-
-# ch/cassidy/fuck.rpy:420
-translate russian cassidy_fuck_beach_4b995633:
-    cassidy.say "Он вообще внутри? Я встречалась со спортсменами, [lssb_cassidy.hero_name()]. Это просто смешно."
-
-# ch/cassidy/fuck.rpy:421
-translate russian cassidy_fuck_beach_ab9f0ca9:
-    "Она перестаёт двигать бёдрами и щурится на горизонт, умирая от скуки."
-
-# ch/cassidy/fuck.rpy:423
-translate russian cassidy_fuck_beach_5e2c7abd:
-    cassidy.say "Мм. Шикарный вид. Давай быстрее, я сгораю."
-
-# ch/cassidy/fuck.rpy:441
-translate russian cassidy_fuck_beach_7d0c658b:
-    "Кэссиди просто пережидает, стряхивая песок с бедра."
-
-# ch/cassidy/fuck.rpy:443
-translate russian cassidy_fuck_beach_06fe53b6:
-    "Кэссиди просто пережидает, прикрывая глаза рукой от солнца."
-
-# ch/cassidy/fuck.rpy:445
-translate russian cassidy_fuck_beach_684a824c:
-    "Когда я заканчиваю, она смотрит на меня сверху вниз так, будто я что-то пролил на её полотенце."
-
 # ch/cassidy/fuck.rpy:741
 translate russian cassidy_missionary_916d6b51:
     "Я пристёгиваю поводок к ошейнику Кэссиди и наматываю другой конец на руку."
@@ -16135,70 +15759,6 @@ translate russian emma_fuck_beach_e27cb126:
 # ch/emma/fuck.rpy:3868
 translate russian emma_fuck_beach_f85bd27f:
     "Но солнце на её обнажённой коже идеально подчёркивает изгибы фигуры."
-
-# ch/emma/fuck.rpy:3968
-translate russian emma_fuck_beach_a929111f:
-    "Сначала я провожу пальцами по её киске, будто направляюсь именно туда."
-
-# ch/emma/fuck.rpy:4081
-translate russian emma_fuck_beach_4e43616a:
-    emma.say "Волны... волны внутри... я не... не чувствую ног..."
-
-# ch/emma/fuck.rpy:4082
-translate russian emma_fuck_beach_985941fa:
-    "Она откидывается на меня, бормоча что-то небу, а к её дрожащим бёдрам прилип песок."
-
-# ch/emma/fuck.rpy:4083
-translate russian emma_fuck_beach_3e1880d4:
-    "Я кончаю сразу за ней, держась за неё изо всех сил."
-
-# ch/emma/fuck.rpy:4087
-translate russian emma_fuck_beach_a7d9495b:
-    emma.say "...И вот оно! Ага. Сильный."
-
-# ch/emma/fuck.rpy:4088
-translate russian emma_fuck_beach_beed84bd:
-    "Она оглядывает пустой пляж, будто надеется, что никто не слышал, как неубедительно это прозвучало."
-
-# ch/emma/fuck.rpy:4089
-translate russian emma_fuck_beach_8f4a933a:
-    "Она всё ещё стонет во весь голос, когда я и сам подхожу к краю."
-
-# ch/emma/fuck.rpy:4167
-translate russian emma_fuck_beach_02f19e23:
-    "Мы оба уже голые, так что мне остаётся только пристроиться."
-
-# ch/emma/fuck.rpy:4221
-translate russian emma_fuck_beach_57266e14:
-    "И её тело делает то же самое."
-
-# ch/emma/fuck.rpy:4300
-translate russian emma_fuck_beach_6960ab57:
-    emma.say "Песок... я вся в песке... плевать... на всё плевать..."
-
-# ch/emma/fuck.rpy:4302
-translate russian emma_fuck_beach_f7158f4b:
-    emma.say "Обгорю... я же обгорю... плевать... на всё плевать..."
-
-# ch/emma/fuck.rpy:4303
-translate russian emma_fuck_beach_d551de8f:
-    "Её слова путаются ещё сильнее, пока от них не остаются лишь обрывки моего имени, брошенные морю."
-
-# ch/emma/fuck.rpy:4304
-translate russian emma_fuck_beach_e5c6af9f:
-    "Больше ничего и не нужно. Я тоже кончаю."
-
-# ch/emma/fuck.rpy:4308
-translate russian emma_fuck_beach_32a6d861:
-    emma.say "О! О-о-ох! Ммм, да, это было... идеально, [lssb_emma.hero_name()]."
-
-# ch/emma/fuck.rpy:4309
-translate russian emma_fuck_beach_c434e9d9:
-    "Она говорит это, крепко зажмурившись, — так же она читает вслух страшные места в манге."
-
-# ch/emma/fuck.rpy:4310
-translate russian emma_fuck_beach_b8e3480e:
-    "А потом я всё равно чувствую, как накатывает мой собственный оргазм."
 
 # ch/emma/reactions.rpy:589
 translate russian emma_life_sick_male_b6e27022:
@@ -20264,10 +19824,6 @@ translate russian home_harem_girls_couch_fun_aebc93dc:
 translate russian home_harem_girls_couch_fun_d4573f0c:
     "Потом я кладу пульты на пол и тихонько возвращаюсь на своё место у двери."
 
-# ch/harems/home/events/home_harem_common.rpy:351
-translate russian home_harem_compare_bellies_5a02ea1c:
-    minami.say "Не терпится с ними познакомиться, да, [lssb_minami.hero_name()]!"
-
 # ch/harems/home/events/home_harem_common.rpy:476
 translate russian bree_lexi_minami_samantha_sasha_propose_male_70a24c40:
     minami.say "[lssb_minami.hero_name()], ты что, спятил?"
@@ -21043,10 +20599,6 @@ translate russian bree_minami_samantha_sasha_male_ending_661b33e0:
 # ch/harems/home/events/home_harem_samantha.rpy:3757
 translate russian bree_minami_samantha_sasha_male_ending_8444bbda:
     minami.say "[lssb_minami.hero_name()] со мной, как я всегда и хотела."
-
-# ch/harems/home/events/home_harem_samantha.rpy:3999
-translate russian tv_bj_bree_samantha_sasha_ea1ff99e:
-    mike.say "Я просто смотрел телевизор, [bree.callname]."
 
 # ch/harems/home/events/home_harem_xmas_party.rpy:124
 translate russian xmas_party_snacks_eec9c8c9:
@@ -22231,10 +21783,6 @@ translate russian kleio_concert_naked_a8557962:
 # ch/harems_full/band/events.rpy:4078
 translate russian naked_gig_2cefcdde:
     kleio.say "Смотри у меня, [lssb_kleio.hero_name()]..."
-
-# ch/harems_full/band/events.rpy:4339
-translate russian naked_gig_ee953947:
-    kleio.say "Некогда объяснять, [lssb_kleio.hero_name()]..."
 
 # ch/harems_full/college/events.rpy:101
 translate russian science_project_01_b5da7399:
@@ -24447,10 +23995,6 @@ translate russian morgan_kleio_event_05_2946dc59:
 # ch/harems_full/pixie/events.rpy:1110
 translate russian morgan_kleio_event_05_19ef20ec:
     kleio.say "Господи, [lssb_kleio.hero_name()]..."
-
-# ch/harems_full/pixie/events.rpy:1140
-translate russian morgan_kleio_event_05_a8d8c11b:
-    morgan.say "Так, [lssb_morgan.hero_name()]. Помнишь гримёрку? На свадьбе?"
 
 # ch/harems_full/pixie/events.rpy:1154
 translate russian morgan_kleio_event_05_ce308b4c:
@@ -29752,10 +29296,6 @@ translate russian fuck_kylie_jail_2_98b9b916:
 translate russian fuck_kylie_jail_2_c781d15a:
     kylie.say "Они думают, что эти решётки держат меня взаперти. А они просто держат всех остальных подальше от тебя."
 
-# ch/kylie/fuck.rpy:2325
-translate russian fuck_kylie_jail_2_7828a5c1:
-    "Кайли присасывается ко мне, словно пиявка, не отпуская ни на секунду."
-
 # ch/kylie/fuck.rpy:2433
 translate russian kylie_university_blowjob_e5f30753:
     "Каждый приглушённый шаг в коридоре вызывает у меня новый приступ паники."
@@ -33427,34 +32967,6 @@ translate russian minami_fuck_date_beach_3e4be9a2:
 # ch/minami/fuck.rpy:136
 translate russian minami_fuck_date_beach_5351704b:
     minami.say "О-о... Как мило, [lssb_minami.hero_name()]!"
-
-# ch/minami/fuck.rpy:147
-translate russian minami_fuck_date_beach_9a7e0dcf:
-    "И я знаю, что она прекрасно видит, что со мной творит!"
-
-# ch/minami/fuck.rpy:150
-translate russian minami_fuck_date_beach_58cb90e1:
-    minami.say "Ну же, [lssb_minami.hero_name()], чего ждёшь?"
-
-# ch/minami/fuck.rpy:173
-translate russian minami_fuck_date_beach_71489e70:
-    minami.say "Вот так, [lssb_minami.hero_name()]..."
-
-# ch/minami/fuck.rpy:206
-translate russian minami_fuck_date_beach_88d054e1:
-    minami.say "[lssb_minami.hero_name()]..."
-
-# ch/minami/fuck.rpy:230
-translate russian minami_fuck_date_beach_f3213294:
-    "Я кладу руку на её округлый живот, ещё хранящий дневное тепло, и она накрывает её своей."
-
-# ch/minami/fuck.rpy:233
-translate russian minami_fuck_date_beach_0472c0ba:
-    minami.say "М-м-м... лучший день на пляже в нашей жизни, [lssb_minami.hero_name()]. У всех троих."
-
-# ch/minami/fuck.rpy:244
-translate russian minami_fuck_date_beach_dd4fc917:
-    "Может, теперь получится просто расслабиться и ничего не делать — только слушать волны."
 
 # ch/minami/fuck.rpy:346
 translate russian minami_fuck_date_intro_male_93270dc7:
@@ -37704,50 +37216,6 @@ translate russian morgan_fuck_nightclub_3eddc174:
 translate russian morgan_fuck_nightclub_d7e6486e:
     morgan.say "Только не смейся надо мной, ладно? Обещаешь?"
 
-# ch/morgan/fuck.rpy:390
-translate russian morgan_fuck_nightclub_7eedbc6b:
-    morgan.say "Давай вниз и вылижи меня, чувак. Не заставляй ждать!"
-
-# ch/morgan/fuck.rpy:400
-translate russian morgan_fuck_nightclub_2867c59c:
-    morgan.say "Ты бы... поласкал меня ртом, [lssb_morgan.hero_name()]? Я столько об этом думала."
-
-# ch/morgan/fuck.rpy:476
-translate russian morgan_fuck_nightclub_6ee429da:
-    morgan.say "Бля... да... чего бы ты от меня ни хотел, [lssb_morgan.hero_name()], просто бери!"
-
-# ch/morgan/fuck.rpy:478
-translate russian morgan_fuck_nightclub_bee26932:
-    morgan.say "Ах, чёрт... скажи мне молчать, и я буду молчать... только не останавливайся, [lssb_morgan.hero_name()]..."
-
-# ch/morgan/fuck.rpy:480
-translate russian morgan_fuck_nightclub_96a5fafb:
-    morgan.say "Ох... я буду такой хорошей, [lssb_morgan.hero_name()]... я сделаю что угодно... только продолжай!"
-
-# ch/morgan/fuck.rpy:482
-translate russian morgan_fuck_nightclub_867f90e4:
-    morgan.say "Ох-х... я так хочу потом тоже доставить тебе удовольствие, [lssb_morgan.hero_name()]... обещаю..."
-
-# ch/morgan/fuck.rpy:484
-translate russian morgan_fuck_nightclub_28c70930:
-    morgan.say "Ах... я твоя, [lssb_morgan.hero_name()]... используй меня, потом используй мой рот, что захочешь..."
-
-# ch/morgan/fuck.rpy:487
-translate russian morgan_fuck_nightclub_53d4e627:
-    morgan.say "О, бля, да, вот здесь!"
-
-# ch/morgan/fuck.rpy:488
-translate russian morgan_fuck_nightclub_fac5e9f4:
-    morgan.say "Только посмей остановиться, чувак!"
-
-# ch/morgan/fuck.rpy:491
-translate russian morgan_fuck_nightclub_9b0c4ed6:
-    morgan.say "Лижи меня — вот так!"
-
-# ch/morgan/fuck.rpy:496
-translate russian morgan_fuck_nightclub_b5a633b2:
-    morgan.say "Ох-х... [lssb_morgan.hero_name()], это... это потрясающе!"
-
 # ch/morgan/fuck.rpy:632
 translate russian morgan_fuck_date_intro_male_58dffc99:
     morgan.say "Ого, чувак..."
@@ -41576,17 +41044,9 @@ translate russian morgan_give_valentine_male_cbcb6a2d:
 translate russian morgan_give_valentine_male_fc791aa2:
     "Она швыряет мне в грудь коробку конфет и пожимает плечами, будто весь этот праздник слегка нелеп."
 
-# ch/morgan/gift.rpy:78
-translate russian morgan_give_valentine_male_81c5e0ac:
-    morgan.say "С Днём святого Валентина, [lssb_morgan.hero_name()]. Да-да, я сделала эту штуку."
-
 # ch/morgan/gift.rpy:80
 translate russian morgan_give_valentine_male_8e4af83f:
     "Она бросает мне коробку конфет, делая вид, что ничего особенного, но сдержать лёгкую улыбку у неё не выходит."
-
-# ch/morgan/gift.rpy:83
-translate russian morgan_give_valentine_male_f35b6287:
-    morgan.say "С Днём святого Валентина... Для меня всё это как-то в новинку, ясно?"
 
 # ch/morgan/gift.rpy:85
 translate russian morgan_give_valentine_male_04f4cb76:
@@ -41595,10 +41055,6 @@ translate russian morgan_give_valentine_male_04f4cb76:
 # ch/morgan/gift.rpy:90
 translate russian morgan_give_valentine_male_59e5a343:
     "Она почти робко протягивает коробку конфет и смотрит, как я её приму."
-
-# ch/morgan/gift.rpy:93
-translate russian morgan_give_valentine_male_57c3415e:
-    morgan.say "С Днём святого Валентина, [lssb_morgan.hero_name()]! Я специально взяла твои любимые."
 
 # ch/morgan/gift.rpy:95
 translate russian morgan_give_valentine_male_a38ca4f1:
@@ -44704,10 +44160,6 @@ translate russian samantha_event_D05B_e0dabaad:
 translate russian samantha_event_D05B_8e3f7ef9:
     "Сэм делает там с десяток жёстких толчков, а потом возвращается к её попке."
 
-# ch/samantha/events.rpy:7720
-translate russian samantha_event_D05B_5b26dde1:
-    "Я передаю Сэм хлыст, который принёс с собой. Я говорю «хлыст», но это скорее стек для верховой езды."
-
 # ch/samantha/events.rpy:7722
 translate russian samantha_event_D05B_56fddebd:
     "Она не теряет времени и опускает его на ягодицы Натали."
@@ -45644,50 +45096,6 @@ translate russian samantha_fuck_date_beach_02dbdee6:
 translate russian samantha_fuck_date_beach_aedc5b5b:
     samantha.say "Я всегда хотела сделать это под луной."
 
-# ch/samantha/fuck.rpy:4849
-translate russian samantha_fuck_date_beach_ec8ee1f7:
-    "Я киваю — член у меня уже встаёт — и проверяю, нет ли кого поблизости."
-
-# ch/samantha/fuck.rpy:4860
-translate russian samantha_fuck_date_beach_30c0bec1:
-    "Между нами нет ничего, кроме тёплого вечернего воздуха, и я опускаюсь на Сэм."
-
-# ch/samantha/fuck.rpy:4897
-translate russian samantha_fuck_date_beach_71445b27:
-    "Луна уже высоко, и прилив подбирается всё ближе."
-
-# ch/samantha/fuck.rpy:4945
-translate russian samantha_fuck_date_beach_b3f64d23:
-    "Отблеск луны на воде."
-
-# ch/samantha/fuck.rpy:4956
-translate russian samantha_fuck_date_beach_c42b6c69:
-    "Взять хотя бы сегодняшний вечер: идеальная тёплая ночь для пляжа."
-
-# ch/samantha/fuck.rpy:4963
-translate russian samantha_fuck_date_beach_f25bd018:
-    "И едва ли она может что-то поделать с тем, как чертовски хорошо выглядит совсем без одежды."
-
-# ch/samantha/fuck.rpy:4972
-translate russian samantha_fuck_date_beach_b3ce05eb:
-    "И, найдя укромный, но залитый лунным светом уголок, занимаю его."
-
-# ch/samantha/fuck.rpy:4979
-translate russian samantha_fuck_date_beach_9626eb07:
-    "Сэм ложится на спину и беззаботно смотрит на звёзды."
-
-# ch/samantha/fuck.rpy:5087
-translate russian samantha_fuck_date_beach_d45383af:
-    "Я и так уже голый, как и она, так что меня ничто не задерживает."
-
-# ch/samantha/fuck.rpy:5130
-translate russian samantha_fuck_date_beach_2b759685:
-    "И я вижу, как её голая грудь расплющена под ней."
-
-# ch/samantha/fuck.rpy:5131
-translate russian samantha_fuck_date_beach_b0bf211b:
-    "Я представляю, как её соски с каждым толчком тащатся по тёплому песку!"
-
 # ch/samantha/reactions.rpy:513
 translate russian samantha_life_fitness_male_f4c844bc:
     samantha.say "Ты в последнее время выглядишь очень горячо, [lssb_samantha.hero_name()], и я уже давно на тебя пялюсь."
@@ -46163,22 +45571,6 @@ translate russian sasha_fuck_beach_18bf072c:
 # ch/sasha/fuck.rpy:715
 translate russian sasha_fuck_beach_331f05e0:
     "Потом она отпускает её, и грудь гордо торчит, а соски затвердели на морском ветру."
-
-# ch/sasha/fuck.rpy:730
-translate russian sasha_fuck_beach_aa0113a5:
-    "Кажется, она сохранила каждую крупицу дневного тепла, которая коснулась её кожи."
-
-# ch/sasha/fuck.rpy:738
-translate russian sasha_fuck_beach_f54d02e6:
-    "Я провожу ладонями по голым бёдрам Саши, к коже которых ещё прилип песок."
-
-# ch/sasha/fuck.rpy:756
-translate russian sasha_fuck_beach_4c08d98e:
-    "Может быть, всё дело в тёплой ночи и в том, что мы лежим под звёздами."
-
-# ch/sasha/fuck.rpy:799
-translate russian sasha_fuck_beach_c18c988b:
-    "И мы именно это и делаем, радуясь тому, что тёплый морской бриз сушит наши обнажённые тела."
 
 # ch/sasha/fuck.rpy:1623
 translate russian sasha_beads_play_7e1ec631:
@@ -48532,18 +47924,6 @@ translate russian shiori_fuck_beach_29788530:
 translate russian shiori_fuck_beach_9310b52d:
     "Я опускаю взгляд и вижу, что она пялится на мой пах, разглядывая член, который у всех на виду наливается."
 
-# ch/shiori/fuck.rpy:128
-translate russian shiori_fuck_beach_e1f30ea5:
-    "Она заводит руку назад и раздвигает себя, открывая мне всё."
-
-# ch/shiori/fuck.rpy:134
-translate russian shiori_fuck_beach_719d4998:
-    "Поднявшись на колени, я почти набрасываюсь на попку Сиори."
-
-# ch/shiori/fuck.rpy:195
-translate russian shiori_fuck_beach_7579e209:
-    "Немного попадает ей в волосы и путается в прядях на затылке."
-
 # ch/shiori/fuck.rpy:223
 translate russian shiori_hottub_sex_male_cde11a85:
     "В конце концов Сиори раздевается в стороне, не позволяя мне смотреть."
@@ -49032,17 +48412,9 @@ translate russian shiori_fuck_office_reverse_3de4626d:
 translate russian shiori_fuck_office_reverse_b551528d:
     shiori.say "Это было убедительно? Прости. С тобой всё равно правда очень хорошо."
 
-# ch/shiori/fuck.rpy:3423
-translate russian shiori_fuck_office_spank_6b8929f2:
-    "Я лезу в ящик за плёткой. Говорю «плёткой», но это скорее стек."
-
 # ch/shiori/fuck.rpy:3426
 translate russian shiori_fuck_office_spank_b78739f3:
     "Сиори оглядывается через плечо, и я вижу, как при виде неё у неё распахиваются глаза."
-
-# ch/shiori/fuck.rpy:3427
-translate russian shiori_fuck_office_spank_66bdc5d1:
-    "Зная, что она нервничает из-за кнута, я не теряю времени."
 
 # ch/shiori/fuck.rpy:3431
 translate russian shiori_fuck_office_spank_e83a9ffe:
@@ -58264,10 +57636,6 @@ translate russian minami_pet_request_c81d7430:
 translate russian minami_pet_request_b25b4251:
     minami.say "Братик. Гипотетический вопрос."
 
-# ev/pets_extra.rpy:250
-translate russian minami_pet_request_ab34bbd5:
-    mike.say "После этих двух слов ещё ни разу ничего хорошего не случалось."
-
 # ev/pets_extra.rpy:252
 translate russian minami_pet_request_79a017e9:
     minami.say "Если бы человек захотел завести питомца — гипотетически, — что бы ты сказал?"
@@ -58283,10 +57651,6 @@ translate russian minami_pet_request_eea853d9:
 # ev/pets_extra.rpy:256
 translate russian minami_pet_request_ee7e2344:
     "На экране — зверь размером примерно с журнальный столик; он сидит в надувном бассейне с выражением глубочайшего и абсолютного умиротворения."
-
-# ev/pets_extra.rpy:257
-translate russian minami_pet_request_0d960ebb:
-    mike.say "...На что я смотрю."
 
 # ev/pets_extra.rpy:259
 translate russian minami_pet_request_b94b135d:
@@ -58407,10 +57771,6 @@ translate russian minami_pet_request_9d428420:
 # ev/pets_extra.rpy:307
 translate russian minami_pet_request_bc64d126:
     minami.say "Но..."
-
-# ev/pets_extra.rpy:308
-translate russian minami_pet_request_9e7985ce:
-    mike.say "Никаких «но». Ответ — нет."
 
 # ev/pets_extra.rpy:310
 translate russian minami_pet_request_c054bfcf:

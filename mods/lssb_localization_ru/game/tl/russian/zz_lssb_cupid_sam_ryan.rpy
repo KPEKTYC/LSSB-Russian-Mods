@@ -93,26 +93,17 @@ translate russian cupid_sam_ryan_event_01_4314acf0:
 translate russian cupid_sam_ryan_event_01_6909a59d:
     samantha.say "Так вот..."
 
-translate russian cupid_sam_ryan_event_01_a11a5f26:
-    samantha.say "Мы пришли забрать с чердака оставшиеся вещи, помнишь?"
-
 translate russian cupid_sam_ryan_event_01_2e54a0e0:
     "Сэм смотрит на меня так, будто теперь я должен пригласить их в дом."
 
 translate russian cupid_sam_ryan_event_01_1966abdb:
     "Но в ответ получает лишь недоумённый взгляд."
 
-translate russian cupid_sam_ryan_event_01_e85daad8:
-    mike.say "Вещи с чердака?"
-
 translate russian cupid_sam_ryan_event_01_ad85af93:
     mike.say "Вы же вроде уже всё забрали?"
 
 translate russian cupid_sam_ryan_event_01_1e273b82:
     "Теперь недоумевает Сэм."
-
-translate russian cupid_sam_ryan_event_01_b52cd3f6:
-    samantha.say "Нет, там ещё коробка-другая."
 
 translate russian cupid_sam_ryan_event_01_ce72a3f5:
     samantha.say "Кажется, в основном фотоальбомы."
@@ -164,9 +155,6 @@ translate russian cupid_sam_ryan_event_01_698dc98c:
 
 translate russian cupid_sam_ryan_event_01_60ef14fc:
     ryan.say "Не то чтобы он был чем-то занят, правда?"
-
-translate russian cupid_sam_ryan_event_01_d28a544c:
-    ryan.say "Небось опять в видеоигры играл, а, [hero.name]?"
 
 translate russian cupid_sam_ryan_event_01_b2f9e417:
     ryan.say "Когда мы тут жили, ты только этим и занимался!"
@@ -237,26 +225,11 @@ translate russian cupid_sam_ryan_event_01_42ccd888:
 translate russian cupid_sam_ryan_event_01_b4dd06fd:
     mike.say "Если вам нужно забрать пару вещей, никаких проблем."
 
-translate russian cupid_sam_ryan_event_01_8ed96599:
-    mike.say "Думаю, дорогу на чердак вы помните."
-
-translate russian cupid_sam_ryan_event_01_2d116b9e:
-    "Сэм улыбается и входит в прихожую, Райан следует за ней."
-
-translate russian cupid_sam_ryan_event_01_af9f35d4:
-    "Мы втроём поднимаемся по лестнице к чердаку."
-
 translate russian cupid_sam_ryan_event_01_c56d889d:
     "Я иду с ними отчасти потому, что мне больше нечем заняться."
 
 translate russian cupid_sam_ryan_event_01_1061b32c:
     "А отчасти — чтобы побыть рядом с Сэм."
-
-translate russian cupid_sam_ryan_event_01_703d748c:
-    "Поэтому с радостью позволяю Райану самому опустить лестницу."
-
-translate russian cupid_sam_ryan_event_01_9fab4c2e:
-    "И оставляю ему честь лезть наверх и искать вещи."
 
 translate russian cupid_sam_ryan_event_01_2b84b113:
     mike.say "Ну, Сэм..."
@@ -272,9 +245,6 @@ translate russian cupid_sam_ryan_event_01_0074f0a8:
 
 translate russian cupid_sam_ryan_event_01_4050b27d:
     "Я едва успеваю поднять голову, как сверху падает первая коробка."
-
-translate russian cupid_sam_ryan_event_01_1726b371:
-    "Райан просто сбросил её в люк, решив, что я поймаю."
 
 translate russian cupid_sam_ryan_event_01_3207aa15:
     "Я еле успеваю вскинуть руки, чтобы не получить по голове!"
@@ -1784,9 +1754,6 @@ translate russian cupid_sam_ryan_ending_773a96b8:
 
 translate russian cupid_sam_ryan_ending_e4828e47:
     "Выходя на крыльцо, я замедляю шаг."
-
-translate russian cupid_sam_ryan_ending_079bbe0b:
-    "Почти всё моё внимание приковано к тому, что припарковано перед домом."
 
 translate russian cupid_sam_ryan_ending_64f4b8ee:
     "Старый фургон из тех, что сразу напоминают о хиппи и «детях цветов»."

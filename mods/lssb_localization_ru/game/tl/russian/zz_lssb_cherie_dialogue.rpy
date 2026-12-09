@@ -1180,10 +1180,6 @@ translate russian cherie_second_meeting_0b1542db:
 translate russian cherie_second_meeting_fb9fa9e7:
     mike.say "Боюсь, на все мои интриги времени не хватит, но..."
 
-# ch/cherie/events.rpy:813
-translate russian cherie_second_meeting_4330ee58:
-    cherie.say "О, их так много? Может, я по ошибке познакомилась с Джеймсом Бондом?"
-
 # ch/cherie/events.rpy:815
 translate russian cherie_second_meeting_3503ed4f:
     "Я смеюсь в голос!"

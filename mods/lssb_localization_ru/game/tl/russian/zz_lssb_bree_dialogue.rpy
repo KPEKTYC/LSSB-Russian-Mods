@@ -976,10 +976,6 @@ translate russian bree_desire_1_male_0121ddde:
 translate russian bree_desire_1_male_991314de:
     mike.say "Кто сказал, что гики необщительные? У нас есть социальная жизнь!!!"
 
-# ch/bree/chat.rpy:90
-translate russian bree_desire_1_male_96a7d12f:
-    mike.say "Ты что, никогда не играла в World of Warcraft?"
-
 # ch/bree/chat.rpy:92
 translate russian bree_desire_1_male_7b2691a9:
     bree.say "Я не необщительная."
@@ -1420,10 +1416,6 @@ translate russian bree_love_2_male_47ac7e8f:
 translate russian bree_love_2_male_1bfa99e4:
     bree.say "Отличный выбор."
 
-# ch/bree/chat.rpy:362
-translate russian bree_love_2_male_44eb2fad:
-    mike.say "Марио."
-
 # ch/bree/chat.rpy:363
 translate russian bree_love_2_male_775e2422:
     mike.say "Итальянец. Помешан на грибах. Красная шапка. Комбинезон детсадовца. Вечно спасает принцесс..."
@@ -1579,10 +1571,6 @@ translate russian bree_good_sweet_talk_male_1c911e7f:
 # ch/bree/chat.rpy:461
 translate russian bree_good_sweet_talk_male_1d55ac9a:
     bree.say "Ой... льстец!"
-
-# ch/bree/chat.rpy:464
-translate russian bree_good_sweet_talk_male_a25a25e9:
-    mike.say "Играть, смотреть телевизор или просто болтать ни о чём!"
 
 # ch/bree/chat.rpy:466
 translate russian bree_good_sweet_talk_male_1d900a22:
@@ -1923,10 +1911,6 @@ translate russian bree_mad_condom_4ead3a81:
 # ch/bree/condom.rpy:120
 translate russian bree_mad_condom_2badeec5:
     "Похоже, я все испортил, хотя это могла быть прекрасная ночь."
-
-# ch/bree/date.rpy:3
-translate russian bree_date_intro_valentine_male_66d846f9:
-    bree.say "И тебе счастливого Дня святого Валентина, [hero.name]!"
 
 # ch/bree/date.rpy:4
 translate russian bree_date_intro_valentine_male_f5070c9d:
@@ -7616,10 +7600,6 @@ translate russian bree_event_01_b23a5917:
 translate russian bree_event_01_6d9b0915:
     "Я подошёл к ней и остановился, взглянув через её плечо, но она казалась слишком увлечённой происходящим на экране, чтобы это заметить."
 
-# ch/bree/events/events.rpy:2084
-translate russian bree_event_01_61beed8a:
-    "Только когда я коснулся её плеча, я получил реакцию, причём довольно бурную."
-
 # ch/bree/events/events.rpy:2086
 translate russian bree_event_01_6077af53:
     bree.say "ААААААА!"
@@ -7631,10 +7611,6 @@ translate russian bree_event_01_1c9da0f8:
 # ch/bree/events/events.rpy:2088
 translate russian bree_event_01_982db2c2:
     "К счастью для неё, сильное сжатие, которым она держала устройство, удержало его на месте."
-
-# ch/bree/events/events.rpy:2089
-translate russian bree_event_01_5bd89ba2:
-    "Однако эта внезапная, несколько преувеличенная реакция заставила меня вздрогнуть, и я инстинктивно отшатнулся назад."
 
 # ch/bree/events/events.rpy:2090
 translate russian bree_event_01_4ac3f08d:
@@ -7919,10 +7895,6 @@ translate russian bree_event_01_bc3abcbe:
 # ch/bree/events/events.rpy:2213
 translate russian bree_event_01_72807f47:
     mike.say "Не думаю, что просто любовь к играм делает человека «ботаном»."
-
-# ch/bree/events/events.rpy:2214
-translate russian bree_event_01_dfc1274b:
-    "Это довольно детский взгляд на то, что обычно является безобидным хобби."
 
 # ch/bree/events/events.rpy:2215
 translate russian bree_event_01_67c618a1:
@@ -9892,22 +9864,6 @@ translate russian bree_talk_breakup_male_bc696aac:
 translate russian bree_talk_breakup_male_46d40a0d:
     bree.say "Да, возможно, это была не самая удачная метафора."
 
-# ch/bree/events/events.rpy:3082
-translate russian bree_kiss_me_53748adf:
-    "[bree.name] выглядит обеспокоенной, она идёт в мою сторону."
-
-# ch/bree/events/events.rpy:3083
-translate russian bree_kiss_me_ea9e231f:
-    "Кажется, она немного колеблется, а потом наклоняется ко мне, очевидно, она пытается меня поцеловать."
-
-# ch/bree/events/events.rpy:3089
-translate russian bree_kiss_me_bbffab52:
-    "[bree.name] целует меня нежно, но жадно. Время замирает на несколько мгновений."
-
-# ch/bree/events/events.rpy:3090
-translate russian bree_kiss_me_822558b8:
-    "Через некоторое время (я не мог понять, сколько именно), мы расстаемся."
-
 # ch/bree/events/events.rpy:3094
 translate russian bree_kiss_me_72554b98:
     mike.say "Что случилось?"
@@ -9935,22 +9891,6 @@ translate russian bree_kiss_me_4522e496:
 # ch/bree/events/events.rpy:3112
 translate russian bree_kiss_me_f45a9e66:
     "...и целует меня страстно."
-
-# ch/bree/events/events.rpy:3117
-translate russian bree_kiss_me_72554b98_1:
-    mike.say "Что случилось?"
-
-# ch/bree/events/events.rpy:3119
-translate russian bree_kiss_me_ec7f1e72_1:
-    bree.say "Мне просто захотелось побаловать себя."
-
-# ch/bree/events/events.rpy:3121
-translate russian bree_kiss_me_cf533d86_1:
-    mike.say "Не стесняйся, делай всё, что тебе хочется."
-
-# ch/bree/events/events.rpy:3124
-translate russian bree_kiss_me_2a069117_1:
-    bree.say "Я не должна была этого делать..."
 
 # ch/bree/events/events.rpy:3134
 translate russian bree_get_out_male_49225f15:
@@ -10395,10 +10335,6 @@ translate russian bree_shower_BJ_91417841:
 # ch/bree/events/events.rpy:3311
 translate russian bree_shower_BJ_5dfa2832:
     "Время от времени она поднимает глаза, проверяя мою реакцию, и каждый раз мой пульс подскакивает."
-
-# ch/bree/events/events.rpy:3312
-translate russian bree_shower_BJ_0ba37abb:
-    "Она ни разу не сбивается с ритма, а в уголках губ сохраняется тихая сосредоточенная улыбка."
 
 # ch/bree/events/events.rpy:3313
 translate russian bree_shower_BJ_74afd988:
@@ -12339,10 +12275,6 @@ translate russian bree_event_office_01_f87626d3:
 # ch/bree/events/events.rpy:4102
 translate russian bree_event_office_01_e55ebfe0:
     bree.say "Да... наверное."
-
-# ch/bree/events/events.rpy:4103
-translate russian bree_event_office_01_83f860b7:
-    bree.say "В конце концов, ты играешь со мной в видеоигры в нижнем белье дома."
 
 # ch/bree/events/events.rpy:4104
 translate russian bree_event_office_01_1c3012b7:
@@ -15316,10 +15248,6 @@ translate russian bree_event_06_278f9449:
 translate russian bree_event_06_bebc9a78:
     "Я невольно закатываю глаза, подавив стон, который чуть не вырвался в ответ."
 
-# ch/bree/events/events_gamer.rpy:605
-translate russian bree_event_06_5618976b:
-    "Прекрасно, [bree.name] опять с головой ушла в видеоигры!"
-
 # ch/bree/events/events_gamer.rpy:606
 translate russian bree_event_06_b7bbb675:
     "Хочу сразу сказать, что мне совсем не против того факта, что одна из моих соседок по дому — заядлая геймерша."
@@ -16364,10 +16292,6 @@ translate russian bree_event_08_f4f42329:
 translate russian bree_event_08_7e067f8f:
     "Я удивлённо свищу, когда мы с [bree.name] входим в комнату, где проходит турнир."
 
-# ch/bree/events/events_gamer.rpy:985
-translate russian bree_event_08_ff8c5bbc:
-    "Она огромная, больше похожа на арену, чем на место, где можно просто сесть и поиграть в видеоигры."
-
 # ch/bree/events/events_gamer.rpy:986
 translate russian bree_event_08_c6aee72b:
     "Здесь сцена, сложная система освещения, огромные экраны на стенах."
@@ -16811,10 +16735,6 @@ translate russian bree_event_08_f1dcff53:
 # ch/bree/events/events_gamer.rpy:1193
 translate russian bree_event_08_cd146a41:
     "CandyBarKiller хороша. И я имею в виду — ОЧЕНЬ хороша."
-
-# ch/bree/events/events_gamer.rpy:1194
-translate russian bree_event_08_f2919031:
-    "Но, должно быть, я был слишком отвлечён тем фактом, что [bree.name] любит играть в видеоигры в нижнем белье."
 
 # ch/bree/events/events_gamer.rpy:1195
 translate russian bree_event_08_b83d1ef9:
@@ -20436,10 +20356,6 @@ translate russian bree_event_18_9477778b:
 translate russian bree_event_18_c8b1be35:
     mike.say "Я покажу тебе такое путешествие, которое ты никогда не забудешь!"
 
-# ch/bree/events/events_gamer.rpy:2778
-translate russian bree_event_18_ddb61f4b:
-    "Конечно, я хочу, чтобы [bree.name] каталась на моём члене, пока я играю в видеоигры."
-
 # ch/bree/events/events_gamer.rpy:2779
 translate russian bree_event_18_96260961:
     "Каким же дураком мне пришлось бы быть, чтобы отказать ей в этом?"
@@ -20479,10 +20395,6 @@ translate russian bree_event_18_9ca75157:
 # ch/bree/events/events_gamer.rpy:2792
 translate russian bree_event_18_687b8e73:
     bree.say "Ты серьёзно?"
-
-# ch/bree/events/events_gamer.rpy:2793
-translate russian bree_event_18_a63f4b14:
-    bree.say "Я предлагаю тебе заняться со мной сексом, пока ты играешь в видеоигры!"
 
 # ch/bree/events/events_gamer.rpy:2794
 translate russian bree_event_18_b9a7cc42:
@@ -22271,10 +22183,6 @@ translate russian bree_event_05b_378dd35c:
 # ch/bree/events/events_maid.rpy:940
 translate russian bree_event_05b_d285e62c:
     "Никогда не видел [bree.name] такой. Обычно она весёлая и жизнерадостная. Если что-то её расстраивало, она приходила в себя за считаные секунды, но сейчас всё иначе."
-
-# ch/bree/events/events_maid.rpy:946
-translate russian bree_event_05b_2f48bd8f:
-    bree.say "Мне следовало попрактиковаться, а потом я не стала этого делать, и я поранилась и опозорилась перед тобой."
 
 # ch/bree/events/events_maid.rpy:948
 translate russian bree_event_05b_4d09f155:
@@ -29415,122 +29323,6 @@ translate russian bree_fuck_date_beach_becd68ff:
 # ch/bree/fuck.rpy:395
 translate russian bree_fuck_date_beach_9d0f019f:
     mike.say "Эм, хорошо... если ты так говоришь."
-
-# ch/bree/fuck.rpy:398
-translate russian bree_fuck_date_beach_582bf849:
-    "Улыбка [bree.name] становится ещё шире и приобретает интригующий озорной оттенок, когда она берёт мою руку и почти тянет меня на ноги."
-
-# ch/bree/fuck.rpy:400
-translate russian bree_fuck_date_beach_7e951968:
-    "Я тороплюсь за ней, пока она ведёт меня дальше по пляжу, вглубь, туда, где песок переходит в дюны, покрытые высокой травой."
-
-# ch/bree/fuck.rpy:402
-translate russian bree_fuck_date_beach_81a03a1c:
-    "Но вместо дюн и травы я начинаю понимать, что [bree.name] направляется прямо к ряду деревянных домиков на пляже."
-
-# ch/bree/fuck.rpy:404
-translate russian bree_fuck_date_beach_94e75884:
-    "Достигнув их, [bree.name] не теряя времени, обходит их сзади и выбирает определённое место для того, что она собирается сделать."
-
-# ch/bree/fuck.rpy:405
-translate russian bree_fuck_date_beach_4e8db7ef:
-    "Даже не тратя время на то, чтобы внимательно изучить все углы, я почти уверен, что нас отсюда никто не увидит."
-
-# ch/bree/fuck.rpy:406
-translate russian bree_fuck_date_beach_521ac3e3:
-    "На самом деле, я думаю, что единственный способ кого-то заметить нас — это пройти так же, как мы только что сделали, вокруг здания."
-
-# ch/bree/fuck.rpy:407
-translate russian bree_fuck_date_beach_d097ec5c:
-    "Хотя меня очень интересует, как [bree.name] узнала об этом месте, я держу свои мысли при себе."
-
-# ch/bree/fuck.rpy:408
-translate russian bree_fuck_date_beach_f3c60481:
-    "Я не могу придумать лучшего способа испортить момент и лишить себя чего-то, что обещает быть чрезвычайно приятным, чем вдруг задавать кучу неудобных вопросов."
-
-# ch/bree/fuck.rpy:409
-translate russian bree_fuck_date_beach_9b9451ab:
-    "Вместо этого я дарю [bree.name] улыбку, которая, надеюсь, её воодушевит, и позволяю ей прижать меня спиной к доске стены ближайшей хижины на пляже."
-
-# ch/bree/fuck.rpy:410
-translate russian bree_fuck_date_beach_e7fac12d:
-    "Она хватает за пояс моих шорт и резко тянет их вниз, так что мой член вытягивается и затем расслабляется, как пружина."
-
-# ch/bree/fuck.rpy:414
-translate russian bree_fuck_date_beach_29d1a7bd:
-    "Хихикая над моей болезненной гримасой, [bree.name] берёт член и начинает ласкать его, тихонько приговаривая, словно утешает ребёнка, которому больно."
-
-# ch/bree/fuck.rpy:415
-translate russian bree_fuck_date_beach_dff8b7a4:
-    "Она продолжает ласкать мой член, опускаясь на колени, и движение постепенно становится все более интенсивным."
-
-# ch/bree/fuck.rpy:417
-translate russian bree_fuck_date_beach_2b5cba03:
-    "Теперь её успокаивающие тона приобрели отчётливо более чувственный, почти плотский оттенок."
-
-# ch/bree/fuck.rpy:419
-translate russian bree_fuck_date_beach_1f007b05:
-    "[bree.name] удивляет меня, внезапно пытаясь укусить головку моего члена, схватив её между зубами и одновременно обволакивая её языком."
-
-# ch/bree/fuck.rpy:422
-translate russian bree_fuck_date_beach_c3ed3aff:
-    "Эта интенсивность только возрастает, когда она начинает затягивать меня глубже в рот, как будто голодное животное проглатывает куски."
-
-# ch/bree/fuck.rpy:425
-translate russian bree_fuck_date_beach_dc83d0a3:
-    "Я никогда раньше не видел [bree.name] такой, и уж тем более никогда не чувствовал её такой."
-
-# ch/bree/fuck.rpy:426
-translate russian bree_fuck_date_beach_f0a05220:
-    "Кажется, что она делает это потому, что чувствует необходимость что-то доказать."
-
-# ch/bree/fuck.rpy:427
-translate russian bree_fuck_date_beach_36a5e3db:
-    "Но что именно и кому она должна была это доказать — я понятия не имею."
-
-# ch/bree/fuck.rpy:428
-translate russian bree_fuck_date_beach_3f157b1c:
-    "Она определённо демонстрирует мне свою дикую сторону, и я рад, что стена хижины поддерживает меня, настолько сильны ощущения её губ и языка на моём члене."
-
-# ch/bree/fuck.rpy:429
-translate russian bree_fuck_date_beach_3dc9bb1d:
-    "Я чувствую, как она начинает сжимать мои яички, когда я уже думал, что она не может усилить давление ещё больше."
-
-# ch/bree/fuck.rpy:431
-translate russian bree_fuck_date_beach_12b421aa:
-    "Я честно пытаюсь молчать, прикусывая губу, когда хочу кричать во все горло."
-
-# ch/bree/fuck.rpy:432
-translate russian bree_fuck_date_beach_1cccd061:
-    "Вместо этого сжимаю одну руку в кулак и колочу по доскам стены, надеясь, что они выдержат."
-
-# ch/bree/fuck.rpy:433
-translate russian bree_fuck_date_beach_00dc609e:
-    "Если она возьмёт ещё глубже, я буквально окажусь у неё в горле!"
-
-# ch/bree/fuck.rpy:435
-translate russian bree_fuck_date_beach_7d068cbf:
-    "Эта мысль окончательно лишает меня выдержки, и [bree.name] понимает, что я начинаю кончать."
-
-# ch/bree/fuck.rpy:447
-translate russian bree_fuck_date_beach_3067acaa:
-    "Она быстро и осознанно выпускает меня изо рта, чтобы принять мой оргазм во всей полноте."
-
-# ch/bree/fuck.rpy:449
-translate russian bree_fuck_date_beach_3ba5048e:
-    "Когда сперма попадает ей на лицо, [bree.name] не растеряна. Напротив, она наслаждается ощущением и даже открывает рот, стараясь поймать побольше."
-
-# ch/bree/fuck.rpy:454
-translate russian bree_fuck_date_beach_fbdc72ce:
-    "Я смотрю на неё сверху, всё ещё тяжело дыша от изнеможения. На ногах меня в основном удерживает стена."
-
-# ch/bree/fuck.rpy:455
-translate russian bree_fuck_date_beach_63832eba:
-    bree.say "Ты, случайно, не захватил что-нибудь, чем я могла бы вытереться?"
-
-# ch/bree/fuck.rpy:457
-translate russian bree_fuck_date_beach_27ee407f:
-    "Я качаю головой, и [bree.name] смеётся. Она уже слизывает сперму с губ, стараясь снова привести себя в приличный вид."
 
 # ch/bree/fuck.rpy:469
 translate russian bree_hottub_sex_male_cf5e67b0:
@@ -37696,10 +37488,6 @@ translate russian get_bree_lapdance_b6463bb0:
 translate russian get_bree_lapdance_6eb62eb2:
     "Мелодия смутно знакомая, но названия я не помню."
 
-# ch/bree/fuck.rpy:4211
-translate russian get_bree_lapdance_ef641917:
-    "В основном потому, что всё моё внимание сосредоточено прямо передо мной."
-
 # ch/bree/fuck.rpy:4212
 translate russian get_bree_lapdance_226189f7:
     bree.say "Привет, [hero.name]..."
@@ -38068,10 +37856,6 @@ translate russian bree_give_male_005603f1:
 translate russian bree_give_valentine_male_e27f49af:
     "[bree.name] нерешительно подходит ко мне."
 
-# ch/bree/gift.rpy:49
-translate russian bree_give_valentine_male_3ab8325e:
-    bree.say "С Днём святого Валентина, [hero.name]..."
-
 # ch/bree/gift.rpy:50
 translate russian bree_give_valentine_male_3aed6b20:
     "[bree.name] протягивает мне коробку шоколадных конфет."
@@ -38115,10 +37899,6 @@ translate russian bree_christmas_gift_male_9be2f1dd:
 # ch/bree/gift.rpy:85
 translate russian bree_christmas_gift_male_34c66bda:
     bree.say "Спасибо!"
-
-# ch/bree/gift.rpy:91
-translate russian bree_valentine_gift_male_16fa5e2e:
-    mike.say "С Днём святого Валентина, [bree.name]."
 
 # ch/bree/gift.rpy:92
 translate russian bree_valentine_gift_male_64d5062f:
@@ -40432,14 +40212,6 @@ translate russian bree_talk_sex_male_6e854ed2:
 translate russian bree_talk_sex_male_151d3677:
     mike.say "Что за чушь."
 
-# ch/bree/talk.rpy:201
-translate russian bree_talk_politics_male_eb592c22:
-    bree.say "Какой любимый овощ у Мишель Обамы?"
-
-# ch/bree/talk.rpy:203
-translate russian bree_talk_politics_male_ac8c7897:
-    bree.say "Баракколи!"
-
 # ch/bree/talk.rpy:206
 translate russian bree_talk_politics_male_665da804:
     mike.say "Политический язык нужен, чтобы ложь звучала правдиво, а убийство — достойно."
@@ -40464,17 +40236,9 @@ translate russian bree_talk_politics_male_fac86a3e:
 translate russian bree_talk_politics_male_bdd5e9c5:
     bree.say "Обожаю этого писателя."
 
-# ch/bree/talk.rpy:218
-translate russian bree_talk_politics_male_e08f4a0d:
-    bree.say "Какой любимый сериал у Барака Обамы?"
-
 # ch/bree/talk.rpy:220
 translate russian bree_talk_politics_male_a4a76c20:
     bree.say "«Игра дронов»!"
-
-# ch/bree/talk.rpy:223
-translate russian bree_talk_politics_male_3dda97c4:
-    bree.say "Как Барак Обама заставит республиканцев забыть о партийных разногласиях и поддержать реформу здравоохранения?"
 
 # ch/bree/talk.rpy:225
 translate russian bree_talk_politics_male_6c83f2a9:
@@ -40707,10 +40471,6 @@ translate russian bree_talk_birthday_male_166e585b:
 # ch/bree/talk.rpy:410
 translate russian bree_talk_birthday_male_059a9364:
     bree.say "Спасибо, [hero.name]."
-
-# ch/bree/talk.rpy:459
-translate russian submissive_interact_bree_male_a8fafcf5:
-    mike.say "Я знаю, как ты любишь видеоигры..."
 
 # ch/bree/talk.rpy:461
 translate russian submissive_interact_bree_male_d7f4bb81:

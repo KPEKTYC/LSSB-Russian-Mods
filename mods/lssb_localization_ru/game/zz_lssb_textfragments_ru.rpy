@@ -34,7 +34,7 @@ init 1169 python in lssb_textfragments:
         return {'he':'он', 'she':'она'}.get(value, value)
 
     def action(value):
-        return {'kissing':'целую', 'groping':'лапаю'}.get(value, value)
+        return {'kissing':'целую', 'groping':'лапаю','heading off to bed with':'увожу в постель'}.get(value, value)
 
     def dative(value):
         return {'her':'ей', 'him':'ему', 'them':'им'}.get(value, value)

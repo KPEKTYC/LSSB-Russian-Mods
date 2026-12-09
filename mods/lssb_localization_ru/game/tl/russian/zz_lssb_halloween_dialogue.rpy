@@ -288,10 +288,6 @@ translate russian halloween_event_de450373:
 translate russian halloween_event_ab132bbe:
     sasha.say "А платье — просто вишенка на торте!"
 
-# ch/harems/home/events/home_harem_halloween_event.rpy:301
-translate russian halloween_event_b156c7da:
-    lexi.say "Эй, не только вы тут разбираетесь в видеоиграх!"
-
 # ch/harems/home/events/home_harem_halloween_event.rpy:303
 translate russian halloween_event_85439ed8:
     lexi.say "Зацените: из меня неплохая Джули, да?"
@@ -336,10 +332,6 @@ translate russian halloween_event_030bb46d:
 translate russian halloween_event_42052b7e:
     mike.say "Милашка-паучиха ещё никогда не выглядела лучше!"
 
-# ch/harems/home/events/home_harem_halloween_event.rpy:330
-translate russian halloween_event_b156c7da_1:
-    lexi.say "Эй, не только вы тут разбираетесь в видеоиграх!"
-
 # ch/harems/home/events/home_harem_halloween_event.rpy:332
 translate russian halloween_event_85439ed8_1:
     lexi.say "Зацените: из меня неплохая Джули, да?"
@@ -363,10 +355,6 @@ translate russian halloween_event_ff4960ac_1:
 # ch/harems/home/events/home_harem_halloween_event.rpy:341
 translate russian halloween_event_945e631e_1:
     mike.say "Когда мы учились в школе, ты ничего такого не носила!"
-
-# ch/harems/home/events/home_harem_halloween_event.rpy:344
-translate russian halloween_event_b156c7da_2:
-    lexi.say "Эй, не только вы тут разбираетесь в видеоиграх!"
 
 # ch/harems/home/events/home_harem_halloween_event.rpy:346
 translate russian halloween_event_85439ed8_2:
@@ -431,10 +419,6 @@ translate russian halloween_event_030bb46d_2:
 # ch/harems/home/events/home_harem_halloween_event.rpy:375
 translate russian halloween_event_42052b7e_2:
     mike.say "Милашка-паучиха ещё никогда не выглядела лучше!"
-
-# ch/harems/home/events/home_harem_halloween_event.rpy:378
-translate russian halloween_event_b156c7da_3:
-    lexi.say "Эй, не только вы тут разбираетесь в видеоиграх!"
 
 # ch/harems/home/events/home_harem_halloween_event.rpy:380
 translate russian halloween_event_85439ed8_3:
@@ -531,10 +515,6 @@ translate russian halloween_event_e07fe8a4:
 # ch/harems/home/events/home_harem_halloween_event.rpy:422
 translate russian halloween_event_0837f25e:
     "Но дверной звонок заставляет отбросить эту мысль."
-
-# ch/harems/home/events/home_harem_halloween_event.rpy:423
-translate russian halloween_event_d8f619fc:
-    "Пора вернуться в реальность и перестать думать о видеоиграх."
 
 # ch/harems/home/events/home_harem_halloween_event.rpy:428
 translate russian halloween_event_da15e0e5:

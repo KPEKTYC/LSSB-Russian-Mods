@@ -52,10 +52,52 @@ init 1002 python:
                 "Send dirty text": "Интимное сообщение",
                 "Send friendly text": "Дружеское сообщение",
                 "Buy the house": "Купить дом",
-                "Hire an Investigator": "Нанять детектива"}
+                "Hire an Investigator": "Нанять детектива",
+                "Manage the band": "Управление группой"}
             if value in local:
                 return local[value]
         return renpy.translation.translate_string(value)
+
+    # Card text of 26.11.0: body data, the Info page, the desire of the day. The game builds
+    # these lines in Python, so Ren'Py does not translate them on its own.
+    _lssb_card_ru = {
+        "Status": "Статус", "Age": "Возраст", "Birthday": "День рождения", "Sex count": "Интимных контактов",
+        "Babies": "Дети", "Birth control": "Контрацепция", "Fertility": "Фертильность", "Pregnant": "Беременна",
+        "Job": "Работа", "Traits": "Черты", "Body": "Тело", "Yes": "Да", "No": "Нет",
+        "Height": "Рост", "Weight": "Вес", "Cup": "Чашка", "Cup size": "Размер чашки", "Figure": "Фигура", "Penis": "Член",
+        "Shared interests": "Общие интересы", "Personal interests": "Личные интересы",
+        "Sexual interests": "Интимные интересы", "Date locations": "Места для свиданий",
+        "Desire": "Желание", "gift": "подарок", "date": "свидание", "activity": "занятие", "sexual": "секс",
+        "Toy": "Игрушка", "Position": "Поза", "Act": "Действие",
+        "Vaginal sex": "Вагинальный секс", "Anal sex": "Анальный секс", "Blowjob": "Минет", "Cunnilingus": "Куннилингус",
+        "Amusement park": "Парк аттракционов", "Big dick": "Большой член", "Injuries": "Травмы",
+        "Nudist beach": "Нудистский пляж", "Restaurant": "Ресторан", "Sex toys": "Секс-игрушки", "Small dick": "Маленький член",
+    }
+
+    def _lssb_card_text(value):
+        if not isinstance(value, str):
+            return value
+        if _preferences.language == "russian" and value in _lssb_card_ru:
+            return _lssb_card_ru[value]
+        if hasattr(store, "_lssb_ui_translate"):
+            return _lssb_ui_translate(value)
+        return renpy.translation.translate_string(value)
+
+    # Body data: "170 cm", "60 kg", "132 lb", "15 x 12 cm", "5.9 x 4.7 in"; 5'7" stays as it is.
+    def _lssb_card_value(value):
+        value = str(value)
+        if _preferences.language == "russian":
+            for unit, russian in ((" cm", " см"), (" kg", " кг"), (" lb", " фунт."), (" in", " дюйм.")):
+                if value.endswith(unit):
+                    return value[:-len(unit)] + russian
+        return value
+
+    # Craving.display_name(): "Position - Doggy", or a gift, a date spot, an activity, "???".
+    def _lssb_card_desire(name):
+        prefix, dash, what = name.partition(" - ")
+        if dash and prefix in ("Toy", "Position", "Act"):
+            return _lssb_card_text(prefix) + (" — " if _preferences.language == "russian" else " - ") + _lssb_card_text(what)
+        return _lssb_card_text(name)
 
     def _lssb_phone_resize(value, width, size=None):
         if hasattr(store, "_lssb_ui_resize"):
@@ -134,6 +176,7 @@ screen smartphone(char=None, selected_screen="home"):
 
     $ phone_busy = bool(renpy.get_screen("say") or renpy.get_screen("choice"))
     if not phone_busy:
+        use no_rollback
         if phone_show_hero:
             add hero.layered_image() align (0.3, 1.0)
 
@@ -301,7 +344,7 @@ screen smartphone(char=None, selected_screen="home"):
                     add f"gui/icons/icon_stamina_small_{hero.gender}.png" pos (332, 78) matrixcolor SaturationMatrix(0)
                 if hero.flags.pill:
                     add "gui/icons/icon_pill_small.png" pos (302, 78)
-                $ heroname_ui = f"{hero.name.upper()} {hero.family_name.upper()}"
+                $ heroname_ui = f"{heroname.upper()} {hero.family_name.upper()}"
                 label _lssb_phone_resize(heroname_ui, 300, 24) pos (26, 30) maximum (300, 36) text_layout "nobreak"
                 text f"{hero.age + hero.flags.age_increase}" size 18 pos (365, 38) alt ""
                 text _lssb_phone_resize(_lssb_phone_status(hero), 268, 18) pos (26, 78) alt ""
@@ -413,6 +456,9 @@ screen smartphone(char=None, selected_screen="home"):
                                 $ character_self_voicing += f". Fertility: {hero.fertility}%"
                         else:
                             text "{b}Sex:{/b} Male" alt "" xmaximum 220
+                        for body_row in hero.measurements.wide_lines():
+                            text BodyMeasurements.row_text([(_lssb_card_text(body_name), _lssb_card_value(body_value)) for body_name, body_value in body_row], "{b}", "{/b}") alt "" xmaximum 220
+                            $ character_self_voicing += ". " + BodyMeasurements.row_alt(body_row)
 
                         button:
                             style "empty"
@@ -515,6 +561,8 @@ screen smartphone(char=None, selected_screen="home"):
                         text ""
                         if game.flags.hirePI:
                             textbutton _lssb_phone_resize("Hire an Investigator", 270) action [ToggleScreen("smartphone"), Call("call_hire_PI")]
+                        if Band.has_studio():
+                            textbutton _lssb_phone_resize("Manage the band", 270) action [ToggleScreen("smartphone"), Call("band_manager")]
                         if not game.flags.houseowned:
                             textbutton _lssb_phone_resize("Buy the house", 270) action [ToggleScreen("smartphone"), Call("call_buy_house")]
                         else:
@@ -621,7 +669,9 @@ screen smartphone(char=None, selected_screen="home"):
                 background "lssb_phone_shell_bar"
                 $ charname_ui = f"{_lssb_person_name(selected_char.name).upper()} {_lssb_person_name(selected_char.family_name).upper()}"
                 label _lssb_phone_resize(charname_ui, 300, 24) pos (26, 30)
-                text f"{selected_char.age + selected_char.flags.age_increase}" pos (365, 38) alt ""
+                # 26.11.0: the age moved to the Info page; its button takes that corner.
+                if smartphone_screen != "info":
+                    textbutton "🔍" style "filter_title_select" text_size 22 pos (352, 30) action SetScreenVariable("smartphone_screen", "info") alt f"Info about {selected_char.name}"
                 if smartphone_screen != "job_change":
                     text _lssb_phone_resize(_lssb_phone_status(selected_char), 350, 18) pos (26, 78) alt ""
                     $ info_self_voicing += f". Status: {selected_char.status}"
@@ -749,6 +799,59 @@ screen smartphone(char=None, selected_screen="home"):
                             if not Conditioned.done_today(f"smartphone_send_friendly_text_{selected_char.id}") and not selected_char.flags.noFriendlyText:
                                 textbutton _lssb_phone_resize("Send friendly text", 270) action [ToggleScreen("smartphone"), Call("smartphone_send_friendly_text", selected_char)]
                         textbutton "Back" action [SetScreenVariable("smartphone_screen", "contact_hub")] default_focus check_controller()
+
+                elif smartphone_screen == "info":
+                    $ char_factors = selected_char.factor_profile()
+                    $ char_traits = [_lssb_phone_translate(t.replace("_", " ").capitalize()) for t in sorted(selected_char.traits.known)] + ["???"] * len(set(selected_char.traits) - selected_char.traits.known)
+                    frame:
+                        style "invisible_frame"
+                        pos (24, 110)
+                        maximum (372, 430)
+                        hbox:
+                            viewport id "info":
+                                draggable True
+                                mousewheel True
+                                xysize (350, 370)
+                                has vbox
+                                spacing 2
+                                $ char_age = selected_char.age + selected_char.flags.age_increase
+                                $ char_birthday = _lssb_phone_birthday(selected_char) if selected_char.flags.birthdayknown else "???"
+                                label _lssb_card_text("Age") text_size 21
+                                text f"{char_age}" size 17 alt ""
+                                null height 6
+                                label _lssb_card_text("Birthday") text_size 21
+                                text char_birthday size 17 alt ""
+                                null height 6
+                                $ char_body = selected_char.measurements.lines()
+                                if char_body:
+                                    label _lssb_card_text("Body") text_size 21
+                                    for body_name, body_value in char_body:
+                                        text ("{b}" + _lssb_card_text(body_name) + ":{/b} " + _lssb_card_value(body_value)) size 17 alt ""
+                                    null height 6
+                                if char_traits:
+                                    label _lssb_card_text("Traits") text_size 21
+                                    for char_trait in char_traits:
+                                        text char_trait size 17 alt ""
+                                    null height 6
+                                for likes_key, likes_title in DesireFactors.sections:
+                                    if char_factors[likes_key]:
+                                        label _lssb_card_text(likes_title) text_size 21
+                                        for likes_line, likes_weight in char_factors[likes_key]:
+                                            hbox:
+                                                spacing 4
+                                                text _lssb_card_text(likes_line) size 17 alt ""
+                                                for likes_i in range(abs(likes_weight)):
+                                                    if likes_weight > 0:
+                                                        text "⭕" size 10 yalign 0.5 alt ""
+                                                    else:
+                                                        text "❌" size 10 yalign 0.5 alt ""
+                                        null height 6
+                                button:
+                                    style "empty"
+                                    action NullAction()
+                                    keyboard_focus False
+                            use scrollbar_phone("info")
+                        textbutton "Back" action [SetScreenVariable("smartphone_screen", "contact_hub")] ypos 410 default_focus check_controller()
 
                 elif smartphone_screen == "manage":
                     python:

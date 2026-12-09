@@ -104,10 +104,6 @@ translate russian emma_fuck_date_doggy_925425fb:
 translate russian emma_hottub_sex_male_7cc7a70d:
     "Показывая своё тело, Эмма обрывает фразу."
 
-# ch/emma/fuck.rpy:4358
-translate russian emma_fuck_beach_fb8b74c2:
-    "С имплантом я мог бы продолжать, но собираюсь выйти, чтобы посмотреть, как всё попадёт на неё."
-
 # ch/hanna/events.rpy:3216
 translate russian hanna_event_10_cd808082:
     "С имплантом вытаскивать не обязательно, но я всё равно собираюсь, чтобы кончить ей на спину."

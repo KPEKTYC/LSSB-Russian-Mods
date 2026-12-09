@@ -720,10 +720,6 @@ translate russian meeting_aletta_03_male_cb4ecc62:
 translate russian meeting_aletta_03_male_af229962:
     aletta.say "Переработки — симптом, а не причина."
 
-# bg/ceo/ceo.rpy:487
-translate russian meeting_aletta_03_male_46867cd6:
-    aletta.say "Предлагаю нанять через агентство двенадцать временных работников."
-
 # bg/ceo/ceo.rpy:488
 translate russian meeting_aletta_03_male_04739f62:
     aletta.say "Час их работы стоит меньше, чем полуторная ставка за сверхурочные, а выйти они смогут уже на этой неделе."
@@ -2843,10 +2839,6 @@ translate russian result_meeting_cassidy_cherie_01_male_ffe6c351:
 # bg/ceo/ceo.rpy:1736
 translate russian result_meeting_cassidy_cherie_01_male_38abefe5:
     "Повисшее молчание говорит больше любых слов."
-
-# bg/ceo/ceo.rpy:1749
-translate russian meeting_cassidy_cherie_02_male_04f657c6:
-    "Я изо всех сил стараюсь не отвлекаться, пока Энтони объясняет ситуацию."
 
 # bg/ceo/ceo.rpy:1751
 translate russian meeting_cassidy_cherie_02_male_3e608e2b:
@@ -5096,10 +5088,6 @@ translate russian result_meeting_cassidy_02_male_d0a91dec:
 translate russian result_meeting_cassidy_02_male_604b0bfd:
     "Как ни странно, из уст Артура — легче."
 
-# bg/ceo/ceo.rpy:3042
-translate russian meeting_cassidy_03_male_24f08ea0:
-    "Я предельно сосредоточен и внимательно слушаю Энтони."
-
 # bg/ceo/ceo.rpy:3044
 translate russian meeting_cassidy_03_male_52f3edc9:
     "Энтони" "Маркетинговый бюджет на полугодие — миллион сто тысяч."
@@ -5928,10 +5916,6 @@ translate russian meeting_cassidy_06_male_731b1853:
 translate russian meeting_cassidy_06_male_b57ad698:
     "Замечаю, что Уильям впервые сказал нечто, заставившее Кэссиди остановиться и действительно задуматься."
 
-# bg/ceo/ceo.rpy:3520
-translate russian meeting_cassidy_06_male_1087a5d9:
-    "Уж кто-кто, а Кэссиди понимает в роскоши и престиже."
-
 # bg/ceo/ceo.rpy:3521
 translate russian meeting_cassidy_06_male_c3c8e963:
     mike.say "Никакой дешёвой линейки. Остаёмся собой."
@@ -5951,10 +5935,6 @@ translate russian meeting_cassidy_06_male_490f9e66:
 # bg/ceo/ceo.rpy:3528
 translate russian meeting_cassidy_06_male_fdcf0000:
     "Уильям" "Понял, босс. Бережём фамильные драгоценности... Очень разумно."
-
-# bg/ceo/ceo.rpy:3530
-translate russian meeting_cassidy_06_male_21f88a93:
-    mike.say "Ты всё ещё считаешь себя правым, Уильям?"
 
 # bg/ceo/ceo.rpy:3532
 translate russian meeting_cassidy_06_male_e39dd7aa:
@@ -8311,10 +8291,6 @@ translate russian male_intro_17cfb55b:
 # intro.rpy:330
 translate russian male_intro_bd2b4f1b:
     "Райан выиграл."
-
-# intro.rpy:331
-translate russian male_intro_123bea15:
-    "Я ещё не оправился от известия, что Алексис водила чужих мужчин в нашу постель. Ещё одно поражение ранило сильнее, чем следовало."
 
 # intro.rpy:333
 translate russian male_intro_17a93a74:

@@ -2100,10 +2100,6 @@ translate russian minami_love_5_male_cfad2b08:
 translate russian minami_love_5_male_eb86d67f:
     mike.say "Приятно это слышать, Минами."
 
-# ch/minami/chat.rpy:434
-translate russian minami_love_5_male_3e6cb34f:
-    mike.say "Главное — всегда помни своё место..."
-
 # ch/minami/chat.rpy:437
 translate russian minami_love_5_male_f6faf254:
     mike.say "Я чувствую то же самое, Минами."
@@ -11924,10 +11920,6 @@ translate russian minami_siscon_07_b827222f:
 translate russian minami_siscon_07_507cd319:
     "Ещё страннее оттого, что Минами постоянно делает то же самое, что [bree.name] и Саша."
 
-# ch/minami/events.rpy:3629
-translate russian minami_siscon_07_0665489c:
-    "Вот пример: я только что вошёл в гостиную и увидел, что [bree.name] сидит и играет в видеоигры в одном белье."
-
 # ch/minami/events.rpy:3630
 translate russian minami_siscon_07_d6eea500:
     "Не подумайте, что я пресытился: зрелище всё ещё впечатляющее!"
@@ -16587,10 +16579,6 @@ translate russian bree_talk_minami_01_13412a6d:
 # ch/minami/events.rpy:5584
 translate russian bree_talk_minami_01_0d851667:
     "[bree.name] чуть ли не подпрыгивает на месте, восторженно размахивая руками."
-
-# ch/minami/events.rpy:5585
-translate russian bree_talk_minami_01_e1a4383d:
-    bree.say "Будем вместе играть в видеоигры, красить друг другу ногти, устраивать пижамные вечеринки!"
 
 # ch/minami/events.rpy:5586
 translate russian bree_talk_minami_01_0701f47a:
@@ -22788,246 +22776,6 @@ translate russian minami_fuck_date_beach_6bd6fe87:
 translate russian minami_fuck_date_beach_51641abc:
     minami.say "И захочется трахнуть меня прямо в нём..."
 
-# ch/minami/fuck.rpy:140
-translate russian minami_fuck_date_beach_901f2046:
-    "Не говоря больше ни слова, Минами встаёт на четвереньки."
-
-# ch/minami/fuck.rpy:141
-translate russian minami_fuck_date_beach_138d7625:
-    "Мой член твердеет раньше, чем она заканчивает движение."
-
-# ch/minami/fuck.rpy:142
-translate russian minami_fuck_date_beach_5c488d27:
-    "И я знаю, что она видит бугор в моих шортах!"
-
-# ch/minami/fuck.rpy:144
-translate russian minami_fuck_date_beach_b638c4d2:
-    minami.say "Здесь некому нас увидеть."
-
-# ch/minami/fuck.rpy:145
-translate russian minami_fuck_date_beach_23544a9a:
-    minami.say "Я хочу не только твоих взглядов."
-
-# ch/minami/fuck.rpy:146
-translate russian minami_fuck_date_beach_fc274f33:
-    minami.say "Хочу тебя внутри!"
-
-# ch/minami/fuck.rpy:147
-translate russian minami_fuck_date_beach_d6b88800:
-    "Ну вот и закончился спокойный пляжный отдых!"
-
-# ch/minami/fuck.rpy:149
-translate russian minami_fuck_date_beach_b30e10d3:
-    "Не успеваю опомниться, как уже встаю и стягиваю шорты."
-
-# ch/minami/fuck.rpy:151
-translate russian minami_fuck_date_beach_6699e984:
-    "Пока я подползаю к ней, Минами хихикает и покачивает задницей."
-
-# ch/minami/fuck.rpy:152
-translate russian minami_fuck_date_beach_ff2ecb8b:
-    "Улыбаясь мне через плечо."
-
-# ch/minami/fuck.rpy:153
-translate russian minami_fuck_date_beach_a07ebdce:
-    "Мгновение спустя улыбка сменяется удивлением."
-
-# ch/minami/fuck.rpy:154
-translate russian minami_fuck_date_beach_42d0b4a6:
-    "Я хватаю её за ягодицы и тяну назад."
-
-# ch/minami/fuck.rpy:156
-translate russian minami_fuck_date_beach_20994811:
-    "Одновременно подаюсь вперёд, и Минами взвизгивает."
-
-# ch/minami/fuck.rpy:157
-translate russian minami_fuck_date_beach_110f6c29:
-    "Как только член скользит между её бёдер, я невольно улыбаюсь."
-
-# ch/minami/fuck.rpy:158
-translate russian minami_fuck_date_beach_39b88eee:
-    "Там уже совсем мокро, словно она давно меня ждёт."
-
-# ch/minami/fuck.rpy:159
-translate russian minami_fuck_date_beach_9ad4c162:
-    "Значит, она возбудилась ещё до того, как мы решили заняться сексом."
-
-# ch/minami/fuck.rpy:160
-translate russian minami_fuck_date_beach_4216c040:
-    "Наверняка Минами завёл мой недавний взгляд."
-
-# ch/minami/fuck.rpy:161
-translate russian minami_fuck_date_beach_bbdcb79f:
-    "Благодаря этому войти в неё ещё легче."
-
-# ch/minami/fuck.rpy:162
-translate russian minami_fuck_date_beach_7df764da:
-    minami.say "М-м-м..."
-
-# ch/minami/fuck.rpy:164
-translate russian minami_fuck_date_beach_ce3f8f07:
-    minami.say "Именно так!"
-
-# ch/minami/fuck.rpy:165
-translate russian minami_fuck_date_beach_5156b5af:
-    "Я улыбаюсь, погружаясь в Минами до самого конца."
-
-# ch/minami/fuck.rpy:166
-translate russian minami_fuck_date_beach_7edb8c1a:
-    "Её место рядом со мной, а моё — рядом с ней. Больше нет запретных границ: мы вдвоём там, где всегда должны были быть."
-
-# ch/minami/fuck.rpy:167
-translate russian minami_fuck_date_beach_dcd29448:
-    "Потому что я чувствую, как её тело вторит словам."
-
-# ch/minami/fuck.rpy:168
-translate russian minami_fuck_date_beach_483673b2:
-    "Киска Минами приятно тугая и всё время сжимает меня."
-
-# ch/minami/fuck.rpy:169
-translate russian minami_fuck_date_beach_1a6f8736:
-    "Но с каждой секундой всё охотнее мне поддаётся."
-
-# ch/minami/fuck.rpy:170
-translate russian minami_fuck_date_beach_bb109978:
-    "Я хочу продлить это ощущение как можно дольше."
-
-# ch/minami/fuck.rpy:171
-translate russian minami_fuck_date_beach_b6cf6f76:
-    "И всё же чувствую, что ускоряюсь."
-
-# ch/minami/fuck.rpy:172
-translate russian minami_fuck_date_beach_b3e8e4d5:
-    "Словно тело не желает слушаться головы."
-
-# ch/minami/fuck.rpy:173
-translate russian minami_fuck_date_beach_944518bb:
-    "Или, если честнее, сейчас мной управляет член!"
-
-# ch/minami/fuck.rpy:174
-translate russian minami_fuck_date_beach_4dc82a2a:
-    "Но Минами, похоже, это совершенно не волнует."
-
-# ch/minami/fuck.rpy:175
-translate russian minami_fuck_date_beach_ae07ce5a:
-    "Она отчаянно кивает, пока я двигаюсь в ней всё быстрее."
-
-# ch/minami/fuck.rpy:176
-translate russian minami_fuck_date_beach_1f4b25b0:
-    "Теперь уже ничего не поделать: я целиком поглощён происходящим."
-
-# ch/minami/fuck.rpy:177
-translate russian minami_fuck_date_beach_9a9ff3a9:
-    "Поэтому решаю получить от секса с Минами максимум, пока всё не закончилось."
-
-# ch/minami/fuck.rpy:178
-translate russian minami_fuck_date_beach_0cd4448b:
-    "Я всё ещё держу её за бёдра и сжимаю их крепче."
-
-# ch/minami/fuck.rpy:179
-translate russian minami_fuck_date_beach_d43faf2f:
-    "С каждым толчком тяну её на себя, как в тот момент, когда вошёл."
-
-# ch/minami/fuck.rpy:180
-translate russian minami_fuck_date_beach_10d97280:
-    "Теперь я делаю это непрерывно, ударяясь бёдрами о её задницу."
-
-# ch/minami/fuck.rpy:181
-translate russian minami_fuck_date_beach_143c02dc:
-    "Минами вскрикивает всякий раз, когда наши тела сталкиваются."
-
-# ch/minami/fuck.rpy:182
-translate russian minami_fuck_date_beach_42939ccd:
-    "А в промежутках стонет от удовольствия."
-
-# ch/minami/fuck.rpy:183
-translate russian minami_fuck_date_beach_35cf308d:
-    "Ей уже почти не приходится двигаться: всё делаю я."
-
-# ch/minami/fuck.rpy:184
-translate russian minami_fuck_date_beach_ced79b6e:
-    "Её маленькие груди покачиваются в такт движениям тела."
-
-# ch/minami/fuck.rpy:185
-translate russian minami_fuck_date_beach_1696ad7f:
-    "А когда она оглядывается через плечо, её взгляд затуманен."
-
-# ch/minami/fuck.rpy:188
-translate russian minami_fuck_date_beach_1980e862:
-    minami.say "Ах... ах..."
-
-# ch/minami/fuck.rpy:190
-translate russian minami_fuck_date_beach_f08ab7dd:
-    minami.say "Я сейчас из-за тебя кончу!"
-
-# ch/minami/fuck.rpy:191
-translate russian minami_fuck_date_beach_98e1b750:
-    "Её слова превращаются в беспомощный крик в тот самый миг, когда предсказание сбывается."
-
-# ch/minami/fuck.rpy:192
-translate russian minami_fuck_date_beach_1612a9b7:
-    "Я чувствую каждую дрожь и каждое сокращение её оргазма."
-
-# ch/minami/fuck.rpy:194
-translate russian minami_fuck_date_beach_833e9b5e:
-    "Этих ощущений более чем достаточно, чтобы она увлекла меня за собой!"
-
-# ch/minami/fuck.rpy:196
-translate russian minami_fuck_date_beach_68a1123e:
-    "Не успевает она прийти в себя, как я наполняю её киску всем, что у меня есть."
-
-# ch/minami/fuck.rpy:198
-translate russian minami_fuck_date_beach_596da788:
-    "И она тут же снова оказывается на вершине, переживая ещё один оргазм!"
-
-# ch/minami/fuck.rpy:199
-translate russian minami_fuck_date_beach_b3d820fe:
-    "Мне приходится поддержать её, когда руки и ноги начинают подкашиваться."
-
-# ch/minami/fuck.rpy:200
-translate russian minami_fuck_date_beach_7273bee7:
-    "Я осторожно опускаю Минами на землю, выходя из неё."
-
-# ch/minami/fuck.rpy:201
-translate russian minami_fuck_date_beach_258d2cba:
-    "Она вздыхает и вздрагивает от отголосков оргазма."
-
-# ch/minami/fuck.rpy:202
-translate russian minami_fuck_date_beach_c335c7ea:
-    "И одновременно с готовностью прижимается ко мне."
-
-# ch/minami/fuck.rpy:204
-translate russian minami_fuck_date_beach_2172e9fb:
-    "Я кладу руку на её округлый, согретый солнцем живот, и она накрывает её своей."
-
-# ch/minami/fuck.rpy:206
-translate russian minami_fuck_date_beach_b6c27196:
-    "Она ещё никогда не выглядела такой прекрасной: сияющая, с округлившимся животом, невероятно счастливая."
-
-# ch/minami/fuck.rpy:208
-translate russian minami_fuck_date_beach_20404938:
-    minami.say "Я могла бы остаться здесь навсегда, знаешь? Лишь бы ты был рядом."
-
-# ch/minami/fuck.rpy:209
-translate russian minami_fuck_date_beach_e6bfdb4e:
-    "Уверенность в её голосе успокаивает что-то глубоко у меня в груди. Она полностью моя и знает это."
-
-# ch/minami/fuck.rpy:211
-translate russian minami_fuck_date_beach_dee5a8a8:
-    minami.say "Эм... всё ведь нормально? Ты потом не начнёшь странно себя вести из-за этого?"
-
-# ch/minami/fuck.rpy:212
-translate russian minami_fuck_date_beach_bccba5fe:
-    "В ней мелькает прежняя робость: она всё ещё не вполне уверена в наших отношениях. В ответ я притягиваю её ближе."
-
-# ch/minami/fuck.rpy:213
-translate russian minami_fuck_date_beach_3a5aa0b6:
-    "Мы лежим рядом, и никому из нас не хочется говорить."
-
-# ch/minami/fuck.rpy:214
-translate russian minami_fuck_date_beach_9d1911b5:
-    "Может, теперь получится просто расслабиться и погреться на солнце."
-
 # ch/minami/fuck.rpy:231
 translate russian minami_fuck_home_29d3c47f:
     mike.say "Эй, хочешь повеселиться у меня в спальне?"
@@ -28040,10 +27788,6 @@ translate russian minami_give_male_005603f1:
 translate russian minami_give_valentine_male_48246dc7:
     "Минами нерешительно подходит ко мне."
 
-# ch/minami/gift.rpy:56
-translate russian minami_give_valentine_male_137ad08e:
-    minami.say "С Днём святого Валентина, [lssb_minami.hero_name()]..."
-
 # ch/minami/gift.rpy:58
 translate russian minami_give_valentine_male_647e52f8:
     "Минами протягивает мне коробку шоколадных конфет."
@@ -28291,10 +28035,6 @@ translate russian minami_valentine_gift_male_8aa96f0d:
 # ch/minami/gift.rpy:189
 translate russian minami_valentine_gift_male_37120a4a:
     "Просто небольшой подарок сестрёнке на День святого Валентина, чтобы она не чувствовала себя обделённой."
-
-# ch/minami/gift.rpy:190
-translate russian minami_valentine_gift_male_028cb285:
-    mike.say "С Днём святого Валентина, Минами."
 
 # ch/minami/gift.rpy:191
 translate russian minami_valentine_gift_male_ed4d587a:

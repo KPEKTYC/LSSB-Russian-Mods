@@ -719,8 +719,7 @@ screen appearance(npc=None):
                                         SetScreenVariable("shown_attributes", {"work", "naked"})
                                         ]
                                 selected shown_npc.flags.naked
-
-                if shown_npc.id in ["aletta", "audrey", "lavish", "shiori"] and game.flags.isceo and shown_npc.sub >= 50:
+                if (shown_npc.id in ["aletta", "audrey", "lavish", "shiori"] or (shown_npc.id == "bree" and shown_npc.flags.officejob)) and game.flags.isceo and shown_npc.sub >= 50:
                     vbox:
                         xfill True
                         label "At work:"

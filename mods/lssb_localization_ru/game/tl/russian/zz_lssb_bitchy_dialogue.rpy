@@ -4092,10 +4092,6 @@ translate russian bitchy_harem_foursome_nightclub_intro_e0682761:
 translate russian bitchy_harem_foursome_nightclub_intro_e81b04aa:
     audrey.say "Ты ведь понимаешь, что для этого нужно раздеться?"
 
-# ch/harems_full/bitchy/events.rpy:1874
-translate russian bitchy_harem_foursome_nightclub_intro_901fbec4:
-    audrey.say "Мы же не собираемся просто тереться друг о друга в одежде!"
-
 # ch/harems_full/bitchy/events.rpy:1875
 translate russian bitchy_harem_foursome_nightclub_intro_602c773b:
     "Я спешу последовать их примеру и изо всех сил стараюсь догнать."
