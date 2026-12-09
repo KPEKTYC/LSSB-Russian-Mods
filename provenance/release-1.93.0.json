@@ -1,0 +1,94 @@
+{
+  "tag": "v1.93.0-own",
+  "release_date": "2026-12-09",
+  "assets": {
+    "LSSB_1.93.0_Russian_HD_Lively.zip": {
+      "sha256": "c68440af5ccb2559671cb48ab13a24ce4fca10e19b90ba6f201b3f00adb3d13f",
+      "bytes": 1596335416
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "cc8ae45e67330d3f75bdc6697537499e7bff57c3b1a81b86fbdfd6cc0f7d6476",
+      "bytes": 100
+    }
+  },
+  "components": {
+    "lssb_localization_ru": {
+      "version": "1.93.0-own",
+      "archive": "zzzzzz_lssb_localization_ru.rpa",
+      "sha256": "d113b582032c8f580494c3de94608711c223f12507ef6ed40fa45c70378c3cdd",
+      "bytes": 1596224909
+    },
+    "lssb_startup_fix": {
+      "version": "1.3.0-own",
+      "archive": "zzzzzzz_lssb_startup_fast.rpa",
+      "sha256": "7ffe3f2e4e46f83d652caec0163f69581b4b655056e823650ca149140f206a4b",
+      "bytes": 9311
+    },
+    "lssb_mod_manager": {
+      "version": "1.5.1-own",
+      "archive": "zzzzzzzz_lssb_mod_manager.rpa",
+      "sha256": "f684b4dccd8fdae8e45350adca483cf84bf85ea352a698a0c584bc3e5903ba62",
+      "bytes": 42665
+    }
+  },
+  "validation": {
+    "status": "passed",
+    "game": "26.11.0d",
+    "minimum_game": "26.11.0d",
+    "renpy": "8.5.3.26051504",
+    "platform": "Windows",
+    "signed_archives_checked": true,
+    "startup_and_manager_bytes_equal_to": "v1.91.0-own",
+    "localization_bytes_equal_to_installed_and_audited": true,
+    "dialogue_blocks_translated": 438283,
+    "translated_say_statements_checked": 438283,
+    "untranslated_dialogue_blocks": 0,
+    "orphan_translations": 0,
+    "game_update_lines_new_or_changed": 40149,
+    "orphans_removed": 3053,
+    "dlc_lines_translated_in_1_92_0": 169000,
+    "menu_captions_translated_for_update": 515,
+    "story_tracker_texts_translated_for_update": 127,
+    "interface_strings_translated_for_update": 163,
+    "code_built_texts": {
+      "strings": 578,
+      "templates": 74
+    },
+    "story_tracker_texts_with_english_words": 0,
+    "translation_audit_counts": {
+      "who_changed": 6693,
+      "say_count": 8,
+      "eval_error": 44,
+      "dropped_sub": 13717,
+      "string_subs": 21,
+      "string_bad_tags": 4
+    },
+    "compat_screens_disabled": 0,
+    "screens_ported": 11,
+    "renpy_lint_errors_added_by_mod": 0,
+    "random_play_actions_from_player_saves": 15196,
+    "random_play_exceptions": 0,
+    "manager_tests": {
+      "passed": 81,
+      "skipped": 1
+    },
+    "limitations": [
+      "Machine translation with an automated editing pass; the text was not proofread in the game in full.",
+      "Headless runtime checks on one test copy and random play from saves; not a complete story playthrough.",
+      "eval_error items of the translation audit come from the audit context (no date_girl / active_girl), not from the mod.",
+      "Left in English: album, rival band and festival names on purpose; some \"Interest - ...\" card lines; the band grid odds tooltip."
+    ]
+  },
+  "zip_members": [
+    "LICENSE",
+    "LICENSE_SCOPE.md",
+    "NOTICE",
+    "LICENSES/HISTORICAL.md",
+    "README_RU.md",
+    "INSTALL_RU.md",
+    "CHANGELOG.md",
+    "game/zzzzzzzz_lssb_mod_manager.rpa",
+    "game/zzzzzzz_lssb_startup_fast.rpa",
+    "game/zzzzzz_lssb_localization_ru.rpa"
+  ]
+}
