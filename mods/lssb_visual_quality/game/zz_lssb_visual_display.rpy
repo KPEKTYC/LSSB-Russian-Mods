@@ -101,6 +101,51 @@ init 1005 python:
         _lssb_display_sync_variant()
 
 
+# The mod's own settings, in the same grid, fonts and tooltips as the game's.
+screen _lssb_display_mod_settings(resize, label_width, label_size):
+    vbox:
+        style_prefix "lspref"
+        spacing 20
+        use text_tooltip(resize(_lssb_display_label("Настройки мода:", "Mod Setting:"), 343, 30), "", "lspref_label_text_title")
+        hbox:
+            box_wrap True
+            spacing 20
+            box_wrap_spacing 24
+            vbox:
+                xysize (230, 60)
+                use text_tooltip(resize(_lssb_display_label("Фон по краям", "Screen edges"), label_width, label_size), _lssb_display_label("Чем заполнить края широкого экрана. Картинка игры всегда видна целиком.", "What fills the sides of a wide screen. The game picture is always shown in full."), "lspref_label_text")
+                textbutton _lssb_display_label("В цвет сцены", "Scene colors") id "lssb_edges_scene" selected persistent.lssb_ambient_edges action Function(_lssb_display_set_edges, True)
+                textbutton _lssb_display_label("Чёрные поля", "Black bars") id "lssb_edges_black" selected not persistent.lssb_ambient_edges action Function(_lssb_display_set_edges, False)
+            vbox:
+                xysize (230, 60)
+                $ hd_help = _lssb_display_label("Фоны, карты и персонажи. Выключите, если картинка выглядит неправильно.", "Backgrounds, maps and characters. Turn off if a picture looks wrong.")
+                if lssb_hd.outdated:
+                    $ hd_help += "\n" + _lssb_display_label("HD-копии сделаны для другой версии игры, показаны её картинки: %d.", "HD copies made for another game version, the game's own are shown: %d.") % len(lssb_hd.outdated)
+                # Latin letters in the Russian font: otherwise this caption sits lower than its neighbours.
+                use text_tooltip(resize(_lssb_display_label("HD-картинки", "HD pictures"), label_width, label_size).replace("HD-", "{font=DejaVuSans-Bold.ttf}HD-{/font}"), hd_help, "lspref_label_text")
+                textbutton _lssb_display_label("Включены", "On") id "lssb_hd_on" selected lssb_hd.enabled() sensitive lssb_hd.installed action Function(lssb_hd.set_enabled, True)
+                textbutton _lssb_display_label("Выключены", "Off") id "lssb_hd_off" selected not lssb_hd.enabled() sensitive lssb_hd.installed action Function(lssb_hd.set_enabled, False)
+            if _lssb_visual_map_can_fit:
+                vbox:
+                    xysize (230, 60)
+                    use text_tooltip(resize(_lssb_display_label("Камера карты", "Map camera"), label_width, label_size), _lssb_display_label("«Весь город»: карта видна сразу целиком, камера стоит. Колесо мыши приближает.", "Whole city: the map is shown in full and stays still. The wheel zooms in."), "lspref_label_text")
+                    textbutton _lssb_display_label("Весь город", "Whole city") id "lssb_camera_whole" selected persistent.lssb_map_camera != "game" action Function(_lssb_visual_map_camera, "whole")
+                    textbutton _lssb_display_label("Как в игре", "As in the game") id "lssb_camera_game" selected persistent.lssb_map_camera == "game" action Function(_lssb_visual_map_camera, "game")
+            vbox:
+                xysize (230, 60)
+                use text_tooltip(resize(_lssb_display_label("Значки карты", "Map markers"), label_width, label_size), _lssb_display_label("Размер значков и подписей на карте города.", "Size of the markers and names on the city map."), "lspref_label_text")
+                textbutton _lssb_display_label("Стандартные", "Standard") id "lssb_places_standard" selected persistent.lssb_map_places != "tiny" action SetField(persistent, "lssb_map_places", "standard")
+                textbutton _lssb_display_label("Мелкие", "Small") id "lssb_places_tiny" selected persistent.lssb_map_places == "tiny" action SetField(persistent, "lssb_map_places", "tiny")
+            if lssb_performance.supported:
+                vbox:
+                    xysize (230, 60)
+                    $ fps_help = _lssb_display_label("«60 кадров»: плавно и без лишнего нагрева; когда персонажей несколько, они движутся с частотой до 30 кадров.\n«Как в игре»: прежняя частота кадров. Качество картинки одинаковое.", "60 FPS: smooth without extra heat; several characters at once move at up to 30 FPS.\nAs in the game: the previous frame rate. Picture quality is the same.")
+                    if lssb_performance.restart_required():
+                        $ fps_help += "\n" + _lssb_display_label("Перезапустите игру, чтобы применить частоту кадров.", "Restart the game to apply the frame rate.")
+                    use text_tooltip(resize(_lssb_display_label("Плавность", "Smoothness"), label_width, label_size), fps_help, "lspref_label_text")
+                    textbutton _lssb_display_label("60 кадров", "60 FPS") id "lssb_fps_60" selected lssb_performance.enabled action Function(lssb_performance.set_enabled, True)
+                    textbutton _lssb_display_label("Как в игре", "As in the game") id "lssb_fps_game" selected not lssb_performance.enabled action Function(lssb_performance.set_enabled, False)
+
 screen preferences():
     variant "lssb_display_26_8_0d"
     tag menu
@@ -120,14 +165,7 @@ screen preferences():
             mousewheel True
             has vbox
             spacing 40
-            vbox:
-                spacing 8
-                text _lssb_display_label("Фон по краям", "Screen edges") font "DejaVuSans.ttf" size 26 color "#ffffff"
-                text _lssb_display_label("Сохраняет пропорции и показывает изображение целиком.", "Keeps the original proportions and the entire picture.") font "DejaVuSans.ttf" size 18 color "#d8eef5"
-                hbox:
-                    spacing 24
-                    textbutton _lssb_display_label("В цвет сцены", "Scene colors") id "lssb_edges_scene" text_font "DejaVuSans.ttf" text_size 22 selected persistent.lssb_ambient_edges action Function(_lssb_display_set_edges, True)
-                    textbutton _lssb_display_label("Чёрные поля", "Black bars") id "lssb_edges_black" text_font "DejaVuSans.ttf" text_size 22 selected not persistent.lssb_ambient_edges action Function(_lssb_display_set_edges, False)
+            use _lssb_display_mod_settings(text_tag_resize, 230, 30)
             vbox:
                 spacing 20
                 use text_tooltip(text_tag_resize(_("Global Setting:"), 343, 30), "", "lspref_label_text_title")
@@ -398,14 +436,7 @@ screen preferences():
             mousewheel True
             has vbox
             spacing 40
-            vbox:
-                spacing 8
-                text _lssb_display_label("Фон по краям", "Screen edges") font "DejaVuSans.ttf" size 26 color "#ffffff"
-                text _lssb_display_label("Сохраняет пропорции и показывает изображение целиком.", "Keeps the original proportions and the entire picture.") font "DejaVuSans.ttf" size 18 color "#d8eef5"
-                hbox:
-                    spacing 24
-                    textbutton _lssb_display_label("В цвет сцены", "Scene colors") id "lssb_edges_scene" text_font "DejaVuSans.ttf" text_size 22 selected persistent.lssb_ambient_edges action Function(_lssb_display_set_edges, True)
-                    textbutton _lssb_display_label("Чёрные поля", "Black bars") id "lssb_edges_black" text_font "DejaVuSans.ttf" text_size 22 selected not persistent.lssb_ambient_edges action Function(_lssb_display_set_edges, False)
+            use _lssb_display_mod_settings(_lssb_ui_resize, 215, 22)
             vbox:
                 spacing 20
                 use text_tooltip(_lssb_ui_resize(_("Global Setting:"), 343, 30), "", "lspref_label_text_title")

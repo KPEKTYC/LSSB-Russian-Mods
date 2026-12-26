@@ -206,6 +206,7 @@ screen smartphone(char=None, selected_screen="home"):
                             has frame
                             style "invisible_frame"
                             yminimum 354
+                            xmaximum 274
                             vbox:
                                 yalign 1.0
                                 spacing 3
@@ -1438,14 +1439,12 @@ screen story_tracker():
     style_prefix "story"
 
     vbox:
-
-        xysize (1230, 600)
+        xysize (1230, 582)
 
         pos (25, 110)
 
         frame:
-
-            xysize (1230, 600)
+            xysize (1230, 582)
 
             xpadding 5
 
@@ -1628,8 +1627,7 @@ screen story_tracker():
                         draggable True
 
                         mousewheel True
-
-                        xsize 890
+                        xysize (890, 505)
 
                         has vbox
 

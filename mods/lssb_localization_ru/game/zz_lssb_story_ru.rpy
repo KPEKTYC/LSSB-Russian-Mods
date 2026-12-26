@@ -121,14 +121,12 @@ screen story_tracker():
     style_prefix "story"
 
     vbox:
-
-        xysize (1230, 600)
+        xysize (1230, 582)
 
         pos (25, 110)
 
         frame:
-
-            xysize (1230, 600)
+            xysize (1230, 582)
 
             xpadding 5
 
@@ -313,8 +311,7 @@ screen story_tracker():
                         draggable True
 
                         mousewheel True
-
-                        xsize 890
+                        xysize (890, 505)
 
                         has vbox
 
@@ -437,11 +434,11 @@ screen story_tracker():
 
                                         textbutton desc:
 
-                                            xmaximum 780
+                                            xmaximum 730
 
                                             ymaximum None
 
-                                            text_xmaximum 765
+                                            text_xmaximum 715
 
                                             if hints:
 

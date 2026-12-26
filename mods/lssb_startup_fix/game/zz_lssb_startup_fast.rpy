@@ -1,4 +1,4 @@
-# LSSB Startup Fast 1.3.0. Native group execution, indexed candidate selection, init-only shortcuts.
+# LSSB Startup Fast 1.4.0. Native group execution, indexed candidate selection, init-only shortcuts.
 # Copyright (c) 2026 KPEKTYC. LSSB Noncommercial Attribution License 1.0.
 
 # Init-only shortcuts, active before the first init block and undone by finish_early().
@@ -220,6 +220,9 @@ init 0 python in lssb_startup_fast:
                     api.log('LSSB Startup Fast: native image-prefix index enabled for initialization.')
                 else:
                     api.log('LSSB Startup Fast: compiler compatibility check failed; keeping native startup.')
+            elif original is getattr(getattr(store, 'vmod_boot', None), '_execute', None):
+                # Since 26.11 the game ships the same index; ours is only for the versions before it.
+                enabled = True
             else:
                 api.log('LSSB Startup Fast: another group implementation detected; keeping native startup.')
 

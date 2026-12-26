@@ -18542,7 +18542,7 @@ translate russian shawn_fuck_date_female_cowgirl_77822f44_1:
 
 # dlc_breemc/ch/shawn/fuck.rpy:1228
 translate russian shawn_fuck_date_female_cowgirl_c176bc04_1:
-    "Чем дальше от этого места, тем более смутным и нереальным мне всё кажется."
+    "Чем дальше от этого места какая-то часть меня, тем более смутной и нереальной она мне кажется."
 
 # dlc_breemc/ch/shawn/fuck.rpy:1230
 translate russian shawn_fuck_date_female_cowgirl_26627993_1:

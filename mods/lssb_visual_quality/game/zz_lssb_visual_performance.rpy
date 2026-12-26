@@ -13,9 +13,15 @@ init 1010 python in lssb_performance:
     sprite_files = frozenset()
     sprite_tags = frozenset()
     applied_preferences = {'gl_framerate': 60, 'gl_powersave': True}
-    original_render = store.lssb_compat.resolve("renpy.gl2.live2d.Live2D.render")
-    original_redraw = store.lssb_compat.resolve("renpy.display.render.redraw")
-    original_update_states = store.lssb_compat.resolve("renpy.gl2.live2d.update_states")
+
+    # The engine keeps our wrappers when Ren'Py reloads itself (the Reload button of the error screen).
+    def native(path):
+        value = store.lssb_compat.resolve(path)
+        return getattr(value, "lssb_native", value)
+
+    original_render = native("renpy.gl2.live2d.Live2D.render")
+    original_redraw = native("renpy.display.render.redraw")
+    original_update_states = native("renpy.gl2.live2d.update_states")
 
     def apply_preferences(force=False):
         previous = store.persistent.lssb_render_previous_preferences
@@ -109,57 +115,9 @@ init 1010 python in lssb_performance:
             if len(name) >= 2 and name[0] in sprite_tags and name[-1] == 'anim'
             and isinstance(d, engine.gl2.live2d.Live2D))
         store.config.after_default_callbacks.append(after_defaults)
+        update_states.lssb_native = original_update_states
+        render_sprite.lssb_native = original_render
+        redraw.lssb_native = original_redraw
         engine.gl2.live2d.update_states = update_states
         engine.gl2.live2d.Live2D.render = render_sprite
         engine.display.render.redraw = redraw
-
-screen lssb_performance_settings():
-    modal True
-    zorder 320
-    key ["K_ESCAPE", "mouseup_3", "pad_b_press"] action Hide("lssb_performance_settings")
-    add Solid("#071a28ed")
-    frame:
-        background Solid("#173c50")
-        padding (32, 28)
-        xsize 860
-        align (0.5, 0.5)
-        vbox:
-            spacing 18
-            text "ПЛАВНОСТЬ ИГРЫ" style "lssb_performance_title"
-            if lssb_performance.restart_required():
-                text "Перезапустите игру, чтобы применить выбранную частоту кадров." style "lssb_performance_text" color "#ffd095" xsize 790
-            if not lssb_performance.supported:
-                text "Изменилась реализация движка. Используется штатная отрисовка." style "lssb_performance_text"
-            text "Выберите частоту обновления. Качество изображений одинаковое в обоих режимах." style "lssb_performance_text" xsize 790
-            textbutton "Сбалансированный — 60 FPS":
-                style "lssb_performance_button"
-                selected lssb_performance.enabled
-                sensitive lssb_performance.supported
-                action Function(lssb_performance.set_enabled, True)
-            text "Один персонаж — до 60 кадров/с; несколько — до 30 кадров/с. Интерфейс работает отдельно. На неподвижной сцене игра снижает нагрузку и сразу реагирует на ввод." style "lssb_performance_text" xsize 790
-            textbutton "Исходный режим игры":
-                style "lssb_performance_button"
-                selected not lssb_performance.enabled
-                sensitive lssb_performance.supported
-                action Function(lssb_performance.set_enabled, False)
-            text "Возвращает прежние настройки частоты кадров и энергосбережения. На мониторе с высокой частотой обновления нагрузка может быть выше." style "lssb_performance_text" xsize 790
-            textbutton "Назад" style "lssb_performance_button" action Hide("lssb_performance_settings")
-
-style lssb_performance_text is text:
-    font "DejaVuSans.ttf"
-    size 19
-    color "#e7f5fc"
-    outlines []
-style lssb_performance_title is lssb_performance_text:
-    font "DejaVuSans-Bold.ttf"
-    size 30
-style lssb_performance_button is button:
-    background Solid("#32687c")
-    hover_background Solid("#438ba0")
-    selected_idle_background Solid("#157d85")
-    selected_hover_background Solid("#239e9e")
-    padding (18, 12)
-    xfill True
-style lssb_performance_button_text is lssb_performance_text:
-    size 21
-    align (0.5, 0.5)

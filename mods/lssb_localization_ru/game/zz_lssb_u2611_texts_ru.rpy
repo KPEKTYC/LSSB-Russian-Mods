@@ -6,6 +6,11 @@ init 1187 python in lssb_u2611:
     import store
     _constant = True
     strings = {
+        "Monday": "Понедельник",
+        "Tuesday": "Вторник",
+        "Wednesday": "Среда",
+        "Thursday": "Четверг",
+        "Friday": "Пятница",
         "Play it straight": "Играть без выкрутасов",
         "Kiss on stage": "Поцеловаться на сцене",
         "Sex on stage": "Заняться сексом на сцене",
@@ -241,13 +246,13 @@ init 1187 python in lssb_u2611:
         "{i}Sorry!! got my nights mixed up. next one for sure x{/i}": "{i}Прости!! перепутала вечера. в следующий раз точно. Целую.{/i}",
         "Couldn't make it. Sorry.": "Не получилось прийти. Прости.",
         "{i}Couldn't make it. Sorry.{/i}": "{i}Не получилось прийти. Прости.{/i}",
-        "Book and move the band's {b}practices{/b} and {b}gigs{/b} from your phone: {b}Settings{/b}, then {b}Manage the band{/b}.\nIf the band runs out of money, its booked practice nights are dropped.": "Бронируй и переноси {b}репетиции{/b} и {b}концерты{/b} группы с телефона: {b}Настройки{/b}, затем {b}Управлять группой{/b}.\nЕсли у группы кончатся деньги, забронированные репетиции отменятся.",
+        "Book and move the band's {b}practices{/b} and {b}gigs{/b} from your phone: {b}Settings{/b}, then {b}Manage the band{/b}.\nIf the band runs out of money, its booked practice nights are dropped.": "Бронируй и переноси {b}репетиции{/b} и {b}концерты{/b} группы с телефона: {b}Услуги{/b}, затем {b}Управление группой{/b}.\nЕсли у группы кончатся деньги, забронированные репетиции отменятся.",
         "Book and move the band's": "Бронируй и переноси",
         "practices": "репетиции",
         "and": "и",
         "gigs": "концерты группы",
         "from your phone:": "с телефона:",
-        "Settings": "Настройки",
+        "Settings": "Услуги",
         ", then": ", затем",
         "Manage the band": "Управлять группой",
         "If the band runs out of money, its booked practice nights are dropped.": "Если у группы кончатся деньги, забронированные репетиции отменятся.",
@@ -588,8 +593,8 @@ init 1187 python in lssb_u2611:
     # (English piece with numbered holes, Russian). A hole takes any text; its value is translated on its own.
     # {0:gen} and the like: the case of a cast name.
     templates = [
-        ("The band's standing {0} is dropped - no money for it. Book it again from the phone: Settings, Manage the band.", "Постоянная бронь ({0}) снята: на неё нет денег. Забронируй заново с телефона: Настройки, «Управлять группой»."),
-        ("No money for {0} - the room is let go. Book it again from the phone: Settings, Manage the band.", "Нет денег на бронь ({0}), студию пришлось отпустить. Забронируй заново с телефона: Настройки, «Управлять группой»."),
+        ("The band's standing {0} is dropped - no money for it. Book it again from the phone: Settings, Manage the band.", "Постоянная бронь ({0}) снята: на неё нет денег. Забронируй заново с телефона: «Услуги», «Управление группой»."),
+        ("No money for {0} - the room is let go. Book it again from the phone: Settings, Manage the band.", "Нет денег на бронь ({0}), студию пришлось отпустить. Забронируй заново с телефона: «Услуги», «Управление группой»."),
         ("How innocent {0} still is. Sets {1}'s outfits and slows {2}'s frustration.", "Насколько {0} ещё невинна. Определяет, что носит {1}, и замедляет, с какой скоростью {2} становится неудовлетворённой."),
         ("{0} is certified {1} off the back of the new record! Reputation +{2}", "На волне нового альбома {0} получает сертификат: {1}! Репутация +{2}"),
         ("⚠️ {0} ({1}): install the game and DLCs from the same version", "⚠️ {0} ({1}): установи игру и DLC одной версии"),

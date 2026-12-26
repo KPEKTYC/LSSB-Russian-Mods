@@ -1,14 +1,66 @@
 # Additive visual interface for Love & Sex: Second Base 26.8.0d.
 # All positions and interaction directives come from the installed version.
+default persistent.lssb_map_places = "standard"
+default persistent.lssb_map_camera = "whole"
+
 init 1000 python:
     _lssb_visual_ui_variant = "lssb_visual_ui_26_8_0d"
     _lssb_visual_ui_ru_labels = {'Home': 'Дом', 'Mall': 'Торговый центр', 'Street': 'Улица', 'Club': 'Клуб', 'Gym': 'Спортзал', 'Waterpark': 'Аквапарк', 'City': 'Город', 'Office': 'Офис', 'Aquarium': 'Океанариум', 'University': 'Университет', 'Park': 'Парк', 'Dark alley': 'Тёмный переулок', 'Car workshop': 'Автомастерская', 'Beach': 'Пляж', 'Cemetery': 'Кладбище', 'Church': 'Церковь', 'Movie theater': 'Кинотеатр', 'Forest': 'Лес', 'Gym reception': 'Вход в спортзал', 'Hospital': 'Больница', 'Karting track': 'Картодром', 'Maid Cafe': 'Мейд-кафе', 'Mansion': 'Особняк', 'Night Club': 'Ночной клуб', 'Photo Studio': 'Фотостудия', 'Police Station': 'Полиция', 'Pub': 'Паб', 'Rooftop': 'Крыша', 'Sex shop': 'Секс-шоп', 'Strip club': 'Стрип-клуб', 'Recording Studio': 'Студия звукозаписи', 'Trailer Park': 'Трейлерный парк', 'Uptown': 'Верхний город', 'Front Porch': 'Крыльцо', 'Reading room': 'Библиотека', 'Living Room': 'Гостиная', 'Hallway': 'Коридор', 'Bathroom': 'Ванная', 'Kitchen': 'Кухня', 'Pool': 'Бассейн', 'Attic': 'Чердак', 'My Bedroom': 'Моя спальня', "Sasha's Bedroom": 'Спальня Саши', "Minami's Bedroom": 'Спальня Минами', "[bree.name]'s Bedroom": 'Спальня [bree.name]', "Audrey's home": 'Дом Одри', "Palla's home": 'Дом Паллы', 'First\nFloor': 'Первый\nэтаж', 'Second\nFloor': 'Второй\nэтаж', 'Amusement park': 'Парк аттракционов', 'Amusement Park': 'Парк аттракционов', 'Amusement': 'Парк аттракционов', "Amy's home": 'Дом Эми', "Amy's Home": 'Дом Эми', 'Amyhome': 'Дом Эми', 'Golf course': 'Поле для гольфа', 'Golf Course': 'Поле для гольфа', 'Golf': 'Гольф', "Kat's home": 'Дом Кэт', "Kat's Home": 'Дом Кэт', 'Kathome': 'Дом Кэт', 'Restaurant': 'Ресторан', 'Shooting range': 'Тир', 'Shooting Range': 'Тир', 'Shootingrange': 'Тир', "Victor's safehouse": 'Убежище Виктора', "Victor's Safehouse": 'Убежище Виктора', 'Victorsafehouse': 'Убежище Виктора', 'Zoo': 'Зоопарк', 'Bedroom4': 'Спальня 4', 'Bedroom6': 'Спальня 6', "Mike's Bedroom": 'Спальня Майка', "Mike's bedroom": 'Спальня Майка'}
     _lssb_visual_ui_label_offsets = {
-        "sexshop": (-14, False),
+        "sexshop": (-6, False),
+        "alley": (-12, False),
         "photostudio": (14, False),
         "trailer": (-42, False),
         "beach": (0, True),
     }
+    # The bigger city of 26.11.1: captions that would touch a neighbour with the whole city on screen,
+    # moved sideways. Searched so that nothing overlaps at any zoom.
+    _lssb_visual_ui_city_label_offsets = {"alley": 2, "audreylivingroom": 26, "garage": 4, "kart": 12,
+        "policestation": -16, "rooftop": -4, "victorsafehouse": -20}
+
+    # How big the places of the city map are drawn (Settings, persistent.lssb_map_places). The game's own
+    # size covers the city; "tiny" is chosen by the player, any other value means the standard size.
+    _lssb_visual_map_sizes = {
+        "standard": dict(hex="map_hex_small", icon=.8, text=12, padding=(4, 1), width=120, gap=14, shift=.75),
+        "tiny": dict(hex="map_hex_tiny", icon=.65, text=10, padding=(3, 1), width=100, gap=11, shift=.62),
+    }
+
+    # The place under the mouse. A screen variable of the map does not reach the screens it uses.
+    class _LssbVisualMapState(NoRollback):
+        hovered = None
+
+    _lssb_visual_map_state = _LssbVisualMapState()
+
+    # The phone, the tracker or a load can take the map away from under the mouse: no "unhovered" then.
+    def _lssb_visual_map_forget_hover():
+        if _lssb_visual_map_state.hovered is not None and (not renpy.get_screen("map")
+                or renpy.get_screen("smartphone") or renpy.get_screen("story_tracker")):
+            _lssb_visual_map_state.hovered = None
+
+    config.interact_callbacks.append(_lssb_visual_map_forget_hover)
+
+    # The game opens the city bigger than the screen, and it slides after the mouse. "whole" lets the camera
+    # back away until the city fits: nothing left to scroll until the player zooms in with the wheel.
+    _lssb_visual_map_native_size = getattr(getattr(store, "ScrollingMap", None), "MIN_SIZE", None)
+    _lssb_visual_map_can_fit = (isinstance(_lssb_visual_map_native_size, tuple) and hasattr(ScrollingMap, "reset")
+        and getattr(ScrollingMap, "ART_SIZE", None) == (2880, 1620)
+        and ("map_locations", "lssb_visual_ui_26_8_0d") in renpy.display.screen.screens)
+
+    def _lssb_visual_map_camera(mode=None):
+        if mode is not None:
+            persistent.lssb_map_camera = mode
+        if _lssb_visual_map_can_fit:
+            whole = persistent.lssb_map_camera != "game"
+            ScrollingMap.MIN_SIZE = (config.screen_width, config.screen_height) if whole else _lssb_visual_map_native_size
+            ScrollingMap.reset()
+
+    if _lssb_visual_map_can_fit:
+        _lssb_visual_map_camera()
+        # The game's own lint measures the distances for its own opening view.
+        config.lint_hooks.insert(0, lambda: setattr(ScrollingMap, "MIN_SIZE", _lssb_visual_map_native_size))
+
+    def _lssb_visual_map_size():
+        return _lssb_visual_map_sizes["tiny" if persistent.lssb_map_places == "tiny" else "standard"]
 
     def _lssb_visual_ui_translate(value):
         translated = renpy.translation.translate_string(value)
@@ -74,6 +126,10 @@ init 1000 python:
     class _LssbVisualLabelBackground(renpy.Displayable):
         # Render a single SVG at the final caption dimensions. Slicing an SVG
         # Frame produces independently pixel-aligned pieces on the GL renderer.
+        def __init__(self, fill="#104968", **properties):
+            super(_LssbVisualLabelBackground, self).__init__(**properties)
+            self.fill = fill
+
         def render(self, width, height, st, at):
             width, height = max(1, int(width)), max(1, int(height))
             key = (width, height)
@@ -81,9 +137,9 @@ init 1000 python:
                 svg = ('<svg xmlns="http://www.w3.org/2000/svg" '
                        'width="%d" height="%d" viewBox="0 0 %d %d">'
                        '<rect x=".5" y=".5" width="%d" height="%d" rx="5.5" '
-                       'fill="#104968" fill-opacity=".94" stroke="#a7e3f6" '
+                       'fill="%s" fill-opacity=".94" stroke="#a7e3f6" '
                        'stroke-opacity=".82"/></svg>') % (
-                           width * 4, height * 4, width, height, width - 1, height - 1)
+                           width * 4, height * 4, width, height, width - 1, height - 1, self.fill)
                 self._panel_image = renpy.display.im.Data(
                     svg.encode("utf-8"), "lssb_label.svg", oversample=4)
                 self._panel_size = key
@@ -110,6 +166,11 @@ init 1000 python:
         elif kind in ("button_idle", "button_hover"):
             fill = ("#4eaad7", "#4aa2cd") if kind == "button_idle" else ("#2e79b6", "#2a72ab")
             body = (defs % fill + '<rect x="1.5" y="1.5" width="%.1f" height="%.1f" rx="13" fill="url(#v)" fill-opacity=".85" stroke="#00688c" stroke-width="3"/>' % (w - 3, h - 3))
+        elif kind == "panel":
+            # The status bar. As a Frame it is cut into nine pieces, and the map shows between them in some windows.
+            body = ('<defs><linearGradient id="p" x2="0" y2="1"><stop stop-color="#348db4" stop-opacity=".96"/><stop offset="1" stop-color="#186b91" stop-opacity=".96"/></linearGradient></defs>'
+                '<rect x="1.25" y="1.25" width="%.1f" height="%.1f" rx="13" fill="url(#p)" stroke="#064f6c" stroke-width="2.5"/>'
+                '<rect x="3.25" y="3.25" width="%.1f" height="%.1f" rx="11" fill="none" stroke="#bdeeff" stroke-opacity=".38" stroke-width="1"/>') % (w - 2.5, h - 2.5, w - 6.5, h - 6.5)
         elif kind in ("bubble_send", "bubble_received"):
             colour = "#2890b4" if kind == "bubble_send" else "#00688c"
             body = '<rect width="%d" height="%d" rx="12" fill="%s"/>' % (w, h, colour)
@@ -145,7 +206,7 @@ init 1000 python:
         config.variants.insert(0, _lssb_visual_ui_variant)
 
 style lssb_visual_ui_frame is overlay_ui_frame:
-    background Frame("lssb_visual_quality/ui/panel.svg", gui.overlay_ui_frame_borders, tile=gui.frame_tile)
+    background _LssbVisualShape("panel")
 
 style lssb_visual_map_label is text:
     font "exo2_bold"
@@ -173,66 +234,98 @@ screen _lssb_visual_map_label(label, x, y, location_id=None):
         # This font sits low in its line box; 1 px centres the Russian capitals.
         text _lssb_visual_ui_translate(label) style "lssb_visual_map_label" xmaximum (label_width - 12) yoffset (-1 if renpy.game.preferences.language == "russian" else 0) alt ""
 
+# One place of the city map: the marker, who is there, the caption. (x, y) is the marker's centre.
+# In the scrolling city of 26.11.1 the place is its own 1x1 box and (x, y) is (0, 0); `edge` is None there.
+screen _lssb_visual_map_place(location, x, y, label_dx=0, label_below=False, edge=None):
+    $ hovered = _lssb_visual_map_state.hovered == location.id
+    $ size = _lssb_visual_map_size()
+    $ everyone = location.get_present_npcs_ids_by_tag()
+    $ npcs = everyone[:6]
+    $ self_voicing_location = f"{location.display_name}; {'; '.join(everyone)}"
+    # Every hover redraws the whole map: only when it has something to show.
+    $ follow = len(everyone) > 6
+    $ go_there = [Function(setattr, _lssb_visual_map_state, "hovered", None), Function(location.travel_to), SetVariable("game.room", location.id), Return()]
+    imagebutton auto "lssb_visual_quality/ui/" + size["hex"] + "_%s.svg" xpos x ypos y xanchor 0.5 yanchor 0.5 alt self_voicing_location:
+        action go_there
+        hovered (SetField(_lssb_visual_map_state, "hovered", location.id) if follow else None)
+        unhovered (SetField(_lssb_visual_map_state, "hovered", None) if follow else None)
+    for n_index, npc in enumerate(npcs):
+        $ x_g = y_g = 0
+        if n_index == 1:
+            $ y_g = 35
+        elif n_index:
+            $ x_g = 29 if n_index in [2, 4] else -29
+            $ y_g = 19 if n_index in [2, 3] else -19
+        fixed:
+            xpos x + int(round(x_g * size["icon"]))
+            ypos y + int(round(y_g * size["icon"]))
+            xsize 25
+            ysize 25
+            xanchor 0.5
+            yanchor 0.5
+            at Transform(zoom=size["icon"])
+            add "gui/icons/icon_bg_small.png"
+            add f"notify {npc}"
+    use map_more_people(x, y, len(everyone), hovered)
+    if location.id == "housemap":
+        $ location_name = "Home"
+    elif location.id == "mallmap":
+        $ location_name = "Mall"
+    elif location.id == "street":
+        $ location_name = "Street"
+    elif location.id == "nightclub":
+        $ location_name = "Club"
+    elif location.id == "gymreception":
+        $ location_name = "Gym"
+    elif location.id == "waterpark":
+        $ location_name = "Waterpark"
+    else:
+        $ location_name = location.display_name
+    $ label_x = x + (label_dx if edge is None else int(label_dx * size["shift"]))
+    $ label_width = size["width"] if edge is None else max(36, min(size["width"], int(2 * min(label_x, edge - label_x)) - 12))
+    # The caption needs a box of its own to lay the words out; a click on it goes there as well.
+    fixed:
+        xysize (label_width, 60)
+        xpos label_x
+        ypos (y + size["gap"] + 2 if label_below else y - size["gap"])
+        xanchor 0.5
+        yanchor (0.0 if label_below else 1.0)
+        button:
+            style "empty"
+            background _LssbVisualLabelBackground()
+            hover_background _LssbVisualLabelBackground("#2f7fa3")
+            padding size["padding"]
+            xalign 0.5
+            yalign (0.0 if label_below else 1.0)
+            keyboard_focus False
+            action go_there
+            alt ""
+            # This font sits low in its line box; 1 px centres the Russian capitals.
+            text _lssb_visual_ui_translate(location_name) style "lssb_visual_map_label" size size["text"] xmaximum (label_width - 2 * size["padding"][0]) yoffset (-1 if renpy.game.preferences.language == "russian" else 0) alt ""
+
 screen map(locations):
     variant "lssb_visual_ui_26_8_0d"
-    default hovered_location = None
     if not (renpy.get_screen("smartphone") or renpy.get_screen("story_tracker")):
         fixed:
             at master_bleed
             add "bg map"
             for location in locations:
-
                 $ x, y = map_location_positions[location.id]
-                $ everyone = location.get_present_npcs_ids_by_tag()
-                $ npcs = everyone[:6]
-                $ self_voicing_location = f"{location.display_name}; {'; '.join(everyone)}"
-                imagebutton auto "lssb_visual_quality/ui/map_hex_%s.svg" xpos x ypos y xanchor 0.5 yanchor 0.5 alt self_voicing_location:
-                    action [Function(location.travel_to), SetVariable("game.room", location.id), Return()]
-                    hovered SetScreenVariable("hovered_location", location.id)
-                    unhovered SetScreenVariable("hovered_location", None)
-                for n_index, npc in enumerate(npcs):
-                    $ x_g = x
-                    $ y_g = y
-                    if n_index == 1:
-                        $ y_g += 35
-                    elif n_index:
-                        if n_index in [2, 4]:
-                            $ x_g += 29
-                        else:
-                            $ x_g = x - 29
-                        if n_index in [2, 3]:
-                            $ y_g += 19
-                        else:
-                            $ y_g = y - 19
-                    fixed:
-                        xpos x_g
-                        ypos y_g
-                        xsize 25
-                        ysize 25
-                        xanchor 0.5
-                        yanchor 0.5
-                        add "gui/icons/icon_bg_small.png"
-                        add f"notify {npc}"
-                use map_more_people(x, y, len(everyone), hovered_location == location.id)
-                if location.id == "housemap":
-                    $ location_name = "Home"
-                elif location.id == "mallmap":
-                    $ location_name = "Mall"
-                elif location.id == "street":
-                    $ location_name = "Street"
-                elif location.id == "nightclub":
-                    $ location_name = "Club"
-                elif location.id == "gymreception":
-                    $ location_name = "Gym"
-                elif location.id == "waterpark":
-                    $ location_name = "Waterpark"
-                else:
-                    $ location_name = location.display_name
-                use _lssb_visual_map_label(location_name, x, y, location.id)
+                $ label_dx, label_below = _lssb_visual_ui_label_offsets.get(location.id, (0, False))
+                use _lssb_visual_map_place(location, x, y, label_dx, label_below, config.screen_width)
 
         if persistent.new_ui:
             use actions([(a, a.icon, a.display_name) for a in Activity.valid_activities()])
             use tooltip
+
+# Game 26.11.1: the game's own `map` screen scrolls and zooms the city; this copy draws the places on it.
+screen map_locations(locations):
+    variant "lssb_visual_ui_26_8_0d"
+    for location in locations:
+        fixed:
+            xysize (1, 1)
+            at map_location_place(location.id)
+            use _lssb_visual_map_place(location, 0, 0, _lssb_visual_ui_city_label_offsets.get(location.id, 0))
 
 screen housemap(locations):
     variant "lssb_visual_ui_26_8_0d"

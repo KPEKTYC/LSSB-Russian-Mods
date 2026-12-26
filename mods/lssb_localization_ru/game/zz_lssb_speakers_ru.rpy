@@ -96,9 +96,12 @@ init 1180 python in lssb_speakers:
 
     # A heroine's name box reads her live name, which no dialogue line carries.
     _native_prefix_suffix = getattr(engine.character.ADVCharacter, "prefix_suffix", None)
+    # The engine keeps our wrappers when Ren'Py reloads itself: take the native function out of them.
+    _native_prefix_suffix = getattr(_native_prefix_suffix, "lssb_native", _native_prefix_suffix)
     if _native_prefix_suffix:
         def _prefix_suffix(self, thing, prefix, body, suffix):
             return _native_prefix_suffix(self, thing, prefix, person_name(body) if thing == "who" else body, suffix)
+        _prefix_suffix.lssb_native = _native_prefix_suffix
         engine.character.ADVCharacter.prefix_suffix = _prefix_suffix
 
     # "[bree.name]" and 26.10.0's "[bree.callname]" in translated lines.
@@ -108,7 +111,7 @@ init 1180 python in lssb_speakers:
 
     store._lssb_person_field = _person_field
     _name_field = re.compile(r"(?<!\[)\[([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\.(name|family_name|callname)(?=[!:\]])")
-    _native_interpolate = engine.substitutions.interpolate
+    _native_interpolate = getattr(engine.substitutions.interpolate, "lssb_native", engine.substitutions.interpolate)
 
     # Interpolation evaluates each field as an expression, so the field is rewritten into one.
     def _interpolate(s, scope):
@@ -117,4 +120,5 @@ init 1180 python in lssb_speakers:
                 s = _name_field.sub(r"[_lssb_person_field(\1.\2, \1)", s)
         return _native_interpolate(s, scope)
 
+    _interpolate.lssb_native = _native_interpolate
     engine.substitutions.interpolate = _interpolate

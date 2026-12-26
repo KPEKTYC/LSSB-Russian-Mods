@@ -705,7 +705,7 @@ translate russian strings:
     new "{i}Не получилось прийти. Прости.{/i}"
 
     old "Book and move the band's {b}practices{/b} and {b}gigs{/b} from your phone: {b}Settings{/b}, then {b}Manage the band{/b}.\nIf the band runs out of money, its booked practice nights are dropped."
-    new "Бронируй и переноси {b}репетиции{/b} и {b}концерты{/b} группы с телефона: {b}Настройки{/b}, затем {b}Управлять группой{/b}.\nЕсли у группы кончатся деньги, забронированные репетиции отменятся."
+    new "Бронируй и переноси {b}репетиции{/b} и {b}концерты{/b} группы с телефона: {b}Услуги{/b}, затем {b}Управление группой{/b}.\nЕсли у группы кончатся деньги, забронированные репетиции отменятся."
 
     old "Book and move the band's"
     new "Бронируй и переноси"
@@ -723,7 +723,7 @@ translate russian strings:
     new "с телефона:"
 
     old "Settings"
-    new "Настройки"
+    new "Услуги"
 
     old ", then"
     new ", затем"

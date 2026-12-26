@@ -151,10 +151,29 @@ init 1005 python in lssb_mm:
             result.append('Плавность: используется штатная отрисовка — функции движка изменились.')
         return result
 
+init 1005 python in lssb_mm:
+    # The game's own pictures and fonts, so that the manager looks like the game's settings.
+    # It must open even if a later game renames them: flat colours and the engine's font then.
+    def art(name, color, border=0):
+        if not api.loadable(name):
+            return api.store.Solid(color)
+        return api.store.Frame(name, border, border) if border else api.store.Image(name)
+
+    def pill(state, color):
+        name = 'gui/small_button_' + state + '.png'
+        return api.store.Frame(name, 24, 0) if api.loadable(name) else api.store.Solid(color)
+
+    pill_off = api.store.Transform(pill('idle', '#5f8ea3'), matrixcolor=api.store.SaturationMatrix(0.25), alpha=0.55)
+    text_font = 'exo2_bold' if 'exo2_bold' in config.font_name_map else 'DejaVuSans-Bold.ttf'
+
+    def choose(mod_id, enabled):
+        if choices.get(mod_id) != enabled:
+            toggle(mod_id)
+
 screen lssb_mm_entry_overlay():
     zorder 290
     if (renpy.get_screen('main_menu') or renpy.get_screen('game_menu') or renpy.get_screen('preferences')) and not renpy.get_screen('lssb_mod_manager'):
-        textbutton "Моды" style "lssb_mm_entry" align (0.98, 0.03) action Function(lssb_mm.open_manager)
+        textbutton "Моды" style "lssb_mm_button" xsize 150 align (0.98, 0.025) action Function(lssb_mm.open_manager)
     key "shift_K_F10" action Function(lssb_mm.open_manager)
 
 screen lssb_mod_manager():
@@ -163,175 +182,192 @@ screen lssb_mod_manager():
     if lssb_mm.busy:
         timer 0.05 repeat True action Function(lssb_mm.poll_scan)
     key ["K_ESCAPE", "mouseup_3", "pad_b_press"] action Hide("lssb_mod_manager")
-    add Solid("#071a28eb")
-    frame:
-        style "lssb_mm_panel"
-        xysize (1160, 640)
-        align (0.5, 0.5)
-        vbox:
-            spacing 14
-            hbox:
-                xfill True
-                vbox:
-                    text "МЕНЕДЖЕР МОДОВ" style "lssb_mm_title"
-                    text ("Love & Sex: Second Base · %s   |   Менеджер %s" % (config.version, "@VERSION@".removesuffix("-own"))) style "lssb_mm_subtitle"
-                null width 28
-                if renpy.has_screen('lssb_performance_settings'):
-                    textbutton "Плавность" style "lssb_mm_button" action Show("lssb_performance_settings")
-                    null width 12
-                textbutton "Закрыть" style "lssb_mm_button" action Hide("lssb_mod_manager")
-            hbox:
-                spacing 24
-                text "Выберите моды для следующего запуска игры." style "lssb_mm_text"
-                textbutton ("Совместимость: есть замечания" if lssb_mm.compatibility_notes() else "Совместимость") style "lssb_mm_button" padding (12, 6) yminimum 30 action Show("lssb_mm_compatibility")
-            viewport:
-                xysize (1104, 366)
-                mousewheel True
-                draggable True
+    add Solid("#0b7299")
+    add lssb_mm.art("gui/game_menu.png", "#0b7299")
+    text "МЕНЕДЖЕР МОДОВ" style "lssb_mm_heading"
+    button style "lssb_mm_return" action Hide("lssb_mod_manager")
+    vbox:
+        xalign 0.5
+        ypos 112
+        xsize 1100
+        spacing 14
+        text "Ваши моды:" style "lssb_mm_title"
+        viewport:
+            xysize (1100, 366)
+            mousewheel True
+            draggable True
+            if len(lssb_mm.rows) > 3:
                 scrollbars "vertical"
-                has vbox
-                spacing 8
+            vbox:
+                spacing 12
                 for row in lssb_mm.rows:
+                    $ chosen = bool(lssb_mm.choices.get(row['id'], row['enabled']))
+                    $ can_choose = row['can_toggle'] and not lssb_mm.issue and not lssb_mm.busy
                     frame:
                         style "lssb_mm_card"
-                        xsize 1080
-                        yminimum 66
                         hbox:
-                            spacing 16
+                            yalign 0.5
+                            spacing 20
                             vbox:
-                                xsize 520
-                                text row['name'] style "lssb_mm_name"
-                                text row['description'] style "lssb_mm_description"
-                            # "-own" only marks our builds; players see the plain number.
-                            text row['version'].removesuffix('-own') style "lssb_mm_meta" min_width 90 yalign 0.5
-                            vbox:
-                                xsize 182
+                                xsize 560
                                 yalign 0.5
-                                text lssb_mm.status(row) style "lssb_mm_status"
+                                spacing 4
+                                text row['name'] style "lssb_mm_name"
+                                text row['description'] style "lssb_mm_note"
                                 if row.get('reason'):
-                                    text row['reason'] style "lssb_mm_description" size 12
-                            textbutton (("ВКЛЮЧЁН" if lssb_mm.choices.get(row['id'], row['enabled']) else "ОТКЛЮЧЁН") if row['can_toggle'] else ("ПРОВЕРКА" if lssb_mm.busy else "НЕДОСТУПЕН")):
-                                style "lssb_mm_toggle"
-                                selected bool(lssb_mm.choices.get(row['id'], row['enabled']))
-                                sensitive row['can_toggle'] and not lssb_mm.issue and not lssb_mm.busy
-                                action Function(lssb_mm.toggle, row['id'])
+                                    text row['reason'] style "lssb_mm_warning" size 16
+                            vbox:
+                                xsize 210
+                                yalign 0.5
+                                spacing 4
+                                text lssb_mm.status(row) style "lssb_mm_text" xalign 0.5 textalign 0.5
+                                # "-own" only marks our builds; players see the plain number.
+                                text "Версия " + row['version'].removesuffix('-own') style "lssb_mm_note" xalign 0.5
+                            vbox:
+                                yalign 0.5
+                                textbutton "Включён" style "lssb_mm_button" selected (row['can_toggle'] and chosen) sensitive can_choose action Function(lssb_mm.choose, row['id'], True)
+                                textbutton "Отключён" style "lssb_mm_button" selected (row['can_toggle'] and not chosen) sensitive can_choose action Function(lssb_mm.choose, row['id'], False)
+        fixed:
+            ysize 48
             if lssb_mm.busy:
-                text "Проверка модов… Окно можно закрыть." style "lssb_mm_subtitle"
+                text "Проверяю моды… Окно можно закрыть." style "lssb_mm_status"
             elif lssb_mm.issue:
-                text lssb_mm.issue style "lssb_mm_error" xmaximum 1090
+                text lssb_mm.issue style "lssb_mm_status" color "#ffe08a"
             elif lssb_mm.changes():
-                text ("Изменений: %d. Они применятся после закрытия игры." % len(lssb_mm.changes())) style "lssb_mm_text"
+                text ("Изменений: %d. Они применятся после закрытия игры." % len(lssb_mm.changes())) style "lssb_mm_status"
             elif lssb_mm.notice:
-                text lssb_mm.notice style "lssb_mm_subtitle"
+                text lssb_mm.notice style "lssb_mm_status"
             else:
-                text "Все моды показаны в текущем состоянии. Файлы игры и сохранения не заменяются." style "lssb_mm_subtitle"
-            hbox:
-                spacing 16
-                textbutton "Сбросить выбор" style "lssb_mm_button" action Function(lssb_mm.discard) sensitive not lssb_mm.busy and lssb_mm.controller is not None
-                textbutton "Обновить список" style "lssb_mm_button" action Function(lssb_mm.refresh) sensitive not lssb_mm.busy
-                null width 138
-                textbutton "Применить и выйти":
-                    style "lssb_mm_primary"
-                    sensitive bool(lssb_mm.changes()) and not lssb_mm.issue and not lssb_mm.busy
-                    action Show("lssb_mm_confirm")
+                text "Выберите моды для следующего запуска. Файлы игры и сохранения не меняются." style "lssb_mm_status"
+    hbox:
+        xalign 0.5
+        ypos 625
+        spacing 20
+        textbutton "Сбросить выбор" style "lssb_mm_button" action Function(lssb_mm.discard) sensitive not lssb_mm.busy and lssb_mm.controller is not None
+        textbutton "Обновить список" style "lssb_mm_button" action Function(lssb_mm.refresh) sensitive not lssb_mm.busy
+        $ notes = len(lssb_mm.compatibility_notes())
+        textbutton ("Совместимость: %d" % notes if notes else "Совместимость") style "lssb_mm_button" action Show("lssb_mm_compatibility")
+        textbutton "Применить и выйти":
+            style "lssb_mm_button"
+            xsize 250
+            sensitive bool(lssb_mm.changes()) and not lssb_mm.issue and not lssb_mm.busy
+            action Show("lssb_mm_confirm")
+    text ("Менеджер %s · игра %s" % ("@VERSION@".removesuffix("-own"), config.version)) style "lssb_mm_note" align (0.98, 0.98)
 
 screen lssb_mm_compatibility():
     modal True
     zorder 320
-    key ["K_ESCAPE", "mouseup_3"] action Hide("lssb_mm_compatibility")
-    add Solid("#071a28eb")
+    key ["K_ESCAPE", "mouseup_3", "pad_b_press"] action Hide("lssb_mm_compatibility")
+    add Solid("#00000080")
     frame:
-        style "lssb_mm_panel"
-        xysize (1000, 600)
-        align (0.5, 0.5)
+        style "lssb_mm_prompt"
+        xsize 860
         vbox:
-            spacing 20
-            text "СОВМЕСТИМОСТЬ" style "lssb_mm_title"
-            text "Обновление номера игры не отключает моды. Изменившиеся экраны используют штатный интерфейс." style "lssb_mm_text" xmaximum 940
-            viewport:
-                ysize 350
-                mousewheel True
-                draggable True
-                scrollbars "vertical"
-                vbox:
-                    spacing 12
-                    for note in lssb_mm.compatibility_notes():
-                        text note style "lssb_mm_text" xmaximum 900
-                    if not lssb_mm.compatibility_notes():
-                        text "Несовместимые компоненты не обнаружены." style "lssb_mm_text"
-            textbutton "Закрыть" style "lssb_mm_button" action Hide("lssb_mm_compatibility")
+            xalign 0.5
+            spacing 18
+            text "СОВМЕСТИМОСТЬ" style "lssb_mm_prompt_title"
+            text "Новая версия игры не отключает моды. Если экран игры изменился, показывается он сам, без правок мода." style "lssb_mm_prompt_text"
+            $ notes = lssb_mm.compatibility_notes()
+            if notes:
+                viewport:
+                    xysize (780, min(300, 62 * len(notes)))
+                    mousewheel True
+                    draggable True
+                    if len(notes) > 4:
+                        scrollbars "vertical"
+                    vbox:
+                        spacing 10
+                        for note in notes:
+                            text note style "lssb_mm_text" xsize 750
+            else:
+                text "Всё работает, замечаний нет." style "lssb_mm_prompt_text"
+            textbutton "Закрыть" style "lssb_mm_button" xalign 0.5 action Hide("lssb_mm_compatibility")
 
 screen lssb_mm_confirm():
     modal True
     zorder 310
     key ["K_ESCAPE", "mouseup_3", "pad_b_press"] action Hide("lssb_mm_confirm")
-    add Solid("#041018d9")
+    add Solid("#00000080")
     frame:
-        style "lssb_mm_panel"
-        xsize 780
-        align (0.5, 0.5)
+        style "lssb_mm_prompt"
+        xsize 700
         vbox:
+            xalign 0.5
             spacing 18
-            text "ПРИМЕНИТЬ ИЗМЕНЕНИЯ" style "lssb_mm_title" size 28
-            for row in lssb_mm.changes():
-                text (("Включить: " if lssb_mm.choices[row['id']] else "Отключить: ") + row['name']) style "lssb_mm_text"
-            text "Игра закроется. При следующем запуске будет выбранный набор модов." style "lssb_mm_text" xmaximum 710
+            text "ПРИМЕНИТЬ ИЗМЕНЕНИЯ?" style "lssb_mm_prompt_title"
+            vbox:
+                xalign 0.5
+                spacing 6
+                for row in lssb_mm.changes():
+                    text (("Включить: " if lssb_mm.choices[row['id']] else "Отключить: ") + row['name']) style "lssb_mm_prompt_text"
+            text "Игра закроется. При следующем запуске будет выбранный набор модов." style "lssb_mm_prompt_text"
             if not main_menu:
-                text "Перед выходом сохраните текущий прогресс." style "lssb_mm_error"
+                text "Перед выходом сохраните игру: несохранённое пропадёт." style "lssb_mm_prompt_text" color "#ffe08a"
             hbox:
-                spacing 24
+                xalign 0.5
+                spacing 20
                 textbutton "Назад" style "lssb_mm_button" action Hide("lssb_mm_confirm")
-                textbutton "Применить и выйти" style "lssb_mm_primary" action Function(lssb_mm.commit_and_exit)
+                textbutton "Применить и выйти" style "lssb_mm_button" xsize 250 action Function(lssb_mm.commit_and_exit)
 
-style lssb_mm_panel is empty:
-    background Solid("#173c50")
-    padding (28, 24)
-style lssb_mm_card is empty:
-    background Solid("#214d63")
-    padding (16, 8)
 style lssb_mm_text is text:
-    font "DejaVuSans.ttf"
-    size 19
-    color "#ecf6fc"
-    outlines []
-style lssb_mm_title is lssb_mm_text:
-    font "DejaVuSans-Bold.ttf"
-    size 30
-style lssb_mm_subtitle is lssb_mm_text:
-    size 16
-    color "#b0cbd9"
-style lssb_mm_name is lssb_mm_title:
-    size 21
-style lssb_mm_description is lssb_mm_subtitle:
-    size 14
-style lssb_mm_meta is lssb_mm_subtitle:
-    size 16
-style lssb_mm_status is lssb_mm_text:
-    size 16
-    color "#b9e9f7"
-style lssb_mm_error is lssb_mm_text:
-    color "#ffd095"
-    size 16
-style lssb_mm_button is button:
-    background Solid("#32687c")
-    hover_background Solid("#438ba0")
-    insensitive_background Solid("#294b5c")
-    padding (18, 12)
-    yminimum 44
-style lssb_mm_button_text is lssb_mm_text:
+    font lssb_mm.text_font
+    size 20
+    color "#ffffff"
+    outlines [(2, "#006284")]
+style lssb_mm_note is lssb_mm_text:
     size 17
-    insensitive_color "#91aab7"
+    outlines [(1, "#006284")]
+style lssb_mm_warning is lssb_mm_note:
+    color "#ffe08a"
+style lssb_mm_name is lssb_mm_text:
+    size 26
+style lssb_mm_status is lssb_mm_text:
     align (0.5, 0.5)
-style lssb_mm_toggle is lssb_mm_button:
-    xsize 166
-    selected_idle_background Solid("#157d85")
-    selected_hover_background Solid("#239e9e")
-style lssb_mm_toggle_text is lssb_mm_button_text:
-    size 15
-style lssb_mm_primary is lssb_mm_button:
-    background Solid("#167f8c")
-    hover_background Solid("#209fb0")
-style lssb_mm_primary_text is lssb_mm_button_text
-style lssb_mm_entry is lssb_mm_button:
-    xsize 160
-style lssb_mm_entry_text is lssb_mm_button_text
+    textalign 0.5
+    xmaximum 1100
+# The game's heading font has no Cyrillic; this is the one its Russian headings fall back to.
+style lssb_mm_heading is lssb_mm_text:
+    font "DejaVuSans-Bold.ttf"
+    size 44
+    color "#62ACD1"
+    outlines [(3, "#000000")]
+    xalign 0.5
+    ypos 16
+style lssb_mm_title is lssb_mm_heading:
+    size 28
+    xalign 0.0
+    ypos 0
+style lssb_mm_card is empty:
+    background lssb_mm.art("gui/actions_box_big.png", "#5a93b3", 20)
+    padding (24, 12)
+    xsize 1076
+    yminimum 110
+style lssb_mm_prompt is empty:
+    background lssb_mm.art("gui/prompt/prompt_box.png", "#5aaedd", 40)
+    padding (40, 34)
+    align (0.5, 0.5)
+style lssb_mm_prompt_title is lssb_mm_text:
+    size 30
+    xalign 0.5
+style lssb_mm_prompt_text is lssb_mm_text:
+    xalign 0.5
+    textalign 0.5
+style lssb_mm_button is button:
+    background None
+    idle_background lssb_mm.pill("idle", "#5fb3df")
+    hover_background lssb_mm.pill("hover", "#e4668a")
+    selected_idle_background lssb_mm.pill("selected_idle", "#3b87ad")
+    selected_hover_background lssb_mm.pill("hover", "#e4668a")
+    insensitive_background lssb_mm.pill_off
+    padding (0, 0)
+    xysize (230, 39)
+style lssb_mm_button_text is lssb_mm_text:
+    outlines []
+    insensitive_color "#ffffff90"
+    align (0.5, 0.5)
+style lssb_mm_return is button:
+    background lssb_mm.art("gui/return_idle.png", "#5fb3df")
+    hover_background lssb_mm.art("gui/return_hover.png", "#e4668a")
+    padding (0, 0)
+    xysize (57, 44)
+    align (0.95, 0.1)

@@ -26,9 +26,12 @@ init 980 python in lssb_software:
         swdraw = None
     if swdraw is not None:
         original_load_texture = getattr(getattr(swdraw, 'SWDraw', None), 'load_texture', None)
+        # Our own wrapper stays in the class when Ren'Py reloads itself.
+        original_load_texture = getattr(original_load_texture, 'lssb_native', original_load_texture)
         if (store.lssb_compat.require('Программный рендерер', (
                 'renpy.pygame.Surface', 'renpy.display.accelerator.nogil_copy'))
                 and store.lssb_compat.method_matches(original_load_texture, '45505d213cc78611a9a0ebd2f5c327b74bd7fb93a84aa26385b05bc308bcdd45')):
+            padded_load_texture.lssb_native = original_load_texture
             swdraw.SWDraw.load_texture = padded_load_texture
             installed = True
         else:

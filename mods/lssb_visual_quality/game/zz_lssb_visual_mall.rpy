@@ -3,7 +3,7 @@ init 1004 python:
     if renpy.has_image("mallmap", exact=True):
         _lssb_visual_ui_ru_labels.update({'Mall Southside': 'Южное крыло', 'Mall Northside': 'Северное крыло', 'Arcade': 'Игровые автоматы', 'Electronic Store': 'Электроника', 'Coffee Shop': 'Кофейня', 'Jewelry Store': 'Ювелирный магазин', 'Clothes Shop': 'Магазин одежды', 'Drug Store': 'Аптека', 'Bakery': 'Пекарня', 'Book Store': 'Книжный магазин', 'Flower Shop': 'Цветочный магазин', 'Tattoo Shop': 'Тату-салон', 'Tattoo Parlor': 'Тату-салон', 'Tattooshop': 'Тату-салон'})
         # Replace the leaf image. The native layeredimage and its name are retained.
-        renpy.image("mallmap", Image("lssb_visual_quality/maps/mallmap.webp", oversample=4, mipmap=True))
+        lssb_hd.replace_image("mallmap", Image("lssb_visual_quality/maps/mallmap.webp", oversample=4, mipmap=True))
 
 screen mallmap(locations):
     variant "lssb_visual_ui_26_8_0d"

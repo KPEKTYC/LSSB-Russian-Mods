@@ -101,7 +101,7 @@ def main():
         if args.component and component != args.component:
             continue
         project = output / component
-        sources = collect_sources(component, spec)
+        sources = collect_sources(component, spec, ROOT)
         for relative, source in sources.items():
             target = project / "game" / relative
             target.parent.mkdir(parents=True, exist_ok=True)
