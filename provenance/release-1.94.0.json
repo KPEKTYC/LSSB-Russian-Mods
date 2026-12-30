@@ -1,0 +1,83 @@
+{
+  "tag": "v1.94.0-own",
+  "release_date": "2026-12-30",
+  "assets": {
+    "LSSB_1.94.0_Russian_HD_Lively.zip": {
+      "sha256": "80c260e93353884f87c1f4f82d951027e7a6bfa9f74e64c525d253c98063714f",
+      "bytes": 1513091455
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "6a3d61ffecf79985daab3a91aaeb2202923890db4e91693a0dda348111899c3e",
+      "bytes": 100
+    }
+  },
+  "components": {
+    "lssb_localization_ru": {
+      "version": "1.94.0-own",
+      "archive": "zzzzzz_lssb_localization_ru.rpa",
+      "sha256": "e19103937575a04436d84c0f34f93b26c1392ea6d8fee3a49ee0e9548112b263",
+      "bytes": 1512971652
+    },
+    "lssb_startup_fix": {
+      "version": "1.4.0-own",
+      "archive": "zzzzzzz_lssb_startup_fast.rpa",
+      "sha256": "d746a1f8fbc852d7443fb3ddc001fc10a7d742c55f6bd738ffafc8979447b074",
+      "bytes": 11438
+    },
+    "lssb_mod_manager": {
+      "version": "1.5.2-own",
+      "archive": "zzzzzzzz_lssb_mod_manager.rpa",
+      "sha256": "2c33658235be5fac56d5ae4c1d43fe9c43f88a4e7da0fd359499f8732ae0600e",
+      "bytes": 43873
+    }
+  },
+  "validation": {
+    "status": "passed",
+    "games": [
+      "26.12.0a"
+    ],
+    "minimum_game": "26.12.0a",
+    "renpy": "8.5.3.26051504",
+    "platform": "Windows",
+    "signed_archives_checked": true,
+    "bytes_equal_to_installed_and_audited": true,
+    "dialogue_lines_checked": 524641,
+    "untranslated_dialogue_blocks": 0,
+    "orphaned_translations": 0,
+    "game_update_lines_new_or_changed": 84000,
+    "hotfix_26_12_0a_lines": 63,
+    "copied_short_replies_reviewed_in_context": 6234,
+    "corrections_after_review": 320,
+    "hd_copies": 4803,
+    "hd_copies_outdated": 0,
+    "hd_copies_remade_for_update": 32,
+    "compat_screens_disabled": 0,
+    "renpy_lint_errors_added_by_mod": 0,
+    "random_plays_from_player_saves": 6,
+    "random_play_exceptions": 0,
+    "started_together_with_third_party_daerty_mod": true,
+    "manager_tests": {
+      "passed": 80,
+      "skipped": 1
+    },
+    "limitations": [
+      "Machine translation with an automated editing pass; the text was not proofread in the game in full.",
+      "Runtime checks on one test copy and random play from saves; not a complete story playthrough.",
+      "Lines of the DLCs and of 26.11 reused by exact match were not reviewed in their own scenes.",
+      "game_update_lines_new_or_changed is rounded.",
+      "Left in English: album, rival band and festival names on purpose; the band grid odds tooltip."
+    ]
+  },
+  "zip_members": [
+    "LICENSE",
+    "LICENSE_SCOPE.md",
+    "NOTICE",
+    "LICENSES/HISTORICAL.md",
+    "README_RU.md",
+    "INSTALL_RU.md",
+    "CHANGELOG.md",
+    "game/zzzzzzzz_lssb_mod_manager.rpa",
+    "game/zzzzzzz_lssb_startup_fast.rpa",
+    "game/zzzzzz_lssb_localization_ru.rpa"
+  ]
+}
