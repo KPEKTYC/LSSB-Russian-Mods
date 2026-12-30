@@ -2428,10 +2428,6 @@ translate russian goodevil_harem_event_01_bfcf9f52_1:
 translate russian goodevil_harem_event_01_602334af:
     "Хармони и Лекси успевают почти дотащить меня до сцены, прежде чем я начинаю сопротивляться."
 
-# ch/harems_full/goodevil/events.rpy:1121
-translate russian goodevil_harem_event_01_1947853f:
-    "Но тут я упираюсь и останавливаю их."
-
 # ch/harems_full/goodevil/events.rpy:1122
 translate russian goodevil_harem_event_01_11126709:
     "И вскоре пробиваюсь обратно к своему месту."
@@ -4064,10 +4060,6 @@ translate russian goodevil_church_threesome_fuck_lexi_f2254fc4:
 translate russian goodevil_church_threesome_fuck_lexi_f7fcec86:
     "Я чувствую, как мышцы её киски сжимают мой член."
 
-# ch/harems_full/goodevil/events.rpy:1755
-translate russian goodevil_church_threesome_fuck_lexi_6a876856:
-    "И вскоре кончает уже не только она!"
-
 # ch/harems_full/goodevil/events.rpy:1783
 translate russian goodevil_church_threesome_fuck_lexi_5ab40bf7:
     "Я едва успеваю выйти до того, как происходит неизбежное."
@@ -4411,14 +4403,6 @@ translate russian goodevil_church_threesome_fuck_lexi_f2254fc4_1:
 # ch/harems_full/goodevil/events.rpy:1880
 translate russian goodevil_church_threesome_fuck_lexi_9fbfaf13:
     "Я чувствую, как мышцы её попки сжимают мой член."
-
-# ch/harems_full/goodevil/events.rpy:1881
-translate russian goodevil_church_threesome_fuck_lexi_6a876856_1:
-    "И вскоре кончает уже не только она!"
-
-# ch/harems_full/goodevil/events.rpy:1884
-translate russian goodevil_church_threesome_fuck_lexi_ac92dce6:
-    "Я решил развлечься с попкой Лекси, так что опасности нет."
 
 # ch/harems_full/goodevil/events.rpy:1886
 translate russian goodevil_church_threesome_fuck_lexi_f23a608e_2:
@@ -5268,10 +5252,6 @@ translate russian goodevil_threesome_fuck_harmony_1bb8430d_1:
 translate russian goodevil_threesome_fuck_harmony_051a6250_1:
     "Проверяет, выполняю ли я её указания."
 
-# ch/harems_full/goodevil/events.rpy:2196
-translate russian goodevil_threesome_fuck_harmony_0ba9fef0_1:
-    "Но вскоре мои старания приносят плоды, и она начинает расслабляться."
-
 # ch/harems_full/goodevil/events.rpy:2197
 translate russian goodevil_threesome_fuck_harmony_5e3e713d_1:
     "Взгляд Хармони затуманивается от удовольствия, и она откидывается назад."
@@ -5819,10 +5799,6 @@ translate russian goodevil_threesome_fuck_lexi_58906530_1:
 # ch/harems_full/goodevil/events.rpy:2388
 translate russian goodevil_threesome_fuck_lexi_7443ccd9_1:
     "Теперь Лекси тянется вверх, пытаясь забраться на столешницу."
-
-# ch/harems_full/goodevil/events.rpy:2389
-translate russian goodevil_threesome_fuck_lexi_3a7dd44d_1:
-    "Но так она соскользнёт с меня, а этого я допустить не могу."
 
 # ch/harems_full/goodevil/events.rpy:2390
 translate russian goodevil_threesome_fuck_lexi_e1c4f447_1:
@@ -6496,10 +6472,6 @@ translate russian goodevil_threesome_mikebedroom_fuck_harmony_04056048:
 translate russian goodevil_threesome_mikebedroom_fuck_harmony_3f073ac7:
     "Дрожь словно расходится дальше, охватывая всё её тело."
 
-# ch/harems_full/goodevil/events.rpy:2667
-translate russian goodevil_threesome_mikebedroom_fuck_harmony_388e7a1a:
-    "И тут я понимаю, что Хармони вот-вот кончит."
-
 # ch/harems_full/goodevil/events.rpy:2668
 translate russian goodevil_threesome_mikebedroom_fuck_harmony_f10183a6:
     "Впрочем, к разрядке приближается не только она."
@@ -6559,10 +6531,6 @@ translate russian goodevil_threesome_mikebedroom_fuck_harmony_3ebe4928:
 # ch/harems_full/goodevil/events.rpy:2694
 translate russian goodevil_threesome_mikebedroom_fuck_harmony_4a6881a4:
     "Подтянув её ближе, я проталкиваю член глубже между ягодицами."
-
-# ch/harems_full/goodevil/events.rpy:2695
-translate russian goodevil_threesome_mikebedroom_fuck_harmony_918649b6:
-    "От этого Хармони откидывается назад, чуть не падая спиной на кровать."
 
 # ch/harems_full/goodevil/events.rpy:2696
 translate russian goodevil_threesome_mikebedroom_fuck_harmony_64ecbb3b_1:
@@ -6715,10 +6683,6 @@ translate russian goodevil_threesome_mikebedroom_fuck_harmony_3c0c3aeb:
 # ch/harems_full/goodevil/events.rpy:2734
 translate russian goodevil_threesome_mikebedroom_fuck_harmony_3f073ac7_1:
     "Дрожь словно расходится дальше, охватывая всё её тело."
-
-# ch/harems_full/goodevil/events.rpy:2735
-translate russian goodevil_threesome_mikebedroom_fuck_harmony_388e7a1a_1:
-    "И тут я понимаю, что Хармони вот-вот кончит."
 
 # ch/harems_full/goodevil/events.rpy:2736
 translate russian goodevil_threesome_mikebedroom_fuck_harmony_f10183a6_1:
@@ -7119,10 +7083,6 @@ translate russian goodevil_threesome_mikebedroom_fuck_lexi_e215d795:
 # ch/harems_full/goodevil/events.rpy:2863
 translate russian goodevil_threesome_mikebedroom_fuck_lexi_07382578:
     "Оставляя на них липкие белые полосы."
-
-# ch/harems_full/goodevil/events.rpy:2867
-translate russian goodevil_threesome_mikebedroom_fuck_lexi_ee8c5b92_1:
-    "Осознание того, что Лекси хочет этого не меньше моего, подстёгивает меня."
 
 # ch/harems_full/goodevil/events.rpy:2868
 translate russian goodevil_threesome_mikebedroom_fuck_lexi_ddd6719a:

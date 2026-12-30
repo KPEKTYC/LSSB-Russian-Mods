@@ -1484,10 +1484,6 @@ translate russian sporty_harem_swimsuit_contest_6ab5db9a:
 translate russian sporty_harem_swimsuit_contest_00ab584d:
     "Слов я не разбираю, но вижу, как Айша начинает ухмыляться."
 
-# ch/harems_full/sporty/events.rpy:544
-translate russian sporty_harem_swimsuit_contest_452adb41:
-    "Наконец Айша кивает, и они, кажется, готовы воплотить свой план."
-
 # ch/harems_full/sporty/events.rpy:545
 translate russian sporty_harem_swimsuit_contest_2d16798c:
     hanna.say "Раздевайся полностью, [lssb_common.hero_name()], и ложись на спину."
@@ -1515,10 +1511,6 @@ translate russian sporty_harem_swimsuit_contest_d2cfff4f:
 # ch/harems_full/sporty/events.rpy:555
 translate russian sporty_harem_swimsuit_contest_4c3a31ad:
     "Затем опускаются на четвереньки и ползут к изножью кровати."
-
-# ch/harems_full/sporty/events.rpy:556
-translate russian sporty_harem_swimsuit_contest_58bc2f05:
-    "Конечно, я тут же вытягиваюсь, чтобы лучше их видеть, стараясь при этом оставаться на месте, как велено."
 
 # ch/harems_full/sporty/events.rpy:557
 translate russian sporty_harem_swimsuit_contest_a5908837:
@@ -2220,10 +2212,6 @@ translate russian sporty_harem_event_02_c2839f4a:
 translate russian sporty_harem_event_02_58fedfa4:
     "Заинтригованный, я протягиваю руку к каждой."
 
-# ch/harems_full/sporty/events.rpy:812
-translate russian sporty_harem_event_02_29d36fa0:
-    "Сначала лишь глажу их ягодицы и слегка сжимаю."
-
 # ch/harems_full/sporty/events.rpy:813
 translate russian sporty_harem_event_02_9d0c34e5:
     "Но обе реагируют так сильно, что мне хочется пойти дальше."
@@ -2251,10 +2239,6 @@ translate russian sporty_harem_event_02_4fa1f6f8:
 # ch/harems_full/sporty/events.rpy:821
 translate russian sporty_harem_event_02_76193fb4:
     "Я слышу их даже с моим членом во рту!"
-
-# ch/harems_full/sporty/events.rpy:822
-translate russian sporty_harem_event_02_7822681a:
-    "И как только одна передаёт его другой, слышу слова поощрения."
 
 # ch/harems_full/sporty/events.rpy:824
 translate russian sporty_harem_event_02_9614a429:

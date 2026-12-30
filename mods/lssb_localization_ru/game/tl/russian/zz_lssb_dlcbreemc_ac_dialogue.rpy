@@ -172,10 +172,6 @@ translate russian random_work_events_bedroom4_19b19e32:
 translate russian random_work_events_bedroom4_fb94776f:
     bree.say "У тебя для меня припасена толстая пачка, а?"
 
-# dlc_breemc/ac/jobs.rpy:1118
-translate russian random_work_events_bedroom4_ec2af00b:
-    "Я нарочно подмигиваю в веб-камеру."
-
 # dlc_breemc/ac/jobs.rpy:1119
 translate russian random_work_events_bedroom4_b3f4f2b8:
     "Old man" "О да, милая!"
@@ -303,10 +299,6 @@ translate russian random_work_events_bedroom4_4666164d:
 # dlc_breemc/ac/jobs.rpy:1152
 translate russian random_work_events_bedroom4_bbca517f:
     "То, что происходит дальше, — не самый славный момент в моей жизни."
-
-# dlc_breemc/ac/jobs.rpy:1153
-translate russian random_work_events_bedroom4_f7cfa284:
-    "Честно говоря, я бы заплатила больше двухсот долларов, лишь бы стереть это из памяти!"
 
 # dlc_breemc/ac/jobs.rpy:1154
 translate russian random_work_events_bedroom4_cba0e1f4:
@@ -3272,10 +3264,6 @@ translate russian random_work_events_clothesshop_be8cbfc4:
 translate russian random_work_events_clothesshop_5d93ff94:
     "Я киваю и отхожу в сторону."
 
-# dlc_breemc/ac/jobs.rpy:2004
-translate russian random_work_events_clothesshop_8ea245db:
-    "И он убегает, наверное, догонять настоящего воришку!"
-
 # dlc_breemc/ac/jobs.rpy:2006
 translate russian random_work_events_clothesshop_554b4690:
     "Да ну, не буду я в это ввязываться!"
@@ -3379,10 +3367,6 @@ translate russian random_work_events_clothesshop_4036a926:
 # dlc_breemc/ac/jobs.rpy:2034
 translate russian random_work_events_clothesshop_9b9bac59:
     "Но всё равно это как-то странно в наше время, когда всё остальное делаешь онлайн с телефона."
-
-# dlc_breemc/ac/jobs.rpy:2035
-translate russian random_work_events_clothesshop_d88f3247:
-    "Зато благодаря этому я действительно нахожу время его прочитать."
 
 # dlc_breemc/ac/jobs.rpy:2036
 translate russian random_work_events_clothesshop_01eb7708:
@@ -3767,10 +3751,6 @@ translate russian random_work_events_clothesshop_10012603:
 # dlc_breemc/ac/jobs.rpy:2143
 translate russian random_work_events_clothesshop_a3a075a5:
     "Ну ладно, дело сделано."
-
-# dlc_breemc/ac/jobs.rpy:2144
-translate russian random_work_events_clothesshop_7b80c53f:
-    "Думаю, худшее, что мне грозит, — вычет из зарплаты, если в кассе будет недостача."
 
 # dlc_breemc/ac/jobs.rpy:2147
 translate russian random_work_events_clothesshop_4f10e70e_1:
@@ -5364,10 +5344,6 @@ translate russian random_work_events_alley_9adea382:
 translate russian random_work_events_alley_e1e304a5:
     "Мужчина мотает головой и бросается к двери."
 
-# dlc_breemc/ac/jobs.rpy:2632
-translate russian random_work_events_alley_506ad772:
-    "А я облегчённо выдыхаю."
-
 # dlc_breemc/ac/jobs.rpy:2633
 translate russian random_work_events_alley_babd9de9:
     "Надеюсь, он больше не вернётся, раз думает, что мы его раскусили."
@@ -6123,10 +6099,6 @@ translate russian random_work_events_jewelrystore_2275aa48:
 # dlc_breemc/ac/jobs.rpy:2854
 translate russian random_work_events_jewelrystore_b4e1f961:
     "И тут он спрашивает то, чего я, кажется, ещё ни разу не слышала."
-
-# dlc_breemc/ac/jobs.rpy:2855
-translate russian random_work_events_jewelrystore_1c366f12:
-    "Customer" "Они все отличные, наверное..."
 
 # dlc_breemc/ac/jobs.rpy:2856
 translate russian random_work_events_jewelrystore_d3b8f16e:
@@ -10324,10 +10296,6 @@ translate russian random_work_events_pub_b2c54ad3:
 translate russian random_work_events_pub_2732276a:
     "Они топчутся на улице и, похоже, о чём-то болтают."
 
-# dlc_breemc/ac/jobs.rpy:4082
-translate russian random_work_events_pub_01e8dca6:
-    "Если поспешу, то успею догнать их, пока они не ушли."
-
 # dlc_breemc/ac/jobs.rpy:4083
 translate russian random_work_events_pub_ccae31f6:
     "И вернуть им деньги."
@@ -10404,10 +10372,6 @@ translate russian random_work_events_pub_60580233:
 translate russian random_work_events_pub_3635bb08:
     "Она смотрит на меня тем самым взглядом."
 
-# dlc_breemc/ac/jobs.rpy:4104
-translate russian random_work_events_pub_12f7cf6f:
-    "Ну, знаете, таким, будто требует доказать, что вы вправе дышать с ней одним воздухом?"
-
 # dlc_breemc/ac/jobs.rpy:4105
 translate russian random_work_events_pub_ee29a436:
     "Но, едва увидев деньги, она буквально бросается на меня и выхватывает их у меня из рук."
@@ -10471,10 +10435,6 @@ translate russian random_work_events_pub_7bed541c:
 # dlc_breemc/ac/jobs.rpy:4120
 translate russian random_work_events_pub_85933230:
     "Но, наверное, мне вообще не стоило ничего ждать."
-
-# dlc_breemc/ac/jobs.rpy:4121
-translate russian random_work_events_pub_bb184078:
-    "Потому что поступать правильно нужно ради самого поступка."
 
 # dlc_breemc/ac/jobs.rpy:4122
 translate russian random_work_events_pub_24dc6a2f:

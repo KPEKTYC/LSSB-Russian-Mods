@@ -248,10 +248,6 @@ translate russian natalie_date_merry_go_round_male_710e2f90:
 translate russian natalie_date_merry_go_round_male_28093be0:
     mike.say "В этом весь смысл!"
 
-# ch/natalie/date.rpy:73
-translate russian natalie_date_merry_go_round_male_56760d1f:
-    mike.say "У тебя есть возможность всё это попробовать."
-
 # ch/natalie/date.rpy:74
 translate russian natalie_date_merry_go_round_male_f7d66f72:
     mike.say "Всё, чего не получилось в детстве!"

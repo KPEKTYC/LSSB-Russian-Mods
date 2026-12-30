@@ -640,10 +640,6 @@ translate russian alexis_date_amusement_park_male_246f79ea:
 translate russian alexis_date_amusement_park_male_52b6a24a:
     mike.say "Просто попробуй, больше я ни о чём не прошу."
 
-# dlc_fafow/ch/alexis/date.rpy:27
-translate russian alexis_date_amusement_park_male_2dd3fd6f:
-    mike.say "Если не понравится, обещаю, мы уйдём."
-
 # dlc_fafow/ch/alexis/date.rpy:29
 translate russian alexis_date_amusement_park_male_8f8fb9a5:
     "Алексис какое-то время смотрит на меня, прищурившись."
@@ -904,10 +900,6 @@ translate russian alexis_date_haunted_house_male_ec4c1cd7:
 translate russian alexis_date_haunted_house_male_eca2dd9a:
     alexis.say "Пустая трата времени!"
 
-# dlc_fafow/ch/alexis/date.rpy:112
-translate russian alexis_date_haunted_house_male_8767800c:
-    mike.say "Может, в следующий раз они и правда кого-нибудь прикончат?"
-
 # dlc_fafow/ch/alexis/date.rpy:113
 translate russian alexis_date_haunted_house_male_0389071b:
     mike.say "Лично я там чуть не умер!"
@@ -1084,10 +1076,6 @@ translate russian alexis_date_hedge_maze_male_f4149aec:
 translate russian alexis_date_hedge_maze_male_71a0bfb6:
     "Я делаю, что велено, и иду за Алексис по пятам."
 
-# dlc_fafow/ch/alexis/date.rpy:174
-translate russian alexis_date_hedge_maze_male_aff087e0:
-    "И, кажется, уже через пару секунд она находит выход."
-
 # dlc_fafow/ch/alexis/date.rpy:175
 translate russian alexis_date_hedge_maze_male_f45cae54:
     alexis.say "Вот и всё..."
@@ -1123,10 +1111,6 @@ translate russian alexis_date_amusement_ice_cream_male_f020823e:
 # dlc_fafow/ch/alexis/date.rpy:188
 translate russian alexis_date_amusement_ice_cream_male_4e67164a:
     "Алексис задумчиво смотрит на меня."
-
-# dlc_fafow/ch/alexis/date.rpy:189
-translate russian alexis_date_amusement_ice_cream_male_e8e6736c:
-    "А потом я вижу, как в её глазах вспыхивает догадка."
 
 # dlc_fafow/ch/alexis/date.rpy:190
 translate russian alexis_date_amusement_ice_cream_male_80d8ebd2:
@@ -2772,10 +2756,6 @@ translate russian audrey_date_ferris_wheel_male_1d6ee3dc:
 translate russian audrey_date_ferris_wheel_male_89e9f68a:
     mike.say "Это же классика, правда?"
 
-# dlc_fafow/ch/audrey/date.rpy:38
-translate russian audrey_date_ferris_wheel_male_1940a0da:
-    mike.say "Лучший способ проникнуться духом парка аттракционов!"
-
 # dlc_fafow/ch/audrey/date.rpy:39
 translate russian audrey_date_ferris_wheel_male_774cbe2b:
     "Одри поднимает взгляд на колесо обозрения, нависшее над нами."
@@ -3075,10 +3055,6 @@ translate russian audrey_date_love_boat_male_e2259f0d:
 # dlc_fafow/ch/audrey/date.rpy:130
 translate russian audrey_date_love_boat_male_52daffcd:
     audrey.say "Ага, я была права..."
-
-# dlc_fafow/ch/audrey/date.rpy:131
-translate russian audrey_date_love_boat_male_4d1bde17:
-    audrey.say "Это была пустая трата времени."
 
 # dlc_fafow/ch/audrey/date.rpy:132
 translate russian audrey_date_love_boat_male_f411c555:
@@ -3436,10 +3412,6 @@ translate russian ayesha_date_ferris_wheel_male_b498e5bd:
 translate russian ayesha_date_ferris_wheel_male_37a2a5f9:
     "В ответ мне остаётся только пожать плечами и не настаивать."
 
-# dlc_fafow/ch/ayesha/date.rpy:64
-translate russian ayesha_date_ferris_wheel_male_b3bf6342:
-    "Того, что Айша хотя бы попробовала, по-моему, вполне достаточно."
-
 # dlc_fafow/ch/ayesha/date.rpy:65
 translate russian ayesha_date_ferris_wheel_male_22683e42:
     "Требовать от неё большего было бы свинством."
@@ -3731,10 +3703,6 @@ translate russian ayesha_date_love_boat_male_eb45fcfe:
 # dlc_fafow/ch/ayesha/date.rpy:156
 translate russian ayesha_date_love_boat_male_89678efe:
     ayesha.say "Поцелуи и обнимашки — без проблем."
-
-# dlc_fafow/ch/ayesha/date.rpy:157
-translate russian ayesha_date_love_boat_male_bcdffc9b:
-    ayesha.say "Но дальше этого — никаких экспериментов."
 
 # dlc_fafow/ch/ayesha/date.rpy:158
 translate russian ayesha_date_love_boat_male_8481a5de:
@@ -4107,10 +4075,6 @@ translate russian ayesha_date_amusement_park_female_6e87fd74:
 # dlc_fafow/ch/ayesha/date.rpy:288
 translate russian ayesha_date_ferris_wheel_female_411cf6ec:
     bree.say "Думаю, нам надо прокатиться на колесе обозрения, Айша."
-
-# dlc_fafow/ch/ayesha/date.rpy:289
-translate russian ayesha_date_ferris_wheel_female_0019ed0c:
-    "Когда я его упоминаю, Айша поворачивается и смотрит на аттракцион."
 
 # dlc_fafow/ch/ayesha/date.rpy:290
 translate russian ayesha_date_ferris_wheel_female_e78f80c1:
@@ -5684,10 +5648,6 @@ translate russian camila_date_ferris_wheel_male_ca2fd366:
 translate russian camila_date_ferris_wheel_male_f693547a:
     camila.say "Это точно."
 
-# dlc_fafow/ch/camila/date.rpy:54
-translate russian camila_date_ferris_wheel_male_7d688c25:
-    camila.say "Напоминает, как меня однажды прокатили на полицейском вертолёте."
-
 # dlc_fafow/ch/camila/date.rpy:55
 translate russian camila_date_ferris_wheel_male_f5886325:
     camila.say "Видно на много километров вокруг!"
@@ -6940,10 +6900,6 @@ translate russian danny_date_ferris_wheel_female_cab5e7ba:
 translate russian danny_date_ferris_wheel_female_4e9afe4a:
     "Я разворачиваюсь и встаю в конец очереди."
 
-# dlc_fafow/ch/danny/date.rpy:64
-translate russian danny_date_ferris_wheel_female_6488dfca:
-    "И с вызовом смотрю на Дэнни."
-
 # dlc_fafow/ch/danny/date.rpy:65
 translate russian danny_date_ferris_wheel_female_9cdaa6f3:
     "Он изо всех сил старается меня не замечать."
@@ -7267,10 +7223,6 @@ translate russian danny_date_haunted_house_female_9a0c6c39:
 # dlc_fafow/ch/danny/date.rpy:155
 translate russian danny_date_haunted_house_female_32fb48ff:
     "Но когда перед нами выскакивает кукла, Дэнни не раздумывает."
-
-# dlc_fafow/ch/danny/date.rpy:156
-translate russian danny_date_haunted_house_female_524cbcda:
-    "Он с размаху бьёт эту штуку кулаком и начисто сносит ей голову!"
 
 # dlc_fafow/ch/danny/date.rpy:157
 translate russian danny_date_haunted_house_female_2245b974:
@@ -7695,10 +7647,6 @@ translate russian dwayne_date_amusement_park_female_76d2caa2:
 # dlc_fafow/ch/dwayne/date.rpy:12
 translate russian dwayne_date_amusement_park_female_4d5a8ec5:
     "Ой, чуть не забыла сказать: я здесь не одна."
-
-# dlc_fafow/ch/dwayne/date.rpy:13
-translate russian dwayne_date_amusement_park_female_9b7ef6b6:
-    "Со мной приехал Дуэйн, так что он тоже будет веселиться!"
 
 # dlc_fafow/ch/dwayne/date.rpy:14
 translate russian dwayne_date_amusement_park_female_6658d5f5:
@@ -9088,10 +9036,6 @@ translate russian emma_date_love_boat_male_90a45956:
 translate russian emma_date_love_boat_male_87a833ac:
     mike.say "И аттракцион вот он!"
 
-# dlc_fafow/ch/emma/date.rpy:122
-translate russian emma_date_love_boat_male_b6da1a5e:
-    "Вдруг до Эммы, кажется, доходит, о чём я."
-
 # dlc_fafow/ch/emma/date.rpy:123
 translate russian emma_date_love_boat_male_cef2408e:
     "И она начинает густо краснеть."
@@ -9236,10 +9180,6 @@ translate russian emma_date_amusement_ice_cream_male_e59a541b:
 translate russian emma_date_amusement_ice_cream_male_0d6ebdd0:
     "Сам того не замечая, я уже двинулся к киоску с мороженым."
 
-# dlc_fafow/ch/emma/date.rpy:175
-translate russian emma_date_amusement_ice_cream_male_9e8ca545:
-    "А значит, Эмме, конечно, приходится идти туда же, стараясь не отставать."
-
 # dlc_fafow/ch/emma/date.rpy:177
 translate russian emma_date_amusement_ice_cream_male_37efe7f1:
     mike.say "Оно тебя здорово освежит."
@@ -9323,10 +9263,6 @@ translate russian hanna_date_amusement_park_male_0e48d03b:
 # dlc_fafow/ch/hanna/date.rpy:10
 translate russian hanna_date_amusement_park_male_fec01d47:
     "Потому что, насколько я помню, моя спутница только что была рядом!"
-
-# dlc_fafow/ch/hanna/date.rpy:12
-translate russian hanna_date_amusement_park_male_826321ad:
-    mike.say "Куда ты делась?"
 
 # dlc_fafow/ch/hanna/date.rpy:13
 translate russian hanna_date_amusement_park_male_3bd6d403:
@@ -9707,10 +9643,6 @@ translate russian hanna_date_love_boat_male_71250e5d:
 # dlc_fafow/ch/hanna/date.rpy:135
 translate russian hanna_date_love_boat_male_34f06dae:
     "Услышав моё предложение, Ханна вскидывает бровь."
-
-# dlc_fafow/ch/hanna/date.rpy:136
-translate russian hanna_date_love_boat_male_4fa9a43f:
-    "И мне кажется, что она видит меня насквозь."
 
 # dlc_fafow/ch/hanna/date.rpy:137
 translate russian hanna_date_love_boat_male_4b086fa7:
@@ -12112,10 +12044,6 @@ translate russian electronic_harem_event_05_b9b899e5:
 translate russian electronic_harem_event_05_d87bdd0a:
     "Я изо всех сил стараюсь поздороваться с обоими одинаково."
 
-# dlc_fafow/ch/harems/electronic/events.rpy:969
-translate russian electronic_harem_event_05_c717cedb:
-    "Но Эми всё портит: тут же подбегает ко мне и обнимает."
-
 # dlc_fafow/ch/harems/electronic/events.rpy:970
 translate russian electronic_harem_event_05_947648a5:
     amy.say "Привет, детка!"
@@ -14371,10 +14299,6 @@ translate russian electronic_harem_event_09_edf96ce5:
 # dlc_fafow/ch/harems/electronic/events.rpy:1929
 translate russian electronic_harem_event_09_44964df1:
     "Всё то время, пока мы с Шоном раздеваемся, девушки с интересом наблюдают за нами."
-
-# dlc_fafow/ch/harems/electronic/events.rpy:1930
-translate russian electronic_harem_event_09_fa02e1fa:
-    "Не раз я вижу, как Эми и Палла склоняются друг к другу."
 
 # dlc_fafow/ch/harems/electronic/events.rpy:1931
 translate russian electronic_harem_event_09_a1bd8672:
@@ -17740,10 +17664,6 @@ translate russian bree_kat_male_ending_66fb05ea:
 translate russian bree_kat_male_ending_501f0838:
     "Я то и дело оглядываю скамьи, заполненные гостями, которых выбрали [bree.name], Кэт и я сам."
 
-# dlc_fafow/ch/harems/gaming/events.rpy:1223
-translate russian bree_kat_male_ending_4ecbce0a:
-    "Священник ободряюще улыбается мне всякий раз, когда ловит мой взгляд."
-
 # dlc_fafow/ch/harems/gaming/events.rpy:1224
 translate russian bree_kat_male_ending_7ecd6b9d:
     "Чёрт, я даже чувствую, как костюм где-то жмёт, а где-то колется."
@@ -20024,10 +19944,6 @@ translate russian purity_harem_event_03_69208da2:
 translate russian harmony_reona_male_ending_3f1af08b:
     "Часовня совсем небольшая: всего по паре рядов с каждой стороны от прохода."
 
-# dlc_fafow/ch/harems/purity/events.rpy:851
-translate russian harmony_reona_male_ending_b7561e45:
-    "И на этих местах сидят только самые близкие родственники и друзья, сколько смогло уместиться."
-
 # dlc_fafow/ch/harems/purity/events.rpy:852
 translate russian harmony_reona_male_ending_aa13d366:
     "Но, оглядываясь на них через плечо, я понимаю, что многих лиц до сих пор не знаю."
@@ -20455,10 +20371,6 @@ translate russian harmony_reona_male_ending_c086fd2d:
 # dlc_fafow/ch/harems/purity/events.rpy:1003
 translate russian harmony_reona_male_ending_37e19303:
     "Приподняв голову, я вижу, как Хармони садится верхом мне на бёдра лицом ко мне."
-
-# dlc_fafow/ch/harems/purity/events.rpy:1004
-translate russian harmony_reona_male_ending_91a9d553:
-    "И едва успеваю заметить, как она тянется к моему члену, прежде чем мне закрывают обзор."
 
 # dlc_fafow/ch/harems/purity/events.rpy:1005
 translate russian harmony_reona_male_ending_40f9b827:
@@ -21472,10 +21384,6 @@ translate russian harmony_reona_propose_male_610b0196:
 translate russian harmony_reona_propose_male_077b1fc4:
     reona.say "Сёстрами-жёнами! Ты можешь в это поверить?!"
 
-# dlc_fafow/ch/harems/purity/events.rpy:1407
-translate russian harmony_reona_propose_male_ace7c430:
-    reona.say "Я всегда хотела сестру. Просто не думала, что она появится вместе с обручальным кольцом."
-
 # dlc_fafow/ch/harems/purity/events.rpy:1408
 translate russian harmony_reona_propose_male_7293fb23:
     harmony.say "Пути Господни и впрямь неисповедимы."
@@ -21743,10 +21651,6 @@ translate russian harmony_date_merry_go_round_male_aeeeb3d4:
 # dlc_fafow/ch/harmony/date.rpy:83
 translate russian harmony_date_merry_go_round_male_3063a37c:
     mike.say "Ты просто обязана на ней прокатиться, Хармони."
-
-# dlc_fafow/ch/harmony/date.rpy:84
-translate russian harmony_date_merry_go_round_male_b59b55e6:
-    "Хармони смотрит на аттракцион, на который я показываю."
 
 # dlc_fafow/ch/harmony/date.rpy:85
 translate russian harmony_date_merry_go_round_male_85625754:
@@ -22663,10 +22567,6 @@ translate russian jack_date_merry_go_round_female_97408900:
 # dlc_fafow/ch/jack/date.rpy:111
 translate russian jack_date_merry_go_round_female_759dee30:
     "И в итоге меня чуть ли не запихивают на аттракцион."
-
-# dlc_fafow/ch/jack/date.rpy:112
-translate russian jack_date_merry_go_round_female_52cc5acc:
-    "Потому что я всё ещё толком не понимаю, что вокруг происходит."
 
 # dlc_fafow/ch/jack/date.rpy:113
 translate russian jack_date_merry_go_round_female_510a7e39:
@@ -24740,10 +24640,6 @@ translate russian kylie_date_ferris_wheel_female_4a463d84:
 translate russian kylie_date_ferris_wheel_female_97954f61:
     bree.say "И день ясный, так что вид тоже должен быть отличный."
 
-# dlc_fafow/ch/kylie/date.rpy:256
-translate russian kylie_date_ferris_wheel_female_a8e24e7c:
-    "Кайли окидывает взглядом аттракцион."
-
 # dlc_fafow/ch/kylie/date.rpy:257
 translate russian kylie_date_ferris_wheel_female_f55a86d0:
     "А потом кивает и вдобавок улыбается."
@@ -26195,10 +26091,6 @@ translate russian lavish_date_amusement_ice_cream_male_cdee6c1a:
 # dlc_fafow/ch/lavish/date.rpy:202
 translate russian lavish_date_amusement_ice_cream_male_af8c16b0:
     "Так что я спешу встать в очередь, уже разглядывая меню."
-
-# dlc_fafow/ch/lavish/date.rpy:203
-translate russian lavish_date_amusement_ice_cream_male_04d23f67:
-    "Очередь движется куда быстрее, чем мы оба ожидали."
 
 # dlc_fafow/ch/lavish/date.rpy:204
 translate russian lavish_date_amusement_ice_cream_male_872c3ee7:
@@ -27959,10 +27851,6 @@ translate russian master_date_merry_go_round_female_2b76f03e:
 # dlc_fafow/ch/master/date.rpy:71
 translate russian master_date_merry_go_round_female_1986914f:
     master.say "Карусель..."
-
-# dlc_fafow/ch/master/date.rpy:72
-translate russian master_date_merry_go_round_female_abf17efe:
-    master.say "Я не катался на такой с самого детства!"
 
 # dlc_fafow/ch/master/date.rpy:73
 translate russian master_date_merry_go_round_female_6646f6a9:
@@ -30948,10 +30836,6 @@ translate russian palla_date_amusement_park_male_1544c290:
 translate russian palla_date_amusement_park_male_1283b80e:
     "В ответ Палла лишь едва заметно приподнимает брови."
 
-# dlc_fafow/ch/palla/date.rpy:16
-translate russian palla_date_amusement_park_male_79cc01e9:
-    "И продолжает идти так же уверенно, будто шагает по подиуму на показе мод."
-
 # dlc_fafow/ch/palla/date.rpy:17
 translate russian palla_date_amusement_park_male_d8cfe2eb:
     "Она даже не останавливается, когда догоняет меня, так что мне приходится трусцой бежать следом!"
@@ -32600,10 +32484,6 @@ translate russian samantha_date_merry_go_round_male_1f75d3f2:
 translate russian samantha_date_merry_go_round_male_5edc7eb1:
     samantha.say "Не стесняйся!"
 
-# dlc_fafow/ch/samantha/date.rpy:78
-translate russian samantha_date_merry_go_round_male_4c865317:
-    samantha.say "Я не буду тебя осуждать, обещаю."
-
 # dlc_fafow/ch/samantha/date.rpy:79
 translate russian samantha_date_merry_go_round_male_1ae32f1d:
     "Я смотрю на карусель, потом снова на Сэм."
@@ -32779,10 +32659,6 @@ translate russian samantha_date_love_boat_male_070e7232:
 # dlc_fafow/ch/samantha/date.rpy:137
 translate russian samantha_date_love_boat_male_e3b5d647:
     mike.say "Хочешь прокатиться на лодке любви?"
-
-# dlc_fafow/ch/samantha/date.rpy:138
-translate russian samantha_date_love_boat_male_51de3e59:
-    "Похоже, Сэм смутилась, что я застал её за разглядыванием аттракциона."
 
 # dlc_fafow/ch/samantha/date.rpy:139
 translate russian samantha_date_love_boat_male_1bd6880e:
@@ -33436,10 +33312,6 @@ translate russian sasha_date_haunted_house_male_1a571d6a:
 translate russian sasha_date_love_boat_male_55d5cd49:
     mike.say "Нам надо прокатиться на лодке любви, Саша..."
 
-# dlc_fafow/ch/sasha/date.rpy:148
-translate russian sasha_date_love_boat_male_f0ec5487:
-    mike.say "Это же как обряд посвящения для парочек!"
-
 # dlc_fafow/ch/sasha/date.rpy:149
 translate russian sasha_date_love_boat_male_65c23111:
     "Похоже, мои уговоры Сашу не убедили."
@@ -33995,10 +33867,6 @@ translate russian sasha_date_merry_go_round_female_a1144a5d:
 # dlc_fafow/ch/sasha/date.rpy:328
 translate russian sasha_date_merry_go_round_female_47281aef:
     bree.say "Эта карусель не только для детей."
-
-# dlc_fafow/ch/sasha/date.rpy:329
-translate russian sasha_date_merry_go_round_female_af251aa5:
-    bree.say "Иначе тут было бы ограничение по росту или что-то такое."
 
 # dlc_fafow/ch/sasha/date.rpy:330
 translate russian sasha_date_merry_go_round_female_3dbdddde:
@@ -35360,10 +35228,6 @@ translate russian scottie_date_amusement_ice_cream_female_0c803459:
 translate russian scottie_date_amusement_ice_cream_female_09fb9272:
     "Я уже собираюсь съязвить."
 
-# dlc_fafow/ch/scottie/date.rpy:273
-translate russian scottie_date_amusement_ice_cream_female_346e506a:
-    "Но тут замечаю впереди киоск с мороженым."
-
 # dlc_fafow/ch/scottie/date.rpy:274
 translate russian scottie_date_amusement_ice_cream_female_81138e3e:
     bree.say "Придумала..."
@@ -36100,10 +35964,6 @@ translate russian shawn_date_love_boat_female_84367a9e:
 translate russian shawn_date_love_boat_female_2e84d802:
     "Мы с Шоном пользуемся случаем понежничать."
 
-# dlc_fafow/ch/shawn/date.rpy:198
-translate russian shawn_date_love_boat_female_180e340d:
-    "Но, к слову, всё это время он остаётся настоящим джентльменом."
-
 # dlc_fafow/ch/shawn/date.rpy:199
 translate russian shawn_date_love_boat_female_d9b0f465:
     "Хотя, признаюсь, к концу поездки я изрядно взволнована."
@@ -36123,10 +35983,6 @@ translate russian shawn_date_hedge_maze_female_130388bb:
 # dlc_fafow/ch/shawn/date.rpy:208
 translate russian shawn_date_hedge_maze_female_cd8f2a42:
     "Но стоит ему об этом сказать, как эта мысль уже не выходит у меня из головы."
-
-# dlc_fafow/ch/shawn/date.rpy:209
-translate russian shawn_date_hedge_maze_female_0392ae20:
-    "Может, это просто во мне просыпается дух противоречия."
 
 # dlc_fafow/ch/shawn/date.rpy:210
 translate russian shawn_date_hedge_maze_female_a0cee483:
@@ -37340,10 +37196,6 @@ translate russian victor_date_ferris_wheel_female_c5156eaf:
 translate russian victor_date_ferris_wheel_female_6d9639af:
     "Потом опускается защитная планка, и мы начинаем подниматься в воздух."
 
-# dlc_fafow/ch/victor/date.rpy:75
-translate russian victor_date_ferris_wheel_female_0dfe72fe:
-    "Признаюсь, я уже забыла, как высоко эта штука поднимается."
-
 # dlc_fafow/ch/victor/date.rpy:76
 translate russian victor_date_ferris_wheel_female_c8ba17dc:
     "И не могу не оглядываться по сторонам с улыбкой."
@@ -37812,10 +37664,6 @@ translate russian victor_date_love_boat_female_babaddd3:
 translate russian victor_date_love_boat_female_b871dddd:
     "Виктор кивает, и тут я понимаю, что он уже тянет меня к аттракциону."
 
-# dlc_fafow/ch/victor/date.rpy:209
-translate russian victor_date_love_boat_female_83426cd6:
-    "Очередь оказывается совсем короткой, так что скоро мы уже впереди."
-
 # dlc_fafow/ch/victor/date.rpy:210
 translate russian victor_date_love_boat_female_5f8c6150:
     "К этому времени Виктор, похоже, успевает умерить свой пыл."
@@ -37975,10 +37823,6 @@ translate russian victor_date_amusement_ice_cream_female_915a3cc0:
 # dlc_fafow/ch/victor/date.rpy:259
 translate russian victor_date_amusement_ice_cream_female_c6a01fa7:
     "Но никак не решаюсь спросить Виктора, не взять ли нам по мороженому."
-
-# dlc_fafow/ch/victor/date.rpy:260
-translate russian victor_date_amusement_ice_cream_female_ed2fcb6b:
-    "Потому что... ну... он такой серьёзный!"
 
 # dlc_fafow/ch/victor/date.rpy:261
 translate russian victor_date_amusement_ice_cream_female_3c622e9f:

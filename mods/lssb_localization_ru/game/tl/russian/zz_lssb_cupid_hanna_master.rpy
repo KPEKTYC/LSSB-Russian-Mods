@@ -321,9 +321,6 @@ translate russian cupid_hanna_master_event_01_e8ce61b9:
 translate russian cupid_hanna_master_event_01_dd8ed90f:
     master.say "Ух!"
 
-translate russian cupid_hanna_master_event_01_4d19529d:
-    mike.say "Да, его называют Мастером..."
-
 translate russian cupid_hanna_master_event_01_ebef7771:
     mike.say "Он тут обитает в дюнах..."
 
@@ -2141,9 +2138,6 @@ translate russian cupid_hanna_master_ending_a7b117a2:
 
 translate russian cupid_hanna_master_ending_015f001e:
     "Priest" "Если вам известна причина, связанная с физической подготовкой..."
-
-translate russian cupid_hanna_master_ending_8b4b9ff5:
-    "Priest" "По которой эти двое не могут соединиться..."
 
 translate russian cupid_hanna_master_ending_26513eaf:
     "Priest" "Скажите сейчас или направьте жалобу в соответствующую инстанцию!"

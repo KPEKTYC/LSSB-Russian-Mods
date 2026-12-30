@@ -7500,10 +7500,6 @@ translate russian cassidy_start_investigation_8f42e456_1:
 translate russian cassidy_start_investigation_7c21e0ed_1:
     aletta.say "Не знаю, как это случилось. Но обещаю разобраться."
 
-# ch/cassidy/events.rpy:1980
-translate russian cassidy_start_investigation_f5c22dc2_1:
-    aletta.say "А пока по возможности возьму на себя твою работу."
-
 # ch/cassidy/events.rpy:1981
 translate russian cassidy_start_investigation_ec532033_1:
     mike.say "Спасибо, наверное. Хотя, если меня уволят, мне уже будет всё равно, да?"

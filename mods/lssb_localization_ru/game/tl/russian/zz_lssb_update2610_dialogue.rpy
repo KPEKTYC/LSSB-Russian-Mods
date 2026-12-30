@@ -120,10 +120,6 @@ translate russian capybara_morning_5bbb7f70:
 translate russian capybara_morning_862765f7:
     "Он наблюдает из дверного проёма, как я выжимаю носок, тихонько почирикивая себе под нос, в полном ладу с утром, которое он мне устроил."
 
-# ac/pets.rpy:743
-translate russian pet_bunny_dd17cd3a:
-    "Кролики не приходят, когда их зовут, так что весь фокус в том, чтобы сесть на пол и смириться с поражением. Минут через десять она подсовывает голову мне под ладонь и требует, чтобы её пригладили между ушами."
-
 # ac/pets.rpy:744
 translate russian pet_bunny_971d66ec:
     "Саманта говорит, что та даётся в руки только тем, насчёт кого уже всё для себя решила. Говорит так, будто ставит точку в споре, о котором я даже не подозревал."
@@ -888,10 +884,6 @@ translate russian aletta_event_06_alt_reformed_a661e611:
 translate russian aletta_event_06_alt_reformed_0d268f9f:
     aletta.say "Но если я оставлю хоть одно из них в общем календаре, кто-нибудь его найдёт."
 
-# ch/aletta/events.rpy:7229
-translate russian aletta_event_06_alt_reformed_4f96ef06:
-    aletta.say "И тогда для всех в офисе я ещё лет десять буду местной шлюхой."
-
 # ch/aletta/events.rpy:7231
 translate russian aletta_event_06_alt_reformed_8ad649b3:
     "Я подтаскиваю запасной стул на её сторону стола."
@@ -1267,10 +1259,6 @@ translate russian aletta_street_fuck_1bb218c1:
 # ch/aletta/events.rpy:7862
 translate russian aletta_street_fuck_05ce6c67:
     "Она даже не понижает голос. Парочка, выходящая следом за нами, замедляет шаг, чтобы поглазеть."
-
-# ch/aletta/events.rpy:7864
-translate russian aletta_street_fuck_6b10a92d:
-    aletta.say "Я вообще не хочу ждать, [lssb_aletta.hero_name()]. Скажи мне, что делать."
 
 # ch/aletta/events.rpy:7866
 translate russian aletta_street_fuck_971a457d:
@@ -2148,14 +2136,6 @@ translate russian aletta_talk_sex_male_306c0483:
 translate russian aletta_talk_birthday_male_b0c61147:
     aletta.say "Первый за много лет день рождения без роз сверху за счёт компании. Оказывается, я по ним не скучаю."
 
-# ch/alexis/chat.rpy:43
-translate russian alexis_desire_2_male_86843fa8:
-    alexis.say "И лицо — это ещё мелочи. Ты же во всём подрос, да?"
-
-# ch/alexis/chat.rpy:186
-translate russian alexis_love_3_male_7a86149f:
-    alexis.say "К тому же они никогда не видели, что у тебя в штанах. А я видела. Пусть оставят свои пижамы себе."
-
 # ch/alexis/date.rpy:938
 translate russian alexis_hottub_8c6be2d3:
     "Алексис растягивается у дальнего края джакузи, на ней нет совершенно ничего."
@@ -2204,17 +2184,9 @@ translate russian alexis_hottub_08a75eb7:
 translate russian alexis_hottub_fad97f57:
     alexis.say "Ладно, признаю, [lssb_alexis.hero_name()]."
 
-# ch/alexis/date.rpy:951
-translate russian alexis_hottub_0f4721da:
-    alexis.say "Это была хорошая идея."
-
 # ch/alexis/date.rpy:952
 translate russian alexis_hottub_f3ecd00e_1:
     "Она позволяет одной ноге всплыть, пока пальцы не показываются над водой, и шевелит ими в мою сторону."
-
-# ch/alexis/date.rpy:953
-translate russian alexis_hottub_7f7748d2:
-    alexis.say "Только не привыкай, что я что-то признаю."
 
 # ch/alexis/date.rpy:954
 translate russian alexis_hottub_f955ccc7:
@@ -2223,10 +2195,6 @@ translate russian alexis_hottub_f955ccc7:
 # ch/alexis/date.rpy:955
 translate russian alexis_hottub_2538c8fc:
     alexis.say "Хорошая попытка."
-
-# ch/alexis/date.rpy:956
-translate russian alexis_hottub_ef9ee2df:
-    alexis.say "Одно признание за одно купание. Правила заведения."
 
 # ch/alexis/date.rpy:957
 translate russian alexis_hottub_29835e14:
@@ -2476,10 +2444,6 @@ translate russian alexis_fuck_date_reverse_32dce68d:
 translate russian alexis_fuck_date_reverse_86a4d4a6:
     "Она трётся об меня сильнее, гонясь за оргазмом не меньше ради меня, чем ради себя, и её крик звучит одновременно отрепетированным и преданным."
 
-# ch/alexis/fuck.rpy:1260
-translate russian alexis_fuck_date_reverse_e163e0ad:
-    alexis.say "Ты почувствовал? Это было для тебя. Всё до капли."
-
 # ch/alexis/fuck.rpy:1263
 translate russian alexis_fuck_date_reverse_d2598d43:
     alexis.say "Продолжай, мне ещё далеко."
@@ -2563,10 +2527,6 @@ translate russian alexis_fuck_date_doggy_50908737:
 # ch/alexis/fuck.rpy:1444
 translate russian alexis_fuck_date_doggy_8fa07b1a:
     "Потом она расслабляется — почти слишком быстро — и подаётся мне навстречу."
-
-# ch/alexis/fuck.rpy:1445
-translate russian alexis_fuck_date_doggy_bc112661:
-    alexis.say "Всё нормально, [lssb_alexis.hero_name()]. Хорошо. Продолжай."
 
 # ch/alexis/fuck.rpy:1447
 translate russian alexis_fuck_date_doggy_a5ac69f8:
@@ -2712,10 +2672,6 @@ translate russian alexis_fuck_date_cowgirl_026867dd:
 translate russian alexis_fuck_date_cowgirl_04c2d636:
     "Она жадно опускается на него, и он входит до упора чуть слишком легко."
 
-# ch/alexis/fuck.rpy:1768
-translate russian alexis_fuck_date_cowgirl_112567d8:
-    alexis.say "Видишь? Созданы друг для друга."
-
 # ch/alexis/fuck.rpy:1770
 translate russian alexis_fuck_date_cowgirl_f5d5fadf:
     "Он проскальзывает внутрь почти без сопротивления, и она приподнимает бровь, глядя на меня сверху."
@@ -2811,10 +2767,6 @@ translate russian alexis_fuck_date_cowgirl_c3c564d6:
 # ch/alexis/fuck.rpy:1982
 translate russian alexis_fuck_date_cowgirl_63f148bf:
     "Она вздыхает, просовывает руку между ног и начинает доводить дело до конца сама, будто меня здесь вообще нет."
-
-# ch/alexis/fuck.rpy:1983
-translate russian alexis_fuck_date_cowgirl_67a147ab:
-    alexis.say "Не обращай на меня внимания. Продолжай."
 
 # ch/alexis/fuck.rpy:2007
 translate russian alexis_fuck_date_cowgirl_aa4bda3c:
@@ -2931,10 +2883,6 @@ translate russian alexis_fuck_date_missionary_a928e501:
 # ch/alexis/fuck.rpy:2234
 translate russian alexis_fuck_date_missionary_e9098898:
     "Она скрещивает лодыжки у меня за спиной, притягивает меня ближе и утыкается носом мне в шею."
-
-# ch/alexis/fuck.rpy:2235
-translate russian alexis_fuck_date_missionary_cb162603:
-    alexis.say "Вот. Теперь ты мой."
 
 # ch/alexis/fuck.rpy:2237
 translate russian alexis_fuck_date_missionary_9ba99b2e:
@@ -3184,10 +3132,6 @@ translate russian alexis_hottub_sex_male_2ad07411:
 translate russian alexis_life_fitness_male_3907782e:
     alexis.say "Скажи, ты тренируешься?"
 
-# ch/alexis/reactions.rpy:581
-translate russian alexis_life_fitness_male_8b8f9bc6:
-    alexis.say "Отлично выглядишь, [lssb_alexis.hero_name()]. Продолжай в том же духе, и, может, я позволю тебе покрасоваться где-нибудь минимум на четыре звезды."
-
 # ch/alexis/reactions.rpy:589
 translate russian alexis_life_flush_male_aa150f18:
     alexis.say "Ты только посмотри на себя, [lssb_alexis.hero_name()]. Похоже, ты в последнее время прилично денег отложил."
@@ -3200,21 +3144,9 @@ translate russian alexis_life_flush_male_36c6a934:
 translate russian alexis_life_broke_male_f0574dd0:
     alexis.say "Да чтоб тебя, [lssb_alexis.hero_name()]. Ты опять на мели, да?"
 
-# ch/alexis/reactions.rpy:599
-translate russian alexis_life_broke_male_af359d41:
-    alexis.say "Если хочешь, чтобы я осталась, сначала как следует меня побалуй. Дешёвка не для меня."
-
 # ch/alexis/reactions.rpy:606
 translate russian alexis_act_refuse_male_43e2e05d:
     alexis.say "Неплохая попытка, [lssb_alexis.hero_name()], но я не такая доступная."
-
-# ch/alexis/reactions.rpy:607
-translate russian alexis_act_refuse_male_52e2a607:
-    alexis.say "Когда ты будешь к этому готов, решаю я. Не ты."
-
-# ch/alexis/reactions.rpy:608
-translate russian alexis_act_refuse_male_fb9c4ed6:
-    alexis.say "Постарайся как следует, и, может, я об этом подумаю."
 
 # ch/alexis/reactions.rpy:614
 translate russian alexis_act_refuse_hard_male_ba3a744c:
@@ -3227,30 +3159,6 @@ translate russian alexis_act_refuse_hard_male_e473d4f8:
 # ch/alexis/reactions.rpy:616
 translate russian alexis_act_refuse_hard_male_9b321c93:
     alexis.say "Я тебе не тупая озабоченная девчонка, на которой можно пробовать что угодно."
-
-# ch/alexis/reactions.rpy:617
-translate russian alexis_act_refuse_hard_male_42e0a97c:
-    alexis.say "И мне больше не хочется, чтобы ты меня лапал. На сегодня всё."
-
-# ch/alexis/talk.rpy:171
-translate russian alexis_talk_sex_male_80767a0f:
-    alexis.say "И раз уж мы говорим честно — то, как ты сложен, играет в этом очень большую роль."
-
-# ch/alexis/talk.rpy:175
-translate russian alexis_talk_sex_male_ff22a211:
-    alexis.say "А когда этого недостаточно, я иду и нахожу то, чего хватит. Ты знал условия, когда соглашался."
-
-# ch/alexis/talk.rpy:177
-translate russian alexis_talk_sex_male_bae6f5b2:
-    alexis.say "К сведению: размер имеет значение. Кто говорит иначе, просто из вежливости кого-то щадит."
-
-# ch/alexis/texts.rpy:324
-translate russian alexis_dirty_texts_male_90968c03:
-    alexis_nvl "Я до сих пор не могу обхватить его ртом целиком. Мне нужна практика. Много практики."
-
-# ch/alexis/texts.rpy:326
-translate russian alexis_dirty_texts_male_1ebc2f13:
-    alexis_nvl "По крайней мере, челюсть потом никогда не болит. Нет худа без добра."
 
 # ch/angela/events.rpy:50
 translate russian angela_bj_bruce_c6b36ea2:
@@ -5748,18 +5656,6 @@ translate russian ayesha_sub_event_06_ec7fdb57:
 translate russian ayesha_sub_event_06_0c8399a9:
     ayesha.say "Не о том, что голые. Ну ладно, немножко и о том, что голые."
 
-# ch/ayesha/petplay.rpy:97
-translate russian ayesha_sub_event_06_db978c3d:
-    ayesha.say "О том, что ей не нужно было никем быть."
-
-# ch/ayesha/petplay.rpy:98
-translate russian ayesha_sub_event_06_9ffcb9c3:
-    ayesha.say "Ей не нужно было быть крутой."
-
-# ch/ayesha/petplay.rpy:99
-translate russian ayesha_sub_event_06_7c3bb691:
-    ayesha.say "Она просто шла туда, куда её вели."
-
 # ch/ayesha/petplay.rpy:101
 translate russian ayesha_sub_event_06_3b40b648:
     "Айша делает долгий вдох."
@@ -5852,273 +5748,21 @@ translate russian ayesha_sub_event_06_5844246c:
 translate russian ayesha_sub_event_06_ed843d4b:
     "Мне не нравится, как она это говорит."
 
-# ch/ayesha/petplay.rpy:150
-translate russian ayesha_sub_event_07_2e66112f:
-    "Три стука, таких тихих, что я чуть их не пропускаю."
-
-# ch/ayesha/petplay.rpy:155
-translate russian ayesha_sub_event_07_b28697d4:
-    "Айша занимает почти весь дверной проём: капюшон натянут, руки засунуты в карман беговой толстовки."
-
-# ch/ayesha/petplay.rpy:157
-translate russian ayesha_sub_event_07_51132c16:
-    ayesha.say "Привет."
-
-# ch/ayesha/petplay.rpy:158
-translate russian ayesha_sub_event_07_dfc673f3:
-    ayesha.say "Пока шла сюда, четыре раза чуть не повернула обратно."
-
-# ch/ayesha/petplay.rpy:160
-translate russian ayesha_sub_event_07_1a13ceac:
-    mike.say "Всего четыре?"
-
-# ch/ayesha/petplay.rpy:162
-translate russian ayesha_sub_event_07_ff9af0d2:
-    ayesha.say "Пять. Заткнись и впусти меня, пока твоя соседка не закончила выгуливать свою настоящую собаку."
-
-# ch/ayesha/petplay.rpy:168
-translate russian ayesha_sub_event_07_dce23144:
-    "Внутри она откидывает капюшон и оглядывает гостиную так, будто видит её впервые."
-
-# ch/ayesha/petplay.rpy:169
-translate russian ayesha_sub_event_07_8fa43a22:
-    mike.say "Все спят. Только мы с тобой."
-
-# ch/ayesha/petplay.rpy:171
-translate russian ayesha_sub_event_07_bb1099b1:
-    ayesha.say "Хорошо. Ладно. Хорошо."
-
-# ch/ayesha/petplay.rpy:172
-translate russian ayesha_sub_event_07_de2017e9:
-    ayesha.say "Ну и как это... начинается?"
-
-# ch/ayesha/petplay.rpy:174
-translate russian ayesha_sub_event_07_14ce577c:
-    mike.say "Ты знаешь, как это начинается, [ayesha.name]."
-
-# ch/ayesha/petplay.rpy:175
-translate russian ayesha_sub_event_07_db22c932:
-    mike.say "Раздевайся."
-
-# ch/ayesha/petplay.rpy:176
-translate russian ayesha_sub_event_07_8d2a57a0:
-    "Я не устраиваю из этого речей. С ней, как я понемногу понимаю, коротко — лучше всего."
-
-# ch/ayesha/petplay.rpy:177
-translate russian ayesha_sub_event_07_effeaf96:
-    "Одна чёткая команда — и нервозность просто вытекает из неё."
-
-# ch/ayesha/petplay.rpy:179
-translate russian ayesha_sub_event_07_bdf999ab:
-    "Она одним рывком стягивает беговую толстовку через голову."
-
-# ch/ayesha/petplay.rpy:180
-translate russian ayesha_sub_event_07_ebf9c6da:
-    "Следом шорты, потом кроссовки — сброшенные, не развязывая шнурков."
-
-# ch/ayesha/petplay.rpy:182
-translate russian ayesha_sub_event_07_d71ffb6f:
-    "И вот передо мной просто Айша, вся целиком, в свете лампы в моей гостиной."
-
-# ch/ayesha/petplay.rpy:183
-translate russian ayesha_sub_event_07_e1af1abd:
-    "Плечи как у пловчихи. Пресс, о который можно натирать сыр."
-
-# ch/ayesha/petplay.rpy:184
-translate russian ayesha_sub_event_07_570ef4fb:
-    "И её ошейник, плотно сидящий у основания шеи."
-
-# ch/ayesha/petplay.rpy:185
-translate russian ayesha_sub_event_07_0648a123:
-    "Она замечает мой взгляд, и руки у неё дёргаются — ей хочется прикрыться."
-
-# ch/ayesha/petplay.rpy:186
-translate russian ayesha_sub_event_07_2e10bb7a:
-    "Но они остаются опущенными. Она так решила."
-
-# ch/ayesha/petplay.rpy:187
-translate russian ayesha_sub_event_07_2187a015:
-    "Я пристёгиваю поводок к кольцу. Щелчок громко разносится по тихой комнате."
-
-# ch/ayesha/petplay.rpy:189
-translate russian ayesha_sub_event_07_2906a739:
-    ayesha.say "О."
-
-# ch/ayesha/petplay.rpy:190
-translate russian ayesha_sub_event_07_94547096:
-    ayesha.say "Это... тяжелее, чем я думала."
-
 # ch/ayesha/petplay.rpy:192
 translate russian ayesha_sub_event_07_68d717e0:
     mike.say "Поводок?"
-
-# ch/ayesha/petplay.rpy:194
-translate russian ayesha_sub_event_07_889cf0cf:
-    ayesha.say "Нет. Щелчок."
 
 # ch/ayesha/petplay.rpy:196
 translate russian ayesha_sub_event_07_1e58da21:
     mike.say "Место, девочка."
 
-# ch/ayesha/petplay.rpy:198
-translate russian ayesha_sub_event_07_94c2e5ac:
-    "Она медленно опускается — сначала на колени, потом на ладони, прямо на половицы."
-
-# ch/ayesha/petplay.rpy:200
-translate russian ayesha_sub_event_07_524375fd:
-    "А потом поднимает на меня глаза, и самая сильная женщина из всех, кого я знаю, ждёт моего следующего слова."
-
-# ch/ayesha/petplay.rpy:202
-translate russian ayesha_sub_event_07_66b0955c:
-    "Я едва заметно тяну за поводок и открываю дверь."
-
-# ch/ayesha/petplay.rpy:204
-translate russian ayesha_sub_event_07_e053b91f:
-    "Улица мертва. Где-то вдалеке сдаётся автомобильная сигнализация."
-
-# ch/ayesha/petplay.rpy:205
-translate russian ayesha_sub_event_07_eccba1fc:
-    "Айша спускается по ступенькам, держась вплотную к моей ноге — так близко, что её плечо задевает моё колено."
-
-# ch/ayesha/petplay.rpy:206
-translate russian ayesha_sub_event_07_13fb455f:
-    "Она напрягается от каждого шороха и каждого освещённого окна, пока мы не доходим до тёмного участка у парка."
-
-# ch/ayesha/petplay.rpy:210
-translate russian ayesha_sub_event_07_f2d8d90d:
-    "И тогда в ней что-то отпускает."
-
-# ch/ayesha/petplay.rpy:211
-translate russian ayesha_sub_event_07_045c4112:
-    "Её шаг выравнивается, голова поднимается, и она начинает по-настоящему смотреть на ночь — как смотрела бы собака."
-
-# ch/ayesha/petplay.rpy:212
-translate russian ayesha_sub_event_07_63f5ca9c:
-    "Она обнюхивает ножку скамейки, потом основание фонаря — и ловит себя на этом."
-
-# ch/ayesha/petplay.rpy:213
-translate russian ayesha_sub_event_07_1b9c3597:
-    "Мы проходим полкруга, прежде чем она издаёт низкий довольный звук — почти рычание, почти смех."
-
-# ch/ayesha/petplay.rpy:215
-translate russian ayesha_sub_event_07_cff7d7a0:
-    "Вид сзади — просто нелепый."
-
-# ch/ayesha/petplay.rpy:216
-translate russian ayesha_sub_event_07_d25049ba:
-    "Каждая мышца спины перекатывается у неё под кожей, а задница покачивается, как метроном."
-
-# ch/ayesha/petplay.rpy:217
-translate russian ayesha_sub_event_07_ccfc264d:
-    "Я мог бы смотреть на это всю ночь."
-
-# ch/ayesha/petplay.rpy:218
-translate russian ayesha_sub_event_07_ecc3477c:
-    "В дальнем конце дорожки она замирает как вкопанная и оглядывается на меня через плечо."
-
-# ch/ayesha/petplay.rpy:219
-translate russian ayesha_sub_event_07_2c93bf02:
-    "Она не говорит ни слова, но всё её тело просит."
-
-# ch/ayesha/petplay.rpy:222
-translate russian ayesha_sub_event_07_3d3c9ee2:
-    mike.say "Ну давай."
-
-# ch/ayesha/petplay.rpy:223
-translate russian ayesha_sub_event_07_6846816e:
-    "Я отстёгиваю её."
-
-# ch/ayesha/petplay.rpy:225
-translate russian ayesha_sub_event_07_a6e5c3ca:
-    "Айша срывается с места."
-
-# ch/ayesha/petplay.rpy:226
-translate russian ayesha_sub_event_07_01a77961:
-    "На четвереньках, через траву, быстрее, чем вообще имеет право двигаться кто-то в такой позе."
-
-# ch/ayesha/petplay.rpy:227
-translate russian ayesha_sub_event_07_e2ea56fc:
-    "Она делает широкий круг, потом ещё один, а на третьем тормозит прямо передо мной."
-
-# ch/ayesha/petplay.rpy:229
-translate russian ayesha_sub_event_07_0018dbf5:
-    "Тяжело дышит, улыбается, на коленях трава."
-
-# ch/ayesha/petplay.rpy:230
-translate russian ayesha_sub_event_07_34a2edeb:
-    ayesha.say "Ты видел?"
-
-# ch/ayesha/petplay.rpy:231
-translate russian ayesha_sub_event_07_6850598d:
-    ayesha.say "Я никогда так не бегала. Ни разу."
-
-# ch/ayesha/petplay.rpy:232
-translate russian ayesha_sub_event_07_6bc9c040:
-    mike.say "Видел."
-
-# ch/ayesha/petplay.rpy:234
-translate russian ayesha_sub_event_07_ac95a93f:
-    "Я снова пристёгиваю её, и она тычется головой мне в ладонь."
-
-# ch/ayesha/petplay.rpy:237
-translate russian ayesha_sub_event_07_89323576:
-    mike.say "К ноге."
-
-# ch/ayesha/petplay.rpy:238
-translate russian ayesha_sub_event_07_4a555782:
-    "Я держу её на коротком поводке и замедляю шаг, пока ей не приходится подстраиваться под меня шаг в шаг."
-
-# ch/ayesha/petplay.rpy:239
-translate russian ayesha_sub_event_07_4aeb96f7:
-    "Секунд десять она ворчит."
-
-# ch/ayesha/petplay.rpy:240
-translate russian ayesha_sub_event_07_ff7e2f20:
-    "Потом успокаивается — и так и остаётся спокойной, прижимаясь плечом к моей ноге до конца круга."
-
-# ch/ayesha/petplay.rpy:241
-translate russian ayesha_sub_event_07_1415af8a:
-    "Когда я чешу её за ухом, она наваливается на мою ладонь всем весом, и я чуть не падаю."
-
-# ch/ayesha/petplay.rpy:244
-translate russian ayesha_sub_event_07_e28c4f6d:
-    "Домой мы идём длинной дорогой, по неосвещённым улицам."
-
-# ch/ayesha/petplay.rpy:245
-translate russian ayesha_sub_event_07_c29c1920:
-    "К моей двери она добирается приятно уставшей, руки у неё слегка дрожат."
-
-# ch/ayesha/petplay.rpy:249
-translate russian ayesha_sub_event_07_14c44276:
-    "Внутри я отстёгиваю поводок, и она садится на пятки на моём ковре."
-
 # ch/ayesha/petplay.rpy:251
 translate russian ayesha_sub_event_07_b5b5fa78:
     ayesha.say "[lssb_ayesha.hero_name()]?"
 
-# ch/ayesha/petplay.rpy:252
-translate russian ayesha_sub_event_07_268e545d:
-    ayesha.say "Сегодня ночью на меня никто не смотрел."
-
 # ch/ayesha/petplay.rpy:253
 translate russian ayesha_sub_event_07_611d44ae:
     ayesha.say "Никто, кроме тебя."
-
-# ch/ayesha/petplay.rpy:255
-translate russian ayesha_sub_event_07_a981c378:
-    ayesha.say "А ты смотрел на меня так, будто я хорошая девочка."
-
-# ch/ayesha/petplay.rpy:259
-translate russian ayesha_sub_event_07_5ba8f07a:
-    "Она натягивает беговую толстовку обратно, прежде чем я успеваю придумать достойный ответ."
-
-# ch/ayesha/petplay.rpy:261
-translate russian ayesha_sub_event_07_ba03ffdd:
-    ayesha.say "В то же время на следующей неделе, [lssb_ayesha.hero_name()]?"
-
-# ch/ayesha/petplay.rpy:263
-translate russian ayesha_sub_event_07_4ec830c2:
-    "Она дразнится. В основном."
 
 # ch/ayesha/petplay.rpy:274
 translate russian ayesha_sub_event_07b_4b88f4cc:
@@ -7124,14 +6768,6 @@ translate russian petwalk_ayesha_outro_14c44276:
 translate russian petwalk_ayesha_outro_b5b5fa78:
     ayesha.say "[lssb_ayesha.hero_name()]?"
 
-# ch/ayesha/petwalk.rpy:304
-translate russian petwalk_ayesha_outro_aa781f42:
-    ayesha.say "Там, снаружи, я не была девушкой, которая слишком большая."
-
-# ch/ayesha/petwalk.rpy:305
-translate russian petwalk_ayesha_outro_17ae5f2e:
-    ayesha.say "Я была просто твоей собакой."
-
 # ch/ayesha/petwalk.rpy:306
 translate russian petwalk_ayesha_outro_49a4642f:
     ayesha.say "Это странно?"
@@ -7187,10 +6823,6 @@ translate russian petwalk_ayesha_ask_19f61886:
 # ch/ayesha/petwalk.rpy:329
 translate russian petwalk_ayesha_ask_4834f808:
     ayesha.say "Мне хотелось быть там в ошейнике, а чтобы ты держал поводок."
-
-# ch/ayesha/petwalk.rpy:330
-translate russian petwalk_ayesha_ask_72b1da8f:
-    ayesha.say "Мне хотелось, чтобы все видели, чья я."
 
 # ch/ayesha/petwalk.rpy:332
 translate russian petwalk_ayesha_ask_45955250:
@@ -8159,10 +7791,6 @@ translate russian bree_sasha_collar_reaction_ec7cb267:
 # ch/bree/events/events.rpy:773
 translate russian bree_sasha_pregnant_a089c39e:
     mike.say "Конечно, [bree.callname]. Что тебя тревожит?"
-
-# ch/bree/events/events.rpy:788
-translate russian bree_sasha_pregnant_7d3a5aa5:
-    mike.say "Я думаю, она достаточно хорошо умеет давать нам понять, что ей нужно, [bree.callname]."
 
 # ch/bree/events/events.rpy:797
 translate russian bree_sasha_pregnant_367bff7a:
@@ -12188,37 +11816,17 @@ translate russian camila_date_fuck_cowgirl_df5d59c4:
 translate russian camila_date_fuck_cowgirl_8a609ccd:
     camila.say "О чёрт... о чёрт... он у меня в животе, [lssb_camila.hero_name()]... я чувствую его прямо в..."
 
-# ch/camila/fuck.rpy:671
-translate russian camila_date_fuck_cowgirl_e9c27047:
-    camila.say "К чёрту бумажки... к чёрту подонков... к чёрту моё имя..."
-
 # ch/camila/fuck.rpy:672
 translate russian camila_date_fuck_cowgirl_96ecfde7:
     "Она валится мне на грудь, а её бёдра всё ещё сами собой дёргаются; она пускает слюну мне на плечо и смеётся, будто в неё выстрелили чем-то чудесным."
-
-# ch/camila/fuck.rpy:678
-translate russian camila_date_fuck_cowgirl_6b995d57:
-    camila.say "Уже? Я даже не вспотела."
 
 # ch/camila/fuck.rpy:679
 translate russian camila_date_fuck_cowgirl_3c92c09b:
     "Она продолжает скакать, но лишь так, как добивала бы подход в спортзале, отсчитывая повторения."
 
-# ch/camila/fuck.rpy:680
-translate russian camila_date_fuck_cowgirl_8d762a9c:
-    camila.say "Ну давай уже. Стреляй. Хуже, чем ещё пять минут этого, всё равно не будет."
-
-# ch/camila/fuck.rpy:682
-translate russian camila_date_fuck_cowgirl_3ff05848:
-    camila.say "Ах! Ах! Да! Вот там! Офицер ранен!"
-
 # ch/camila/fuck.rpy:683
 translate russian camila_date_fuck_cowgirl_685005c3:
     "Громко, быстро — и примерно через десять секунд после того, как она глянула на часы на моей тумбочке."
-
-# ch/camila/fuck.rpy:684
-translate russian camila_date_fuck_cowgirl_0f9afa4e:
-    camila.say "Эй. Не смотри на меня так. В следующий раз сначала отожмёшься."
 
 # ch/camila/fuck.rpy:709
 translate russian camila_date_fuck_cowgirl_42a43368:
@@ -12584,25 +12192,9 @@ translate russian camila_date_fuck_stand_19cfff51:
 translate russian camila_life_fitness_male_6e354d1b:
     camila.say "Кто-то зачастил в спортзал, а?"
 
-# ch/camila/reactions.rpy:481
-translate russian camila_life_fitness_male_f616bf45:
-    camila.say "Не зазнавайся, [lssb_camila.hero_name()]. До копа тебе со своим спортзалом ещё далеко."
-
-# ch/camila/reactions.rpy:483
-translate russian camila_life_fitness_male_b37b975f:
-    camila.say "Но да... я посмотрела. Дважды."
-
 # ch/camila/reactions.rpy:490
 translate russian camila_act_refuse_male_98490bc2:
     camila.say "Ого! Притормози-ка, [lssb_camila.hero_name()]."
-
-# ch/camila/reactions.rpy:491
-translate russian camila_act_refuse_male_e2a5292a:
-    camila.say "Ты всё ещё новичок рядом с закалённым ветераном вроде меня."
-
-# ch/camila/reactions.rpy:492
-translate russian camila_act_refuse_male_553963a7:
-    camila.say "Мы действуем строго по уставу, а эта страница будет позже."
 
 # ch/camila/reactions.rpy:498
 translate russian camila_act_refuse_hard_male_f1c3f6e6:
@@ -18792,10 +18384,6 @@ translate russian bree_sasha_alternative_creation_12d7c991:
 translate russian bree_sasha_alternative_creation_240b430b:
     "Они обе одновременно забираются на диван и на меня."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3561
-translate russian bree_sasha_alternative_creation_b318a047:
-    "И к тому же прижимают меня своим весом!"
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3562
 translate russian bree_sasha_alternative_creation_8fb73da4_1:
     mike.say "Я..."
@@ -19359,10 +18947,6 @@ translate russian bree_sasha_alternative_creation_1324c1b0:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3842
 translate russian bree_sasha_alternative_creation_b322e22a:
     "В смысле, мне было просто отлично только что, когда мы с [bree.name] занимались этим на диване."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:3843
-translate russian bree_sasha_alternative_creation_3e11a30f:
-    "Но если уж продолжать, то хочется немного разнообразия."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:3844
 translate russian bree_sasha_alternative_creation_4b8739c1:
@@ -20920,10 +20504,6 @@ translate russian band_poly_kleio_01_2b3aeffe:
 translate russian band_poly_kleio_01_77b5463a:
     mike.say "Я пришёл поговорить."
 
-# ch/harems_full/band/band_harem_poly.rpy:345
-translate russian band_poly_kleio_01_b0e4f576:
-    kleio.say "Отлично. Обожаю."
-
 # ch/harems_full/band/band_harem_poly.rpy:346
 translate russian band_poly_kleio_01_84a31d64:
     "Я сажусь на перевёрнутый ящик. Говорить это паре ботинок проще, чем ей в лицо."
@@ -20988,10 +20568,6 @@ translate russian band_poly_kleio_01_537140f2:
 translate russian band_poly_kleio_01_c1e1da7c:
     kleio.say "Серьёзно. С каждым парнем, с которым я была, про «другую девушку» я узнавала из сообщения, которое он забыл удалить."
 
-# ch/harems_full/band/band_harem_poly.rpy:371
-translate russian band_poly_kleio_01_92df321a:
-    kleio.say "Любовь — это развод, [lssb_kleio.hero_name()]. Сказка, которую люди рассказывают, чтобы измены казались драматичнее."
-
 # ch/harems_full/band/band_harem_poly.rpy:373
 translate russian band_poly_kleio_01_e52c05c9:
     mike.say "Значит, я делаю это неправильно. Я говорю тебе до того, как что-то случилось."
@@ -21015,10 +20591,6 @@ translate russian band_poly_kleio_01_0301a5ad:
 # ch/harems_full/band/band_harem_poly.rpy:380
 translate russian band_poly_kleio_01_612dec08:
     mike.say "Анна."
-
-# ch/harems_full/band/band_harem_poly.rpy:381
-translate russian band_poly_kleio_01_a3122bb9:
-    kleio.say "Она ходячее стихийное бедствие. Она посыпает палочки блёстками."
 
 # ch/harems_full/band/band_harem_poly.rpy:382
 translate russian band_poly_kleio_01_3ddd991b:
@@ -21088,10 +20660,6 @@ translate russian band_poly_kleio_01_73dd03c2:
 translate russian band_poly_kleio_01_98afe3e5:
     mike.say "Забудь, что я сказал. Группа важнее."
 
-# ch/harems_full/band/band_harem_poly.rpy:411
-translate russian band_poly_kleio_01_177f2b12:
-    kleio.say "Уже забыла, сердцеед."
-
 # ch/harems_full/band/band_harem_poly.rpy:412
 translate russian band_poly_kleio_01_6859faf3:
     "Лязг возобновляется, громче прежнего."
@@ -21120,10 +20688,6 @@ translate russian band_poly_setlist_a7db6fee:
 translate russian band_poly_setlist_5f41a62e:
     anna.say "...ТРОЙНИЧКА..."
 
-# ch/harems_full/band/band_harem_poly.rpy:437
-translate russian band_poly_setlist_8529b52b:
-    kleio.say "Я уйду. Я правда уйду."
-
 # ch/harems_full/band/band_harem_poly.rpy:440
 translate russian band_poly_setlist_67c0fc60:
     anna.say "Тройничок, тройничок, тройничок."
@@ -21139,10 +20703,6 @@ translate russian band_poly_setlist_7bc0333a:
 # ch/harems_full/band/band_harem_poly.rpy:448
 translate russian band_poly_setlist_841edf6b:
     mike.say "Значит, мы правда это делаем."
-
-# ch/harems_full/band/band_harem_poly.rpy:450
-translate russian band_poly_setlist_95621e2d:
-    kleio.say "Анна составила список. Ну конечно, Анна составила список."
 
 # ch/harems_full/band/band_harem_poly.rpy:453
 translate russian band_poly_setlist_a15c5d29:
@@ -21192,10 +20752,6 @@ translate russian band_poly_setlist_1ab7f222:
 translate russian band_poly_setlist_e5f7d75e:
     "ЭМИ: ОТДЕЛЬНЫЙ РАЗГОВОР. (КЛЕО, ПОЖАЛУЙСТА, НИКОГО НЕ УБИВАЙ.)"
 
-# ch/harems_full/band/band_harem_poly.rpy:475
-translate russian band_poly_setlist_45de8d05:
-    kleio.say "Ничего не обещаю."
-
 # ch/harems_full/band/band_harem_poly.rpy:477
 translate russian band_poly_setlist_4a1a63ab:
     mike.say "А я расскажу Эми про вас двоих. То же правило. Никаких секретов."
@@ -21212,10 +20768,6 @@ translate russian band_poly_setlist_5d0f7c6c:
 translate russian band_poly_setlist_0847a074:
     kleio.say "Знаешь, я ведь не умею вот это всё."
 
-# ch/harems_full/band/band_harem_poly.rpy:485
-translate russian band_poly_setlist_ac6e9a71:
-    kleio.say "Ничего из этого. Двое — это катастрофа, которая ждёт своего часа. Трое — это катастрофа с барабанщицей."
-
 # ch/harems_full/band/band_harem_poly.rpy:488
 translate russian band_poly_setlist_4f52af11:
     anna.say "Никто не умеет. Поэтому мы и говорим об этом."
@@ -21231,10 +20783,6 @@ translate russian band_poly_setlist_9df4b87e:
 # ch/harems_full/band/band_harem_poly.rpy:495
 translate russian band_poly_setlist_533541cb:
     "Быстро, почти зло, и Анна издаёт звук, как закипающий чайник."
-
-# ch/harems_full/band/band_harem_poly.rpy:498
-translate russian band_poly_setlist_198ac443:
-    kleio.say "Вот. Теперь это странно. Правило первое."
 
 # ch/harems_full/band/band_harem_poly.rpy:500
 translate russian band_poly_setlist_fce38885:
@@ -21412,10 +20960,6 @@ translate russian band_poly_sasha_01_bd6cdb00:
 translate russian band_poly_sasha_01_7f9b7919:
     "Саша резко вскидывает голову."
 
-# ch/harems_full/band/band_harem_poly.rpy:632
-translate russian band_poly_sasha_01_702ce13b:
-    kleio.say "Мы это обсудили. Долго. Анна нарисовала блок-схему."
-
 # ch/harems_full/band/band_harem_poly.rpy:635
 translate russian band_poly_sasha_01_0fba93e6:
     anna.say "ХОРОШУЮ блок-схему."
@@ -21431,10 +20975,6 @@ translate russian band_poly_sasha_01_503e2b13:
 # ch/harems_full/band/band_harem_poly.rpy:644
 translate russian band_poly_sasha_01_5eb50a51:
     mike.say "С Эми я тоже встречаюсь. Анна и Клео знают."
-
-# ch/harems_full/band/band_harem_poly.rpy:646
-translate russian band_poly_sasha_01_324b11b1:
-    kleio.say "Отдельный разговор. Есть правило."
 
 # ch/harems_full/band/band_harem_poly.rpy:649
 translate russian band_poly_sasha_01_060eb52f:
@@ -21892,10 +21432,6 @@ translate russian camila_lexi_threesome_fuck_651ea6eb:
 translate russian camila_lexi_threesome_fuck_654cac80:
     "Бёдра Камилы дёргаются, как только первый шарик упирается ей в попку, а когда она опускается обратно, то почти всю работу делает за меня."
 
-# ch/harems_full/criminal/events.rpy:2155
-translate russian camila_lexi_threesome_fuck_901ce246:
-    camila.say "Ооо! Что это?! Ох... какой же ты шалун!"
-
 # ch/harems_full/criminal/events.rpy:2156
 translate russian camila_lexi_threesome_fuck_dc0b13e1:
     "Она ёрзает, чтобы шарики входили глубже, один за другим."
@@ -22092,10 +21628,6 @@ translate russian goodevil_bj_sex_937d0203:
 translate russian goodevil_bj_sex_8655ba61:
     "И, клянусь, я не раз вижу, как они меняются местами."
 
-# ch/harems_full/goodevil/events.rpy:407
-translate russian goodevil_bj_sex_dbff0242:
-    "Причём умудряются совсем друг другу не мешать."
-
 # ch/harems_full/goodevil/events.rpy:409
 translate russian goodevil_bj_sex_d806e2ea:
     "Мне даже становится трудно запомнить, кто сейчас где."
@@ -22276,10 +21808,6 @@ translate russian office_audrey_lavish_01_d6d14b03:
 translate russian office_audrey_lavish_01_d5ae6f0c:
     audrey.say "Разрядка для руководства, Лавиш. Это был пункт четыре твоей собственной повестки."
 
-# ch/harems_full/office/events/events.rpy:3454
-translate russian office_audrey_lavish_01_1099e095:
-    lavish.say "В рамках правила три. Строго."
-
 # ch/harems_full/office/events/events.rpy:3457
 translate russian office_audrey_lavish_01_0a875d52:
     audrey.say "Да-да. Никак не связано с твоей карьерой. Ты целый слайд про это сделала."
@@ -22291,10 +21819,6 @@ translate russian office_threesome_lavishfuck_audrey_f920e699:
 # ch/harems_full/office/events/events.rpy:4113
 translate russian office_lavish_shiori_01_fc5a48ec:
     shiori.say "Одри будет так завидовать, что пропустила это."
-
-# ch/harems_full/office/events/events.rpy:4116
-translate russian office_lavish_shiori_01_3a36b47f:
-    lavish.say "Я отправлю ей протокол."
 
 # ch/harems_full/office/events/events.rpy:4686
 translate russian office_audrey_lavish_shiori_showdown_2ad370f3:
@@ -22724,10 +22248,6 @@ translate russian office_audrey_initiative_lavish_01_955f95d1:
 translate russian office_audrey_initiative_lavish_01_036718d4:
     "Одри проскальзывает за ней и запирает дверь."
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:496
-translate russian office_audrey_initiative_lavish_01_840cb463:
-    lavish.say "Доброе утро. Насколько я понимаю, речь о моём карьерном пути?"
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:499
 translate russian office_audrey_initiative_lavish_01_baedba0e:
     audrey.say "ИМЕННО. Присаживайся, Лавиш. Босс, приглуши свет."
@@ -22760,10 +22280,6 @@ translate russian office_audrey_initiative_lavish_01_c4acba14:
 translate russian office_audrey_initiative_lavish_01_2df2fbf7:
     "Потом перестаёт писать."
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:513
-translate russian office_audrey_initiative_lavish_01_9b4499ce:
-    lavish.say "Можно уточнить, что такое синергия?"
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:516
 translate russian office_audrey_initiative_lavish_01_671a186b:
     audrey.say "Секс, Лавиш. Это секс. С ним. И иногда со мной. В презентации есть схемы."
@@ -22780,29 +22296,13 @@ translate russian office_audrey_initiative_lavish_01_cc137d9f:
 translate russian office_audrey_initiative_lavish_01_7d003b01:
     "Она обдумывает это. Потом открывает в блокноте чистую страницу."
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:524
-translate russian office_audrey_initiative_lavish_01_ca05cdab:
-    lavish.say "Хорошо. Тогда давайте разберём всё как следует."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:525
-translate russian office_audrey_initiative_lavish_01_a87a7532:
-    lavish.say "Пункт первый. Подчинённость. Перед кем я отчитываюсь в этой программе?"
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:528
 translate russian office_audrey_initiative_lavish_01_ff9ddc0e:
     audrey.say "Перед ним."
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:531
-translate russian office_audrey_initiative_lavish_01_7fc1dc49:
-    lavish.say "Пункт второй. Оценка эффективности. Как оценивается моё... участие?"
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:534
 translate russian office_audrey_initiative_lavish_01_c63634e0:
     audrey.say "С энтузиазмом."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:537
-translate russian office_audrey_initiative_lavish_01_c5c74306:
-    lavish.say "Пункт третий. Как это повлияет на моё продвижение по службе?"
 
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:540
 translate russian office_audrey_initiative_lavish_01_3ab89fbc:
@@ -22856,10 +22356,6 @@ translate russian office_audrey_initiative_lavish_01_ee2dcae7:
 translate russian office_audrey_initiative_lavish_01_63f2da38:
     "Под ней она выглядит юной и немного взволнованной."
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:562
-translate russian office_audrey_initiative_lavish_01_b57b4622:
-    lavish.say "Я бы хотела сначала изучить материалы."
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:564
 translate russian office_audrey_initiative_lavish_01_758016d8:
     "Она протягивает руку."
@@ -22867,10 +22363,6 @@ translate russian office_audrey_initiative_lavish_01_758016d8:
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:566
 translate russian office_audrey_initiative_lavish_01_918cf404:
     "Одри смотрит на неё. Потом очень медленно отдаёт ей ноутбук."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:568
-translate russian office_audrey_initiative_lavish_01_61638d71:
-    lavish.say "Я вам сообщу."
 
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:571
 translate russian office_audrey_initiative_lavish_01_fc5037b5:
@@ -23368,10 +22860,6 @@ translate russian office_audrey_initiative_lavish_02_cfb1e3f5:
 translate russian office_audrey_initiative_lavish_02_d3fac0ad:
     audrey.say "Она переделала мою презентацию, босс."
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:866
-translate russian office_audrey_initiative_lavish_02_ffb959c6:
-    lavish.say "Я улучшила презентацию."
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:868
 translate russian office_audrey_initiative_lavish_02_0e773c7b:
     "Лавиш подключает ноутбук."
@@ -23384,37 +22872,9 @@ translate russian office_audrey_initiative_lavish_02_b4b7d49f:
 translate russian office_audrey_initiative_lavish_02_08ceee7c:
     audrey.say "Где моя чашка в солнечных очках?"
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:874
-translate russian office_audrey_initiative_lavish_02_785e046f:
-    lavish.say "Приложение В."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:875
-translate russian office_audrey_initiative_lavish_02_941284aa:
-    lavish.say "Я изучила материалы программы. И твои правила."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:876
-translate russian office_audrey_initiative_lavish_02_f6d5fa40:
-    lavish.say "Для меня важно правило третье."
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:878
 translate russian office_audrey_initiative_lavish_02_670b5e94:
     "Она переключает на слайд, где написано только: ОТДЕЛЬНО ОТ МОЕЙ КАРЬЕРЫ."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:880
-translate russian office_audrey_initiative_lavish_02_c9b8811d:
-    lavish.say "Все в этом здании уверены, что хорошенькая стажёрка будет пробиваться наверх через постель."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:881
-translate russian office_audrey_initiative_lavish_02_d0b4f65d:
-    lavish.say "Я не буду. Я хочу добиться всего, потому что я хороша в своём деле."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:883
-translate russian office_audrey_initiative_lavish_02_dbc31fbe:
-    lavish.say "Но это... это единственное здесь, что не сделка."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:884
-translate russian office_audrey_initiative_lavish_02_0ed23638:
-    lavish.say "Так что я согласна. Потому что хочу, а не потому, что мне это выгодно."
 
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:886
 translate russian office_audrey_initiative_lavish_02_211022cf:
@@ -23427,10 +22887,6 @@ translate russian office_audrey_initiative_lavish_02_4f1c1601:
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:889
 translate russian office_audrey_initiative_lavish_02_60ded07e:
     audrey.say "Уже пора переходить к практической части? Пожалуйста, скажите, что пора."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:892
-translate russian office_audrey_initiative_lavish_02_ae482b06:
-    lavish.say "Это есть в повестке."
 
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:894
 translate russian office_audrey_initiative_lavish_02_994c9485:
@@ -23451,10 +22907,6 @@ translate russian office_audrey_initiative_lavish_02_d84b4334:
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:911
 translate russian office_audrey_initiative_lavish_02_c56fb56b:
     "Застёгивая блузку, Лавиш смотрит на часы."
-
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:913
-translate russian office_audrey_initiative_lavish_02_df3cf009:
-    lavish.say "Сорок три минуты. В рамках бюджета."
 
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:916
 translate russian office_audrey_initiative_lavish_02_523f2ff8:
@@ -23936,10 +23388,6 @@ translate russian office_audrey_initiative_aletta_02_ac0273c1:
 translate russian office_audrey_initiative_aletta_02_4129e762:
     "Лавиш и Сиори входят вместе. Лавиш держит распечатанную повестку."
 
-# ch/harems_full/office/events/office_harem_audrey_initiative.rpy:1189
-translate russian office_audrey_initiative_aletta_02_beccac0b:
-    lavish.say "Пункт первый. «Адаптация нового участника»."
-
 # ch/harems_full/office/events/office_harem_audrey_initiative.rpy:1192
 translate russian office_audrey_initiative_aletta_02_72b84606:
     shiori.say "Я принесла кофе. На потом."
@@ -24067,10 +23515,6 @@ translate russian kleio_morgan_propose_male_a86e07ac:
 # ch/harems_full/pixie/events.rpy:2421
 translate russian kleio_morgan_propose_male_ba0f75e0_1:
     kleio.say "Господи, [lssb_kleio.hero_name()]."
-
-# ch/harems_full/pixie/events.rpy:2440
-translate russian kleio_morgan_propose_male_0d8b04dd:
-    kleio.say "Может, отныне важные решения будешь оставлять нам, [lssb_kleio.hero_name()]?"
 
 # ch/harems_full/pixie/events.rpy:2523
 translate russian kleio_morgan_male_ending_f1ea3105:
@@ -24812,53 +24256,9 @@ translate russian kleio_propose_male_fd4397be:
 translate russian kleio_ask_date_band_fivesome_215e038b:
     kleio.say "Ещё бы, блядь. Только в этот раз запасись выносливостью, [lssb_kleio.hero_name()]."
 
-# ch/kleio/chat.rpy:8
-translate russian kleio_desire_0_male_92b956c6:
-    kleio.say "Что-то нужно? Только скажи, [lssb_kleio.hero_name()], я разберусь."
-
-# ch/kleio/chat.rpy:50
-translate russian kleio_desire_2_male_ffb1d707:
-    kleio.say "Вот и хорошо. Всё равно бы не вышло, [lssb_kleio.hero_name()]."
-
-# ch/kleio/chat.rpy:105
-translate russian kleio_desire_5_male_f634e38b:
-    kleio.say "Как хочешь. Сам себя обделяешь, [lssb_kleio.hero_name()]."
-
-# ch/kleio/chat.rpy:135
-translate russian kleio_love_1_male_243313d8:
-    kleio.say "Только не зазнавайся, [lssb_kleio.hero_name()]."
-
-# ch/kleio/chat.rpy:180
-translate russian kleio_love_3_male_894c18ff:
-    kleio.say "Расслабься, [lssb_kleio.hero_name()]. Я не собираюсь бегать за незнакомкой. Своим не делюсь и сама общей быть не хочу. Ясно?"
-
-# ch/kleio/chat.rpy:183
-translate russian kleio_love_3_male_5b7d2d6f:
-    kleio.say "Ладно, Морган — исключение. И ты — второе. Это весь список, и длиннее он не станет."
-
-# ch/kleio/chat.rpy:195
-translate russian kleio_love_4_male_f2701de4:
-    kleio.say "Итак, у меня есть жена, любовник и рыбий хвост в шкафу."
-
-# ch/kleio/chat.rpy:196
-translate russian kleio_love_4_male_de676f2c:
-    kleio.say "С ярлыками и так тесновато, [lssb_kleio.hero_name()]. Давай не будем добавлять ещё один."
-
-# ch/kleio/chat.rpy:208
-translate russian kleio_love_4_male_70add380:
-    kleio.say "Наверное, нет. Забудь, что я спросила, [lssb_kleio.hero_name()]."
-
-# ch/kleio/chat.rpy:235
-translate russian kleio_love_5_male_9cb8443a:
-    kleio.say "Ну. Твоя и Морган. В свидетельстве о браке написано «Морган», так что я у тебя во временном пользовании."
-
 # ch/kleio/chat.rpy:246
 translate russian kleio_good_sweet_talk_male_606f71a8:
     kleio.say "Ох... спасибо, [lssb_kleio.hero_name()]!"
-
-# ch/kleio/chat.rpy:249
-translate russian kleio_good_sweet_talk_male_4d40e2b3:
-    kleio.say "Колючая настолько, чтобы сбежать со свадьбы на глазах у священника. Выбейте это на моём надгробии."
 
 # ch/kleio/chat.rpy:255
 translate russian kleio_good_sweet_talk_male_fca1845c:
@@ -24880,10 +24280,6 @@ translate russian kleio_mad_condom_869a752a:
 translate russian kleio_mad_condom_b577343a:
     kleio.say "Нет уж, спасибо, [lssb_kleio.hero_name()]!"
 
-# ch/kleio/date.rpy:5
-translate russian kleio_date_intro_valentine_male_fc4ec679:
-    kleio.say "Да-да. Ты уже подарил мне единственную валентинку, которая надолго останется со мной, [lssb_kleio.hero_name()]."
-
 # ch/kleio/date.rpy:17
 translate russian kleio_date_intro_valentine_male_8e97c638:
     kleio.say "Ты уверен, [lssb_kleio.hero_name()]?"
@@ -24903,10 +24299,6 @@ translate russian kleio_date_intro_halloween_male_b9f625e7:
 # ch/kleio/date.rpy:52
 translate russian kleio_date_intro_christmas_male_969ac7cb:
     kleio.say "Привет, [lssb_kleio.hero_name()]. Полон праздничного духа и прочей хрени?"
-
-# ch/kleio/date.rpy:57
-translate russian kleio_date_intro_christmas_male_b6c1e6d4:
-    kleio.say "Твой подарок уже прижился, [lssb_kleio.hero_name()]. А теперь подай эгг-ног и помассируй мне ноги."
 
 # ch/kleio/date.rpy:61
 translate russian kleio_date_intro_christmas_male_9ad4ad1a:
@@ -25356,17 +24748,9 @@ translate russian kleio_hottub_sex_male_d414a162:
 translate russian kleio_hottub_sex_male_79f6c913:
     "Мне прекрасно виден каждый сантиметр её сексуального миниатюрного тела."
 
-# ch/kleio/fuck.rpy:131
-translate russian kleio_hottub_sex_male_b3e5a366:
-    kleio.say "[lssb_kleio.hero_name()], ну пожалуйста. У тебя было такое лицо, ещё когда я куртку не сняла."
-
 # ch/kleio/fuck.rpy:137
 translate russian kleio_hottub_sex_male_35c226bb:
     kleio.say "Хорошо, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:152
-translate russian kleio_hottub_sex_male_db952903:
-    kleio.say "Спорим, ты хотел бы, чтобы это были твои руки, а, [lssb_kleio.hero_name()]? Спорим, сидишь тут и изнываешь."
 
 # ch/kleio/fuck.rpy:159
 translate russian kleio_hottub_sex_male_441113a2:
@@ -25380,41 +24764,9 @@ translate russian kleio_hottub_sex_male_14f77ef7:
 translate russian kleio_hottub_sex_male_98c5c761:
     "И я чувствую, как под водой её рука находит мой член и сжимает его."
 
-# ch/kleio/fuck.rpy:189
-translate russian kleio_hottub_sex_male_c58a3d5c:
-    kleio.say "Ага, вот оно. Когда я так делаю, ты становишься совсем глупым и честным. Люблю в тебе это, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:192
 translate russian kleio_hottub_sex_male_48f3a9ce:
     "Клео тихонько посмеивается."
-
-# ch/kleio/fuck.rpy:209
-translate russian kleio_hottub_sex_male_ae46cced:
-    kleio.say "Хватит дразнить, [lssb_kleio.hero_name()]. Я не ради флирта сюда залезла. Хочу по-настоящему."
-
-# ch/kleio/fuck.rpy:219
-translate russian kleio_hottub_sex_male_8c3b619a:
-    kleio.say "Думаю об этом с тех пор, как увидела твоё поплывшее лицо у края джакузи, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:232
-translate russian kleio_hottub_sex_male_4ac66d32:
-    kleio.say "Вот он. Боже, вот он. Именно там, где я весь вечер его хотела, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:262
-translate russian kleio_hottub_sex_male_680ffc47:
-    kleio.say "Секс есть секс, [lssb_kleio.hero_name()]. Так что постарайся для меня. Докажи, на что способен."
-
-# ch/kleio/fuck.rpy:273
-translate russian kleio_hottub_sex_male_f260c02b:
-    kleio.say "Никаких чувств, [lssb_kleio.hero_name()]. Просто охрененное удовольствие. Таков уговор."
-
-# ch/kleio/fuck.rpy:288
-translate russian kleio_hottub_sex_male_3f7b9ced:
-    kleio.say "Не смей вытаскивать, [lssb_kleio.hero_name()]. Хочу каждую каплю там, где ей положено быть."
-
-# ch/kleio/fuck.rpy:302
-translate russian kleio_hottub_sex_male_ac2b0592_1:
-    kleio.say "Всё до капли, [lssb_kleio.hero_name()]. Именно куда ты хочешь."
 
 # ch/kleio/fuck.rpy:333
 translate russian kleio_hottub_sex_male_21ca822e:
@@ -25443,30 +24795,6 @@ translate russian kleio_fuck_date_intro_male_8499cfa7:
 # ch/kleio/fuck.rpy:560
 translate russian kleio_fuck_date_reverse_cowgirl_7873533e:
     kleio.say "Моя очередь за руль, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:566
-translate russian kleio_fuck_date_reverse_cowgirl_8a1e61fc_1:
-    kleio.say "Просто лежи красивый, [lssb_kleio.hero_name()]. И постарайся за мной поспеть."
-
-# ch/kleio/fuck.rpy:583
-translate russian kleio_fuck_date_reverse_cowgirl_c196bd46:
-    kleio.say "Пристегнись, [lssb_kleio.hero_name()]. Медленно и тихо я не умею."
-
-# ch/kleio/fuck.rpy:597
-translate russian kleio_fuck_date_reverse_cowgirl_b5aa3627:
-    kleio.say "Вот он. Знала, что в этих жалких джинсиках ты прячешь что-то стоящее, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:623
-translate russian kleio_fuck_date_reverse_cowgirl_1be69c7e:
-    kleio.say "Бери, [lssb_kleio.hero_name()]. Как угодно жёстко. Я здесь, чтобы меня использовали."
-
-# ch/kleio/fuck.rpy:636
-translate russian kleio_fuck_date_reverse_cowgirl_2e6c283a:
-    kleio.say "Секс есть секс, [lssb_kleio.hero_name()], и я в нём очень хороша. Постарайся помнить об этом, пока я тебя затрахиваю."
-
-# ch/kleio/fuck.rpy:660
-translate russian kleio_fuck_date_reverse_cowgirl_6b0c3b3b:
-    kleio.say "Никаких чувств, [lssb_kleio.hero_name()]. Просто хорошая жёсткая скачка. Только и всего."
 
 # ch/kleio/fuck.rpy:673
 translate russian kleio_fuck_date_reverse_cowgirl_d2d5f146:
@@ -25512,21 +24840,9 @@ translate russian kleio_fuck_date_reverse_cowgirl_0eed7817:
 translate russian kleio_fuck_date_reverse_cowgirl_90ee0b66:
     "Клео принимает это с видом человека, который ждёт автобус."
 
-# ch/kleio/fuck.rpy:727
-translate russian kleio_fuck_date_reverse_cowgirl_c021c2e3:
-    kleio.say "Не-а. Поздно, [lssb_kleio.hero_name()]. Теперь мы в этом вместе."
-
-# ch/kleio/fuck.rpy:742
-translate russian kleio_fuck_date_reverse_cowgirl_cd99b7f0:
-    kleio.say "...[heroname]. У тебя сегодня была ОДНА задача. Одна."
-
 # ch/kleio/fuck.rpy:748
 translate russian kleio_fuck_date_reverse_cowgirl_0f1b0693:
     kleio.say "Блядь. Да. Вот так. Затрахай меня, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:775
-translate russian kleio_fuck_date_reverse_cowgirl_e209e81b:
-    kleio.say "Твоя, [lssb_kleio.hero_name()]. Вся целиком. Что хочешь, только не останавливайся."
 
 # ch/kleio/fuck.rpy:794
 translate russian kleio_fuck_date_reverse_cowgirl_033688b5:
@@ -25576,53 +24892,13 @@ translate russian kleio_fuck_date_reverse_cowgirl_1f70f273:
 translate russian kleio_fuck_date_reverse_cowgirl_14f1bda6:
     kleio.say "Уже вытащил? Я и не заметила, что он был внутри."
 
-# ch/kleio/fuck.rpy:843
-translate russian kleio_fuck_date_reverse_cowgirl_32b60bde:
-    kleio.say "Ну, это определённо было."
-
 # ch/kleio/fuck.rpy:844
 translate russian kleio_fuck_date_reverse_cowgirl_5573f707:
     "Она слезает с меня и закуривает, не предлагая мне затянуться."
 
-# ch/kleio/fuck.rpy:845
-translate russian kleio_fuck_date_reverse_cowgirl_f6b45b96:
-    kleio.say "Мой прошлый был барменом с толстым членом, и поговорить с ним было не о чём. Оказывается, я по нему скучаю."
-
-# ch/kleio/fuck.rpy:847
-translate russian kleio_fuck_date_reverse_cowgirl_9ff0f54d:
-    kleio.say "Ха. В этот раз ты почти за мной поспел, [lssb_kleio.hero_name()]. Почти."
-
-# ch/kleio/fuck.rpy:885
-translate russian kleio_fuck_date_cunni_60a4a9bb:
-    kleio.say "Ну? Так и будешь стоять и любоваться пейзажем, [lssb_kleio.hero_name()]? Иди сюда, вниз."
-
-# ch/kleio/fuck.rpy:889
-translate russian kleio_fuck_date_cunni_e21d9516:
-    kleio.say "Давай, [lssb_kleio.hero_name()]. Вылижи мою киску, а? Пусть твой дерзкий рот хоть раз займётся делом."
-
-# ch/kleio/fuck.rpy:905
-translate russian kleio_fuck_date_cunni_861b80af:
-    kleio.say "Я от гормонов всю неделю на стены лезу, [lssb_kleio.hero_name()]. Так что ты там надолго. Надеюсь, размялся."
-
-# ch/kleio/fuck.rpy:918
-translate russian kleio_fuck_date_cunni_dada3fb6:
-    kleio.say "Знала, что этот рот годится не только для огрызаний. Докажи мою правоту, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:936
-translate russian kleio_fuck_date_cunni_ed65fbf1:
-    kleio.say "Вот так. Работай ртом. Наконец нашли, на что он годится, а, [lssb_kleio.hero_name()]?"
-
-# ch/kleio/fuck.rpy:946
-translate russian kleio_fuck_date_cunni_fa0363ba:
-    kleio.say "Не смей дразнить. Я тебе не игрушка, [lssb_kleio.hero_name()]. Вернись к работе."
-
 # ch/kleio/fuck.rpy:959
 translate russian kleio_fuck_date_cunni_bbe65099:
     kleio.say "Пожалуйста. Пожалуйста, я уже близко. Не смей теперь останавливаться, [lssb_kleio.hero_name()], я серьёзно."
-
-# ch/kleio/fuck.rpy:966
-translate russian kleio_fuck_date_cunni_b9352ec7:
-    kleio.say "Я разрешала останавливаться? Назад, вниз, [lssb_kleio.hero_name()]. Мы ещё даже близко не закончили."
 
 # ch/kleio/fuck.rpy:972
 translate russian kleio_fuck_date_cunni_48f3cb2f:
@@ -25635,110 +24911,6 @@ translate russian kleio_fuck_date_cunni_9adefc7e:
 # ch/kleio/fuck.rpy:1109
 translate russian kleio_fuck_date_cunni_3d1736dd:
     kleio.say "Чт... что такое, [lssb_kleio.hero_name()]?"
-
-# ch/kleio/fuck.rpy:1129
-translate russian kleio_fuck_date_cunni_12681d1e:
-    kleio.say "Ладно. Ладно, добавим это в список причин, по которым я держу тебя рядом, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:1132
-translate russian kleio_fuck_date_cunni_13363acd:
-    kleio.say "Секс есть секс, [lssb_kleio.hero_name()]. Но такой рот? Это настоящий талант. Не растрачивай впустую."
-
-# ch/kleio/fuck.rpy:1155
-translate russian kleio_fuck_date_bj_cdc58359:
-    kleio.say "Нравится смотреть на меня внизу, [lssb_kleio.hero_name()]? Ага. Ещё бы."
-
-# ch/kleio/fuck.rpy:1179
-translate russian kleio_fuck_date_bj_8514b9f7:
-    kleio.say "М-м. Ещё в ресторане этого хотела, [lssb_kleio.hero_name()]. Смотрела, как ты ёрзаешь за ужином, будто тебе есть куда спешить."
-
-# ch/kleio/fuck.rpy:1184
-translate russian kleio_fuck_date_bj_eaf34f99:
-    kleio.say "Никому не говори, что мне нравится эта часть. Быть здесь, внизу. Это между нами, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:1187
-translate russian kleio_fuck_date_bj_994ecd75:
-    kleio.say "Убери руки, [lssb_kleio.hero_name()]. Здесь темп задаю я. Учись получать удовольствие."
-
-# ch/kleio/fuck.rpy:1198
-translate russian kleio_fuck_date_bj_e1316219:
-    kleio.say "Не-а. Ещё нет, [lssb_kleio.hero_name()]. Я едва начала, а ты уже дрожишь. Боже, как жалко. Обожаю."
-
-# ch/kleio/fuck.rpy:1203
-translate russian kleio_fuck_date_bj_a1fa73a5:
-    kleio.say "Вот что самое приятное, [lssb_kleio.hero_name()]. Смотреть, как ты держишься, пока я никуда не спешу."
-
-# ch/kleio/fuck.rpy:1217
-translate russian kleio_fuck_date_bj_1a11d0df:
-    kleio.say "Откинься и наслаждайся, [lssb_kleio.hero_name()]. Я достаточно этим занималась, чтобы точно знать, что с тобой делаю."
-
-# ch/kleio/fuck.rpy:1226
-translate russian kleio_fuck_date_bj_76c74c90:
-    kleio.say "М-м. М-м-м. Да, тебе нравится. Чувствую, как пульсируешь, [lssb_kleio.hero_name()]. Долго ты не выдержишь, мы оба знаем."
-
-# ch/kleio/fuck.rpy:1232
-translate russian kleio_fuck_date_bj_f0afe61b:
-    kleio.say "Вся твоя, [lssb_kleio.hero_name()]. Вместе с ошейником. Пользуйся моим ртом как захочешь."
-
-# ch/kleio/fuck.rpy:1239
-translate russian kleio_fuck_date_bj_9573adb8:
-    kleio.say "Ты дурная привычка, [lssb_kleio.hero_name()]. Самая грязная из моих. Тебе повезло: я люблю свои дурные привычки."
-
-# ch/kleio/fuck.rpy:1242
-translate russian kleio_fuck_date_bj_6d299b04:
-    kleio.say "Секс есть секс, [lssb_kleio.hero_name()]. Не разводи сантименты, пока твой член у меня во рту."
-
-# ch/kleio/fuck.rpy:1246
-translate russian kleio_fuck_date_bj_797e8a00:
-    kleio.say "Видишь? Говорила, я в этом хороша. А теперь хватит сдерживаться, дай закончить работу, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:1249
-translate russian kleio_fuck_date_bj_b5fb1a2d:
-    kleio.say "Ещё нет, [lssb_kleio.hero_name()]. Пока я не скажу. Боже, посмотри на себя. Всё лицо умоляет, а гордость не даёт попросить вслух."
-
-# ch/kleio/fuck.rpy:1254
-translate russian kleio_fuck_date_bj_5f6422aa_1:
-    kleio.say "Лежи спокойно, [lssb_kleio.hero_name()]. Получишь, когда я решу, что заслужил. Таков уговор."
-
-# ch/kleio/fuck.rpy:1273
-translate russian kleio_fuck_date_bj_f6ab0591:
-    kleio.say "М-м. Угу. Давай. Дай мне, [lssb_kleio.hero_name()]. Я заслужила, правда? Скажи, что заслужила."
-
-# ch/kleio/fuck.rpy:1279
-translate russian kleio_fuck_date_bj_5b74218d:
-    kleio.say "Посмотри, что со мной. Это ты сделал, [lssb_kleio.hero_name()]. Но с тобой я ещё далеко не закончила."
-
-# ch/kleio/fuck.rpy:1289
-translate russian kleio_fuck_date_bj_2ff5f618_1:
-    kleio.say "Давай, [lssb_kleio.hero_name()]. Я с тобой. Дай мне. Хочу всё."
-
-# ch/kleio/fuck.rpy:1303
-translate russian kleio_fuck_date_bj_d19fef33:
-    kleio.say "Ну давай, [lssb_kleio.hero_name()]. Разрисуй меня. Только теперь не стесняйся."
-
-# ch/kleio/fuck.rpy:1316
-translate russian kleio_fuck_date_bj_d0286783_1:
-    kleio.say "Спасибо, [lssb_kleio.hero_name()]. Говорила же, это моё. Всё."
-
-# ch/kleio/fuck.rpy:1346
-translate russian kleio_fuck_date_bj_c51abae6:
-    kleio.say "...ни капли, [lssb_kleio.hero_name()]. Даю слово."
-
-# ch/kleio/fuck.rpy:1361
-translate russian kleio_fuck_date_bj_3ac7efdb:
-    kleio.say "Сегодня командуешь. Я могла бы привыкнуть, [lssb_kleio.hero_name()]. Только не зазнавайся."
-
-# ch/kleio/fuck.rpy:1429
-translate russian kleio_fuck_date_cowgirl_a0056c09:
-    kleio.say "Моя поездка — мои правила, [lssb_kleio.hero_name()]. Просто лежи и принимай, что дают."
-
-# ch/kleio/fuck.rpy:1434
-translate russian kleio_fuck_date_cowgirl_ac1ae44e:
-    kleio.say "Держись, [lssb_kleio.hero_name()]. Не хочется сломать тебя на первом круге."
-
-# ch/kleio/fuck.rpy:1456
-translate russian kleio_fuck_date_cowgirl_7902482b:
-    kleio.say "Итак. Куда ты меня хочешь, [lssb_kleio.hero_name()]? Тебе решать. Выбирай хорошо."
 
 # ch/kleio/fuck.rpy:1489
 translate russian kleio_fuck_date_cowgirl_55866799:
@@ -25760,10 +24932,6 @@ translate russian kleio_fuck_date_cowgirl_6ba69ea2:
 translate russian kleio_fuck_date_cowgirl_e3e9325f:
     "Она смеётся над собственной шуткой и продолжает двигаться для галочки, и единственный звук, который она после этого издаёт, — вздох. Я и так уже на самом краю."
 
-# ch/kleio/fuck.rpy:1502
-translate russian kleio_fuck_date_cowgirl_dafc3fd7:
-    kleio.say "О! Да! Это было... это определённо было!"
-
 # ch/kleio/fuck.rpy:1503
 translate russian kleio_fuck_date_cowgirl_cac483d3:
     "Она ещё дважды очень громко качается на мне, а потом замирает, как музыкальный автомат, который выдернули из розетки. Мне, во всяком случае, этого хватает."
@@ -25783,22 +24951,6 @@ translate russian kleio_fuck_date_cowgirl_7b51a0d9:
 # ch/kleio/fuck.rpy:1559
 translate russian kleio_fuck_date_cowgirl_8cb96e87:
     "Не глядя на меня, она вытирает живот уголком простыни."
-
-# ch/kleio/fuck.rpy:1603
-translate russian kleio_fuck_date_cowgirl_15d7db8f:
-    kleio.say "Бери как угодно, [lssb_kleio.hero_name()]. Я здесь, чтобы меня использовали."
-
-# ch/kleio/fuck.rpy:1608
-translate russian kleio_fuck_date_cowgirl_2e7140ba:
-    kleio.say "Блядь. Ладно. Этот раунд твой, [lssb_kleio.hero_name()]. Только не смей останавливаться."
-
-# ch/kleio/fuck.rpy:1612
-translate russian kleio_fuck_date_cowgirl_dc9bf06f:
-    kleio.say "Секс есть секс, [lssb_kleio.hero_name()], и я в нём очень хороша. Помни об этом, пока я тебя затрахиваю."
-
-# ch/kleio/fuck.rpy:1624
-translate russian kleio_fuck_date_cowgirl_cff1565a:
-    kleio.say "Осторожно, [lssb_kleio.hero_name()]. Ценный груз. Но это не значит, что можно сбавлять темп."
 
 # ch/kleio/fuck.rpy:1631
 translate russian kleio_fuck_date_cowgirl_85c28078:
@@ -25912,25 +25064,9 @@ translate russian kleio_fuck_date_cowgirl_c9cccc7e:
 translate russian kleio_fuck_date_cowgirl_7309acb9:
     kleio.say "Совет от профи, [lssb_kleio.hero_name()]? Начинай с личности. Остальное прячь."
 
-# ch/kleio/fuck.rpy:1851
-translate russian kleio_fuck_date_cowgirl_d8625dfc:
-    kleio.say "...только не зазнавайся, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:1857
-translate russian kleio_fuck_date_cowgirl_34dfce87:
-    kleio.say "Ну вот. Убили час, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:1870
 translate russian kleio_fuck_date_cowgirl2_be3e0f88:
     kleio.say "Посмотри на себя, весь извёлся. Так сильно хочешь, [lssb_kleio.hero_name()]?"
-
-# ch/kleio/fuck.rpy:1875
-translate russian kleio_fuck_date_cowgirl2_a21ea8a5_1:
-    kleio.say "Попроси немного. Давай, [lssb_kleio.hero_name()]. Хочу услышать."
-
-# ch/kleio/fuck.rpy:1888
-translate russian kleio_fuck_date_cowgirl2_590d115d:
-    kleio.say "Осторожнее с товаром, [lssb_kleio.hero_name()]. Но это не просьба нежничать."
 
 # ch/kleio/fuck.rpy:1941
 translate russian kleio_fuck_date_cowgirl2_b7c9db3c:
@@ -26007,14 +25143,6 @@ translate russian kleio_fuck_date_cowgirl2_497cf370:
 # ch/kleio/fuck.rpy:2048
 translate russian kleio_fuck_date_cowgirl2_70f70715:
     kleio.say "Ну давай, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:2075
-translate russian kleio_fuck_date_cowgirl2_d916107f_1:
-    kleio.say "Как захочешь, [lssb_kleio.hero_name()]. Используй меня до конца. Для этого я и нужна."
-
-# ch/kleio/fuck.rpy:2084
-translate russian kleio_fuck_date_cowgirl2_562649c0:
-    kleio.say "Вот так. Именно так. Секс есть секс, [lssb_kleio.hero_name()], а лучше меня у тебя не будет."
 
 # ch/kleio/fuck.rpy:2103
 translate russian kleio_fuck_date_cowgirl2_1fcf2ba1:
@@ -26148,18 +25276,6 @@ translate russian kleio_fuck_date_cowgirl2_e5a35275:
 translate russian kleio_fuck_date_cowgirl2_5b2f5c55:
     "Она закуривает и выдыхает дым в стену."
 
-# ch/kleio/fuck.rpy:2312
-translate russian kleio_fuck_date_cowgirl2_f5d4f7e8:
-    kleio.say "...это останется между нами, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:2318
-translate russian kleio_fuck_date_cowgirl2_bb549203:
-    kleio.say "Ну что ж. Сойдёт, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:2367
-translate russian kleio_fuck_date_doggy2_2be1eb7f:
-    kleio.say "Ну давай уже, [lssb_kleio.hero_name()]. Я сюда не для здоровья забралась."
-
 # ch/kleio/fuck.rpy:2412
 translate russian kleio_fuck_date_doggy2_ccebed30:
     kleio.say "Р-р-х... ненавижу... нет... обожаю... я уже не понимаю... просто... ещё..."
@@ -26187,10 +25303,6 @@ translate russian kleio_fuck_date_doggy2_5b039cd2:
 # ch/kleio/fuck.rpy:2440
 translate russian kleio_fuck_date_doggy2_e6bc1dd8:
     "Клео лежит вокруг меня совершенно неподвижно, пока оргазм проходит и член начинает опадать."
-
-# ch/kleio/fuck.rpy:2506
-translate russian kleio_fuck_date_doggy2_a47b102f:
-    kleio.say "Это всё, [lssb_kleio.hero_name()]? Давай. Хочу и завтра это чувствовать."
 
 # ch/kleio/fuck.rpy:2529
 translate russian kleio_fuck_date_doggy2_e79f1686:
@@ -26256,25 +25368,9 @@ translate russian kleio_fuck_date_doggy2_afdfa9ae:
 translate russian kleio_fuck_date_doggy2_5172ee6b:
     kleio.say "Знаешь, что хуже всего? У тебя был гордый вид."
 
-# ch/kleio/fuck.rpy:2688
-translate russian kleio_fuck_date_doggy2_d8625dfc:
-    kleio.say "...только не зазнавайся, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:2694
-translate russian kleio_fuck_date_doggy2_34dfce87:
-    kleio.say "Ну вот. Убили час, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:2729
-translate russian kleio_fuck_date_doggy_94bf5d8c:
-    kleio.say "Хватит пялиться, займись мной, [lssb_kleio.hero_name()]. Я не ради пейзажа встала на четвереньки."
-
 # ch/kleio/fuck.rpy:2746
 translate russian kleio_fuck_date_doggy_f4e1fb0b:
     kleio.say "Клянусь богом, [lssb_kleio.hero_name()], продолжишь — я сама всё закончу."
-
-# ch/kleio/fuck.rpy:2802
-translate russian kleio_fuck_date_doggy_a47b102f:
-    kleio.say "Это всё, [lssb_kleio.hero_name()]? Давай. Хочу и завтра это чувствовать."
 
 # ch/kleio/fuck.rpy:2821
 translate russian kleio_fuck_date_doggy_5e51fb13:
@@ -26472,25 +25568,9 @@ translate russian kleio_fuck_date_doggy_26835e1e:
 translate russian kleio_fuck_date_doggy_ee739e2c:
     kleio.say "Не принимай на свой счёт. Хотя нет, принимай. Это очень личное. Это твой член."
 
-# ch/kleio/fuck.rpy:3147
-translate russian kleio_fuck_date_doggy_d8625dfc:
-    kleio.say "...только не зазнавайся, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:3153
-translate russian kleio_fuck_date_doggy_34dfce87:
-    kleio.say "Ну вот. Убили час, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:3213
-translate russian kleio_fuck_date_missionary_6f2240fe_1:
-    kleio.say "Вот так, [lssb_kleio.hero_name()]... затрахай меня по-настоящему."
-
 # ch/kleio/fuck.rpy:3266
 translate russian kleio_fuck_date_missionary_7527de37:
     "Я сгибаю её почти пополам и продолжаю, и острый язычок окончательно сдаётся."
-
-# ch/kleio/fuck.rpy:3268
-translate russian kleio_fuck_date_missionary_d5fb58f7:
-    kleio.say "Сложил... ты меня сложил... я... шезлонг... трахай меня как шезлонг..."
 
 # ch/kleio/fuck.rpy:3269
 translate russian kleio_fuck_date_missionary_3dbb6f6e:
@@ -26683,10 +25763,6 @@ translate russian kleio_fuck_date_missionary_5d83fae9:
 # ch/kleio/fuck.rpy:3569
 translate russian kleio_fuck_date_missionary_8f865f9b:
     kleio.say "Я бы поставила оценку, но, боюсь, шкала так низко не опускается."
-
-# ch/kleio/fuck.rpy:3581
-translate russian kleio_fuck_date_missionary_4ca71e7c:
-    kleio.say "...только не вздумай зазнаваться, [lssb_kleio.hero_name()]."
 
 # ch/kleio/fuck.rpy:3615
 translate russian kleio_garage_fuck_2661e8eb:
@@ -26956,49 +26032,13 @@ translate russian kleio_studio_bj_0ced9aca:
 translate russian kleio_studio_bj_24170420:
     kleio.say "Сам виноват, [lssb_kleio.hero_name()]. Дважды не предлагаю."
 
-# ch/kleio/fuck.rpy:4161
-translate russian kleio_studio_bj_f2397acc:
-    kleio.say "Расслабься, [lssb_kleio.hero_name()]. Поживи в своё удовольствие. В худшем случае они чему-нибудь научатся."
-
 # ch/kleio/fuck.rpy:4162
 translate russian kleio_studio_bj_7f41c5a9:
     kleio.say "Ну же, [lssb_kleio.hero_name()]..."
 
-# ch/kleio/fuck.rpy:4188
-translate russian kleio_studio_bj_43820595:
-    kleio.say "Надейся, что Саша не спешит, [lssb_kleio.hero_name()]. Потому что я не остановлюсь, пока ты не кончишь. Ни за что."
-
-# ch/kleio/fuck.rpy:4209
-translate russian kleio_studio_bj_48af7b22:
-    kleio.say "А что? Ты получаешь своё, я — своё. Честная сделка, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:4229
-translate russian kleio_studio_bj_608cb198:
-    kleio.say "Не вздумай кому-нибудь это пересказать. Но мне нравится, что здесь, на коленях, я делаю это именно для тебя, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:4266
-translate russian kleio_studio_bj_c7d894e9:
-    kleio.say "Вот так. Боже, да ты весь поплыл, [lssb_kleio.hero_name()]. Еле держишься, а к нам вот-вот вернутся."
-
-# ch/kleio/fuck.rpy:4272
-translate russian kleio_studio_bj_3e158ccc_1:
-    kleio.say "Когда будешь готов, [lssb_kleio.hero_name()]. Я позабочусь о тебе. Только постарайся потише."
-
-# ch/kleio/fuck.rpy:4293
-translate russian kleio_studio_bj_379412e0:
-    kleio.say "Осторожнее, [lssb_kleio.hero_name()]. Ещё немного — и придётся объяснять Саше, почему у меня лицо сияет."
-
-# ch/kleio/fuck.rpy:4316
-translate russian kleio_studio_bj_57b985d4:
-    kleio.say "М-м. Тёплое и густое — то, что доктор прописал. Я же говорила, что знаю лекарство, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:4326
 translate russian kleio_studio_bj_d79681e9:
     kleio.say "Вот это то, что нужно, [lssb_kleio.hero_name()]!"
-
-# ch/kleio/fuck.rpy:4335
-translate russian kleio_studio_bj_bf98164a:
-    kleio.say "Ага. В этом и смысл, [lssb_kleio.hero_name()]. Не благодари."
 
 # ch/kleio/gift.rpy:137
 translate russian kleio_gift_slutty_dress_male_376c5710:
@@ -27140,17 +26180,9 @@ translate russian kleio_belly_listen_male_d4804054:
 translate russian kleio_life_fitness_male_a4680dd7:
     kleio.say "Стоп. Это что, настоящие бицепсы? У тебя?"
 
-# ch/kleio/reactions.rpy:432
-translate russian kleio_life_fitness_male_8a68c227:
-    kleio.say "Ладно, блин. Это горячо. Только не раздувай из этого целое событие."
-
 # ch/kleio/reactions.rpy:439
 translate russian kleio_act_refuse_male_57ff1f6b:
     kleio.say "Ну уж нет. Только не это."
-
-# ch/kleio/reactions.rpy:440
-translate russian kleio_act_refuse_male_7b6a07e9:
-    kleio.say "Не раздувай из этого событие, [lssb_kleio.hero_name()]. Просто мне кажется, мы ещё не совсем до этого дошли..."
 
 # ch/kleio/reactions.rpy:441
 translate russian kleio_act_refuse_male_87de2a6c:
@@ -27172,26 +26204,6 @@ translate russian kleio_act_refuse_hard_male_5f36162f:
 translate russian kleio_act_refuse_hard_male_6e473907:
     kleio.say "Похоже, сегодня ты от меня больше ничего не получишь."
 
-# ch/kleio/talk.rpy:11
-translate russian kleio_talk_love_male_74d2fccc:
-    kleio.say "Ага, ага. Говорит девушка с кольцом на пальце."
-
-# ch/kleio/talk.rpy:12
-translate russian kleio_talk_love_male_99ba72bd:
-    kleio.say "Я вышла замуж за русалку и всё равно считаю, что это фикция. Можешь подать на меня в суд."
-
-# ch/kleio/talk.rpy:15
-translate russian kleio_talk_love_male_7f447230:
-    kleio.say "И пока ты не сказал: да, я сбежала с собственной свадьбы. Не самое веское доказательство против меня, правда?"
-
-# ch/kleio/talk.rpy:18
-translate russian kleio_talk_love_male_94a15d4b:
-    kleio.say "Спроси Морган. Она объяснит лучше меня — с другого конца прохода к алтарю."
-
-# ch/kleio/talk.rpy:21
-translate russian kleio_talk_love_male_00ac11d7:
-    kleio.say "Тебе ли не знать, [lssb_kleio.hero_name()]. Ты должен был вернуть меня Морган, перевязанную бантиком. И посмотри, чем всё кончилось."
-
 # ch/kleio/talk.rpy:142
 translate russian kleio_talk_politics_male_dfecf43b:
     kleio.say "Как скажешь, [lssb_kleio.hero_name()]. Говори."
@@ -27204,117 +26216,29 @@ translate russian kleio_talk_fashion_male_6c0a9132:
 translate russian submissive_interact_kleio_male_a82f2b8f:
     kleio.say "Я вся внимание, [lssb_kleio.hero_name()]!"
 
-# ch/kylie/base.rpy:105
-translate russian kylie_greet_bda4d04e:
-    kylie.say "А вот и мой [lssb_kylie.hero_name()]. А вот и твой малыш — растёт ровно там, куда я его поместила."
-
-# ch/kylie/base.rpy:106
-translate russian kylie_greet_6e7d4c62:
-    kylie.say "Я позаботилась о нас. Теперь ты никогда не сможешь уйти, никогда-никогда. Разве это не самое чудесное на свете?"
-
-# ch/kylie/base.rpy:109
-translate russian kylie_greet_cb697086:
-    kylie.say "Иди потрогай, [lssb_kylie.hero_name()]. Твой малыш во мне становится таким большим."
-
-# ch/kylie/base.rpy:110
-translate russian kylie_greet_747997d6:
-    kylie.say "Я перестала пить таблетки ещё несколько месяцев назад. Я знала, что ты поймёшь, когда всё уже случится."
-
-# ch/kylie/base.rpy:113
-translate russian kylie_greet_b52965fa:
-    kylie.say "Привет, [lssb_kylie.hero_name()]! Посмотри на меня: вся круглая и вся твоя."
-
-# ch/kylie/base.rpy:114
-translate russian kylie_greet_4a8aa1bf:
-    kylie.say "Теперь каждый, кто меня видит, знает, что ты тоже принадлежишь мне."
-
-# ch/kylie/base.rpy:117
-translate russian kylie_greet_761f96de:
-    kylie.say "Привеет, [lssb_kylie.hero_name()]! Наш маленький толкнулся, как только ты вошёл. По-моему, он тебя уже любит."
-
-# ch/kylie/base.rpy:121
-translate russian kylie_greet_68c311af:
-    kylie.say "Так... так рада тебя видеть, [lssb_kylie.hero_name()]! Я ведь всегда точно знаю, где ты."
-
-# ch/kylie/base.rpy:122
-translate russian kylie_greet_c57e3b34:
-    kylie.say "Я уже разобралась со всеми, кто мог бы встать между нами. Со всеми до единого, ради тебя."
-
-# ch/kylie/base.rpy:125
-translate russian kylie_greet_db154754:
-    kylie.say "[lssb_kylie.hero_name()], ты никогда меня не бросишь. Я очень хорошо об этом позаботилась."
-
 # ch/kylie/base.rpy:127
 translate russian kylie_greet_371b8676:
     mike.say "..."
-
-# ch/kylie/base.rpy:129
-translate russian kylie_greet_eea36b22:
-    kylie.say "Не смотри на меня так, глупенький. Я говорю это только потому, что люблю тебя. Больше всего на свете."
-
-# ch/kylie/base.rpy:133
-translate russian kylie_greet_c37150e9:
-    kylie.say "Хм... хнн... так рада тебя видеть, [lssb_kylie.hero_name()]. Кстати, я видела, с кем ты недавно разговаривал."
-
-# ch/kylie/base.rpy:134
-translate russian kylie_greet_4e7d416f:
-    kylie.say "Ничего страшного. Ты мой. Мне просто нравится знать, где ты был."
-
-# ch/kylie/base.rpy:137
-translate russian kylie_greet_fa95bd37:
-    kylie.say "[lssb_kylie.hero_name()], ты — единственное во всём этом мире, что по-настоящему моё."
 
 # ch/kylie/base.rpy:139
 translate russian kylie_greet_e69bb63a:
     mike.say "Кайли..."
 
-# ch/kylie/base.rpy:141
-translate russian kylie_greet_9d649b60:
-    kylie.say "И я ни за что не смогу тебя отпустить. Мне нужно, чтобы ты это понял. Я говорю это очень-очень нежно."
-
 # ch/kylie/base.rpy:145
 translate russian kylie_greet_60006414:
     kylie.say "Хм... хнн... ах... так... так рада тебя видеть, [lssb_kylie.hero_name()]! Ты ведь сегодня не разговаривал ни с какими другими девушками, правда?"
-
-# ch/kylie/base.rpy:148
-translate russian kylie_greet_0c6a8204:
-    kylie.say "[lssb_kylie.hero_name()], ты мой, а я твоя. Так уж оно есть, правда?"
 
 # ch/kylie/base.rpy:150
 translate russian kylie_greet_bce86694:
     mike.say "Хм... наверное?"
 
-# ch/kylie/base.rpy:152
-translate russian kylie_greet_de52eb6f:
-    kylie.say "Хорошо. Я не люблю тобой делиться. Даже чуть-чуть."
-
-# ch/kylie/chat.rpy:4
-translate russian kylie_desire_0_male_470598c6:
-    kylie.say "Мы с твоим малышом просто ждём тебя, [lssb_kylie.hero_name()]."
-
-# ch/kylie/chat.rpy:5
-translate russian kylie_desire_0_male_7860b979:
-    kylie.say "Теперь ты наш. Разве это не самая прекрасная мысль?"
-
 # ch/kylie/chat.rpy:7
 translate russian kylie_desire_0_male_4f8a4b9c:
     kylie.say "Нам с животиком без тебя скучно, [lssb_kylie.hero_name()]."
 
-# ch/kylie/chat.rpy:10
-translate russian kylie_desire_0_male_05d74ef1:
-    kylie.say "Поэтому я всё утро перечисляла все способы, которыми ты никогда не сможешь от меня уйти."
-
-# ch/kylie/chat.rpy:11
-translate russian kylie_desire_0_male_0713eb86:
-    kylie.say "Список очень длинный. Время просто пролетело!"
-
 # ch/kylie/chat.rpy:13
 translate russian kylie_desire_0_male_1919c752:
     kylie.say "Мне без тебя скучно."
-
-# ch/kylie/chat.rpy:14
-translate russian kylie_desire_0_male_748c7689:
-    kylie.say "Конечно, я точно знаю, где ты. Я всегда знаю."
 
 # ch/kylie/chat.rpy:16
 translate russian kylie_desire_0_male_2f6de833_1:
@@ -27332,10 +26256,6 @@ translate russian kylie_desire_0_male_2f6de833_2:
 translate russian kylie_desire_3_male_39249abf:
     kylie.say "Я уже ношу твоего ребёнка, [lssb_kylie.hero_name()]."
 
-# ch/kylie/chat.rpy:47
-translate russian kylie_desire_3_male_14ddc23b:
-    kylie.say "Теперь ты никогда-никогда не сможешь меня бросить. Я об этом позаботилась."
-
 # ch/kylie/chat.rpy:48
 translate russian kylie_desire_3_male_32054353:
     kylie.say "Разве это не самое чудесное на свете?"
@@ -27348,21 +26268,9 @@ translate russian kylie_desire_3_male_2e6c62ac:
 translate russian kylie_desire_3_male_7d4d121c:
     kylie.say "Наш маленький мини-ты правда там, внутри, [lssb_kylie.hero_name()]!"
 
-# ch/kylie/chat.rpy:54
-translate russian kylie_desire_3_male_80012c4e:
-    kylie.say "Представь: я ношу твоего ребёнка. Тогда ты был бы привязан ко мне навсегда."
-
-# ch/kylie/chat.rpy:55
-translate russian kylie_desire_3_male_78de43d8:
-    kylie.say "А навсегда — это ровно столько, сколько я собираюсь тебя держать."
-
 # ch/kylie/chat.rpy:57
 translate russian kylie_desire_3_male_666c53f8_1:
     kylie.say "Знаешь, что было бы здорово?"
-
-# ch/kylie/chat.rpy:59
-translate russian kylie_desire_3_male_83a8e8d2:
-    kylie.say "Маленькая частичка тебя, которая никогда не смогла бы от меня уйти."
 
 # ch/kylie/chat.rpy:61
 translate russian kylie_desire_3_male_666c53f8_2:
@@ -27372,21 +26280,9 @@ translate russian kylie_desire_3_male_666c53f8_2:
 translate russian kylie_desire_3_male_9ced57aa_1:
     kylie.say "Если бы я родила тебе ребёнка."
 
-# ch/kylie/chat.rpy:79
-translate russian kylie_desire_5_male_901e6d78:
-    kylie.say "Не то чтобы теперь это имело значение. Я уже сделала так, что уйти невозможно."
-
-# ch/kylie/chat.rpy:80
-translate russian kylie_desire_5_male_343d4c24:
-    kylie.say "Но мне всё равно так нравится, когда ты это говоришь."
-
 # ch/kylie/chat.rpy:82
 translate russian kylie_desire_5_male_991ee480_1:
     kylie.say "Обещай, что никогда меня не бросишь и не изменишь."
-
-# ch/kylie/chat.rpy:83
-translate russian kylie_desire_5_male_1712a98d:
-    kylie.say "Потому что я ни за что бы этого не допустила. Я правда так думаю."
 
 # ch/kylie/chat.rpy:85
 translate russian kylie_desire_5_male_991ee480_2:
@@ -27404,29 +26300,13 @@ translate russian kylie_love_1_male_b4dac1c4:
 translate russian kylie_love_1_male_2ac4bc47:
     mike.say "Просто будь моей, Кайли. Целиком."
 
-# ch/kylie/chat.rpy:107
-translate russian kylie_love_1_male_644e949f:
-    kylie.say "Я уже твоя. Каждая моя частичка принадлежит тебе."
-
 # ch/kylie/chat.rpy:110
 translate russian kylie_love_1_male_2fd214c7:
     mike.say "Будь моей хорошей девочкой, Кайли."
 
-# ch/kylie/chat.rpy:112
-translate russian kylie_love_1_male_cb2838ca:
-    kylie.say "Да... я буду такой хорошей для тебя. Кем только захочешь."
-
 # ch/kylie/chat.rpy:115
 translate russian kylie_love_1_male_b1c85d9a:
     mike.say "Тебе не нужно быть никем, кроме себя, Кайли."
-
-# ch/kylie/chat.rpy:117
-translate russian kylie_love_1_male_2198c801:
-    kylie.say "Видишь? Вот именно поэтому ты — весь мой мир."
-
-# ch/kylie/chat.rpy:126
-translate russian kylie_love_2_male_30901356:
-    kylie.say "Поэтому я всегда точно отслеживаю, где ты. Это помогает мне оставаться спокойной."
 
 # ch/kylie/chat.rpy:128
 translate russian kylie_love_2_male_0fed2233_1:
@@ -27472,14 +26352,6 @@ translate russian kylie_love_2_male_6cf97041:
 translate russian kylie_good_sweet_talk_male_2a7b3f4a:
     mike.say "Ты выглядишь потрясающе с нашим малышом под сердцем, Кайли."
 
-# ch/kylie/chat.rpy:176
-translate russian kylie_good_sweet_talk_male_17ec16be:
-    kylie.say "Знаю. И теперь этого уже не отменить, [lssb_kylie.hero_name()]."
-
-# ch/kylie/chat.rpy:177
-translate russian kylie_good_sweet_talk_male_a90d8572:
-    kylie.say "Ты мой навсегда. Наш малыш об этом позаботился."
-
 # ch/kylie/chat.rpy:181
 translate russian kylie_good_sweet_talk_male_8a0c9b6e:
     mike.say "Ты вся светишься, Кайли. Правда."
@@ -27496,33 +26368,9 @@ translate russian kylie_good_sweet_talk_male_4b958fd0:
 translate russian kylie_good_sweet_talk_male_b24944dc:
     mike.say "Я не представляю своей жизни без тебя, Кайли."
 
-# ch/kylie/chat.rpy:190
-translate russian kylie_good_sweet_talk_male_af5e3724:
-    kylie.say "О, ты бы и не смог, даже если бы попытался, [lssb_kylie.hero_name()]. Я об этом позаботилась."
-
-# ch/kylie/chat.rpy:191
-translate russian kylie_good_sweet_talk_male_96f03eda:
-    kylie.say "Не осталось ни одного варианта твоей жизни, в котором не было бы меня."
-
 # ch/kylie/chat.rpy:221
 translate russian kylie_bad_sweet_talk_male_dec8633b:
     kylie.say "Сумасшедшая?"
-
-# ch/kylie/chat.rpy:222
-translate russian kylie_bad_sweet_talk_male_fff87a2e:
-    kylie.say "Я не сумасшедшая, [lssb_kylie.hero_name()]. Я просто очень-очень тебе предана."
-
-# ch/kylie/chat.rpy:223
-translate russian kylie_bad_sweet_talk_male_4a92a181:
-    kylie.say "Тебе стоит запомнить разницу."
-
-# ch/kylie/chat.rpy:225
-translate russian kylie_bad_sweet_talk_male_224f955b:
-    kylie.say "Но я знаю, что ты ничего такого не имел в виду. Ты бы никогда."
-
-# ch/kylie/chat.rpy:230
-translate russian kylie_bad_sweet_talk_male_7df1342d:
-    kylie.say "Я не сумасшедшая. Я просто люблю тебя чуточку сильнее, чем было бы разумно."
 
 # ch/kylie/chat.rpy:234
 translate russian kylie_bad_sweet_talk_male_75c5f294_1:
@@ -27584,10 +26432,6 @@ translate russian kylie_use_condom_3a703b17:
 translate russian kylie_date_intro_valentine_male_0f0d6044:
     kylie.say "А теперь, когда я ношу твоего ребёнка, ничто на свете не сможет нас разлучить."
 
-# ch/kylie/date.rpy:17
-translate russian kylie_date_intro_valentine_male_bb73f6d3:
-    kylie.say "Я об этом позаботилась, [lssb_kylie.hero_name()]. Навсегда — значит навсегда."
-
 # ch/kylie/date.rpy:21
 translate russian kylie_date_intro_valentine_male_590ea147:
     kylie.say "А теперь, когда я ношу твоего ребёнка, каждый День святого Валентина отныне наш."
@@ -27604,10 +26448,6 @@ translate russian kylie_date_intro_valentine_male_0ec21a48:
 translate russian kylie_date_intro_valentine_male_0bc931e7:
     kylie.say "Ты мой Валентин в этом году — и во все годы после."
 
-# ch/kylie/date.rpy:29
-translate russian kylie_date_intro_valentine_male_8d25bcfd:
-    kylie.say "Я уже позаботилась о том, чтобы никого другого никогда не было — ни у тебя, ни у меня."
-
 # ch/kylie/date.rpy:31
 translate russian kylie_date_intro_valentine_male_13569a77:
     "Она говорит это так нежно, что холодок доходит до меня лишь через секунду."
@@ -27619,10 +26459,6 @@ translate russian kylie_date_intro_valentine_male_91fb27fa:
 # ch/kylie/date.rpy:37
 translate russian kylie_date_intro_valentine_male_d0cbb603:
     kylie.say "Знаешь, я точно знаю, где ты был до того, как пришёл ко мне."
-
-# ch/kylie/date.rpy:39
-translate russian kylie_date_intro_valentine_male_2f8c6902:
-    kylie.say "Мне нравится знать. Так мне легче тебя оберегать."
 
 # ch/kylie/date.rpy:43
 translate russian kylie_date_intro_valentine_male_087183b6:
@@ -27656,21 +26492,9 @@ translate russian kylie_date_intro_halloween_male_a3f34a06:
 translate russian kylie_date_intro_halloween_male_e31ab4a4:
     kylie.say "Ты слишком много переживаешь! Это всё просто ради веселья."
 
-# ch/kylie/date.rpy:117
-translate russian kylie_date_intro_christmas_male_a829c198:
-    kylie.say "Каждое Рождество до встречи с тобой было просто репетицией перед этим."
-
-# ch/kylie/date.rpy:119
-translate russian kylie_date_intro_christmas_male_a4894980:
-    kylie.say "Теперь ты — весь мой мир. Я бы не хотела жить в мире, где нет тебя."
-
 # ch/kylie/date.rpy:122
 translate russian kylie_date_intro_christmas_male_48d5275c:
     kylie.say "Я уже знаю, чего пожелаю, когда буду открывать подарки."
-
-# ch/kylie/date.rpy:125
-translate russian kylie_date_intro_christmas_male_dc65fae2:
-    kylie.say "Спойлер: тебя, [lssb_kylie.hero_name()]. Всегда тебя."
 
 # ch/kylie/date.rpy:128
 translate russian kylie_date_intro_christmas_male_aca088bd:
@@ -27679,10 +26503,6 @@ translate russian kylie_date_intro_christmas_male_aca088bd:
 # ch/kylie/date.rpy:133
 translate russian kylie_date_intro_christmas_male_116b7dbb:
     kylie.say "Ладно, это немножко странно. Но странно в хорошем смысле, правда?"
-
-# ch/kylie/date.rpy:138
-translate russian kylie_date_intro_christmas_male_3ed3b621:
-    kylie.say "Кстати, твой подарок уже упакован. Это обещание: ты никогда не проведёшь Рождество без меня."
 
 # ch/kylie/date.rpy:185
 translate russian kylie_date_intro_mc_birthday_male_fbabf1b7:
@@ -27696,17 +26516,9 @@ translate russian kylie_date_intro_mc_birthday_male_57ea7c7d:
 translate russian kylie_date_intro_mc_birthday_male_4d65a625:
     kylie.say "Всё это хранится здесь, в безопасности, чтобы я всегда знала, что с тобой всё хорошо."
 
-# ch/kylie/date.rpy:190
-translate russian kylie_date_intro_mc_birthday_male_d5a7c307:
-    kylie.say "И ты никогда от меня не потеряешься, [lssb_kylie.hero_name()]. Никогда."
-
 # ch/kylie/date.rpy:194
 translate russian kylie_date_intro_mc_birthday_male_cb466697:
     kylie.say "Твоё расписание, твои друзья, каким именно путём ты ходишь домой..."
-
-# ch/kylie/date.rpy:196
-translate russian kylie_date_intro_mc_birthday_male_c961bcbf:
-    kylie.say "Мне нравится знать, где ты. Это меня сразу успокаивает."
 
 # ch/kylie/date.rpy:200
 translate russian kylie_date_intro_mc_birthday_male_f4472244:
@@ -27731,10 +26543,6 @@ translate russian kylie_date_buy_drink_9343c0df:
 # ch/kylie/date.rpy:228
 translate russian kylie_date_buy_drink_b1168613:
     kylie.say "Так что ты будешь заботиться о нём. И обо мне. Правда ведь?"
-
-# ch/kylie/date.rpy:257
-translate russian kylie_date_buy_a_round_2cc5c425:
-    kylie.say "Ты сделал мне этого малыша, так что будешь о нём заботиться. Теперь всё устроено так."
 
 # ch/kylie/date.rpy:468
 translate russian kylie_halloween_invitation_5171f156:
@@ -27800,10 +26608,6 @@ translate russian kylie_hottub_40725b8e:
 translate russian kylie_hottub_0280237d:
     kylie.say "Разве это не идеально, [lssb_kylie.hero_name()]?"
 
-# ch/kylie/date.rpy:1227
-translate russian kylie_hottub_fdee01f5:
-    kylie.say "Ни одежды, ни телефонов, никого больше. Только мы."
-
 # ch/kylie/date.rpy:1228
 translate russian kylie_hottub_2165a818:
     "Она говорит это мечтательно, глядя, как поднимается пар, и что-то планирует у себя в голове."
@@ -27832,10 +26636,6 @@ translate russian kylie_hottub_3a12451f:
 translate russian kylie_hottub_a19ae818:
     "Кайли забирается в воду и устраивается прямо рядом со мной, прежде чем вода успевает успокоиться."
 
-# ch/kylie/date.rpy:1236
-translate russian kylie_hottub_d7c8c7b6:
-    kylie.say "Идеально. Это идеально."
-
 # ch/kylie/date.rpy:1237
 translate russian kylie_hottub_4480f34d:
     kylie.say "Знаешь, сколько ночей я представляла именно это, [lssb_kylie.hero_name()]?"
@@ -27843,10 +26643,6 @@ translate russian kylie_hottub_4480f34d:
 # ch/kylie/date.rpy:1238
 translate russian kylie_hottub_c3a6952e:
     "Я говорю что-то о том, что это всего лишь джакузи, но она просто отмахивается."
-
-# ch/kylie/date.rpy:1239
-translate russian kylie_hottub_88eeaa7e:
-    kylie.say "Дело не в джакузи. Дело в том, кто в ней сидит."
 
 # ch/kylie/date.rpy:1240
 translate russian kylie_hottub_8fde132f:
@@ -27879,18 +26675,6 @@ translate russian kylie_investigation_2_c17e5d80_3:
 # ch/kylie/events.rpy:1903
 translate russian kylie_investigation_2_42b2e4e2_3:
     "Камила вопросительно приподнимает бровь: похоже, сама эта мысль её забавляет."
-
-# ch/kylie/events.rpy:2625
-translate russian kylie_prison_visit_1_48fd1a8e:
-    kylie.say "Знаешь, эти решётки ничего не меняют."
-
-# ch/kylie/events.rpy:2626
-translate russian kylie_prison_visit_1_f46f2076:
-    kylie.say "Здесь у меня нет ничего, кроме времени, [lssb_kylie.hero_name()], и я потратила его на то, чтобы точно спланировать, как сделаю нас идеальными, когда выйду."
-
-# ch/kylie/events.rpy:2628
-translate russian kylie_prison_visit_1_38a7811c:
-    kylie.say "Пусть запирают меня сколько угодно. Это не мешает тебе быть моим и никогда не помешает."
 
 # ch/kylie/events.rpy:2631
 translate russian kylie_prison_visit_1_60719177:
@@ -28104,21 +26888,9 @@ translate russian kylie_preg_talk_17299dc3:
 translate russian kylie_preg_talk_13f096a8:
     "Но, как только я открываю рот, она наклоняется ко мне так близко, что её нос почти касается моего."
 
-# ch/kylie/events.rpy:4095
-translate russian kylie_preg_talk_f0d8d67c:
-    kylie.say "И теперь это навсегда, [lssb_kylie.hero_name()]. Теперь ты никогда по-настоящему от меня не уйдёшь."
-
-# ch/kylie/events.rpy:4096
-translate russian kylie_preg_talk_b9220858:
-    kylie.say "Даже если попытаешься сбежать, частичка тебя останется прямо здесь — будет расти там, где я смогу её уберечь."
-
 # ch/kylie/events.rpy:4097
 translate russian kylie_preg_talk_1cb03b8b:
     "Говоря это, она обнимает свой живот — это должно выглядеть по-матерински, но почему-то не выглядит."
-
-# ch/kylie/events.rpy:4099
-translate russian kylie_preg_talk_7f75a763:
-    kylie.say "Я всегда говорила, что нам суждено быть вместе. Теперь есть доказательство, и от него ты не уйдёшь."
 
 # ch/kylie/events.rpy:4100
 translate russian kylie_preg_talk_3f1ebbae:
@@ -28132,17 +26904,9 @@ translate russian kylie_event_10b_56f5000d:
 translate russian kylie_event_10b_56f5000d_1:
     mike.say "[bree.callname]..."
 
-# ch/kylie/events.rpy:4733
-translate russian kylie_event_10a_ce8556dc:
-    kylie.say "Теперь ты правда мой, да? Скажи это. Мне нужно услышать, что тебе никогда не захочется никого другого."
-
 # ch/kylie/events.rpy:4734
 translate russian kylie_event_10a_0907b17d:
     "За слезами счастья мелькает что-то голодное — и исчезает, прежде чем я успеваю это назвать."
-
-# ch/kylie/events.rpy:4736
-translate russian kylie_event_10a_0e59ad45:
-    kylie.say "Обещаю, я никогда не дам тебе ни единого повода захотеть кого-то другого, [lssb_kylie.hero_name()]."
 
 # ch/kylie/events.rpy:4750
 translate russian kylie_event_09b_2ebd5e11:
@@ -28160,61 +26924,13 @@ translate russian kylie_event_02_7af0dcd9:
 translate russian kylie_birthday_date_male_30855a5b:
     kylie.say "А потом злятся, что я не знаю того, чего мне не сказали!"
 
-# ch/kylie/events.rpy:7375
-translate russian kylie_birthday_sex_e69264c8:
-    kylie.say "Чувствуешь, [lssb_kylie.hero_name()]? Это всё ты — впитываешься в меня там, где тебе и место."
-
-# ch/kylie/events.rpy:7376
-translate russian kylie_birthday_sex_5e1ae4ad:
-    kylie.say "Я сохраню всё до последней капли. Теперь во мне есть маленькая частичка тебя, которая никогда-никогда не уйдёт."
-
 # ch/kylie/events.rpy:7377
 translate russian kylie_birthday_sex_8ef10f2d:
     "Она шепчет это мне в грудь, нежно, как колыбельную, и от этого почему-то становится ещё жутче."
 
-# ch/kylie/events.rpy:7379
-translate russian kylie_birthday_sex_c6a12bfb:
-    kylie.say "Не вытаскивай пока. Я хочу подержать тебя в себе ещё немного."
-
-# ch/kylie/events.rpy:7380
-translate russian kylie_birthday_sex_6f9a19ca:
-    kylie.say "Теперь ты мой, [lssb_kylie.hero_name()]. Вплоть до того, что ты мне только что отдал."
-
 # ch/kylie/events.rpy:7381
 translate russian kylie_birthday_sex_f8484ab1:
     "Она говорит это как само собой разумеющееся — будто напоминает о том, о чём мы давно договорились."
-
-# ch/kylie/events.rpy:7383
-translate russian kylie_birthday_sex_3c3b405e:
-    kylie.say "М-м-м... останься во мне ещё немного, [lssb_kylie.hero_name()]. Я не люблю, когда ты ускользаешь."
-
-# ch/kylie/events.rpy:7384
-translate russian kylie_birthday_sex_691ac1b6:
-    kylie.say "Я просто хочу, чтобы ты был рядом. Только мой, всегда."
-
-# ch/kylie/events.rpy:7386
-translate russian kylie_birthday_sex_92e70893:
-    kylie.say "Это было идеально, [lssb_kylie.hero_name()]... ты идеальный."
-
-# ch/kylie/events.rpy:7387
-translate russian kylie_birthday_sex_ee94bbae:
-    kylie.say "Я могла бы лежать вот так, свернувшись рядом с тобой, вечно, и мне больше ничего не было бы нужно."
-
-# ch/kylie/events.rpy:7601
-translate russian kylie_propose_male_4bfe5ba6:
-    kylie.say "Всего несколько имён в списке. Ничего такого, о чём тебе придётся думать, когда их не станет."
-
-# ch/kylie/events.rpy:7602
-translate russian kylie_propose_male_c51963f4:
-    kylie.say "К тому времени, как мы произнесём клятвы, не останется ни одной девушки, которая могла бы встать между нами."
-
-# ch/kylie/events.rpy:7604
-translate russian kylie_propose_male_c3542982:
-    kylie.say "Просто слежу, чтобы до большого дня никому не пришли в голову мысли насчёт тебя."
-
-# ch/kylie/events.rpy:7605
-translate russian kylie_propose_male_34cabeee:
-    kylie.say "Теперь ты принадлежишь мне, и я намерена это сохранить."
 
 # ch/kylie/events.rpy:7789
 translate russian kylie_give_address_76757ee6:
@@ -28364,218 +27080,6 @@ translate russian kylie_give_address_0c5ebf37:
 translate russian kylie_give_address_dafab0ce:
     kylie.say "Уж постарайся!"
 
-# ch/kylie/events.rpy:7876
-translate russian kylie_home_first_visit_5cfad157:
-    "Едва я успеваю постучать, как щёлкает замок."
-
-# ch/kylie/events.rpy:7881
-translate russian kylie_home_first_visit_f9f4738c:
-    kylie.say "Ты ПРИШЁЛ!"
-
-# ch/kylie/events.rpy:7882
-translate russian kylie_home_first_visit_836c636e:
-    kylie.say "Я услышала тебя на лестнице. Я знаю твои шаги."
-
-# ch/kylie/events.rpy:7885
-translate russian kylie_home_first_visit_955f9ab5:
-    "Она говорит это так, будто это милый фокус для вечеринки."
-
-# ch/kylie/events.rpy:7887
-translate russian kylie_home_first_visit_93b10e07:
-    "Я решаю не спрашивать откуда."
-
-# ch/kylie/events.rpy:7888
-translate russian kylie_home_first_visit_4e5152d2:
-    "Она хватает меня за руку и втягивает внутрь, прежде чем я успеваю хотя бы поздороваться."
-
-# ch/kylie/events.rpy:7890
-translate russian kylie_home_first_visit_ccf67103:
-    "Квартирка маленькая. Чистая. Тёплая. Пахнет ванильными свечами и свежевыстиранным бельём."
-
-# ch/kylie/events.rpy:7891
-translate russian kylie_home_first_visit_25bccae8:
-    "А потом я замечаю подушки на диване."
-
-# ch/kylie/events.rpy:7892
-translate russian kylie_home_first_visit_3a602371:
-    "Две круглые подушки, на каждой напечатано мультяшное лицо."
-
-# ch/kylie/events.rpy:7893
-translate russian kylie_home_first_visit_a2e2ea1e:
-    "Обе очень похожи на меня."
-
-# ch/kylie/events.rpy:7895
-translate russian kylie_home_first_visit_f17b92c8:
-    kylie.say "Я их заказала. Правда, милые?"
-
-# ch/kylie/events.rpy:7896
-translate russian kylie_home_first_visit_086c60ec:
-    kylie.say "Вот это ты смеёшься. А это ты удивлённый."
-
-# ch/kylie/events.rpy:7897
-translate russian kylie_home_first_visit_4d15e010:
-    kylie.say "Удивлённого я обнимаю, когда ты не отвечаешь на сообщения."
-
-# ch/kylie/events.rpy:7899
-translate russian kylie_home_first_visit_f98a0f95:
-    mike.say "Это..."
-
-# ch/kylie/events.rpy:7901
-translate russian kylie_home_first_visit_dcbdf70b:
-    kylie.say "Ой! Ты ОБЯЗАН увидеть мою комнату!"
-
-# ch/kylie/events.rpy:7903
-translate russian kylie_home_first_visit_7c212b7a:
-    "Она не ждёт ответа."
-
-# ch/kylie/events.rpy:7905
-translate russian kylie_home_first_visit_0b77a330:
-    "Я замираю на пороге."
-
-# ch/kylie/events.rpy:7906
-translate russian kylie_home_first_visit_2c9bdde8:
-    "На каждой стене — рамки. В каждой рамке — я."
-
-# ch/kylie/events.rpy:7907
-translate russian kylie_home_first_visit_92490d72:
-    "Я в красной футболке, снова и снова. Я смеюсь над чем-то в сторонке."
-
-# ch/kylie/events.rpy:7908
-translate russian kylie_home_first_visit_fc3f4e4a:
-    "Я без рубашки с гитарой — хотя совершенно не помню, чтобы так позировал."
-
-# ch/kylie/events.rpy:7909
-translate russian kylie_home_first_visit_427b21b9:
-    "Рядом с кроватью по стене тянутся полоски снимков из фотобудки. Их я тоже не помню."
-
-# ch/kylie/events.rpy:7910
-translate russian kylie_home_first_visit_8c195327:
-    "Есть ещё и плюшевые игрушки. Маленькие сшитые копии меня, распиханные везде, где нашлось место."
-
-# ch/kylie/events.rpy:7911
-translate russian kylie_home_first_visit_88f1ce6c:
-    "А на кровати, растянувшись поверх покрывала, лежит подушка в полный рост с моим лицом."
-
-# ch/kylie/events.rpy:7912
-translate russian kylie_home_first_visit_8ab47898:
-    "Руки у неё скрещены. Вид очень довольный собой."
-
-# ch/kylie/events.rpy:7913
-translate russian kylie_home_first_visit_b0db8ea5:
-    "В комнате тихо. Со стен на меня смотрят десятки моих копий, и ни одна не моргает."
-
-# ch/kylie/events.rpy:7914
-translate russian kylie_home_first_visit_629e2ef7:
-    "По затылку пробегают мурашки."
-
-# ch/kylie/events.rpy:7916
-translate russian kylie_home_first_visit_ef3859c2:
-    "Я не слышал, как она подошла сзади. Её подбородок ложится мне на плечо."
-
-# ch/kylie/events.rpy:7917
-translate russian kylie_home_first_visit_b1706be7:
-    kylie.say "Так ты никогда не бываешь далеко. Даже когда далеко."
-
-# ch/kylie/events.rpy:7920
-translate russian kylie_home_first_visit_a6d537cd:
-    kylie.say "Иногда по ночам я с ними разговариваю. Они очень хорошие слушатели."
-
-# ch/kylie/events.rpy:7921
-translate russian kylie_home_first_visit_2706ebd4:
-    kylie.say "Иногда лучше, чем ты."
-
-# ch/kylie/events.rpy:7923
-translate russian kylie_home_first_visit_4f83c2b4:
-    kylie.say "Шучу! В основном."
-
-# ch/kylie/events.rpy:7926
-translate russian kylie_home_first_visit_c779df65:
-    kylie.say "Некоторые фото я сделала сама. Ты даже не заметил."
-
-# ch/kylie/events.rpy:7927
-translate russian kylie_home_first_visit_1064e4a2:
-    kylie.say "Ты очень плохо замечаешь, [lssb_kylie.hero_name()]."
-
-# ch/kylie/events.rpy:7931
-translate russian kylie_home_first_visit_f246f64a:
-    kylie.say "Это перебор, да? Алексис говорит, что перебор."
-
-# ch/kylie/events.rpy:7932
-translate russian kylie_home_first_visit_48d30271:
-    kylie.say "Мне просто... нравится, когда ты рядом."
-
-# ch/kylie/events.rpy:7934
-translate russian kylie_home_first_visit_a5c4190b:
-    "Она говорит это от всего сердца. И почему-то именно это пугает меня больше всего."
-
-# ch/kylie/events.rpy:7938
-translate russian kylie_home_first_visit_c4c98cbe:
-    mike.say "Честно? Мне это льстит, Кайли."
-
-# ch/kylie/events.rpy:7939
-translate russian kylie_home_first_visit_456a1d77:
-    mike.say "Никто ещё не делал подушку с моим лицом."
-
-# ch/kylie/events.rpy:7941
-translate russian kylie_home_first_visit_d4d9c067:
-    kylie.say "Я сделаю тебе подушку со МНОЙ! Тогда у нас будет парное!"
-
-# ch/kylie/events.rpy:7945
-translate russian kylie_home_first_visit_7eb807cd:
-    mike.say "Мне нравится, что ты так много обо мне думаешь."
-
-# ch/kylie/events.rpy:7946
-translate russian kylie_home_first_visit_698a5160:
-    mike.say "Но тебе не нужно всё это, чтобы удержать меня рядом. Я же здесь."
-
-# ch/kylie/events.rpy:7948
-translate russian kylie_home_first_visit_18e9a30d:
-    "На секунду её лицо принимает какое-то сложное выражение."
-
-# ch/kylie/events.rpy:7950
-translate russian kylie_home_first_visit_336c5134:
-    kylie.say "...Может, я могла бы снять те, что у двери."
-
-# ch/kylie/events.rpy:7951
-translate russian kylie_home_first_visit_766f4964:
-    kylie.say "Только те. Пока."
-
-# ch/kylie/events.rpy:7955
-translate russian kylie_home_first_visit_88418ecb:
-    mike.say "Кайли, это перебор. Меня это немного пугает."
-
-# ch/kylie/events.rpy:7957
-translate russian kylie_home_first_visit_8cdd9786:
-    kylie.say "Нет. Нет-нет-нет. Не говори так."
-
-# ch/kylie/events.rpy:7958
-translate russian kylie_home_first_visit_09af0e90:
-    kylie.say "Я всё исправлю. Я всё исправлю, вот увидишь. Я буду хорошей."
-
-# ch/kylie/events.rpy:7960
-translate russian kylie_home_first_visit_ecfd4648:
-    "Руки у неё дрожат."
-
-# ch/kylie/events.rpy:7961
-translate russian kylie_home_first_visit_27a0794a:
-    "Мне приходится долго повторять её имя, прежде чем она снова на меня смотрит."
-
-# ch/kylie/events.rpy:7965
-translate russian kylie_home_first_visit_bc1b9e89:
-    "В итоге мы сидим на краю её кровати под сотней копий моего собственного лица."
-
-# ch/kylie/events.rpy:7966
-translate russian kylie_home_first_visit_f3d8ca9e:
-    "Она кладёт голову мне на плечо и напевает что-то без мелодии, но радостное."
-
-# ch/kylie/events.rpy:7968
-translate russian kylie_home_first_visit_a07aac5c:
-    kylie.say "Оставайся сколько захочешь."
-
-# ch/kylie/events.rpy:7969
-translate russian kylie_home_first_visit_666e7c6c:
-    kylie.say "Можно навсегда."
-
 # ch/kylie/fuck.rpy:82
 translate russian kylie_hottub_sex_male_38f692c1:
     "Хотите верьте, хотите нет, но я предложил окунуться в джакузи совершенно без задней мысли."
@@ -28599,14 +27103,6 @@ translate russian kylie_hottub_sex_male_00f22730:
 # ch/kylie/fuck.rpy:185
 translate russian kylie_hottub_sex_male_b3045e8e:
     kylie.say "Вот так, [lssb_kylie.hero_name()]... отдай мне всё."
-
-# ch/kylie/fuck.rpy:186
-translate russian kylie_hottub_sex_male_47f7794c:
-    kylie.say "Ты ведь знаешь, что этого уже не вернуть. Никогда."
-
-# ch/kylie/fuck.rpy:187
-translate russian kylie_hottub_sex_male_fa2b2b65:
-    kylie.say "Я об этом уже позаботилась. Теперь ты принадлежишь мне."
 
 # ch/kylie/fuck.rpy:188
 translate russian kylie_hottub_sex_male_56ad298e:
@@ -28676,17 +27172,9 @@ translate russian kylie_hottub_sex_male_4ec1c2cd:
 translate russian kylie_hottub_sex_male_38b57ec5:
     kylie.say "Теперь нас трое — ты, я и малыш, [lssb_kylie.hero_name()]."
 
-# ch/kylie/fuck.rpy:254
-translate russian kylie_hottub_sex_male_eb662f77:
-    kylie.say "Этого уже не отменишь. Я позаботилась, чтобы ты никогда не смог нас бросить."
-
 # ch/kylie/fuck.rpy:256
 translate russian kylie_hottub_sex_male_05e4773d:
     kylie.say "Останься со мной на ночь, [lssb_kylie.hero_name()]. Оставайся со мной каждую ночь."
-
-# ch/kylie/fuck.rpy:257
-translate russian kylie_hottub_sex_male_bebe3b5c:
-    kylie.say "Ты останешься. Я знаю, что останешься. Я об этом позаботилась."
 
 # ch/kylie/fuck.rpy:259
 translate russian kylie_hottub_sex_male_87f5ad36:
@@ -28700,17 +27188,9 @@ translate russian kylie_hottub_sex_male_e9c53f56:
 translate russian kylie_hottub_sex_male_6a31a088:
     kylie.say "Только ты и я, [lssb_kylie.hero_name()]. Больше мне ничего не нужно."
 
-# ch/kylie/fuck.rpy:546
-translate russian kylie_sleep_date_fuck_09d602fc:
-    kylie.say "Только ты и я. Я об этом позаботилась, знаешь."
-
 # ch/kylie/fuck.rpy:547
 translate russian kylie_sleep_date_fuck_6926087d:
     kylie.say "Все, кто когда-либо пытался встать между нами... я с ними разобралась."
-
-# ch/kylie/fuck.rpy:548
-translate russian kylie_sleep_date_fuck_be082968:
-    kylie.say "Так что больше не о чём волноваться. Никогда."
 
 # ch/kylie/fuck.rpy:549
 translate russian kylie_sleep_date_fuck_97ccd81d:
@@ -28768,10 +27248,6 @@ translate russian kylie_fuck_date_blowjob_af240be8:
 translate russian kylie_fuck_date_cunnilingus_c12561f4:
     kylie.say "Только ты будешь касаться меня вот так, [lssb_kylie.hero_name()]."
 
-# ch/kylie/fuck.rpy:694
-translate russian kylie_fuck_date_cunnilingus_62e1ee0d:
-    kylie.say "А я буду единственной, кого ты захочешь. Уж я об этом позабочусь."
-
 # ch/kylie/fuck.rpy:696
 translate russian kylie_fuck_date_cunnilingus_7121ef15:
     kylie.say "Только ты, [lssb_kylie.hero_name()]... только ты, всегда. Я бы ни за что не стала тобой делиться."
@@ -28783,10 +27259,6 @@ translate russian kylie_fuck_date_cunnilingus_cd4c3a06:
 # ch/kylie/fuck.rpy:943
 translate russian kylie_fuck_date_missionary_ea4d680a:
     kylie.say "И теперь ты уже никогда не сможешь это забрать, [lssb_kylie.hero_name()]."
-
-# ch/kylie/fuck.rpy:944
-translate russian kylie_fuck_date_missionary_6f415da7:
-    kylie.say "Теперь ты часть меня. Я ни за что не дам тебе это отменить."
 
 # ch/kylie/fuck.rpy:946
 translate russian kylie_fuck_date_missionary_956f9950:
@@ -29368,37 +27840,13 @@ translate russian kylie_gift_collar_male_578258bb:
 translate russian kylie_gift_collar_male_ac40250a:
     kylie.say "Я никогда его не сниму. Даже если попытаешься меня заставить — не выйдет."
 
-# ch/kylie/reactions.rpy:156
-translate russian kylie_offer_a_drink_male_315bb33e:
-    kylie.say "Алкоголь. Рядом с нашим малышом."
-
-# ch/kylie/reactions.rpy:157
-translate russian kylie_offer_a_drink_male_b179d439:
-    kylie.say "[lssb_kylie.hero_name()], я делала с людьми ужасные вещи и за меньшее. Поставь. Сейчас же, милый."
-
-# ch/kylie/reactions.rpy:162
-translate russian kylie_offer_a_drink_male_66be82a4:
-    kylie.say "Алкоголь? Рядом со мной? Рядом с твоим ребёнком?"
-
-# ch/kylie/reactions.rpy:163
-translate russian kylie_offer_a_drink_male_81099664:
-    kylie.say "Больше ты так никогда не сделаешь. Этот малыш у меня будет идеальным, и ты останешься со мной."
-
 # ch/kylie/reactions.rpy:168
 translate russian kylie_offer_a_drink_male_84923437:
     kylie.say "Алкоголь? Ты хочешь навредить нашему ребёнку?!"
 
-# ch/kylie/reactions.rpy:169
-translate russian kylie_offer_a_drink_male_a45f2639:
-    kylie.say "Я ношу твоего ребёнка, [lssb_kylie.hero_name()]. Нашего. Так что изволь вести себя соответственно."
-
 # ch/kylie/reactions.rpy:177
 translate russian kylie_offer_a_drink_male_0bcea48d:
     kylie.say "Ты что, [lssb_kylie.hero_name()], с ума сошёл?!"
-
-# ch/kylie/reactions.rpy:230
-translate russian kylie_slap_ass_happy_male_e68b0bef:
-    kylie.say "Она ведь твоя, в конце концов. Каждая частичка меня твоя, [lssb_kylie.hero_name()]. Пользуйся, когда захочешь."
 
 # ch/kylie/reactions.rpy:254
 translate russian kylie_breakup_male_eebac548:
@@ -29408,61 +27856,13 @@ translate russian kylie_breakup_male_eebac548:
 translate russian kylie_breakup_male_717e8516:
     kylie.say "Прекратить?"
 
-# ch/kylie/reactions.rpy:258
-translate russian kylie_breakup_male_232b5b47:
-    kylie.say "Ох, [lssb_kylie.hero_name()]. Никакого конца нет. Есть только ты и я, и это было решено давным-давно."
-
-# ch/kylie/reactions.rpy:260
-translate russian kylie_breakup_male_f4179580:
-    kylie.say "Говори эти слова, если тебе от них легче. Я уже очень постаралась, чтобы ты никогда не смог их исполнить."
-
 # ch/kylie/reactions.rpy:275
 translate russian kylie_breakup_male_371b8676_1:
     mike.say "..."
 
-# ch/kylie/reactions.rpy:358
-translate russian kylie_go_steady_yes_male_1d489d97:
-    kylie.say "Ты, я и малыш. Настоящая семья, теперь всё официально. Я же говорила, что от этого не сбежать!"
-
-# ch/kylie/reactions.rpy:361
-translate russian kylie_go_steady_yes_male_05f1ab26:
-    kylie.say "Мой. Официально и навсегда мой. Мне больше никогда не придётся бояться тебя потерять, потому что я этого не допущу."
-
-# ch/kylie/reactions.rpy:364
-translate russian kylie_go_steady_yes_male_c14ca39e:
-    kylie.say "Теперь всё официально, [lssb_kylie.hero_name()]. Ты мой, и я позабочусь, чтобы это знали все."
-
-# ch/kylie/reactions.rpy:367
-translate russian kylie_go_steady_yes_male_19ac3db4:
-    kylie.say "Я бы не хотела прожить ни дня в мире, где ты не мой, [lssb_kylie.hero_name()]."
-
-# ch/kylie/reactions.rpy:370
-translate russian kylie_go_steady_yes_male_d3d62b4e:
-    kylie.say "Я хотела этого с той самой минуты, как мы снова нашли друг друга. Ты даже не представляешь, как сильно."
-
-# ch/kylie/reactions.rpy:528
-translate russian kylie_belly_kiss_male_7bd5ff93:
-    kylie.say "Целуй своего малыша сколько хочешь, [lssb_kylie.hero_name()]. Теперь это навсегда, для нас обоих."
-
-# ch/kylie/reactions.rpy:531
-translate russian kylie_belly_kiss_male_48e6d38a:
-    kylie.say "Ты будешь таким хорошим отцом. И ты никуда не денешься. Ни сейчас, ни когда-либо."
-
-# ch/kylie/reactions.rpy:534
-translate russian kylie_belly_kiss_male_685f526e:
-    kylie.say "Наша маленькая семья. Знаешь, я об этом мечтала. Мне это снится каждую ночь."
-
 # ch/kylie/reactions.rpy:537
 translate russian kylie_belly_kiss_male_b8532440:
     kylie.say "Щекотно. По-моему, ты малышу уже нравишься, [lssb_kylie.hero_name()]."
-
-# ch/kylie/reactions.rpy:571
-translate russian kylie_belly_caress_male_68a78e60:
-    kylie.say "Чувствуешь? Это мы, [lssb_kylie.hero_name()], связанные тем, что тебе никогда не разорвать."
-
-# ch/kylie/reactions.rpy:574
-translate russian kylie_belly_caress_male_a67656b6:
-    kylie.say "Теперь тебе от меня не уйти. Да ты бы и не смог. Этот кроха решил всё раз и навсегда."
 
 # ch/kylie/reactions.rpy:577
 translate russian kylie_belly_caress_male_a03f420f:
@@ -29471,18 +27871,6 @@ translate russian kylie_belly_caress_male_a03f420f:
 # ch/kylie/reactions.rpy:580
 translate russian kylie_belly_caress_male_6683082d:
     kylie.say "Я могла бы сидеть так с тобой вечно, [lssb_kylie.hero_name()]."
-
-# ch/kylie/reactions.rpy:627
-translate russian kylie_belly_listen_male_7e8721fc:
-    kylie.say "Слушай внимательно, [lssb_kylie.hero_name()]. Это маленькое сердечко стучит о том, что ты принадлежишь мне до конца своей жизни."
-
-# ch/kylie/reactions.rpy:630
-translate russian kylie_belly_listen_male_2f10814b:
-    kylie.say "Наш малыш. Теперь ты никогда нас не бросишь, и мне больше никогда не придётся бояться тебя потерять."
-
-# ch/kylie/reactions.rpy:633
-translate russian kylie_belly_listen_male_c0a5ed10:
-    kylie.say "Мы с тобой создали это, [lssb_kylie.hero_name()]. Никто и никогда этого у нас не отнимет. Никто."
 
 # ch/kylie/reactions.rpy:636
 translate russian kylie_belly_listen_male_b4f1d25d:
@@ -29512,10 +27900,6 @@ translate russian kylie_act_refuse_hard_male_d84d916b:
 translate russian kylie_act_refuse_hard_male_20969927:
     "Кайли отодвигается от меня и начинает одеваться, ни на миг не сводя с меня глаз."
 
-# ch/kylie/reactions.rpy:654
-translate russian kylie_act_refuse_hard_male_18a2d160:
-    kylie.say "Я тебя прощаю, [lssb_kylie.hero_name()]. И всегда буду прощать. Просто никогда этого не забуду."
-
 # ch/kylie/reactions.rpy:661
 translate russian kylie_stink_male_382b1feb:
     kylie.say "[lssb_kylie.hero_name()]! Как же я ТАК рада... ого!"
@@ -29544,10 +27928,6 @@ translate russian kylie_life_injured_male_c7a13ca0:
 translate russian kylie_life_injured_male_98582638:
     kylie.say "Посмотри, во что ты себя превратил! Что бы ты без меня делал — кто бы тебя подлатал?"
 
-# ch/kylie/reactions.rpy:686
-translate russian kylie_life_injured_male_230f284c:
-    kylie.say "Не волнуйся. Теперь у тебя есть я, и я буду за тобой ухаживать... сколько понадобится. И даже дольше."
-
 # ch/kylie/reactions.rpy:694
 translate russian kylie_life_jealous_male_e1419581:
     "Улыбка Кайли не меняется, но её взгляд скользит мимо меня — прямо к той девушке."
@@ -29555,30 +27935,6 @@ translate russian kylie_life_jealous_male_e1419581:
 # ch/kylie/reactions.rpy:696
 translate russian kylie_life_jealous_male_c768b63b:
     kylie.say "Я заметила, как эта девица на тебя смотрит, [lssb_kylie.hero_name()]."
-
-# ch/kylie/reactions.rpy:697
-translate russian kylie_life_jealous_male_b0d632e3:
-    kylie.say "Всё нормально, я не злюсь. Мне просто нужно, чтобы ты помнил, что ты весь мой... и мне бы очень не хотелось, чтобы она об этом забыла."
-
-# ch/kylie/talk.rpy:123
-translate russian kylie_talk_love_male_d06c5bf6:
-    kylie.say "Любовь — это когда я тихонько позаботилась о том, чтобы ты никогда не смог меня бросить."
-
-# ch/kylie/talk.rpy:125
-translate russian kylie_talk_love_male_c53da517:
-    kylie.say "Это самая настоящая любовь на свете, [lssb_kylie.hero_name()]."
-
-# ch/kylie/talk.rpy:127
-translate russian kylie_talk_love_male_fec84ee1:
-    kylie.say "Любовь — это знать, что ты принадлежишь мне и никому больше. Никогда."
-
-# ch/kylie/talk.rpy:129
-translate russian kylie_talk_love_male_eaa7b8f9:
-    kylie.say "Это значит, что я ни за что, никогда тебя не отпущу."
-
-# ch/kylie/talk.rpy:131
-translate russian kylie_talk_love_male_2299549a:
-    kylie.say "Любовь — это когда человек нужен тебе настолько, что это отпугивает всех остальных."
 
 # ch/kylie/talk.rpy:178
 translate russian kylie_talk_travels_male_2d636b1f:
@@ -29639,10 +27995,6 @@ translate russian kylie_friendly_texts_4b425c3d:
 # ch/kylie/texts.rpy:13
 translate russian kylie_friendly_texts_22df8389:
     kylie_nvl "Приходи поскорее, ладно? Мы оба ужасно по тебе скучаем!"
-
-# ch/kylie/texts.rpy:28
-translate russian kylie_friendly_texts_f0776be4:
-    kylie_nvl "Можешь не говорить мне, где ты. Я и так знаю. Я всегда знаю."
 
 # ch/kylie/texts.rpy:29
 translate russian kylie_friendly_texts_2a2f8df7:
@@ -29756,10 +28108,6 @@ translate russian kylie_dirty_texts_male_3a237515:
 translate russian kylie_dirty_texts_male_5d7d519c:
     kylie_nvl "А теперь иди сюда и положи руки на то, что принадлежит тебе."
 
-# ch/kylie/texts.rpy:254
-translate russian kylie_dirty_texts_male_86c831f4:
-    kylie_nvl "Так и было задумано с самого начала, [lssb_kylie.hero_name()]. Теперь ты никогда не сможешь уйти."
-
 # ch/kylie/texts.rpy:255
 translate russian kylie_dirty_texts_male_313a872e:
     kylie_nvl "Приходи полюбоваться, во что ты меня превратил..."
@@ -29775,10 +28123,6 @@ translate russian kylie_dirty_texts_male_0467af3f:
 # ch/lavish/date.rpy:582
 translate russian lavish_halloween_sex_638959b2:
     "Тут я замечаю, что хвост её костюма заканчивается анальной пробкой, которую я ей подарил."
-
-# ch/lavish/date.rpy:583
-translate russian lavish_halloween_sex_6bab10e4:
-    lavish.say "Давай, [lssb_lavish.hero_name()]. Найди ей достойное применение."
 
 # ch/lavish/date.rpy:584
 translate russian lavish_halloween_sex_15adc003:
@@ -29920,10 +28264,6 @@ translate russian lavish_fuck_date_cowgirl_2289fc02:
 translate russian lavish_fuck_date_cowgirl_a749c341:
     lavish.say "Твоя... я подпишу что угодно... твоя..."
 
-# ch/lavish/fuck.rpy:1263
-translate russian lavish_fuck_date_cowgirl_bfb4f446:
-    lavish.say "М-м! Да! Я... я сейчас кончу. Очень сильно."
-
 # ch/lavish/fuck.rpy:1264
 translate russian lavish_fuck_date_cowgirl_681bebf4:
     "Она объявляет это, как пункт повестки дня. А потом, с опозданием на такт, вспоминает, что надо задрожать."
@@ -29955,10 +28295,6 @@ translate russian lavish_fuck_date_doggy_708760c7:
 # ch/lavish/fuck.rpy:1448
 translate russian lavish_fuck_date_doggy_3bb52dea:
     "Лавиш издаёт три аккуратных маленьких вздоха через равные промежутки — так репетируют речь перед зеркалом."
-
-# ch/lavish/fuck.rpy:1449
-translate russian lavish_fuck_date_doggy_494f86a1:
-    lavish.say "Ах. Ах. А-ах! Да. Прелестно."
 
 # ch/lavish/fuck.rpy:1463
 translate russian lavish_fuck_date_doggy_f5622b8e:
@@ -30104,10 +28440,6 @@ translate russian lavish_hottub_sex_male_a695bb2a:
 translate russian lavish_hottub_sex_male_883fc38a:
     "Она откидывается на меня, дрожа, наполовину паря в воде и бормоча в пар какую-то бессмыслицу."
 
-# ch/lavish/fuck.rpy:2103
-translate russian lavish_hottub_sex_male_8791e14d:
-    lavish.say "Ох! Ох! Это происходит! Всё-всё происходит!"
-
 # ch/lavish/fuck.rpy:2104
 translate russian lavish_hottub_sex_male_4dad0e31:
     "Для убедительности она слегка шлёпает по воде. Я почти уверен, что последовавшая за этим дрожь — от гидромассажных струй."
@@ -30123,14 +28455,6 @@ translate russian lavish_stink_male_3eefe5f8:
 # ch/lavish/reactions.rpy:440
 translate russian lavish_stink_male_4a2fa4a1:
     lavish.say "Меня не должны видеть с тем, кто так пахнет, [lssb_lavish.hero_name()]. Пожалуйста, иди освежись."
-
-# ch/lavish/reactions.rpy:447
-translate russian lavish_act_refuse_male_fae9b249:
-    lavish.say "Хм... я пока не совсем к этому готова, [lssb_lavish.hero_name()]."
-
-# ch/lavish/reactions.rpy:448
-translate russian lavish_act_refuse_male_e43cf41a:
-    lavish.say "Так что я пас. Пока что."
 
 # ch/lavish/reactions.rpy:454
 translate russian lavish_act_refuse_hard_male_772b3a88:
@@ -32480,10 +30804,6 @@ translate russian minami_siscon_02_196efba2:
 translate russian minami_siscon_02_f09bd6c3:
     minami.say "Ну, не будь таким ханжой, [lssb_minami.hero_name()]."
 
-# ch/minami/events.rpy:4680
-translate russian minami_siscon_02_e1d53649:
-    minami.say "Ванная полностью твоя, [lssb_minami.hero_name()]!"
-
 # ch/minami/events.rpy:4715
 translate russian minami_siscon_01_20f06898:
     minami.say "Ты говорил, что играешь в группе, [lssb_minami.hero_name()]."
@@ -34008,25 +32328,13 @@ translate russian morgan_greet_0db1915c:
 translate russian morgan_greet_ba1acb44:
     morgan.say "Привет, [lssb_morgan.hero_name()]! Я надеялась, что ты заглянешь. Мы по тебе скучали."
 
-# ch/morgan/base.rpy:131
-translate russian morgan_greet_ad2d7ab2:
-    morgan.say "Сегодня я вся твоя, [lssb_morgan.hero_name()]. Только скажи, куда мне встать."
-
 # ch/morgan/base.rpy:135
 translate russian morgan_greet_cf82cc59:
     morgan.say "Одно слово, чувак, — и я брошу всё, чем занята, ради тебя."
 
-# ch/morgan/base.rpy:139
-translate russian morgan_greet_cf8bc110:
-    morgan.say "Я принадлежу тебе, [lssb_morgan.hero_name()]. Скажи, как мне тебя порадовать."
-
 # ch/morgan/base.rpy:143
 translate russian morgan_greet_c808898d:
     morgan.say "Я весь день ждала, чтобы сделать всё, о чём ты попросишь, [lssb_morgan.hero_name()]..."
-
-# ch/morgan/base.rpy:147
-translate russian morgan_greet_d7e39dce:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()]. Вся, до последней частички, как тебе нравится."
 
 # ch/morgan/base.rpy:152
 translate russian morgan_greet_39177ae5:
@@ -34043,10 +32351,6 @@ translate russian morgan_greet_43871c40:
 # ch/morgan/base.rpy:166
 translate russian morgan_greet_06c18ecc:
     morgan.say "Я могла бы показать тебе, какая я женщина... если прикажешь."
-
-# ch/morgan/base.rpy:170
-translate russian morgan_greet_ab8b4fb4:
-    morgan.say "Я буду для тебя такой хорошей, [lssb_morgan.hero_name()]. Тебе нужно только попросить."
 
 # ch/morgan/base.rpy:176
 translate russian morgan_greet_16a77719:
@@ -34284,29 +32588,9 @@ translate russian morgan_chat_love_you_male_88a0a41f:
 translate russian morgan_chat_love_you_male_6e046c46:
     morgan.say "Мне очень тяжело это говорить, [lssb_morgan.hero_name()], так что скажу один раз."
 
-# ch/morgan/chat.rpy:399
-translate russian morgan_chat_love_you_male_84233340:
-    morgan.say "Я твоя. Я принадлежу тебе, и где-то там, внутри, я, кажется, тебя люблю. Только без странностей."
-
-# ch/morgan/chat.rpy:403
-translate russian morgan_chat_love_you_male_772c17fd:
-    morgan.say "Я принадлежу тебе, [lssb_morgan.hero_name()], и перестала бороться с тем, как сильно мне это нравится."
-
 # ch/morgan/chat.rpy:405
 translate russian morgan_chat_love_you_male_39cc50e7:
     morgan.say "Я люблю тебя. Ну вот, сказала эту слащавую фигню."
-
-# ch/morgan/chat.rpy:409
-translate russian morgan_chat_love_you_male_414456ec:
-    morgan.say "Никогда мне не было так легко, как сейчас, когда я твоя, [lssb_morgan.hero_name()]."
-
-# ch/morgan/chat.rpy:411
-translate russian morgan_chat_love_you_male_c453822d:
-    morgan.say "Я люблю тебя, и мне нравится, что ты решаешь, как это будет выглядеть."
-
-# ch/morgan/chat.rpy:416
-translate russian morgan_chat_love_you_male_19fab8b7:
-    morgan.say "Я вся твоя, [lssb_morgan.hero_name()], — и сердцем, и всем остальным."
 
 # ch/morgan/chat.rpy:417
 translate russian morgan_chat_love_you_male_9a98be39:
@@ -34315,10 +32599,6 @@ translate russian morgan_chat_love_you_male_9a98be39:
 # ch/morgan/chat.rpy:422
 translate russian morgan_chat_love_you_male_8e7c74bc:
     morgan.say "Больше всего на свете я люблю быть твоей хорошей девочкой, [lssb_morgan.hero_name()]."
-
-# ch/morgan/chat.rpy:423
-translate russian morgan_chat_love_you_male_633c0bbd:
-    morgan.say "И я люблю тебя. Целиком. Какой бы ты меня ни захотел."
 
 # ch/morgan/chat.rpy:430
 translate russian morgan_chat_love_you_male_bc816a13:
@@ -34600,10 +32880,6 @@ translate russian morgan_bad_sweet_talk_male_3993a087:
 translate russian morgan_use_condom_cc8b5328:
     "Я тянусь к тумбочке и ненадолго отвлекаюсь, чтобы надеть презерватив."
 
-# ch/morgan/condom.rpy:5
-translate russian morgan_use_condom_a476d907:
-    morgan.say "Ага, экипируйся. А потом можешь делать со мной что хочешь, [lssb_morgan.hero_name()]."
-
 # ch/morgan/condom.rpy:6
 translate russian morgan_use_condom_f5a055d1:
     "Она держится ровно и непринуждённо, сплошная бравада, но, пока она ждёт, под этим чувствуется голодная нотка."
@@ -34660,17 +32936,9 @@ translate russian morgan_use_condom_b852091f:
 translate russian morgan_no_condom_bbfd96a9:
     "Я так поглощён моментом, что сейчас думаю лишь о том, как погрузиться в Морган."
 
-# ch/morgan/condom.rpy:75
-translate russian morgan_no_condom_ea731157:
-    morgan.say "Без резинки, вот так. Давай, [lssb_morgan.hero_name()]. Я твоя, используй меня как хочешь."
-
 # ch/morgan/condom.rpy:76
 translate russian morgan_no_condom_27764675:
     "Она обхватывает меня ногами и притягивает к себе — от бравады не осталось и следа."
-
-# ch/morgan/condom.rpy:78
-translate russian morgan_no_condom_ce3c6b81:
-    morgan.say "Без резинки, значит? Смело. Иди сюда и не заставь меня пожалеть."
 
 # ch/morgan/condom.rpy:79
 translate russian morgan_no_condom_46590359:
@@ -34692,17 +32960,9 @@ translate russian morgan_no_condom_a373e7ac:
 translate russian morgan_no_condom_a8e20b62:
     "Она ловит себя на том, что звучит слишком мягко, и прикрывает это, притягивая меня ближе; щёки у неё заливаются краской."
 
-# ch/morgan/condom.rpy:87
-translate russian morgan_no_condom_fbaf8c4d:
-    morgan.say "Значит, только ты и я. Никаких преград... мне это нравится больше, чем следовало бы."
-
 # ch/morgan/condom.rpy:88
 translate russian morgan_no_condom_8b74414e:
     "Она говорит это тихо, немного стесняясь того, насколько это для неё серьёзно, и прижимает меня к себе."
-
-# ch/morgan/condom.rpy:91
-translate russian morgan_no_condom_cf653044:
-    morgan.say "Между нами ничего нет... я вся твоя, [lssb_morgan.hero_name()]. Бери меня всю."
 
 # ch/morgan/condom.rpy:92
 translate russian morgan_no_condom_92424e71:
@@ -35428,21 +33688,9 @@ translate russian morgan_halloween_sex_9ab511de:
 translate russian morgan_halloween_sex_0fc408a0:
     "Есть что-то такое в беременной пацанке, которая всё ещё рычит, что она медведица, от чего я просто дурею."
 
-# ch/morgan/date.rpy:1406
-translate russian morgan_halloween_sex_c27f3159:
-    morgan.say "Да, используй меня, [lssb_morgan.hero_name()], я твоя, просто бери, бери всё, что хочешь..."
-
-# ch/morgan/date.rpy:1407
-translate russian morgan_halloween_sex_7db5c07c:
-    morgan.say "Командуй мной, давай, скажи, как ты меня хочешь, и я всё сделаю..."
-
 # ch/morgan/date.rpy:1408
 translate russian morgan_halloween_sex_89a2f2fc:
     "Вся её пацанская бравада сменилась хриплым бормотанием, и она делает ровно то, что ей велят."
-
-# ch/morgan/date.rpy:1410
-translate russian morgan_halloween_sex_a94a8ed5:
-    morgan.say "Блядь, я твоя, [lssb_morgan.hero_name()], просто используй меня как хочешь..."
 
 # ch/morgan/date.rpy:1411
 translate russian morgan_halloween_sex_02b274db:
@@ -35452,41 +33700,17 @@ translate russian morgan_halloween_sex_02b274db:
 translate russian morgan_halloween_sex_005cb62f:
     "Бравада даёт трещину, и она отдаёт мне свою пацанскую гордость без остатка."
 
-# ch/morgan/date.rpy:1414
-translate russian morgan_halloween_sex_50f3c3b2:
-    morgan.say "Я вся твоя, [lssb_morgan.hero_name()]... делай со мной что хочешь..."
-
-# ch/morgan/date.rpy:1415
-translate russian morgan_halloween_sex_3a480598:
-    morgan.say "Пожалуйста, просто... используй меня, я хочу этого..."
-
 # ch/morgan/date.rpy:1416
 translate russian morgan_halloween_sex_9e8fe00e:
     "Она обмякает, опускаясь на предплечья, и отдаётся мне, не оставив ни одной шутки."
-
-# ch/morgan/date.rpy:1418
-translate russian morgan_halloween_sex_a312f27a:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()], только твоя... скажи, что я хорошая..."
-
-# ch/morgan/date.rpy:1419
-translate russian morgan_halloween_sex_8e24cb6b:
-    morgan.say "Пожалуйста, пожалуйста, я просто хочу быть для тебя хорошей..."
 
 # ch/morgan/date.rpy:1420
 translate russian morgan_halloween_sex_09eb26a1:
     "Она дрожит подо мной, отчаянно желая угодить."
 
-# ch/morgan/date.rpy:1422
-translate russian morgan_halloween_sex_d349e0a1:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()]... только твоя... пожалуйста..."
-
 # ch/morgan/date.rpy:1423
 translate russian morgan_halloween_sex_8a4a5d8e:
     morgan.say "Скажи, что я хорошая... скажи, что я твоя хорошая девочка..."
-
-# ch/morgan/date.rpy:1424
-translate russian morgan_halloween_sex_4581a807:
-    "Она скулит это, будто молитву, — благоговейно и совершенно потеряв себя."
 
 # ch/morgan/date.rpy:1427
 translate russian morgan_halloween_sex_db2dbb48:
@@ -36476,18 +34700,6 @@ translate russian morgan_birthday_sex_tomboy_f4209f12:
 translate russian morgan_birthday_sex_tomboy_44d32137:
     morgan.say "Заставь меня принять его. Я выдержу всё, что ты мне дашь."
 
-# ch/morgan/events.rpy:4564
-translate russian morgan_birthday_sex_tomboy_b7678ff6:
-    morgan.say "Просто... возьми меня у этой стены уже!"
-
-# ch/morgan/events.rpy:4566
-translate russian morgan_birthday_sex_tomboy_fda373d9:
-    morgan.say "Пожалуйста, [lssb_morgan.hero_name()]... мне нужно, чтобы ты вошёл в меня."
-
-# ch/morgan/events.rpy:4567
-translate russian morgan_birthday_sex_tomboy_a4558d09:
-    morgan.say "Я буду хорошей, клянусь. Просто дай мне его, а?"
-
 # ch/morgan/events.rpy:4568
 translate russian morgan_birthday_sex_tomboy_c4f62891:
     morgan.say "Скажи мне принять его — и я приму."
@@ -36496,18 +34708,6 @@ translate russian morgan_birthday_sex_tomboy_c4f62891:
 translate russian morgan_birthday_sex_tomboy_d5fb473e:
     morgan.say "Боже... мне это нужно, [lssb_morgan.hero_name()]. Войди в меня?"
 
-# ch/morgan/events.rpy:4571
-translate russian morgan_birthday_sex_tomboy_05460651:
-    morgan.say "Не хочу сейчас командовать. Просто... возьми меня."
-
-# ch/morgan/events.rpy:4572
-translate russian morgan_birthday_sex_tomboy_4aeb6f84:
-    morgan.say "Пожалуйста. Как тебе захочется."
-
-# ch/morgan/events.rpy:4574
-translate russian morgan_birthday_sex_tomboy_0785da39:
-    morgan.say "Пожалуйста, [lssb_morgan.hero_name()]... я сделаю всё, что захочешь."
-
 # ch/morgan/events.rpy:4575
 translate russian morgan_birthday_sex_tomboy_e974930d:
     morgan.say "Мне просто нужно, чтобы ты был во мне... я больше не могу ждать."
@@ -36515,14 +34715,6 @@ translate russian morgan_birthday_sex_tomboy_e974930d:
 # ch/morgan/events.rpy:4576
 translate russian morgan_birthday_sex_tomboy_37b89dbf:
     morgan.say "Возьми меня. Пожалуйста?"
-
-# ch/morgan/events.rpy:4578
-translate russian morgan_birthday_sex_tomboy_2b439f77:
-    morgan.say "М-м... я вся твоя, [lssb_morgan.hero_name()]."
-
-# ch/morgan/events.rpy:4579
-translate russian morgan_birthday_sex_tomboy_7f0d9345:
-    morgan.say "Пожалуйста... делай со мной всё, что захочешь?"
 
 # ch/morgan/events.rpy:4580
 translate russian morgan_birthday_sex_tomboy_c3f56441:
@@ -36576,10 +34768,6 @@ translate russian morgan_birthday_sex_tomboy_8b7264d0:
 translate russian morgan_birthday_sex_tomboy_96cb5ef9:
     morgan.say "Я так хочу тебя в себе, что даже стыдно!"
 
-# ch/morgan/events.rpy:4667
-translate russian morgan_birthday_sex_tomboy_246d5b47:
-    morgan.say "Вот так... я вся твоя, [lssb_morgan.hero_name()]... не останавливайся..."
-
 # ch/morgan/events.rpy:4669
 translate russian morgan_birthday_sex_tomboy_3302c4ff:
     morgan.say "Я сейчас кончу, [lssb_morgan.hero_name()]... можно? Пожалуйста, разреши мне..."
@@ -36587,14 +34775,6 @@ translate russian morgan_birthday_sex_tomboy_3302c4ff:
 # ch/morgan/events.rpy:4671
 translate russian morgan_birthday_sex_tomboy_e0bc14c0:
     morgan.say "Я уже близко, [lssb_morgan.hero_name()]... скажи, что можно, пожалуйста?"
-
-# ch/morgan/events.rpy:4673
-translate russian morgan_birthday_sex_tomboy_6e246231:
-    morgan.say "Пожалуйста, [lssb_morgan.hero_name()]... можно мне кончить? Я была такой послушной для тебя..."
-
-# ch/morgan/events.rpy:4675
-translate russian morgan_birthday_sex_tomboy_113cc305:
-    morgan.say "О боже... я твоя, делай со мной что хочешь..."
 
 # ch/morgan/events.rpy:4678
 translate russian morgan_birthday_sex_tomboy_06dda761:
@@ -36728,33 +34908,9 @@ translate russian morgan_birthday_sex_feminine_2a23396b:
 translate russian morgan_birthday_sex_feminine_40f35740:
     morgan.say "Ладно, ладно... ты главный, [lssb_morgan.hero_name()]."
 
-# ch/morgan/events.rpy:5567
-translate russian morgan_birthday_sex_feminine_cff774b5:
-    morgan.say "Только не раскисай сейчас. Используй меня как хочешь."
-
 # ch/morgan/events.rpy:5569
 translate russian morgan_birthday_sex_feminine_b305b8ef:
     morgan.say "Ох... хорошо, да... веди ты, [lssb_morgan.hero_name()]."
-
-# ch/morgan/events.rpy:5570
-translate russian morgan_birthday_sex_feminine_411eba09:
-    morgan.say "Я твоя... просто скажи, как ты меня хочешь."
-
-# ch/morgan/events.rpy:5572
-translate russian morgan_birthday_sex_feminine_8d58ed92:
-    morgan.say "Да... пожалуйста, [lssb_morgan.hero_name()]... я хочу быть для тебя хорошей девочкой."
-
-# ch/morgan/events.rpy:5573
-translate russian morgan_birthday_sex_feminine_6e4a65fd:
-    morgan.say "Используй меня как тебе нравится. Не хочу думать, хочу только чувствовать."
-
-# ch/morgan/events.rpy:5575
-translate russian morgan_birthday_sex_feminine_1afbb048:
-    morgan.say "Я вся твоя, [lssb_morgan.hero_name()]... каждая частичка меня."
-
-# ch/morgan/events.rpy:5576
-translate russian morgan_birthday_sex_feminine_0e2d0527:
-    morgan.say "Пожалуйста... делай что хочешь. Я хочу только доставить тебе удовольствие."
 
 # ch/morgan/events.rpy:5579
 translate russian morgan_birthday_sex_feminine_b2fafc3b:
@@ -36815,26 +34971,6 @@ translate russian morgan_birthday_sex_feminine_b8bf1026:
 # ch/morgan/events.rpy:5619
 translate russian morgan_birthday_sex_feminine_3117cd67:
     morgan.say "[lssb_morgan.hero_name()]... можно мне кончить? Пожалуйста... мне это нужно..."
-
-# ch/morgan/events.rpy:5621
-translate russian morgan_birthday_sex_feminine_e0262055:
-    morgan.say "Скажи, что можно... скажи — и я твоя!"
-
-# ch/morgan/events.rpy:5623
-translate russian morgan_birthday_sex_feminine_ea162b66:
-    morgan.say "Пожалуйста, [lssb_morgan.hero_name()]... можно мне кончить? Мне это так нужно..."
-
-# ch/morgan/events.rpy:5625
-translate russian morgan_birthday_sex_feminine_2c5585ff:
-    morgan.say "Я буду такой хорошей... только, пожалуйста, разреши!"
-
-# ch/morgan/events.rpy:5627
-translate russian morgan_birthday_sex_feminine_4e742893:
-    morgan.say "Пожалуйста, [lssb_morgan.hero_name()]... можно? Я была такой хорошей..."
-
-# ch/morgan/events.rpy:5629
-translate russian morgan_birthday_sex_feminine_bf2aad67:
-    morgan.say "Я кончу, как только ты разрешишь... пожалуйста, разреши!"
 
 # ch/morgan/events.rpy:5632
 translate russian morgan_birthday_sex_feminine_ccf3671a:
@@ -37116,26 +35252,6 @@ translate russian morgan_hottub_sex_male_ce15188b:
 translate russian morgan_hottub_sex_male_1cfabad7:
     "Ничто ей не мешает, и она берёт его в руку."
 
-# ch/morgan/fuck.rpy:181
-translate russian morgan_hottub_sex_male_fa80b879:
-    morgan.say "Ах, чёрт... да... просто используй меня, [lssb_morgan.hero_name()], давай!"
-
-# ch/morgan/fuck.rpy:183
-translate russian morgan_hottub_sex_male_e6437993:
-    morgan.say "М-м-м... вот так... скажи, как ты меня хочешь, [lssb_morgan.hero_name()]."
-
-# ch/morgan/fuck.rpy:185
-translate russian morgan_hottub_sex_male_c3ee32b0:
-    morgan.say "Ох... да... я твоя, [lssb_morgan.hero_name()]... как тебе нравится..."
-
-# ch/morgan/fuck.rpy:187
-translate russian morgan_hottub_sex_male_07909bd2:
-    morgan.say "Ах... возьми меня, [lssb_morgan.hero_name()]... я просто хочу быть хорошей для тебя..."
-
-# ch/morgan/fuck.rpy:189
-translate russian morgan_hottub_sex_male_b4fc66a8:
-    morgan.say "Ох... ох, [lssb_morgan.hero_name()]... я вся твоя... делай со мной что хочешь..."
-
 # ch/morgan/fuck.rpy:192
 translate russian morgan_hottub_sex_male_e6d376ec:
     morgan.say "Ах, бля, да... вот это я понимаю, чувак!"
@@ -37155,22 +35271,6 @@ translate russian morgan_hottub_sex_male_a4acf307:
 # ch/morgan/fuck.rpy:260
 translate russian morgan_hottub_sex_male_0252b1c0:
     morgan.say "Как только захочешь меня — просто скажи, [lssb_morgan.hero_name()]. Брошу всё, чем бы ни занималась."
-
-# ch/morgan/fuck.rpy:262
-translate russian morgan_hottub_sex_male_d4ee64c2:
-    morgan.say "Заткнись и просто... оставь меня себе, ладно? Я не умею такое говорить, но я твоя."
-
-# ch/morgan/fuck.rpy:264
-translate russian morgan_hottub_sex_male_b767dc03:
-    morgan.say "Мне нравится, когда ты мне приказываешь, [lssb_morgan.hero_name()]. Никогда не думала, что скажу такое."
-
-# ch/morgan/fuck.rpy:266
-translate russian morgan_hottub_sex_male_e852d03e:
-    morgan.say "Я просто хочу быть хорошей для тебя, [lssb_morgan.hero_name()]. Теперь я только об этом и думаю."
-
-# ch/morgan/fuck.rpy:268
-translate russian morgan_hottub_sex_male_11c36aee:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()]. Целиком. Пожалуйста, никогда не переставай так меня хотеть."
 
 # ch/morgan/fuck.rpy:271
 translate russian morgan_hottub_sex_male_9839b9f9:
@@ -37283,10 +35383,6 @@ translate russian morgan_fuck_date_intro_male_39a1b00a:
 # ch/morgan/fuck.rpy:717
 translate russian morgan_fuck_date_intro_male_3f02abe4:
     morgan.say "Да, я размером с дом, знаю. Хватит пялиться на живот, иди сюда, бро!"
-
-# ch/morgan/fuck.rpy:719
-translate russian morgan_fuck_date_intro_male_520f6dd6:
-    morgan.say "Да-да, я огромная. Хватит глазеть на живот, давай уже к делу, чувак!"
 
 # ch/morgan/fuck.rpy:721
 translate russian morgan_fuck_date_intro_male_29c98ebd:
@@ -37460,18 +35556,6 @@ translate russian morgan_fuck_date_blowjob_919c6811:
 translate russian morgan_fuck_date_blowjob_4157d25d:
     morgan.say "Просто... бери, [lssb_morgan.hero_name()]. Держи меня за голову и трахай в рот, я выдержу."
 
-# ch/morgan/fuck.rpy:1024
-translate russian morgan_fuck_date_blowjob_4eda672d:
-    morgan.say "Скажи, как ты хочешь, [lssb_morgan.hero_name()]. Я сделаю ровно то, что скажешь."
-
-# ch/morgan/fuck.rpy:1026
-translate russian morgan_fuck_date_blowjob_6113459f:
-    morgan.say "Я хочу быть для тебя такой хорошей, [lssb_morgan.hero_name()]... направляй меня, пожалуйста..."
-
-# ch/morgan/fuck.rpy:1028
-translate russian morgan_fuck_date_blowjob_4e0f2203:
-    morgan.say "Используй мой рот как хочешь, [lssb_morgan.hero_name()]... кончай мне в рот, я вся твоя..."
-
 # ch/morgan/fuck.rpy:1031
 translate russian morgan_fuck_date_blowjob_b936519f:
     morgan.say "Да, нравится? Ещё бы. А теперь замри, чувак."
@@ -37584,22 +35668,6 @@ translate russian morgan_fuck_date_cunnilingus_4b1d8d7e:
 translate russian morgan_fuck_date_cunnilingus_c26e37fb:
     morgan.say "Бля, чувак. Делай так когда захочешь, можешь даже не спрашивать."
 
-# ch/morgan/fuck.rpy:1474
-translate russian morgan_fuck_date_cunnilingus_b0a60bd7:
-    morgan.say "Чёрт... ладно... после такого — всё, что захочешь, [lssb_morgan.hero_name()]. Только скажи."
-
-# ch/morgan/fuck.rpy:1476
-translate russian morgan_fuck_date_cunnilingus_ba578b3e:
-    morgan.say "Я сделаю что угодно, чтобы заслужить это снова, [lssb_morgan.hero_name()]. Всё, что захочешь."
-
-# ch/morgan/fuck.rpy:1478
-translate russian morgan_fuck_date_cunnilingus_80c2b61e:
-    morgan.say "Дай теперь мне сделать тебе приятно, [lssb_morgan.hero_name()]. Пожалуйста? Я хочу быть хорошей для тебя."
-
-# ch/morgan/fuck.rpy:1480
-translate russian morgan_fuck_date_cunnilingus_66f1c59f:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()]... это только что всё доказало... используй меня теперь как хочешь."
-
 # ch/morgan/fuck.rpy:1483
 translate russian morgan_fuck_date_cunnilingus_1eb6e250:
     morgan.say "Ха! От собственных фантазий я так сильно никогда не кончала, чувак!"
@@ -37647,18 +35715,6 @@ translate russian morgan_fuck_date_doggy_7df995e8:
 # ch/morgan/fuck.rpy:1521
 translate russian morgan_fuck_date_doggy_5fd12d22:
     morgan.say "Заткнись и командуй мной, [lssb_morgan.hero_name()]. Ты же знаешь, мне это нравится."
-
-# ch/morgan/fuck.rpy:1523
-translate russian morgan_fuck_date_doggy_02aabac8:
-    morgan.say "Как ты меня хочешь, [lssb_morgan.hero_name()]. Просто скажи, и я сделаю."
-
-# ch/morgan/fuck.rpy:1525
-translate russian morgan_fuck_date_doggy_33647d5f:
-    morgan.say "Скажи, какой мне быть, [lssb_morgan.hero_name()]... я просто хочу быть хорошей для тебя."
-
-# ch/morgan/fuck.rpy:1527
-translate russian morgan_fuck_date_doggy_4ea023f4:
-    morgan.say "Ставь меня как хочешь, [lssb_morgan.hero_name()]. Располагай мной как угодно."
 
 # ch/morgan/fuck.rpy:1530
 translate russian morgan_fuck_date_doggy_a5edd3b5:
@@ -39023,18 +37079,6 @@ translate russian morgan_fuck_date_cowgirl_66fedac3:
 # ch/morgan/fuck.rpy:2683
 translate russian morgan_fuck_date_cowgirl_11c990c8:
     morgan.say "Я залезу сверху, если ты скажешь... но главный тут всё равно ты, да, [lssb_morgan.hero_name()]?"
-
-# ch/morgan/fuck.rpy:2685
-translate russian morgan_fuck_date_cowgirl_8f7dc8e9:
-    morgan.say "Хочешь, чтобы я тебя оседлала, [lssb_morgan.hero_name()]? Только скажи, и я сделаю, как тебе нравится."
-
-# ch/morgan/fuck.rpy:2687
-translate russian morgan_fuck_date_cowgirl_d3d2db64:
-    morgan.say "Только если ты хочешь, [lssb_morgan.hero_name()]... я просто хочу доставить тебе удовольствие..."
-
-# ch/morgan/fuck.rpy:2689
-translate russian morgan_fuck_date_cowgirl_4a5f1ec8:
-    morgan.say "Как ты меня хочешь, [lssb_morgan.hero_name()]... сверху, снизу — я вся твоя..."
 
 # ch/morgan/fuck.rpy:2692
 translate russian morgan_fuck_date_cowgirl_dc6a0667:
@@ -40556,26 +38600,6 @@ translate russian morgan_fuck_date_missionary_e79c0295:
 translate russian morgan_fuck_date_missionary_052914d3:
     "Я подхватываю одно её колено рукой и прижимаю его к её груди, раскрывая её шире и добираясь до места, от которого вздрагивает всё её тело."
 
-# ch/morgan/fuck.rpy:3998
-translate russian morgan_fuck_date_missionary_d5e24453:
-    morgan.say "Бля... сильнее, используй меня, чувак... я выдержу всё, что ты мне устроишь..."
-
-# ch/morgan/fuck.rpy:4000
-translate russian morgan_fuck_date_missionary_e5495eb4:
-    morgan.say "Да... скажи, как ты меня хочешь, и я сделаю... только не останавливайся, [lssb_morgan.hero_name()]..."
-
-# ch/morgan/fuck.rpy:4002
-translate russian morgan_fuck_date_missionary_71beb213:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()]... бери меня так, как тебе нужно... я только хочу доставить тебе удовольствие..."
-
-# ch/morgan/fuck.rpy:4004
-translate russian morgan_fuck_date_missionary_95a4c088:
-    morgan.say "Ах... используй меня, [lssb_morgan.hero_name()]... я просто хочу быть хорошей для тебя... такой хорошей..."
-
-# ch/morgan/fuck.rpy:4006
-translate russian morgan_fuck_date_missionary_e5208f2d:
-    morgan.say "Ох... я твоя, [lssb_morgan.hero_name()]... целиком... делай со мной что хочешь..."
-
 # ch/morgan/fuck.rpy:4009
 translate russian morgan_fuck_date_missionary_a6fc64d8:
     morgan.say "Ох, бля, вот здесь. Только посмей сейчас сдуться, чувак!"
@@ -40611,14 +38635,6 @@ translate russian morgan_fuck_date_missionary_664e0574:
 # ch/morgan/fuck.rpy:4023
 translate russian morgan_fuck_date_missionary_e83649da:
     "Она запрокидывает голову и подставляет мне горло, полностью сдавшись, позволяя мне задавать каждый такт."
-
-# ch/morgan/fuck.rpy:4024
-translate russian morgan_fuck_date_missionary_070826c6:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()]... используй меня, бери всё, что тебе нужно... пожалуйста..."
-
-# ch/morgan/fuck.rpy:4026
-translate russian morgan_fuck_date_missionary_a6ade824:
-    morgan.say "Скажи... скажи, как ты меня хочешь, [lssb_morgan.hero_name()]. Я сделаю всё, что скажешь."
 
 # ch/morgan/fuck.rpy:4028
 translate russian morgan_fuck_date_missionary_4c1df66a:
@@ -40856,26 +38872,6 @@ translate russian morgan_fuck_date_standing_6511eda7:
 translate russian morgan_fuck_date_standing_42c9b233:
     "Она упирается обеими ладонями в стену и подаётся назад, на меня, отдаваясь без малейших колебаний."
 
-# ch/morgan/fuck.rpy:4299
-translate russian morgan_fuck_date_standing_f0d4089f:
-    morgan.say "Давай, разнеси меня, чувак. Используй как хочешь, сегодня я твоя игрушка!"
-
-# ch/morgan/fuck.rpy:4301
-translate russian morgan_fuck_date_standing_bac8537b:
-    morgan.say "Просто прикажи, и я приму, [lssb_morgan.hero_name()]. Сильнее, как ты меня хочешь!"
-
-# ch/morgan/fuck.rpy:4303
-translate russian morgan_fuck_date_standing_c990fb77:
-    morgan.say "Используй меня, [lssb_morgan.hero_name()]... я твоя, делай со мной что хочешь..."
-
-# ch/morgan/fuck.rpy:4305
-translate russian morgan_fuck_date_standing_6bf85dc0:
-    morgan.say "Я просто хочу быть хорошей для тебя, [lssb_morgan.hero_name()]... бери меня так, как тебе нужно..."
-
-# ch/morgan/fuck.rpy:4307
-translate russian morgan_fuck_date_standing_353d306f:
-    morgan.say "Я вся твоя, [lssb_morgan.hero_name()]... целиком... делай со мной что хочешь..."
-
 # ch/morgan/fuck.rpy:4310
 translate russian morgan_fuck_date_standing_7e6cfda8:
     morgan.say "Давай, чувак, не сдерживайся. Разнеси меня!"
@@ -40931,26 +38927,6 @@ translate russian morgan_fuck_date_standing_9d581024:
 # ch/morgan/fuck.rpy:4596
 translate russian morgan_fuck_date_standing_42c9b233_1:
     "Она упирается обеими ладонями в стену и подаётся назад, на меня, отдаваясь без малейших колебаний."
-
-# ch/morgan/fuck.rpy:4598
-translate russian morgan_fuck_date_standing_f0d4089f_1:
-    morgan.say "Давай, разнеси меня, чувак. Используй как хочешь, сегодня я твоя игрушка!"
-
-# ch/morgan/fuck.rpy:4600
-translate russian morgan_fuck_date_standing_bac8537b_1:
-    morgan.say "Просто прикажи, и я приму, [lssb_morgan.hero_name()]. Сильнее, как ты меня хочешь!"
-
-# ch/morgan/fuck.rpy:4602
-translate russian morgan_fuck_date_standing_c990fb77_1:
-    morgan.say "Используй меня, [lssb_morgan.hero_name()]... я твоя, делай со мной что хочешь..."
-
-# ch/morgan/fuck.rpy:4604
-translate russian morgan_fuck_date_standing_6bf85dc0_1:
-    morgan.say "Я просто хочу быть хорошей для тебя, [lssb_morgan.hero_name()]... бери меня так, как тебе нужно..."
-
-# ch/morgan/fuck.rpy:4606
-translate russian morgan_fuck_date_standing_353d306f_1:
-    morgan.say "Я вся твоя, [lssb_morgan.hero_name()]... целиком... делай со мной что хочешь..."
 
 # ch/morgan/fuck.rpy:4609
 translate russian morgan_fuck_date_standing_7e6cfda8_1:
@@ -41676,10 +39652,6 @@ translate russian morgan_go_steady_yes_male_05486198:
 translate russian morgan_go_steady_yes_male_a4ebbbb7:
     morgan.say "Ох, [lssb_morgan.hero_name()]... ты не представляешь, как я счастлива!"
 
-# ch/morgan/reactions.rpy:425
-translate russian morgan_go_steady_yes_male_3b13675b:
-    morgan.say "Я вся твоя, и уже довольно давно."
-
 # ch/morgan/reactions.rpy:430
 translate russian morgan_go_steady_yes_male_e72bb2e6:
     morgan.say "Хех, сразу к делу, да?"
@@ -41847,14 +39819,6 @@ translate russian morgan_massage_intro_male_d1c0dd69:
 # ch/morgan/reactions.rpy:658
 translate russian morgan_massage_intro_male_edbd64e5:
     "Её глаза загораются от этого предложения, хоть она и немного стесняется это показать."
-
-# ch/morgan/reactions.rpy:665
-translate russian morgan_massage_accept_male_878be403:
-    morgan.say "Ещё бы, чувак. Мни как следует, я вся твоя — можешь меня хоть разобрать."
-
-# ch/morgan/reactions.rpy:669
-translate russian morgan_massage_accept_male_ee63c294:
-    morgan.say "Ага, давай, чувак. Я вся в твоём распоряжении."
 
 # ch/morgan/reactions.rpy:673
 translate russian morgan_massage_accept_male_e02ac086:
@@ -42196,29 +40160,13 @@ translate russian morgan_talk_love_male_d44eac45:
 translate russian morgan_talk_love_male_3b65e972:
     morgan.say "Любовь? Пф-ф. Это девчачьи штучки, [lssb_morgan.hero_name()], а я не девчонка."
 
-# ch/morgan/talk.rpy:36
-translate russian morgan_talk_love_male_81cc561d:
-    morgan.say "Не знаю, верю ли я в принца на белом коне... но я верю в то, чтобы принадлежать правильному парню."
-
-# ch/morgan/talk.rpy:43
-translate russian morgan_talk_love_male_dccbabb9:
-    morgan.say "А ты, [lssb_morgan.hero_name()]? Ты — то счастье, которое я давно перестала искать."
-
 # ch/morgan/talk.rpy:53
 translate russian morgan_talk_love_male_38161e63:
     morgan.say "Раньше я думала, что любовь — сказка для других девчонок. А теперь думаю, что шанс есть у каждого."
 
-# ch/morgan/talk.rpy:64
-translate russian morgan_talk_love_male_68a5de49:
-    morgan.say "Каждый должен постараться найти настоящую любовь! Я свою нашла, и теперь я принадлежу ему."
-
 # ch/morgan/talk.rpy:68
 translate russian morgan_talk_love_male_ba846747:
     morgan.say "Каждый должен постараться найти настоящую любовь! Я на всё готова, лишь бы удержать свою."
-
-# ch/morgan/talk.rpy:73
-translate russian morgan_talk_love_male_b0a41dbe:
-    morgan.say "Я твоя, [lssb_morgan.hero_name()]. Вся женщина, вся твоя."
 
 # ch/morgan/talk.rpy:78
 translate russian morgan_talk_love_male_58d1d10d:
@@ -44308,154 +42256,6 @@ translate russian samantha_give_address_87ea52bd:
 translate russian samantha_give_address_2f352440:
     "Я складываю чек пополам и убираю в бумажник, за карточки, куда никто не заглядывает."
 
-# ch/samantha/events.rpy:10547
-translate russian samantha_home_first_visit_8c7af549:
-    "Адрес на обороте чека Сэм приводит меня к аккуратному маленькому дому в нескольких кварталах от пекарни."
-
-# ch/samantha/events.rpy:10548
-translate russian samantha_home_first_visit_7aa75b84:
-    "Я стучу, и за дверью что-то с грохотом падает."
-
-# ch/samantha/events.rpy:10553
-translate russian samantha_home_first_visit_9489ad42:
-    samantha.say "Ты нашёл! А я уже начала думать, что ты использовал мой адрес как список покупок."
-
-# ch/samantha/events.rpy:10555
-translate russian samantha_home_first_visit_7c78b037:
-    "Поверх одежды на ней фартук, а вдоль скулы тянется полоска муки."
-
-# ch/samantha/events.rpy:10556
-translate russian samantha_home_first_visit_46de3d14:
-    "Вся квартира пахнет маслом и тёплым сахаром."
-
-# ch/samantha/events.rpy:10558
-translate russian samantha_home_first_visit_c6ceea5f:
-    mike.say "У тебя мука на лице."
-
-# ch/samantha/events.rpy:10560
-translate russian samantha_home_first_visit_51df96bc:
-    samantha.say "Это называется образ, [lssb_samantha.hero_name()]. Его носят все лучшие пекари."
-
-# ch/samantha/events.rpy:10562
-translate russian samantha_home_first_visit_439a9e0b:
-    "На столешнице стоит миска со свежими булочками. Я тянусь за одной, а она, даже не глядя, шлёпает меня по руке."
-
-# ch/samantha/events.rpy:10564
-translate russian samantha_home_first_visit_75a5a2b2:
-    samantha.say "Это на потом. Терпение — тоже ингредиент."
-
-# ch/samantha/events.rpy:10567
-translate russian samantha_home_first_visit_9ffc24f7:
-    "У двери на крючках висит одно пальто. В вазочке — одна связка ключей."
-
-# ch/samantha/events.rpy:10569
-translate russian samantha_home_first_visit_e26144ee:
-    samantha.say "Ага. Тут тише, чем раньше."
-
-# ch/samantha/events.rpy:10570
-translate russian samantha_home_first_visit_32cc7f84:
-    samantha.say "Я по привычке до сих пор готовлю на двоих. А потом назло съедаю обе порции."
-
-# ch/samantha/events.rpy:10572
-translate russian samantha_home_first_visit_da86a98f:
-    samantha.say "И вот тут-то появляешься ты. Ты мой контроль порций."
-
-# ch/samantha/events.rpy:10574
-translate russian samantha_home_first_visit_0af99644:
-    "У стены возле двери привалилась мужская спортивная сумка. Готов поспорить, Райана."
-
-# ch/samantha/events.rpy:10576
-translate russian samantha_home_first_visit_031f7533:
-    samantha.say "Не обращай внимания. Райана нет."
-
-# ch/samantha/events.rpy:10577
-translate russian samantha_home_first_visit_eddbf0d6:
-    samantha.say "Или он вернётся минут через десять. Честно говоря, я перестала проверять."
-
-# ch/samantha/events.rpy:10579
-translate russian samantha_home_first_visit_2ce60d13:
-    samantha.say "Так интереснее, тебе не кажется?"
-
-# ch/samantha/events.rpy:10581
-translate russian samantha_home_first_visit_02a3fdfe:
-    "Куртка Райана висит на спинке обеденного стула, будто он только что вышел."
-
-# ch/samantha/events.rpy:10583
-translate russian samantha_home_first_visit_b5a21d05:
-    samantha.say "Он на работе допоздна. Я проверила. Дважды."
-
-# ch/samantha/events.rpy:10584
-translate russian samantha_home_first_visit_9692da9a:
-    samantha.say "Прости. Я впервые вот так кого-то к себе позвала."
-
-# ch/samantha/events.rpy:10586
-translate russian samantha_home_first_visit_e67f4614:
-    samantha.say "Я самую капельку нервничаю. Никому не говори."
-
-# ch/samantha/events.rpy:10587
-translate russian samantha_home_first_visit_02f5bca5:
-    "Она ловит мой взгляд на картине на стене — фиолетовой глыбе с завитушками."
-
-# ch/samantha/events.rpy:10589
-translate russian samantha_home_first_visit_47012b0a:
-    samantha.say "И прежде чем ты что-нибудь скажешь — это был НЕ мой выбор."
-
-# ch/samantha/events.rpy:10593
-translate russian samantha_home_first_visit_c34dd31b:
-    mike.say "Давай, запрягай меня. Что готовим?"
-
-# ch/samantha/events.rpy:10595
-translate russian samantha_home_first_visit_8f28a789:
-    samantha.say "Булочки с корицей. Ты раскатываешь, я руковожу."
-
-# ch/samantha/events.rpy:10596
-translate russian samantha_home_first_visit_c0b01b8d:
-    samantha.say "И критикую. В основном критикую."
-
-# ch/samantha/events.rpy:10598
-translate russian samantha_home_first_visit_0b7d3937:
-    "Двадцать минут спустя мы оба в муке, а противень уже в духовке."
-
-# ch/samantha/events.rpy:10600
-translate russian samantha_home_first_visit_c630ac4f:
-    "Она так хохочет, что ничего не может критиковать."
-
-# ch/samantha/events.rpy:10603
-translate russian samantha_home_first_visit_ac22b63d:
-    "Я подхожу и смахиваю большим пальцем муку с её щеки."
-
-# ch/samantha/events.rpy:10604
-translate russian samantha_home_first_visit_72def821:
-    "А потом целую то место, где она была."
-
-# ch/samantha/events.rpy:10606
-translate russian samantha_home_first_visit_b601de12:
-    samantha.say "М-м. Слаще булочек."
-
-# ch/samantha/events.rpy:10608
-translate russian samantha_home_first_visit_523df5fb:
-    samantha.say "Только булочкам не говори."
-
-# ch/samantha/events.rpy:10611
-translate russian samantha_home_first_visit_93241dbd:
-    mike.say "Честно? Я просто хотел посмотреть, где ты живёшь."
-
-# ch/samantha/events.rpy:10613
-translate russian samantha_home_first_visit_5f6654fa:
-    samantha.say "Это до неприличия мило. В пекарне я бы за такое брала доплату."
-
-# ch/samantha/events.rpy:10615
-translate russian samantha_home_first_visit_d63162d0:
-    "Мы сидим за её маленьким столиком и болтаем, пока свет за окном не становится оранжевым."
-
-# ch/samantha/events.rpy:10618
-translate russian samantha_home_first_visit_077f3893:
-    "Когда я наконец собираюсь уходить, она у двери вкладывает мне в руку тёплую булочку."
-
-# ch/samantha/events.rpy:10620
-translate russian samantha_home_first_visit_72cbfa30:
-    samantha.say "На дорожку. Возвращайся, когда проголодаешься."
-
 # ch/samantha/fuck.rpy:88
 translate russian samantha_hottub_sex_male_a9b11171:
     "Стоит ли вообще говорить, что совсем без одежды она выглядит на миллион?"
@@ -45760,10 +43560,6 @@ translate russian sasha_fuck_date_missionary_40760544:
 translate russian sasha_fuck_date_missionary_7f7042e7:
     "Отличное представление. Вот только ноги у неё совершенно расслаблены."
 
-# ch/sasha/fuck.rpy:3659
-translate russian sasha_fuck_date_missionary_1728552b:
-    "Я кончаю, не успев опомниться, а она наблюдает за этим, приподняв бровь!"
-
 # ch/sasha/fuck.rpy:3853
 translate russian sasha_fuck_date_missionary_160880d0_1:
     "Её лицо розовеет, в основном от усилий сохранить серьёзную мину."
@@ -45791,10 +43587,6 @@ translate russian sasha_fuck_date_missionary_2a988a0e:
 # ch/sasha/fuck.rpy:3873
 translate russian sasha_fuck_date_missionary_5b8c8493:
     "На последнем слове её брови ползут вверх, будто даже она понимает, что материал закончился."
-
-# ch/sasha/fuck.rpy:3884
-translate russian sasha_fuck_date_missionary_6853d5fe:
-    "Я кончаю, не успев опомниться, — в полном одиночестве!"
 
 # ch/sasha/fuck.rpy:4030
 translate russian sasha_fuck_date_standing_12df0102:
@@ -49864,14 +47656,6 @@ translate russian cupid_angela_bruce_minami_ending_40d9f81b:
 translate russian cupid_angela_bruce_minami_ending_829a1cdf:
     "Она принесла печенье из пекарни на углу, и на ней пальто, которого я никогда раньше не видел."
 
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:649
-translate russian cupid_angela_bruce_minami_ending_81298df1:
-    angela.say "Я купила его сама. Нравится?"
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:650
-translate russian cupid_angela_bruce_minami_ending_13f026d7:
-    angela.say "Одежду мне всегда выбирал ваш отец. Я даже не замечала."
-
 # dlc_cupid/ch/cupid/angela_bruce/minami.rpy:653
 translate russian cupid_angela_bruce_minami_ending_421d33c7:
     minami.say "Оно шикарное, мам."
@@ -49883,22 +47667,6 @@ translate russian cupid_angela_bruce_minami_ending_a8594c1a:
 # dlc_cupid/ch/cupid/angela_bruce/minami.rpy:656
 translate russian cupid_angela_bruce_minami_ending_c79fba63:
     "Она нашла её номер в коробке из подвала, и они проговорили по телефону четыре часа."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:658
-translate russian cupid_angela_bruce_minami_ending_9ed6a07d:
-    angela.say "Я поговорила с юристом насчёт развода."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:659
-translate russian cupid_angela_bruce_minami_ending_2a99d210:
-    angela.say "А в полиции говорят, что вашего отца будут держать под стражей до суда. Зажигалка лежит в пакете для улик."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:661
-translate russian cupid_angela_bruce_minami_ending_034ebfb4:
-    angela.say "Сначала они не поверили ни слову про гипноз, но помогли больничные записи."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:664
-translate russian cupid_angela_bruce_minami_ending_ca21e594:
-    angela.say "И в следующий раз, когда в моей жизни что-то понадобится сделать, [hero.name], трубку возьму я сама."
 
 # dlc_cupid/ch/cupid/angela_bruce/minami.rpy:666
 translate russian cupid_angela_bruce_minami_ending_d54049f3:
@@ -49912,37 +47680,9 @@ translate russian cupid_angela_bruce_minami_ending_4459088a:
 translate russian cupid_angela_bruce_minami_ending_4848f042:
     "Мама смеётся и слегка розовеет."
 
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:672
-translate russian cupid_angela_bruce_minami_ending_887eea7b:
-    angela.say "Он прислал цветы. Слишком уж много."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:673
-translate russian cupid_angela_bruce_minami_ending_59b2f5e6:
-    angela.say "Я позвонила поблагодарить его и сказала ему правду."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:674
-translate russian cupid_angela_bruce_minami_ending_b7d972a9:
-    angela.say "Двадцать лет я была той, кем меня хотел видеть кто-то другой."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:675
-translate russian cupid_angela_bruce_minami_ending_c58348f6:
-    angela.say "Прежде чем снова стать для кого-то кем-то, я хочу понять, кто я такая."
-
 # dlc_cupid/ch/cupid/angela_bruce/minami.rpy:677
 translate russian cupid_angela_bruce_minami_ending_d1610d5a:
     "Потом она поворачивается к [minami.name], и её лицо становится серьёзным."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:679
-translate russian cupid_angela_bruce_minami_ending_2d0afcf1:
-    angela.say "Солнышко, ваш отец говорил о тебе всякое. О том, что мы тебя выбрали."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:680
-translate russian cupid_angela_bruce_minami_ending_80892e3b:
-    angela.say "Никто не выбирал тебя ни для кого."
-
-# dlc_cupid/ch/cupid/angela_bruce/minami.rpy:681
-translate russian cupid_angela_bruce_minami_ending_040a7ec1:
-    angela.say "Я хотела дочку, и мне досталась самая лучшая. Вот и вся история."
 
 # dlc_cupid/ch/cupid/angela_bruce/minami.rpy:684
 translate russian cupid_angela_bruce_minami_ending_5f33705c:
@@ -50524,10 +48264,6 @@ translate russian cupid_anna_gwen_wedding_fuck_9ea1f3f2:
 translate russian cupid_anna_gwen_wedding_fuck_baeabebb:
     "Это тот самый звук, который она издаёт, когда группа идеально выдаёт припев. Я слышал его от неё, пока она настраивала гитару."
 
-# dlc_cupid/ch/cupid/anna_gwen/wedding.rpy:160
-translate russian cupid_anna_gwen_wedding_fuck_b4525c9a:
-    anna.say "Это прозвучало правдоподобно? По ощущениям было... почти по-настоящему. Ты молодец, [lssb_anna.hero_name()], клянусь."
-
 # dlc_cupid/ch/cupid/anna_gwen/wedding.rpy:164
 translate russian cupid_anna_gwen_wedding_fuck_67d3d78f:
     "Я погружаюсь до упора и кончаю, и Анна протяжно стонет в обои, чувствуя это."
@@ -50631,10 +48367,6 @@ translate russian cupid_anna_gwen_wedding_fuck_a0d9c75d:
 # dlc_cupid/ch/cupid/anna_gwen/wedding.rpy:224
 translate russian cupid_anna_gwen_wedding_fuck_3fc1cb88:
     "Она выдаёт это во всё горло, как последнюю песню сета, а потом оглядывается через плечо посмотреть, как зашло."
-
-# dlc_cupid/ch/cupid/anna_gwen/wedding.rpy:225
-translate russian cupid_anna_gwen_wedding_fuck_10b5894a:
-    anna.say "Перебор? У меня вечно перебор. Было приятно, честно. Иди сюда."
 
 # dlc_cupid/ch/cupid/anna_gwen/wedding.rpy:227
 translate russian cupid_anna_gwen_wedding_fuck_3d6afaee:
@@ -51968,10 +49700,6 @@ translate russian cupid_kleio_morgan_aftermath_a2f7a925:
 translate russian cupid_kleio_morgan_aftermath_4fd688d3:
     kleio.say "Дело не в этом!"
 
-# dlc_cupid/ch/cupid/kleio_morgan/aftermath.rpy:96
-translate russian cupid_kleio_morgan_aftermath_6536c675:
-    kleio.say "Ты должен был вручить меня Морган, перевязав бантиком. А не распаковывать меня первым."
-
 # dlc_cupid/ch/cupid/kleio_morgan/aftermath.rpy:98
 translate russian cupid_kleio_morgan_aftermath_3b58385f:
     "Я открываю рот, но ничего умного оттуда не выходит."
@@ -52011,14 +49739,6 @@ translate russian cupid_kleio_morgan_aftermath_99334454:
 # dlc_cupid/ch/cupid/kleio_morgan/aftermath.rpy:115
 translate russian cupid_kleio_morgan_aftermath_ee9e46f8:
     "Секунду она просто смотрит на меня, а сигарета догорает до самых пальцев."
-
-# dlc_cupid/ch/cupid/kleio_morgan/aftermath.rpy:117
-translate russian cupid_kleio_morgan_aftermath_e88f8aef:
-    kleio.say "Останься. Как собачка."
-
-# dlc_cupid/ch/cupid/kleio_morgan/aftermath.rpy:118
-translate russian cupid_kleio_morgan_aftermath_6c7b7928:
-    kleio.say "Ух ты. Очень изящно."
 
 # dlc_cupid/ch/cupid/kleio_morgan/aftermath.rpy:120
 translate russian cupid_kleio_morgan_aftermath_a9f3794d:
@@ -52240,10 +49960,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_06a6a1cf:
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_9874770c:
     "Восторг в её голосе говорит, что она хочет ещё, так что я даю ей ещё, сильнее, и смотрю, как кожа наливается розовым."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:102
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_61c137a9:
-    kleio.say "Ещё. Давай. Это не наказание, это похлопывание по спине."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:103
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_7f35bc58:
     "Язык у неё не умолкает, но сопротивления в нём уже нет."
@@ -52255,10 +49971,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_9b8a34cb:
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:105
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_280b6aa6:
     kleio.say "Видишь? Она там сидит, и в такой её зашивают ради меня."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:106
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_2e445c9a:
-    kleio.say "А я тут с задницей кверху ради тебя. Это настолько неправильно, что почти романтично."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:108
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_f940a65c:
@@ -52291,10 +50003,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_82217aa6:
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:118
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_50cdedb1:
     "Я пока не вхожу в неё. Вместо этого вожу членом по её щёлке, медленно, задевая клитор внизу на каждом проходе."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:119
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_a08af604:
-    kleio.say "Да ты, блин, издеваешься. Дразнить? Сегодня? Ты выбрал именно сегодня, чтобы отрастить терпение?"
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:120
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_e4a21e57:
@@ -52344,10 +50052,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_b7fa0831:
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_f9d12c39:
     "Я кладу ладонь ей между лопаток и вжимаю грудью в занавесы, чтобы задница задралась выше."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:134
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_9b28296f:
-    kleio.say "Хватит тянуть, дай мне то, ради чего я встала на колени."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:144
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_8160c290:
     "Я вхожу в неё, прежде чем она успевает сказать хоть слово, и она дрожит по всей моей длине."
@@ -52355,10 +50059,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_8160c290:
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:145
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_65ed5aa7:
     "Она такая мокрая, что я вхожу до упора с первого толчка, и звук, который она издаёт, — наполовину рык, наполовину всхлип."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:146
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_15a21108:
-    kleio.say "Ох, бля. Вот так. Вот оно, всё целиком."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:148
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_708d8fe4:
@@ -52408,21 +50108,9 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_cffae110:
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_caff7137:
     "Она вслепую тянется назад, хватает меня за запястье и прижимает мою руку к своему бедру."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:167
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_428a4421:
-    kleio.say "Ты чудовище. Я выхожу замуж через десять минут и не хочу, чтобы ты останавливался."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:172
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_5e51fb13:
-    kleio.say "Беру... меня взяли... всю меня... ох бля, ох бля, [lssb_kleio.hero_name()]..."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:173
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_161bfa7f:
     "Её трясёт так, что занавесы сползают с кучи, и то, что она собиралась сказать, растворяется в долгом дурацком скулеже, когда я срываюсь вместе с ней."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:178
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_fa61283c:
-    kleio.say "Это ты дрожишь, или это я так смеюсь?"
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:179
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_04f1a783:
@@ -52548,10 +50236,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_8beddbc1:
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_fb419cbf:
     "Она тянется назад, цепляется рукой мне за бедро и затягивает меня глубже."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:250
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_52ef9ca2:
-    kleio.say "Только посмей вытащить. Я хочу этого, [lssb_kleio.hero_name()]. Всего."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:251
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_6eab9410:
     "Девушка, которая клялась, что любовь — это развод, умоляет об этом утром в день свадьбы, и от моего самоконтроля ничего не остаётся."
@@ -52588,17 +50272,9 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_baa49f93:
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_9e54d3de:
     kleio.say "Шестьдесят гостей и девушка, за которую я выхожу, в трёх метрах за этой стеной."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:269
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_d7053f64:
-    kleio.say "Блин... ненавижу, что мне это нравится, ненавижу..."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:270
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_9721a38e:
     mike.say "Нет, не ненавидишь. Скажи как следует."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:271
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_563aeca4:
-    kleio.say "Нет. Господи помоги, нет. Ещё. Пожалуйста."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:273
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_97cc551f:
@@ -52608,21 +50284,9 @@ translate russian cupid_kleio_morgan_wedding_fuck_kleio_97cc551f:
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_9604282f:
     "Даже так она не сдаётся до конца: рычит в занавесы и вертит бёдрами, чтобы перехватить хоть немного контроля."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:276
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_5fa6c0ef:
-    kleio.say "Глубже, [lssb_kleio.hero_name()]. Я выдержу всё, что у тебя есть."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:284
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_903db6f0:
-    kleio.say "Он... до конца... ты весь у меня в... я не могу думать... не заставляй меня думать..."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:285
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_29cca152:
     "Язык у неё вываливается на занавесы, и самый острый язык в группе не может выдать ничего, кроме моего имени и стонов."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:290
-translate russian cupid_kleio_morgan_wedding_fuck_kleio_619c7de6:
-    kleio.say "Это ты мне задницу щекочешь. Щекочешь, [lssb_kleio.hero_name()]."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:291
 translate russian cupid_kleio_morgan_wedding_fuck_kleio_b980dae3:
@@ -53392,10 +51056,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_both_941db1f1:
 translate russian cupid_kleio_morgan_wedding_fuck_both_5c11294e:
     morgan.say "Посмотри на себя. Пятнадцать минут до свадьбы, а ты даже говорить не можешь."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:719
-translate russian cupid_kleio_morgan_wedding_fuck_both_80c02040:
-    kleio.say "Заткнитесь. Заткнитесь оба. Не останавливайся."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:721
 translate russian cupid_kleio_morgan_wedding_fuck_both_3643a116:
     "Клео бьётся под нами двумя и с каждым толчком сжимает меня всё сильнее."
@@ -53491,10 +51151,6 @@ translate russian cupid_kleio_morgan_wedding_fuck_both_941db1f1_1:
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:766
 translate russian cupid_kleio_morgan_wedding_fuck_both_5c11294e_1:
     morgan.say "Посмотри на себя. Пятнадцать минут до свадьбы, а ты даже говорить не можешь."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:767
-translate russian cupid_kleio_morgan_wedding_fuck_both_80c02040_1:
-    kleio.say "Заткнитесь. Заткнитесь оба. Не останавливайся."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:769
 translate russian cupid_kleio_morgan_wedding_fuck_both_eb672a18:
@@ -53628,10 +51284,6 @@ translate russian cupid_kleio_morgan_wedding_ask_eff14b9d:
 translate russian cupid_kleio_morgan_wedding_ask_5d9a763d:
     "Клео усаживает Морган на скамейку у остановки и садится рядом. Я стою как лишняя деталь."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:871
-translate russian cupid_kleio_morgan_wedding_ask_6fd53bd5:
-    kleio.say "Пригони как-нибудь своё ржавое корыто в гараж. По-дружески."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:875
 translate russian cupid_kleio_morgan_wedding_ask_2db73980:
     morgan.say "И позвони мне, [lssb_morgan.hero_name()]. Когда всё это станет не так странно."
@@ -53695,14 +51347,6 @@ translate russian cupid_kleio_morgan_wedding_ask_9548740f:
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:916
 translate russian cupid_kleio_morgan_wedding_ask_60c3fd38:
     "Но она сдвигается на бордюре, освобождая мне место."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:919
-translate russian cupid_kleio_morgan_wedding_ask_dc3f1f27:
-    kleio.say "И пригони своё ржавое корыто в гараж. Я сегодня утром слышала его за три улицы."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:920
-translate russian cupid_kleio_morgan_wedding_ask_43207661:
-    kleio.say "Посмотрю после работы. По-дружески."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:922
 translate russian cupid_kleio_morgan_wedding_ask_f41ff5ed:
@@ -53863,10 +51507,6 @@ translate russian cupid_kleio_morgan_pixie_offer_09ae0a5e:
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1050
 translate russian cupid_kleio_morgan_pixie_offer_925a16f8:
     "Они воспринимают это лучше, чем я ожидал. Клео пожимает плечами. Морган сжимает мне руку."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1052
-translate russian cupid_kleio_morgan_pixie_offer_72882999:
-    kleio.say "Сам виноват."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1055
 translate russian cupid_kleio_morgan_pixie_offer_794e09d9:
@@ -58236,10 +55876,6 @@ translate russian name_capybara_cb8a1d8f:
 translate russian name_capybara_2ec5c5ee:
     minami.say "Ладно, так и быть. Голос у тебя всё-таки есть."
 
-# ev/pets_extra.rpy:520
-translate russian choose_bunny_993bb744:
-    "В восемь утра Саманта стояла в изножье моей кровати, полностью одетая, с ключами от моей машины и словом «дело» — а это у неё может означать что угодно, вплоть до мелкого правонарушения."
-
 # ev/pets_extra.rpy:522
 translate russian choose_bunny_1883bf7c:
     samantha.say "Мне нужно, чтобы ты какое-то время подержал кое-что тёплое."
@@ -58247,10 +55883,6 @@ translate russian choose_bunny_1883bf7c:
 # ev/pets_extra.rpy:523
 translate russian choose_bunny_7097253c:
     mike.say "Могла бы просто сказать «кролика»."
-
-# ev/pets_extra.rpy:524
-translate russian choose_bunny_a7df6c43:
-    samantha.say "И дать тебе думать об этом всю дорогу? Нет."
 
 # ev/pets_extra.rpy:525
 translate russian choose_bunny_f9b4fefd:

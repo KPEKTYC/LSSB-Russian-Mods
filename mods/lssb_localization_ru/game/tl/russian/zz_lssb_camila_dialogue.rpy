@@ -1084,10 +1084,6 @@ translate russian camila_desire_0_male_67292675:
 translate russian camila_desire_1_male_2ef75e80:
     camila.say "Хорошо, что мы решили проводить время вместе, [lssb_camila.hero_name()]."
 
-# ch/camila/chat.rpy:35
-translate russian camila_desire_1_male_ea2cf1f8:
-    camila.say "Ну... не только проводить время, судя по моим нынешним размерам."
-
 # ch/camila/chat.rpy:36
 translate russian camila_desire_1_male_78658474:
     camila.say "Мы ведь всё ещё считаемся друзьями?"
@@ -4368,10 +4364,6 @@ translate russian camila_event_01_6be6e30b:
 translate russian camila_event_01_0419a1e2:
     "Когда я торопливо вхожу в фойе кинотеатра, уже боюсь худшего."
 
-# ch/camila/events.rpy:648
-translate russian camila_event_01_59be1ad1:
-    "Я прямо-таки представляю Кайли, притаившуюся где-то в тени с ножом в руке!"
-
 # ch/camila/events.rpy:652
 translate russian camila_event_01_aaac9deb:
     camila.say "Вот ты где, [lssb_camila.hero_name()]!"
@@ -7516,10 +7508,6 @@ translate russian camila_event_07_6716868c:
 translate russian camila_event_07_852f8877:
     mike.say "Но мы даже ни одного человека, перебегающего дорогу в неположенном месте, не видели!"
 
-# ch/camila/events.rpy:1742
-translate russian camila_event_07_e79ae8e4:
-    camila.say "Ну, ВОЗМОЖНО, пару самых паршивых районов я и объехала..."
-
 # ch/camila/events.rpy:1744
 translate russian camila_event_07_1da0388b:
     mike.say "Ну Камила!"
@@ -7791,10 +7779,6 @@ translate russian camila_event_07_ff623959:
 # ch/camila/events.rpy:1851
 translate russian camila_event_07_74933c61:
     "Но затем Камила жмёт на газ, и патрульная машина набирает скорость."
-
-# ch/camila/events.rpy:1852
-translate russian camila_event_07_77d7c667:
-    "Всего через несколько секунд Лекси остаётся далеко позади."
 
 # ch/camila/events.rpy:1854
 translate russian camila_event_07_10c74423:
@@ -9451,10 +9435,6 @@ translate russian camila_event_11_451bf3c2:
 # ch/camila/events.rpy:2399
 translate russian camila_event_11_b0b677eb:
     "Но она знает, что мне нравятся эти маленькие проявления её властности."
-
-# ch/camila/events.rpy:2400
-translate russian camila_event_11_de5c90e0:
-    "А в поцелуе мы встречаемся как равные — и в любви, и в желании."
 
 # ch/camila/events.rpy:2401
 translate russian camila_event_11_a4bed256:
@@ -11628,10 +11608,6 @@ translate russian camila_prison_visit_1_e3a52d7f:
 translate russian camila_prison_visit_1_3fa5953f:
     "Я ожидал увидеть кабинки, как в кино."
 
-# ch/camila/events.rpy:3330
-translate russian camila_prison_visit_1_79baacab:
-    "Где заключённый сидит по одну сторону стекла, а посетитель — по другую."
-
 # ch/camila/events.rpy:3337
 translate russian camila_prison_visit_1_d6db9835:
     "Вместо этого мы стоим перед тем, что, должно быть, является камерой Кайли."
@@ -13352,10 +13328,6 @@ translate russian camila_male_ending_c985c5d4:
 translate russian camila_male_ending_bbbb6f98:
     camila.say "Да... Знаю."
 
-# ch/camila/events.rpy:3950
-translate russian camila_male_ending_a3e0309a:
-    camila.say "После этого он стал моим информатором. А информатора нужно беречь, а не привязываться к нему."
-
 # ch/camila/events.rpy:3952
 translate russian camila_male_ending_e8eb0b9c:
     camila.say "Конечно, мне стало его жаль, когда он впервые пришёл в участок."
@@ -13615,14 +13587,6 @@ translate russian camila_male_ending_51aaefb0:
 # ch/camila/events.rpy:4036
 translate russian camila_male_ending_0e06b81d:
     camila.say "Но какая-то часть меня чувствует, что всё будто бы и должно было произойти именно так, понимаешь?"
-
-# ch/camila/events.rpy:4038
-translate russian camila_male_ending_3c04bcec:
-    camila.say "Словно мне нужно было схватить не того парня, чтобы найти того самого."
-
-# ch/camila/events.rpy:4039
-translate russian camila_male_ending_19153738:
-    camila.say "Худший арест в моей карьере — зато в итоге нашла мужа."
 
 # ch/camila/events.rpy:4041
 translate russian camila_male_ending_d48100b9:
@@ -16579,10 +16543,6 @@ translate russian camila_event_02_alt_fe5b7b39:
 # ch/camila/events.rpy:5217
 translate russian camila_event_02_alt_7dd48036:
     "Может, и хорошо, что в этих линзах всё расплывается: не увижу её реакции, которая могла бы подорвать мою уверенность."
-
-# ch/camila/events.rpy:5220
-translate russian camila_event_02_alt_e1e8dd40:
-    "Она отвечает лёгкой усмешкой, которая задерживается на её лице."
 
 # ch/camila/events.rpy:5224
 translate russian camila_event_02_alt_84c2dd51:
@@ -20580,10 +20540,6 @@ translate russian camila_date_fuck_cowgirl_649b04aa:
 translate russian camila_date_fuck_cowgirl_01b0c503:
     "Она ловит оба моих запястья и на миг прижимает их к кровати — ровно настолько, чтобы показать, что может."
 
-# ch/camila/fuck.rpy:479
-translate russian camila_date_fuck_cowgirl_62aaeec8:
-    camila.say "Не двигайся, [lssb_camila.hero_name()]. Ты именно там, где я и хотела."
-
 # ch/camila/fuck.rpy:480
 translate russian camila_date_fuck_cowgirl_fe714d88:
     "Затем довольно отпускает, а я понимаю, что сейчас позволил бы ей надеть на меня наручники, попроси она об этом."
@@ -20612,10 +20568,6 @@ translate russian camila_date_fuck_cowgirl_42ffc58a:
 translate russian camila_date_fuck_cowgirl_fab6292d:
     "Самый грозный детектив в полиции просит у меня разрешения двигаться. Кажется, я никогда к этому не привыкну."
 
-# ch/camila/fuck.rpy:492
-translate russian camila_date_fuck_cowgirl_dc5f946e:
-    camila.say "Ну же... заставь меня это заслужить, [lssb_camila.hero_name()]."
-
 # ch/camila/fuck.rpy:493
 translate russian camila_date_fuck_cowgirl_dd608a89:
     camila.say "Обращайся со мной как с преступницей, которую только что притащил в участок."
@@ -20627,10 +20579,6 @@ translate russian camila_date_fuck_cowgirl_5ce2efb7:
 # ch/camila/fuck.rpy:496
 translate russian camila_date_fuck_cowgirl_edb3e32b:
     camila.say "Посмотри на себя, уже весь завёлся."
-
-# ch/camila/fuck.rpy:497
-translate russian camila_date_fuck_cowgirl_0e638df8:
-    camila.say "Вот что бывает, когда отдаёшь руль копу, [lssb_camila.hero_name()]."
 
 # ch/camila/fuck.rpy:498
 translate russian camila_date_fuck_cowgirl_9c30768a:
@@ -20699,10 +20647,6 @@ translate russian camila_date_fuck_cowgirl_98d802c9:
 # ch/camila/fuck.rpy:524
 translate russian camila_date_fuck_cowgirl_7c370d98:
     camila.say "Ох, блядь, да..."
-
-# ch/camila/fuck.rpy:525
-translate russian camila_date_fuck_cowgirl_1258d169:
-    camila.say "Вот так, [lssb_camila.hero_name()]. Не смей двигаться."
 
 # ch/camila/fuck.rpy:526
 translate russian camila_date_fuck_cowgirl_7f540d25:
@@ -20816,10 +20760,6 @@ translate russian camila_date_fuck_cowgirl_ff79d3c8:
 translate russian camila_date_fuck_cowgirl_393d09e5:
     camila.say "Чувствуешь, [lssb_camila.hero_name()]?"
 
-# ch/camila/fuck.rpy:562
-translate russian camila_date_fuck_cowgirl_8e481d03:
-    camila.say "Это целый день возни с подонками и бумажками. И тебе достанется всё до капли."
-
 # ch/camila/fuck.rpy:563
 translate russian camila_date_fuck_cowgirl_0e3ff150:
     "Она низко, похотливо смеётся, и смех переходит в стон, пока она продолжает двигаться на мне."
@@ -20887,10 +20827,6 @@ translate russian camila_date_fuck_cowgirl_edb5a6fd:
 # ch/camila/fuck.rpy:589
 translate russian camila_date_fuck_cowgirl_d216f2ba:
     camila.say "Да... это ты со мной сделал, [lssb_camila.hero_name()]."
-
-# ch/camila/fuck.rpy:590
-translate russian camila_date_fuck_cowgirl_04454857:
-    camila.say "И я бы не раздумывая позволила тебе сделать это снова."
 
 # ch/camila/fuck.rpy:591
 translate russian camila_date_fuck_cowgirl_f1d8a63c:
@@ -24060,14 +23996,6 @@ translate russian camila_ice_cream_reaction_male_e269c5d9:
 translate russian camila_ice_cream_reaction_male_929a8a5e:
     camila.say "Читаешь мои мысли. Из-за малыша меня весь день тянет на холодное."
 
-# ch/camila/reactions.rpy:6
-translate russian camila_ice_cream_reaction_male_ca8b86c9:
-    "В киоске с мороженым я покупаю нам по рожку, а ей беру ещё дополнительный шарик."
-
-# ch/camila/reactions.rpy:7
-translate russian camila_ice_cream_reaction_male_32522f49:
-    "Камила расправляется со своим раньше, чем я съедаю хотя бы половину."
-
 # ch/camila/reactions.rpy:8
 translate russian camila_ice_cream_reaction_male_1539762c:
     camila.say "Даже не вздумай меня осуждать, [lssb_camila.hero_name()]. Я за двоих ем, помнишь?"
@@ -25260,10 +25188,6 @@ translate russian camila_talk_love_male_0f887c44:
 translate russian camila_talk_love_male_e58210c8:
     camila.say "Хотя теперь на этом сиденье детское кресло, да?"
 
-# ch/camila/talk.rpy:96
-translate russian camila_talk_love_male_3f8ef01c:
-    camila.say "Трудно быть замужем за работой, когда ждёшь ребёнка, [lssb_camila.hero_name()]."
-
 # ch/camila/talk.rpy:99
 translate russian camila_talk_love_male_82198210:
     camila.say "По крайней мере, раньше была."
@@ -25271,10 +25195,6 @@ translate russian camila_talk_love_male_82198210:
 # ch/camila/talk.rpy:100
 translate russian camila_talk_love_male_778c97aa:
     camila.say "А ты взял и всё изменил, [lssb_camila.hero_name()]. И не смей так самодовольно улыбаться!"
-
-# ch/camila/talk.rpy:102
-translate russian camila_talk_love_male_8a3ed47f:
-    camila.say "Ну... раньше, во всяком случае."
 
 # ch/camila/talk.rpy:103
 translate russian camila_talk_love_male_10fccf36:
@@ -25312,14 +25232,6 @@ translate russian camila_talk_sex_male_52d42b35:
 translate russian camila_talk_sex_male_882c9bd4:
     camila.say "После тяжёлого рабочего дня я как раз очень возбуждена!"
 
-# ch/camila/talk.rpy:120
-translate russian camila_talk_sex_male_ae30328a:
-    camila.say "Правда, сейчас я и возбуждена, и в туалет бегаю каждые десять минут. Очень изящно, [lssb_camila.hero_name()]."
-
-# ch/camila/talk.rpy:123
-translate russian camila_talk_sex_male_cd76180b:
-    camila.say "Прихожу домой вся на взводе... и надеюсь, что ты возьмёшь меня в руки, [lssb_camila.hero_name()]."
-
 # ch/camila/talk.rpy:125
 translate russian camila_talk_sex_male_dad54489:
     camila.say "А теперь я возвращаюсь домой к тебе. Повезло тебе, да?"
@@ -25348,10 +25260,6 @@ translate russian camila_talk_politics_male_d4c9ea72:
 translate russian camila_talk_politics_male_9c66ee7c:
     camila.say "Присутствующих, разумеется, не касается."
 
-# ch/camila/talk.rpy:142
-translate russian camila_talk_politics_male_b36885e1:
-    camila.say "Ты один из немногих, кто не врёт напропалую, [lssb_camila.hero_name()]."
-
 # ch/camila/talk.rpy:149
 translate russian camila_talk_food_male_22878802:
     mike.say "Любишь ходить куда-нибудь поесть, Камила?"
@@ -25371,14 +25279,6 @@ translate russian camila_talk_food_male_5b2b9019:
 # ch/camila/talk.rpy:156
 translate russian camila_talk_food_male_2fa3c07c:
     camila.say "Хотя в последнее время я бы умяла целую коробку пончиков и банку солёных огурцов."
-
-# ch/camila/talk.rpy:157
-translate russian camila_talk_food_male_8bda5274:
-    camila.say "Не вздумай рассказывать в участке, [lssb_camila.hero_name()]!"
-
-# ch/camila/talk.rpy:160
-translate russian camila_talk_food_male_7c5bc2fa:
-    camila.say "Но знаешь что? От полноценного ужина с тобой за столом я бы как-нибудь не отказалась."
 
 # ch/camila/talk.rpy:166
 translate russian camila_talk_travels_male_ab2413b5:
@@ -25407,10 +25307,6 @@ translate russian camila_talk_travels_male_3b508160:
 # ch/camila/talk.rpy:174
 translate russian camila_talk_travels_male_40b0ca19:
     camila.say "Когда малыш подрастёт, может, отправимся куда-нибудь втроём?"
-
-# ch/camila/talk.rpy:177
-translate russian camila_talk_travels_male_6666fa51:
-    camila.say "Может, куда-нибудь с тобой. Только не делай из этого событие, [lssb_camila.hero_name()]."
 
 # ch/camila/talk.rpy:184
 translate russian camila_talk_tv_male_198fbd22:
@@ -25444,18 +25340,6 @@ translate russian camila_talk_tv_male_b783ad2b:
 translate russian camila_talk_tv_male_55a111f7:
     camila.say "Сейчас у меня и на собственную жизнь сил не хватает, не то что на сериал о ней."
 
-# ch/camila/talk.rpy:197
-translate russian camila_talk_tv_male_50d235eb:
-    camila.say "Ноги повыше, пульт в руку — вот мой бурный вечер теперь, [lssb_camila.hero_name()]."
-
-# ch/camila/talk.rpy:200
-translate russian camila_talk_tv_male_97aa4cbc:
-    camila.say "Знаешь что, [lssb_camila.hero_name()]? Выбери что-нибудь, а я сделаю вид, что смотрю."
-
-# ch/camila/talk.rpy:201
-translate russian camila_talk_tv_male_05bf282b:
-    camila.say "Только разреши мне на середине уснуть у тебя на плече."
-
 # ch/camila/talk.rpy:208
 translate russian camila_talk_sports_male_1c775c0f:
     mike.say "Вчера вечером я застал конец матча в пабе, Камила."
@@ -25479,10 +25363,6 @@ translate russian camila_talk_sports_male_6ab661cc:
 # ch/camila/talk.rpy:215
 translate russian camila_talk_sports_male_8842c098:
     camila.say "Но это совсем не то, что прямой эфир."
-
-# ch/camila/talk.rpy:217
-translate russian camila_talk_sports_male_5fa0b18f:
-    camila.say "У бумажной работы есть плюс, [lssb_camila.hero_name()]. Хоть раз удалось посмотреть лучшие моменты."
 
 # ch/camila/talk.rpy:220
 translate russian camila_talk_sports_male_514453d9:
@@ -25520,10 +25400,6 @@ translate russian camila_talk_fashion_male_c3c5cb51:
 translate russian camila_talk_fashion_male_d6ac2d45:
     camila.say "Так что щеголять в красивом платьице — не лучший способ помочь делу!"
 
-# ch/camila/talk.rpy:239
-translate russian camila_talk_fashion_male_e6074f22:
-    camila.say "Но тебя мой вид, похоже, устраивает. Значит, что-то я делаю правильно, [lssb_camila.hero_name()]."
-
 # ch/camila/talk.rpy:246
 translate russian camila_talk_books_male_d5ab8c05:
     mike.say "Читала в последнее время хорошие книги, Камила?"
@@ -25552,18 +25428,6 @@ translate russian camila_talk_books_male_76863580:
 translate russian camila_talk_books_male_0b79027f:
     camila.say "Сейчас читаю только про младенцев, представляешь?"
 
-# ch/camila/talk.rpy:256
-translate russian camila_talk_books_male_1cdbc980:
-    camila.say "Никогда не думала, что буду изучать режим дневного сна, [lssb_camila.hero_name()]."
-
-# ch/camila/talk.rpy:258
-translate russian camila_talk_books_male_a3572528:
-    camila.say "А ты не такой. Не судишь заранее."
-
-# ch/camila/talk.rpy:259
-translate russian camila_talk_books_male_6568c854:
-    camila.say "Это... одна из вещей, которые мне в тебе нравятся, [lssb_camila.hero_name()]."
-
 # ch/camila/talk.rpy:265
 translate russian camila_talk_people_male_ae3e6b18:
     mike.say "Ты, наверное, встречаешь много интересных людей, Камила."
@@ -25583,10 +25447,6 @@ translate russian camila_talk_people_male_1a4bcc03:
 # ch/camila/talk.rpy:270
 translate russian camila_talk_people_male_4f434b5d:
     camila.say "Редко встречаю кого-то, кто мне действительно нравится."
-
-# ch/camila/talk.rpy:273
-translate russian camila_talk_people_male_540f9397:
-    camila.say "Ты, кстати, в этом списке. Только не зазнавайся, [lssb_camila.hero_name()]."
 
 # ch/camila/talk.rpy:280
 translate russian camila_talk_computers_male_947290e9:
@@ -25612,10 +25472,6 @@ translate russian camila_talk_computers_male_242a400a:
 translate russian camila_talk_computers_male_7e5d6620:
     camila.say "Не думаю, [lssb_camila.hero_name()]!"
 
-# ch/camila/talk.rpy:289
-translate russian camila_talk_computers_male_f3edd205:
-    camila.say "Знаешь что, [lssb_camila.hero_name()]? Свози меня как-нибудь в тир, и я покажу тебе настоящее дело."
-
 # ch/camila/talk.rpy:296
 translate russian camila_talk_music_male_5ade7c35:
     mike.say "Ты слушаешь музыку, Камила?"
@@ -25639,14 +25495,6 @@ translate russian camila_talk_music_male_8d26ca34:
 # ch/camila/talk.rpy:302
 translate russian camila_talk_music_male_ff0afb65:
     camila.say "Обычно я слишком сосредоточена на работе."
-
-# ch/camila/talk.rpy:304
-translate russian camila_talk_music_male_adcc8fa9:
-    camila.say "Ну... малышу, похоже, нравится, когда я напеваю. Так что кое-что есть."
-
-# ch/camila/talk.rpy:307
-translate russian camila_talk_music_male_dd501559:
-    camila.say "Ты и без того меня достаточно отвлекаешь, [lssb_camila.hero_name()]. Ещё и музыка ни к чему."
 
 # ch/camila/talk.rpy:313
 translate russian camila_talk_birthday_male_ae092bd9:
@@ -25672,21 +25520,9 @@ translate russian camila_talk_birthday_male_36788016:
 translate russian camila_talk_birthday_male_1f0755f4:
     camila.say "Была так занята... а ты вспомнил!"
 
-# ch/camila/talk.rpy:321
-translate russian camila_talk_birthday_male_3291ee21:
-    camila.say "В следующем году придётся помнить уже о двух днях рождения. Помоги мне боже, [lssb_camila.hero_name()]."
-
-# ch/camila/talk.rpy:323
-translate russian camila_talk_birthday_male_d29c6b6c:
-    camila.say "Ты так хорошо обо мне заботишься. Я не всегда говорю об этом... но чувствую, [lssb_camila.hero_name()]."
-
 # ch/camila/talk.rpy:325
 translate russian camila_talk_birthday_male_46669825:
     camila.say "Для меня уже много лет никто такого не делал."
-
-# ch/camila/talk.rpy:326
-translate russian camila_talk_birthday_male_1d313575:
-    camila.say "Продолжай в том же духе — и я привыкну."
 
 # ch/camila/talk.rpy:333
 translate russian camila_talk_viktor_3aa962b5:
@@ -25719,14 +25555,6 @@ translate russian camila_talk_viktor_a7c54a68:
 # ch/camila/talk.rpy:340
 translate russian camila_talk_viktor_e6f3173a:
     camila.say "Но однажды поймаю и прижму к стенке!"
-
-# ch/camila/talk.rpy:343
-translate russian camila_talk_viktor_24cf8528:
-    camila.say "Хотя признаю... охотиться за убийцей, когда ждёшь ребёнка, — совсем другое дело."
-
-# ch/camila/talk.rpy:344
-translate russian camila_talk_viktor_7ac1788a:
-    camila.say "Впервые мне важно вернуться домой целой ради кого-то ещё, [lssb_camila.hero_name()]."
 
 # ch/camila/talk.rpy:346
 translate russian camila_talk_viktor_104952f3:
@@ -25799,10 +25627,6 @@ translate russian camila_talk_scars_fe3c7d8b:
 # ch/camila/talk.rpy:380
 translate russian camila_talk_scars_5325a496:
     camila.say "Теперь надо быть осторожнее, да? С ребёнком в животе с медведями не поборешься."
-
-# ch/camila/talk.rpy:383
-translate russian camila_talk_scars_05d72bbb:
-    camila.say "Можешь потрогать, если хочешь. Я... не против. Если это ты, [lssb_camila.hero_name()]."
 
 # ch/camila/talk.rpy:390
 translate russian camila_talk_shark_5f092a61:
@@ -26427,10 +26251,6 @@ translate russian camila_friendly_texts_e7f4b714:
 # ch/camila/texts.rpy:68
 translate russian camila_friendly_texts_824f7d1c:
     camila_nvl "Или у тебя припасено ещё какое-нибудь отличное место?"
-
-# ch/camila/texts.rpy:78
-translate russian camila_flirty_texts_d8806fb1:
-    camila_nvl "Уф... Весь день на бумажной работе, а всё равно набегалась за документами."
 
 # ch/camila/texts.rpy:79
 translate russian camila_flirty_texts_8919d02b:

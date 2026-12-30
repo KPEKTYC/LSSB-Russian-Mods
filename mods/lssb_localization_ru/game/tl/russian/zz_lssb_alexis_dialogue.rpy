@@ -844,10 +844,6 @@ translate russian alexis_propose_male_8b000065:
 translate russian alexis_propose_male_e158f03f:
     alexis.say "Да. Только давай проясним одну вещь, [lssb_alexis.hero_name()]. Не я становлюсь твоей. Ты становишься моим."
 
-# ch/alexis/base.rpy:412
-translate russian alexis_propose_male_739d27a4:
-    alexis.say "Ты мой, [lssb_alexis.hero_name()]. На этот раз навсегда."
-
 # ch/alexis/base.rpy:416
 translate russian alexis_propose_male_88c41c71:
     "Но когда Алексис наконец подаёт какой-то знак, он оказывается совсем не тем, которого я ждал."
@@ -1183,10 +1179,6 @@ translate russian alexis_desire_4_male_42048b0e:
 # ch/alexis/chat.rpy:73
 translate russian alexis_desire_4_male_fb2a8f32:
     alexis.say "Но с тех пор поняла, что это было одним из лучших решений в моей жизни."
-
-# ch/alexis/chat.rpy:75
-translate russian alexis_desire_4_male_66ffd82a:
-    alexis.say "Вот так отдать себя тебе... Лучшее, что я когда-либо делала."
 
 # ch/alexis/chat.rpy:77
 translate russian alexis_desire_4_male_c7e79d6c:
@@ -5243,10 +5235,6 @@ translate russian alexis_event_04_4c740e68:
 # ch/alexis/events.rpy:1291
 translate russian alexis_event_04_f07cb2fc:
     "Не думая об Алексис, я ловлю такси и запрыгиваю внутрь."
-
-# ch/alexis/events.rpy:1292
-translate russian alexis_event_04_ac61594e:
-    "Пусть попросит парня, чей член только что сосала, подвезти её домой."
 
 # ch/alexis/events.rpy:1293
 translate russian alexis_event_04_d81f157e:
@@ -9536,10 +9524,6 @@ translate russian alexis_event_08b_45bccc3f:
 translate russian alexis_event_08b_c7e8b114:
     "Инспектор" "Теперь мы рассматриваем значительное количество других возможных жертв в связи с этим..."
 
-# ch/alexis/events.rpy:2819
-translate russian alexis_event_08b_d892543d:
-    "Я оглядываюсь и удивляюсь, увидев, что его слова были прерваны Алексис, выключившей телевизор."
-
 # ch/alexis/events.rpy:2820
 translate russian alexis_event_08b_9e03e6a5:
     mike.say "Разве ты не хочешь услышать, что он собирается сказать?"
@@ -11679,10 +11663,6 @@ translate russian alexis_event_12_972de969:
 # ch/alexis/events.rpy:3564
 translate russian alexis_event_12_537765f5:
     alexis.say "И я чувствую твой ревнивый взгляд на мне..."
-
-# ch/alexis/events.rpy:3567
-translate russian alexis_event_12_6eadc7ee:
-    alexis.say "Мой [lssb_alexis.hero_name()], вечно наблюдаешь."
 
 # ch/alexis/events.rpy:3573
 translate russian alexis_event_ntr_01_bc590cdb:
@@ -19883,10 +19863,6 @@ translate russian alexis_male_ending_0d2bc749:
 # ch/alexis/events.rpy:6587
 translate russian alexis_male_ending_dd64258c:
     "Я почти вижу, как на него опускается осознание того, что этого не произойдёт."
-
-# ch/alexis/events.rpy:6589
-translate russian alexis_male_ending_f8f4aa21:
-    "Именно тогда на его лице появляется улыбка, и он кивает мне, словно все понимает."
 
 # ch/alexis/events.rpy:6590
 translate russian alexis_male_ending_1b21c7c6:
@@ -30727,10 +30703,6 @@ translate russian alexis_talk_sex_male_7eef0493:
 # ch/alexis/talk.rpy:154
 translate russian alexis_talk_sex_male_5fb3fc24:
     alexis.say "Это больше не оружие, [lssb_alexis.hero_name()]."
-
-# ch/alexis/talk.rpy:155
-translate russian alexis_talk_sex_male_2667e150:
-    alexis.say "Это я отдаю себя тебе и позволяю всё решать."
 
 # ch/alexis/talk.rpy:156
 translate russian alexis_talk_sex_male_20dbb11e:

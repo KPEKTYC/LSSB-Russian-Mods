@@ -76,6 +76,36 @@ init 1009 python:
             alt += ". " + _lssb_npc_label("Traits") + ": " + traits
         return header, fields, traits, header_height, panel_height, attributes, alt
 
+    # 26.12.0: the card's second page, what the person likes and dislikes. Two columns as in the game:
+    # [[(title, [(line, weight, text width, row height)])], ...] and the height of the page.
+    def _lssb_npc_likes(girl):
+        found = girl.factor_profile()
+        left = [s for k in ("shared", "dates") for s in DesireFactors.sections if s[0] == k]
+        right = [s for s in DesireFactors.sections if s[0] not in ("shared", "dates")]
+        columns, tallest = [], 0
+        for sections in (left, right):
+            column, height = [], 0
+            for key, title in sections:
+                if not found.get(key):
+                    continue
+                rows = []
+                title = _lssb_card_text(title)
+                height += _lssb_npc_text_height(title, 180, True) + 10
+                for line, weight in found[key]:
+                    line, width = _lssb_card_text(line), 180 - 17 * abs(weight)
+                    rows.append((line, weight, width, max(20, _lssb_npc_text_height(line, width))))
+                    height += rows[-1][3] + 2
+                column.append((title, rows))
+            columns.append(column)
+            tallest = max(tallest, height)
+        return columns, tallest
+
+    def _lssb_npc_page_alt(girl, details):
+        name = _lssb_person_name(str(girl.name))
+        if _preferences.language == "russian":
+            return ("Назад к карточке: " if details else "Подробнее: ") + name
+        return ("Back to {}'s sheet" if details else "Details about {}").format(name)
+
     # 26.11.0 shows a stat bar's tooltip in a panel that prints its text as it is.
     def _lssb_npc_bar_tooltip(text):
         if not text:
@@ -109,7 +139,12 @@ style lssb_npc_text is default:
 
 screen npc_info(girl, clear=False):
     variant "lssb_npc_card_26_8_0d"
+    default npc_info_page = "sheet"
     $ header, fields, traits, header_height, panel_height, attributes, info_alt = _lssb_npc_information(girl)
+    $ details = npc_info_page == "details"
+    if details:
+        $ likes_columns, likes_height = _lssb_npc_likes(girl)
+        $ panel_height = min(likes_height + 34 + 28, max(140, (520 if persistent.new_ui else 430) - 36*len(attributes)))
     $ text_color = "#ffffff" if clear else gui.text_color
     $ chibi_path = f"gui/id_chibi/{girl.id}.png"
     $ chibi_box = (npc_info_chibi_boxes.get(chibi_path) or npc_info_chibi_boxes.setdefault(chibi_path, tuple(renpy.load_surface(chibi_path).get_bounding_rect()))) if renpy.loadable(chibi_path) else None
@@ -137,44 +172,71 @@ screen npc_info(girl, clear=False):
                 pagekeys True
                 button:
                     style "empty"
-                    action NullAction()
+                    action ToggleLocalVariable("npc_info_page", true_value="details", false_value="sheet")
                     keyboard_focus False
-                    alt info_alt
+                    alt (_lssb_npc_page_alt(girl, details) + ". " + info_alt)
                     xsize 376
-                    vbox:
-                        id "lssb_npc_content"
-                        xsize 376
-                        fixed:
-                            id "lssb_npc_header"
-                            xysize (376, header_height)
-                            if chibi_box:
-                                add Transform(chibi_path, crop=chibi_box, fit="contain", xysize=(84,106))
-                            vbox:
-                                xpos 98
-                                xsize 278
-                                spacing 4
-                                for key, value in header:
-                                    text value id ("lssb_npc_" + key) style "lssb_npc_text" xsize 278 color text_color substitute False alt ""
-                        if fields:
-                            null height 10
-                            vbox:
-                                id "lssb_npc_fields"
-                                xsize 376
-                                spacing 4
-                                for key, label, value, row_height in fields:
-                                    fixed:
-                                        id ("lssb_npc_row_" + key)
-                                        xysize (376, row_height)
-                                        text label id ("lssb_npc_label_" + key) style "lssb_npc_text" font "exo2_bold" xsize 208 color text_color substitute False alt ""
-                                        text value id ("lssb_npc_value_" + key) style "lssb_npc_text" xpos 222 xsize 154 color text_color substitute False alt ""
-                        if traits:
-                            null height 10
-                            vbox:
-                                id "lssb_npc_traits_block"
-                                xsize 376
-                                spacing 4
-                                text _lssb_npc_label("Traits") style "lssb_npc_text" font "exo2_bold" xsize 376 color text_color substitute False alt ""
-                                text traits id "lssb_npc_traits" style "lssb_npc_text" xsize 376 color text_color substitute False alt ""
+                    if details:
+                        vbox:
+                            id "lssb_npc_details"
+                            xsize 376
+                            fixed:
+                                xysize (376, 34)
+                                text ("{b}" + _lssb_person_name(str(girl.name)) + "{/b}") id "lssb_npc_details_name" style "lssb_npc_text" xsize 340 color text_color substitute False alt ""
+                                text "◀" style "filter_title_select_text" size 18 align (1.0, 0.0) alt ""
+                            hbox:
+                                spacing 16
+                                for likes_index, likes_column in enumerate(likes_columns):
+                                    vbox:
+                                        id ("lssb_npc_likes_" + str(likes_index))
+                                        xsize 180
+                                        spacing 2
+                                        for likes_title, likes_rows in likes_column:
+                                            text likes_title style "lssb_npc_text" font "exo2_bold" xsize 180 color text_color substitute False alt ""
+                                            for likes_line, likes_weight, likes_width, likes_row in likes_rows:
+                                                hbox:
+                                                    ysize likes_row
+                                                    spacing 3
+                                                    text likes_line style "lssb_npc_text" xmaximum likes_width color text_color substitute False alt ""
+                                                    for likes_i in range(abs(likes_weight)):
+                                                        add Transform("gui/character_sheet/character_sheet_{}.png".format("O" if likes_weight > 0 else "X"), xysize=(14, 14)) yoffset 3
+                                            null height 4
+                    else:
+                        vbox:
+                            id "lssb_npc_content"
+                            xsize 376
+                            fixed:
+                                id "lssb_npc_header"
+                                xysize (376, header_height)
+                                text "🔍" style "filter_title_select_text" size 18 align (1.0, 0.0) alt ""
+                                if chibi_box:
+                                    add Transform(chibi_path, crop=chibi_box, fit="contain", xysize=(84,106))
+                                vbox:
+                                    xpos 98
+                                    xsize 278
+                                    spacing 4
+                                    for key, value in header:
+                                        text value id ("lssb_npc_" + key) style "lssb_npc_text" xsize 278 color text_color substitute False alt ""
+                            if fields:
+                                null height 10
+                                vbox:
+                                    id "lssb_npc_fields"
+                                    xsize 376
+                                    spacing 4
+                                    for key, label, value, row_height in fields:
+                                        fixed:
+                                            id ("lssb_npc_row_" + key)
+                                            xysize (376, row_height)
+                                            text label id ("lssb_npc_label_" + key) style "lssb_npc_text" font "exo2_bold" xsize 208 color text_color substitute False alt ""
+                                            text value id ("lssb_npc_value_" + key) style "lssb_npc_text" xpos 222 xsize 154 color text_color substitute False alt ""
+                            if traits:
+                                null height 10
+                                vbox:
+                                    id "lssb_npc_traits_block"
+                                    xsize 376
+                                    spacing 4
+                                    text _lssb_npc_label("Traits") style "lssb_npc_text" font "exo2_bold" xsize 376 color text_color substitute False alt ""
+                                    text traits id "lssb_npc_traits" style "lssb_npc_text" xsize 376 color text_color substitute False alt ""
             vbar:
                 id "lssb_npc_scrollbar"
                 value YScrollValue("lssb_npc_scroll")

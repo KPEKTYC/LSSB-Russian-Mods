@@ -764,10 +764,6 @@ translate russian victor_propose_female_6f139d9c:
 translate russian victor_propose_female_4c78b107:
     "Я напрасно жду, что он добавит что-нибудь ещё."
 
-# dlc_breemc/ch/victor/base.rpy:405
-translate russian victor_propose_female_a19ed6c2:
-    "Что-нибудь, что перевернёт всё сказанное с ног на голову и даст мне ответ, который я хочу услышать."
-
 # dlc_breemc/ch/victor/base.rpy:406
 translate russian victor_propose_female_08a77806:
     "Но когда ничего такого не следует, я запихиваю кольцо обратно в карман."
@@ -4704,10 +4700,6 @@ translate russian victor_birthday_date_female_a62557eb:
 translate russian victor_birthday_date_female_62e033a2:
     "Но я вижу, что на самом деле он благодарен мне куда больше."
 
-# dlc_breemc/ch/victor/events.rpy:822
-translate russian victor_birthday_date_female_85c425d7:
-    "Мы отдыхаем, и он долго молчит."
-
 # dlc_breemc/ch/victor/events.rpy:823
 translate russian victor_birthday_date_female_142371c7:
     "Меня так и тянет заполнить тишину болтовнёй."
@@ -5007,10 +4999,6 @@ translate russian victor_birthday_date_female_2d3ffead:
 # dlc_breemc/ch/victor/events.rpy:913
 translate russian victor_birthday_date_female_9673daf1:
     victor.say "Не думаю, [hero.name]."
-
-# dlc_breemc/ch/victor/events.rpy:914
-translate russian victor_birthday_date_female_361ee7ea:
-    victor.say "Есть в моей жизни вещи, которыми я не могу с тобой поделиться."
 
 # dlc_breemc/ch/victor/events.rpy:915
 translate russian victor_birthday_date_female_6f64a132:
@@ -5451,10 +5439,6 @@ translate russian victor_female_event_01_a6d1ba8d:
 # dlc_breemc/ch/victor/events.rpy:1074
 translate russian victor_female_event_01_23c8df37:
     "Меня грубо тащат назад, и от того, кто держит меня в заложницах, я вижу только руки."
-
-# dlc_breemc/ch/victor/events.rpy:1075
-translate russian victor_female_event_01_ec8d52d8:
-    "Одна, в рукаве чёрного костюма, обхватывает мою шею, другая держит передо мной огромный пистолет."
 
 # dlc_breemc/ch/victor/events.rpy:1076
 translate russian victor_female_event_01_7c1f85c2:
@@ -8348,10 +8332,6 @@ translate russian victor_hottub_sex_female_3597be68:
 translate russian victor_hottub_sex_female_63db4380:
     "Приглушённый свет, вино на двоих, ароматические свечи и даже лепестки роз вокруг, для верности!"
 
-# dlc_breemc/ch/victor/fuck.rpy:35
-translate russian victor_hottub_sex_female_ff8d576c:
-    "Добавить к этому женские чары вашей покорной слуги, и как он вообще сможет устоять?"
-
 # dlc_breemc/ch/victor/fuck.rpy:36
 translate russian victor_hottub_sex_female_d94725f5:
     victor.say "Э... [hero.name]..."
@@ -10600,10 +10580,6 @@ translate russian victor_pet_happy_female_8986224a:
 translate russian victor_pet_annoyed_female_527b3de0:
     "Едва услышав моё объяснение, Виктор каменеет лицом."
 
-# dlc_breemc/ch/victor/reactions.rpy:409
-translate russian victor_pet_annoyed_female_426be121:
-    "И я вижу, что он совсем не в восторге от того, что я погладила его по голове."
-
 # dlc_breemc/ch/victor/reactions.rpy:411
 translate russian victor_pet_annoyed_female_b0183817:
     victor.say "Нечестно так делать, [hero.name]..."
@@ -10727,10 +10703,6 @@ translate russian victor_massage_accept_female_57c09a00:
 # dlc_breemc/ch/victor/reactions.rpy:459
 translate russian victor_massage_accept_female_0e55b904:
     victor.say "Отличная мысль, [hero.name]..."
-
-# dlc_breemc/ch/victor/reactions.rpy:460
-translate russian victor_massage_accept_female_901461c0:
-    victor.say "Мне сейчас любая помощь пригодится!"
 
 # dlc_breemc/ch/victor/reactions.rpy:464
 translate russian victor_massage_refuse_female_67562282:

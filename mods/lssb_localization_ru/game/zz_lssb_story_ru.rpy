@@ -354,8 +354,7 @@ screen story_tracker():
                                     else:
 
                                         tooltip ""
-
-                                        action NullAction
+                                        action NullAction()
 
                                 if hasattr(current_story, 'wiki_link') and current_story.wiki_link:
 
@@ -445,8 +444,7 @@ screen story_tracker():
                                                 action [CaptureFocus("spoilers"), SetScreenVariable("spoilers_hints", hints)]
 
                                             else:
-
-                                                action NullAction
+                                                action NullAction()
 
                                                 tooltip ""
 

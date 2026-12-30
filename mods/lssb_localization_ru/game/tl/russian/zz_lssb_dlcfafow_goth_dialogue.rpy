@@ -36,10 +36,6 @@ translate russian goth_harem_event_01_a4336488:
 translate russian goth_harem_event_01_f5b83444:
     "Но Эми, похоже, хочет сразу перейти к делу."
 
-# dlc_fafow/ch/harems/goth/events.rpy:108
-translate russian goth_harem_event_01_1bdc7a71:
-    "Что само по себе довольно интригует."
-
 # dlc_fafow/ch/harems/goth/events.rpy:111
 translate russian goth_harem_event_01_1504e7cc:
     mike.say "Нет, Эми..."
@@ -952,10 +948,6 @@ translate russian goth_harem_event_01_8e77b328_1:
 translate russian goth_harem_event_01_0cba9e18_1:
     "Я чувствую себя как тот Харкер из «Дракулы»."
 
-# dlc_fafow/ch/harems/goth/events.rpy:439
-translate russian goth_harem_event_01_7d4efaeb_1:
-    "Которого невесты-вампирши ведут на погибель!"
-
 # dlc_fafow/ch/harems/goth/events.rpy:440
 translate russian goth_harem_event_01_2ecbe996_1:
     "Ну, Эми и Виолен, конечно, бледноваты, но я уверен, что они не настоящие вампирши!"
@@ -1787,10 +1779,6 @@ translate russian goth_harem_threesome_violaine_fuck_f1ecc9ad_3:
 # dlc_fafow/ch/harems/goth/events.rpy:740
 translate russian goth_harem_threesome_violaine_fuck_3f33bc16_1:
     "На это уходят все мои силы и всё внимание."
-
-# dlc_fafow/ch/harems/goth/events.rpy:742
-translate russian goth_harem_threesome_violaine_fuck_884b6ddf_1:
-    "Но каким-то чудом я успеваю выйти из неё до того, как это случится."
 
 # dlc_fafow/ch/harems/goth/events.rpy:744
 translate russian goth_harem_threesome_violaine_fuck_8d4d67a3_1:
@@ -3436,10 +3424,6 @@ translate russian goth_harem_event_02_e59b5bd2_1:
 translate russian goth_harem_event_02_edb5674f_1:
     "По дороге я не могу перестать гадать, что меня ждёт."
 
-# dlc_fafow/ch/harems/goth/events.rpy:1406
-translate russian goth_harem_event_02_64b06a1d:
-    "Может, этот Винсент окажется мужской версией Виолен."
-
 # dlc_fafow/ch/harems/goth/events.rpy:1407
 translate russian goth_harem_event_02_2972ce3c:
     "Ну, вдруг он вопреки всем ожиданиям окажется здоровенным качком."
@@ -4472,10 +4456,6 @@ translate russian goth_harem_threesome_vincent_fuck_4f890bd3:
 translate russian goth_harem_threesome_vincent_fuck_c8528ca3:
     "И она без предупреждения хватает его за член!"
 
-# dlc_fafow/ch/harems/goth/events.rpy:1796
-translate russian goth_harem_threesome_vincent_fuck_a2c3f81a:
-    "Винсент ахает от неожиданности, а заодно, наверное, и от боли."
-
 # dlc_fafow/ch/harems/goth/events.rpy:1797
 translate russian goth_harem_threesome_vincent_fuck_ea53f806:
     "Но Эми ни на секунду не останавливается."
@@ -4755,10 +4735,6 @@ translate russian goth_harem_event_02_bj_7b9d627d:
 # dlc_fafow/ch/harems/goth/events.rpy:1895
 translate russian goth_harem_event_02_bj_e6db9bbb:
     "Голова Эми будто бы двигается отдельно от остального тела."
-
-# dlc_fafow/ch/harems/goth/events.rpy:1896
-translate russian goth_harem_event_02_bj_e8d502a0:
-    "Всё это время она поднимается и опускается, не переставая скакать на Винсенте."
 
 # dlc_fafow/ch/harems/goth/events.rpy:1897
 translate russian goth_harem_event_02_bj_cfd4d5e1:

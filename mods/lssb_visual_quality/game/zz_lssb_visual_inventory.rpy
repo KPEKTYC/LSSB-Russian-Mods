@@ -194,6 +194,8 @@ screen inventory():
                                         $ insensitive_tooltip = ""
                                         if not is_valid_equip and isinstance(item, Equip):
                                             $ insensitive_tooltip += _lssb_inventory_text("{color=#ddddddcc}Can only be equipped in bedroom{/color}")
+                                        elif not is_valid_consum and isinstance(item, Consumable) and item.coffee and not item.gives_energy:
+                                            $ insensitive_tooltip += _lssb_inventory_text("{color=#ddddddcc}No energy to gain from it now{/color}")
                                         elif not is_valid_consum and isinstance(item, Consumable):
                                             $ insensitive_tooltip += _lssb_inventory_text("{color=#ddddddcc}Need to wait a ")
                                             if (item.frequency_limit):
@@ -285,7 +287,8 @@ screen choose_gift(exc=None):
                             $ t += " ({})".format(n)
                         hbox:
                             xsize 312
-                            button action Return(item):
+                            $ sizes_unknown = item.sizes_unknown(active_girl)
+                            button action (NullAction() if sizes_unknown else Return(item)):
                                 id ("lssb_inventory_item_" + item.id)
                                 style "lssb_inventory_row_button"
                                 xsize 312
@@ -293,7 +296,7 @@ screen choose_gift(exc=None):
                                 has fixed
                                 fit_first "height"
                                 xsize 312
-                                text t id ("lssb_inventory_name_" + item.id) xsize 276 style "lssb_inventory_row_text" yalign 0.5
+                                text t id ("lssb_inventory_name_" + item.id) xsize 276 style "lssb_inventory_row_text" color ("#a3c6d0" if sizes_unknown else "#ffffff") yalign 0.5
                                 text item.icon id ("lssb_inventory_icon_" + item.id) align (1.0, 0.5) style "inventory_items_text_icon"
                 vbar value YScrollValue("inventory_vp") left_bar "gui/inv/vertical_idle_bar.png" thumb "gui/inv/vertical_idle_thumb.png" right_bar "gui/inv/vertical_idle_bar.png" xmaximum 12 ymaximum (inventory_panel_height - 86) xpos 332 ypos 70 unscrollable "hide" alt "scroll "
         fixed:

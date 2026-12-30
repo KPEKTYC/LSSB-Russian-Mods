@@ -136,10 +136,6 @@ translate russian home_harem_sixsome_intro_dee1340f:
 translate russian home_harem_sixsome_intro_36c3bd4f:
     "Они меня раздевают!"
 
-# ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:82
-translate russian home_harem_sixsome_intro_98189289:
-    "Я едва успеваю уследить, чьи руки где, пока они стягивают с меня одежду."
-
 # ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:83
 translate russian home_harem_sixsome_intro_3ea0e4ed:
     "И времени на это уходит немного: на мне и так не слишком много всего."
@@ -1060,10 +1056,6 @@ translate russian home_harem_sixsome_sex_bree_74f25c59:
 translate russian home_harem_sixsome_sex_bree_17d02877:
     "Кажется, с каждым толчком [lssb_homefive.bree_name()] становится всё беспомощнее."
 
-# ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:544
-translate russian home_harem_sixsome_sex_bree_b002cb6f:
-    "Думаю, без опоры на диван она бы уже свалилась на пол!"
-
 # ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:545
 translate russian home_harem_sixsome_sex_bree_a8e7481f:
     "И сейчас в этом отношении ей достанется ещё больше."
@@ -1123,10 +1115,6 @@ translate russian home_harem_sixsome_sex_bree_25bed5cc:
 # ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:571
 translate russian home_harem_sixsome_sex_bree_b1809345:
     "Я больше не теряю времени: пусть [lssb_homefive.bree_name()] почувствует, как сильно я сейчас её хочу."
-
-# ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:572
-translate russian home_harem_sixsome_sex_bree_48930c03:
-    "Одного быстрого движения тазом хватает, чтобы она всё поняла о моих намерениях."
 
 # ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:573
 translate russian home_harem_sixsome_sex_bree_d832d643:
@@ -1620,10 +1608,6 @@ translate russian home_harem_sixsome_sex_lexi_c30711aa:
 translate russian home_harem_sixsome_sex_minami_9e334eb4:
     "Думаю, я уже знал, что из всех девушек выберу Минами."
 
-# ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:751
-translate russian home_harem_sixsome_sex_minami_13dcf0f9:
-    "И, судя по её лицу, когда я направляюсь к ней, она тоже это знала!"
-
 # ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:753
 translate russian home_harem_sixsome_sex_minami_4993f5cf:
     "Она такая миниатюрная и милая: столько озорства в одном небольшом соблазнительном теле."
@@ -2111,10 +2095,6 @@ translate russian home_harem_sixsome_sex_samantha_b0a6785b:
 # ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:936
 translate russian home_harem_sixsome_sex_samantha_6cee5c87:
     "И, возможно, именно эта связь ведёт меня прямо к киске Сэм."
-
-# ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:937
-translate russian home_harem_sixsome_sex_samantha_ebd1636d:
-    "Серьёзно, она словно держит меня во власти собственного притяжения!"
 
 # ch/harems/home/events/home_harem_bree_lexi_minami_samantha_sasha.rpy:938
 translate russian home_harem_sixsome_sex_samantha_07f8d054:

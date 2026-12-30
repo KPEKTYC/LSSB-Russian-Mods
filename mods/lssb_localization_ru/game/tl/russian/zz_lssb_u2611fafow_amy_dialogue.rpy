@@ -1,16 +1,8 @@
 # Game update 26.11: fafow, amy. Native identifiers; translation only.
 
-# dlc_fafow/ch/amy/base.rpy:39
-translate russian amy_greet_6eb30c6f:
-    amy.say "Пока ты не спросил: да, я ем. Постоянно."
-
 # dlc_fafow/ch/amy/base.rpy:42
 translate russian amy_greet_71cabd2f:
     "[amy.name] наклоняется ближе, чтобы никто больше не услышал."
-
-# dlc_fafow/ch/amy/base.rpy:44
-translate russian amy_greet_a1475499:
-    amy.say "Я всё ещё твоя. Просто не на людях, ладно?"
 
 # dlc_fafow/ch/amy/base.rpy:54
 translate russian amy_greet_dialogues_male_9f4ccdd3:
@@ -51,18 +43,6 @@ translate russian amy_bye_e7aa0c77:
 # dlc_fafow/ch/amy/base.rpy:109
 translate russian amy_bye_5093b7fd:
     amy.say "Встречаюсь с ребятами в пабе. Мне, правда, только газировку. Пока."
-
-# dlc_fafow/ch/amy/base.rpy:119
-translate russian amy_bye_df7d108f:
-    amy.say "Ладно, это книжка для будущих мам. Не смейся."
-
-# dlc_fafow/ch/amy/base.rpy:123
-translate russian amy_bye_ed5987f3:
-    amy.say "Найди меня потом. Я буду та, что в чёрном. Ладно, там все в чёрном."
-
-# dlc_fafow/ch/amy/base.rpy:127
-translate russian amy_bye_d333c4a3:
-    amy.say "Аккуратно. Йога для беременных тоже считается, ясно?"
 
 # dlc_fafow/ch/amy/base.rpy:168
 translate russian amy_kiss_49daaa25:
@@ -260,10 +240,6 @@ translate russian amy_propose_male_3f03e3b5:
 translate russian amy_propose_male_ef4d7368:
     amy.say "А я чуть в обморок не упала, когда увидела кольцо!"
 
-# dlc_fafow/ch/amy/base.rpy:400
-translate russian amy_propose_male_fe2da090:
-    amy.say "Я, и вдруг помолвлена. Девушка, которая чуть не уехала на поезде, лишь бы сбежать от тебя."
-
 # dlc_fafow/ch/amy/base.rpy:403
 translate russian amy_propose_male_e2c0e0f0:
     "Мне тоже. Только руки до сих пор трясутся, а колено мокрое от земли."
@@ -359,10 +335,6 @@ translate russian amy_ask_date_alone_male_f933e72e:
 # dlc_fafow/ch/amy/base.rpy:519
 translate russian amy_ask_date_alone_male_929f2bd7:
     amy.say "Тебе не обязательно спрашивать, знаешь ли. Просто скажи куда."
-
-# dlc_fafow/ch/amy/base.rpy:521
-translate russian amy_ask_date_alone_male_dec58ea6:
-    amy.say "Желательно куда-нибудь, где темно. Шучу. Типа того."
 
 # dlc_fafow/ch/amy/base.rpy:529
 translate russian amy_ask_date_amy_kleio_9c473fc0:
@@ -464,14 +436,6 @@ translate russian amy_desire_0_male_eea6d96b:
 translate russian amy_desire_0_male_cf309dda:
     mike.say "Так и есть, [amy.callname]. Надолго ты там не задержишься."
 
-# dlc_fafow/ch/amy/chat.rpy:20
-translate russian amy_desire_0_male_fa1e508c:
-    amy.say "Хотя с моделью, наверное, придётся повременить. Разве что им нужна девушка, чтобы рекламировать джинсы для беременных."
-
-# dlc_fafow/ch/amy/chat.rpy:22
-translate russian amy_desire_0_male_682977a6:
-    amy.say "Когда это говоришь ты, это правда западает в душу."
-
 # dlc_fafow/ch/amy/chat.rpy:24
 translate russian amy_desire_0_male_86d6c84b:
     amy.say "Ты единственный, кто вообще говорит мне такое, знаешь?"
@@ -483,10 +447,6 @@ translate russian amy_desire_0_male_78c17838:
 # dlc_fafow/ch/amy/chat.rpy:30
 translate russian amy_desire_0_male_7c16f8ad:
     mike.say "В торговле нет ничего плохого, [amy.callname]. Не смотри на неё свысока."
-
-# dlc_fafow/ch/amy/chat.rpy:40
-translate russian amy_desire_0_male_de94d41c:
-    amy.say "Табуретку? Полегче, [hero.name]. Мне можно ненавидеть свою работу."
 
 # dlc_fafow/ch/amy/chat.rpy:42
 translate russian amy_desire_0_male_d77fab02:
@@ -500,10 +460,6 @@ translate russian amy_desire_0_male_2e3dde1d:
 translate russian amy_desire_0_male_fedfea78:
     amy.say "...Ладно. Перестану ныть."
 
-# dlc_fafow/ch/amy/chat.rpy:48
-translate russian amy_desire_0_male_8ccc820c:
-    amy.say "Свысока? Мне просто скучно, вот и всё. Скучно до одури."
-
 # dlc_fafow/ch/amy/chat.rpy:50
 translate russian amy_desire_0_male_199b0d8d:
     mike.say "Шон всё твердит, что без тебя в магазине он бы пропал, [amy.callname]."
@@ -516,10 +472,6 @@ translate russian amy_desire_0_male_84279833:
 translate russian amy_desire_0_male_24b79267:
     amy.say "Тогда пусть [shawn.name] сам расставляет товар по своим чёртовым полкам."
 
-# dlc_fafow/ch/amy/chat.rpy:57
-translate russian amy_desire_0_male_6b57d2b5:
-    amy.say "Может, он и прав. У меня лучше получается, когда мне говорят, что делать."
-
 # dlc_fafow/ch/amy/chat.rpy:68
 translate russian amy_desire_1_male_599ef3c2:
     mike.say "Бросить? Ни за что! Готика — это так горячо. Можно говорить «горячо»? Это горячо. Не бросай!"
@@ -531,14 +483,6 @@ translate russian amy_desire_1_male_66d23c79:
 # dlc_fafow/ch/amy/chat.rpy:72
 translate russian amy_desire_1_male_441614a3:
     mike.say "Пусть болтают."
-
-# dlc_fafow/ch/amy/chat.rpy:80
-translate russian amy_desire_1_male_383db748:
-    amy.say "Даже с животом? Вот и славно. Потому что менять ботинки на кроссовки я не собираюсь."
-
-# dlc_fafow/ch/amy/chat.rpy:82
-translate russian amy_desire_1_male_d86ebb28:
-    amy.say "Ты ни разу не попросил меня сбавить обороты. Я заметила."
 
 # dlc_fafow/ch/amy/chat.rpy:86
 translate russian amy_desire_1_male_9df42994:
@@ -559,10 +503,6 @@ translate russian amy_desire_1_male_98e63e94:
 # dlc_fafow/ch/amy/chat.rpy:100
 translate russian amy_desire_1_male_ab85e16e:
     amy.say "...Наверное, могу что-нибудь попробовать. Если это ради тебя."
-
-# dlc_fafow/ch/amy/chat.rpy:102
-translate russian amy_desire_1_male_41641206:
-    amy.say "Это не костюм, который я снимаю на ночь, [hero.name]. Ты же знаешь."
 
 # dlc_fafow/ch/amy/chat.rpy:106
 translate russian amy_desire_1_male_552f50b7:
@@ -596,10 +536,6 @@ translate russian amy_desire_2_male_15c7de2e:
 translate russian amy_desire_2_male_3b6b6f46:
     mike.say "Безумные мысли оставь на после смены, [amy.callname]."
 
-# dlc_fafow/ch/amy/chat.rpy:147
-translate russian amy_desire_2_male_5313a1a8:
-    amy.say "Инструкция? Мило. Я тебе в неё целую главу напишу, [hero.name]."
-
 # dlc_fafow/ch/amy/chat.rpy:149
 translate russian amy_desire_2_male_b3b2d8e1:
     amy.say "После смены? Ты бы столько не вытерпел, [hero.name]."
@@ -623,10 +559,6 @@ translate russian amy_desire_2_male_a2d9c5d5:
 # dlc_fafow/ch/amy/chat.rpy:162
 translate russian amy_desire_2_male_11ea389c:
     mike.say "Хватит об этом думать. В следующий раз позвони мне, [amy.callname], и я сделаю это по-настоящему."
-
-# dlc_fafow/ch/amy/chat.rpy:171
-translate russian amy_desire_2_male_6492a203:
-    amy.say "Тогда я напишу тебе, как только смена начнёт тянуться, господин."
 
 # dlc_fafow/ch/amy/chat.rpy:173
 translate russian amy_desire_2_male_424cd949:
@@ -688,10 +620,6 @@ translate russian amy_desire_3_male_bb9ff1b7:
 translate russian amy_desire_3_male_0302ee41:
     mike.say "Я всё читаю по твоему лицу. И мысли там довольно грязные."
 
-# dlc_fafow/ch/amy/chat.rpy:242
-translate russian amy_desire_3_male_07aeadcd:
-    amy.say "И захвати чего-нибудь пожевать. Гремлин вечно голодный."
-
 # dlc_fafow/ch/amy/chat.rpy:244
 translate russian amy_desire_3_male_2efca01c:
     amy.say "Приятно, что с тобой не нужно ничего просить."
@@ -711,14 +639,6 @@ translate russian amy_desire_3_male_d888248b:
 # dlc_fafow/ch/amy/chat.rpy:260
 translate russian amy_desire_3_male_2ad28bfc:
     amy.say "Удачи с этим, [hero.name]. Так и быть, дам тебе попробовать."
-
-# dlc_fafow/ch/amy/chat.rpy:262
-translate russian amy_desire_3_male_309d9b45:
-    amy.say "Скажи, что надеть, и я это надену, господин."
-
-# dlc_fafow/ch/amy/chat.rpy:264
-translate russian amy_desire_3_male_afbef43f:
-    amy.say "Ладно. Решать тогда тебе. Опять."
 
 # dlc_fafow/ch/amy/chat.rpy:275
 translate russian amy_desire_4_male_b2897748:
@@ -768,10 +688,6 @@ translate russian amy_desire_4_male_d3591eb0:
 translate russian amy_desire_4_male_422b620d:
     mike.say "Терпение, [amy.callname]. Получишь, когда я решу тебе это дать."
 
-# dlc_fafow/ch/amy/chat.rpy:332
-translate russian amy_desire_4_male_a2b4381d:
-    amy.say "Я буду ждать сколько скажешь, господин. Только не заставляй меня умолять. Или заставляй."
-
 # dlc_fafow/ch/amy/chat.rpy:334
 translate russian amy_desire_4_male_6f5f39d8:
     amy.say "Ты злой, знаешь? Мне нравится."
@@ -792,10 +708,6 @@ translate russian amy_desire_5_male_7505b91c:
 translate russian amy_desire_5_male_f3dbafea:
     mike.say "Будь готова к моему приходу, [amy.callname]. Я возьму то, что хочу."
 
-# dlc_fafow/ch/amy/chat.rpy:369
-translate russian amy_desire_5_male_59f356ec:
-    amy.say "Ну, ждать буду на диване. На коленях сейчас стоять не так-то просто."
-
 # dlc_fafow/ch/amy/chat.rpy:371
 translate russian amy_desire_5_male_62954acf:
     amy.say "На коленях у двери, если ты хочешь меня там видеть."
@@ -812,10 +724,6 @@ translate russian amy_desire_5_male_28c1b0fc:
 translate russian amy_desire_5_male_3317a716:
     mike.say "Уже еду. Чего бы ты ни захотела, когда я приеду, — всё твоё."
 
-# dlc_fafow/ch/amy/chat.rpy:388
-translate russian amy_desire_5_male_467640dc:
-    amy.say "Всё, что захочу? Смело. И кто кем сегодня командует?"
-
 # dlc_fafow/ch/amy/chat.rpy:390
 translate russian amy_desire_5_male_a3aa396f:
     amy.say "Посмотри на себя, весь горишь. Осторожнее, я ведь могу к этому привыкнуть."
@@ -827,10 +735,6 @@ translate russian amy_desire_5_male_65a3d0d8:
 # dlc_fafow/ch/amy/chat.rpy:397
 translate russian amy_desire_5_male_ab5ec0f5:
     mike.say "Запомни эту мысль. Я уже еду."
-
-# dlc_fafow/ch/amy/chat.rpy:406
-translate russian amy_desire_5_male_65f72762:
-    amy.say "Ладно, осталось, типа, три позы, которые ещё работают. Какая-нибудь тебе понравится."
 
 # dlc_fafow/ch/amy/chat.rpy:408
 translate russian amy_desire_5_male_fd6b3960:
@@ -880,10 +784,6 @@ translate russian amy_love_0_male_bc427fc2:
 translate russian amy_love_0_male_3b2af85b:
     mike.say "Я тоже. В тот день, когда ты туда устроилась, магазин стал куда интереснее."
 
-# dlc_fafow/ch/amy/chat.rpy:464
-translate russian amy_love_0_male_b14fb0e9:
-    amy.say "И к слову? Я рада, что так и не села на тот поезд."
-
 # dlc_fafow/ch/amy/chat.rpy:466
 translate russian amy_love_0_male_99330619:
     amy.say "Лучшее в моей смене — когда заходишь ты."
@@ -899,10 +799,6 @@ translate russian amy_love_0_male_815b0d19:
 # dlc_fafow/ch/amy/chat.rpy:474
 translate russian amy_love_0_male_6d9f05a1:
     mike.say "Мне нравится, когда меня обслуживаешь ты, [amy.callname]. Я бы к этому привык, хоть на целый день."
-
-# dlc_fafow/ch/amy/chat.rpy:482
-translate russian amy_love_0_male_fd21edb3:
-    amy.say "Прислуживать тебе — теперь, считай, моё основное занятие, господин."
 
 # dlc_fafow/ch/amy/chat.rpy:492
 translate russian amy_love_1_male_e03cc212:
@@ -944,10 +840,6 @@ translate russian amy_love_1_male_f0961f08:
 translate russian amy_love_1_male_b06029e4:
     mike.say "Да. Ты давно это поняла."
 
-# dlc_fafow/ch/amy/chat.rpy:536
-translate russian amy_love_1_male_9ed3e593:
-    amy.say "Ладно, может, больше чем друзьями. Только не раздувай из этого историю."
-
 # dlc_fafow/ch/amy/chat.rpy:546
 translate russian amy_love_2_male_6f72e2f5:
     mike.say "Ещё бы! Я всё время о тебе думаю! А когда ты говоришь, я просто делаю. Всё, что скажешь. Как пёс. Крутой пёс!"
@@ -955,18 +847,6 @@ translate russian amy_love_2_male_6f72e2f5:
 # dlc_fafow/ch/amy/chat.rpy:549
 translate russian amy_love_2_male_428b6402:
     mike.say "Когда ты зовёшь, [amy.callname], я прибегаю. Каждый раз."
-
-# dlc_fafow/ch/amy/chat.rpy:557
-translate russian amy_love_2_male_e25b4d75:
-    amy.say "Как пёс? Вообще-то это должна быть моя реплика."
-
-# dlc_fafow/ch/amy/chat.rpy:559
-translate russian amy_love_2_male_d1f21271:
-    amy.say "Прибегаешь, да? Забавно. Я думала, это моя работа."
-
-# dlc_fafow/ch/amy/chat.rpy:561
-translate russian amy_love_2_male_d3a663ff:
-    amy.say "Бежишь исполнять? Осторожнее, а то придётся поменяться ошейниками."
 
 # dlc_fafow/ch/amy/chat.rpy:565
 translate russian amy_love_2_male_e81e3ecc:
@@ -1004,14 +884,6 @@ translate russian amy_love_2_male_ee902740:
 translate russian amy_love_2_male_0a8bc0ae:
     mike.say "Больше того. Я хочу, чтобы ты была у меня на виду, [amy.callname]."
 
-# dlc_fafow/ch/amy/chat.rpy:599
-translate russian amy_love_2_male_9c83e9dd:
-    amy.say "Ну, теперь ты всегда знаешь, где я. Там, где ближайший туалет."
-
-# dlc_fafow/ch/amy/chat.rpy:601
-translate russian amy_love_2_male_bcc3a495:
-    amy.say "Ты всегда будешь знать, где я, господин. Там, куда ты меня поставил."
-
 # dlc_fafow/ch/amy/chat.rpy:611
 translate russian amy_love_3_male_5f7a9f43:
     mike.say "Мне всегда было интересно, что бы ты со мной сделала! Я кучу раз об этом думал! В меру. Средненькую кучу."
@@ -1032,18 +904,6 @@ translate russian amy_love_3_male_1d2fbcfa:
 translate russian amy_love_3_male_c72148eb:
     mike.say "У меня то же самое. Теперь я могу говорить тебе, как сильно тебя хочу, [amy.callname]. Когда захочу."
 
-# dlc_fafow/ch/amy/chat.rpy:637
-translate russian amy_love_3_male_0e2d62e0:
-    amy.say "Например, как этот ребёнок пугает меня до чёртиков. И как сильно меня радует."
-
-# dlc_fafow/ch/amy/chat.rpy:639
-translate russian amy_love_3_male_c48a7cb4:
-    amy.say "Я однажды пыталась от этого сбежать. Хватит бегать, [hero.name]."
-
-# dlc_fafow/ch/amy/chat.rpy:641
-translate russian amy_love_3_male_547ebafb:
-    amy.say "Даже о страшном. Ладно, особенно о страшном."
-
 # dlc_fafow/ch/amy/chat.rpy:645
 translate russian amy_love_3_male_29b859f4:
     mike.say "Я тоже! Хочу, чтобы ты была только моей! Хочу вылепить тебя! Как глину! Сексуальную глину!"
@@ -1051,10 +911,6 @@ translate russian amy_love_3_male_29b859f4:
 # dlc_fafow/ch/amy/chat.rpy:648
 translate russian amy_love_3_male_b17b39dd:
     mike.say "Хорошо. Потому что ты моя, [amy.callname], и я вылеплю тебя такой, какой захочу."
-
-# dlc_fafow/ch/amy/chat.rpy:656
-translate russian amy_love_3_male_10e9f8c9:
-    amy.say "Я и так твоя, господин. Вся целиком."
 
 # dlc_fafow/ch/amy/chat.rpy:667
 translate russian amy_love_4_male_b39fd49c:
@@ -1064,10 +920,6 @@ translate russian amy_love_4_male_b39fd49c:
 translate russian amy_love_4_male_dc538365:
     mike.say "Это была не случайность, [amy.callname]. Тебе был нужен кто-то, кто возьмёт поводья в свои руки."
 
-# dlc_fafow/ch/amy/chat.rpy:679
-translate russian amy_love_4_male_e47f93b7:
-    amy.say "Держи их крепче, господин. Я не буду вырываться."
-
 # dlc_fafow/ch/amy/chat.rpy:683
 translate russian amy_love_4_male_b1d909ee:
     mike.say "Судьба! Точно! Ты такая сильная! Ты бы меня, наверное, на руках донесла. Донесла бы? Не отвечай."
@@ -1076,10 +928,6 @@ translate russian amy_love_4_male_b1d909ee:
 translate russian amy_love_4_male_3ddcd192:
     mike.say "Что-то в тебе меня притянуло. Эта твоя сила."
 
-# dlc_fafow/ch/amy/chat.rpy:693
-translate russian amy_love_4_male_b12e3652:
-    amy.say "Сила? Рядом с тобой я складываюсь, как садовый стульчик."
-
 # dlc_fafow/ch/amy/chat.rpy:697
 translate russian amy_love_4_male_54cd59c3:
     mike.say "Пара? Просто пара? Я хочу быть больше, чем пара! Я хочу быть целым комплектом!"
@@ -1087,14 +935,6 @@ translate russian amy_love_4_male_54cd59c3:
 # dlc_fafow/ch/amy/chat.rpy:700
 translate russian amy_love_4_male_9a8f3872:
     mike.say "Пара? Мы гораздо больше, чем пара, [amy.callname]."
-
-# dlc_fafow/ch/amy/chat.rpy:708
-translate russian amy_love_4_male_f2255d13:
-    amy.say "Мы теперь практически семья. Кто это вообще допустил?"
-
-# dlc_fafow/ch/amy/chat.rpy:710
-translate russian amy_love_4_male_eec23654:
-    amy.say "Без ума настолько, что даже остаюсь. А оставаться — это не совсем моё."
 
 # dlc_fafow/ch/amy/chat.rpy:714
 translate russian amy_love_4_male_277ff2b3:
@@ -1108,10 +948,6 @@ translate russian amy_love_4_male_6f55fb53:
 translate russian amy_love_4_male_c7a4a408:
     amy.say "...Прости. Вышло грубо. Но мы ведь пара."
 
-# dlc_fafow/ch/amy/chat.rpy:727
-translate russian amy_love_4_male_77e839a7:
-    amy.say "Мы пара, [hero.name]. Смирись."
-
 # dlc_fafow/ch/amy/chat.rpy:738
 translate russian amy_love_5_male_da90d7a4:
     mike.say "Ты меня любишь? Меня? Я тоже тебя люблю! Так сильно! Я хотел сказать первым, у меня целая речь была!"
@@ -1119,14 +955,6 @@ translate russian amy_love_5_male_da90d7a4:
 # dlc_fafow/ch/amy/chat.rpy:742
 translate russian amy_love_5_male_9ac5b848:
     mike.say "Я знаю, [amy.callname]."
-
-# dlc_fafow/ch/amy/chat.rpy:751
-translate russian amy_love_5_male_7391d043:
-    amy.say "Гремлин, кстати, тоже услышал. Только что толкнулся."
-
-# dlc_fafow/ch/amy/chat.rpy:753
-translate russian amy_love_5_male_27367ca4:
-    amy.say "И в этот раз я не сбегу. Обещаю."
 
 # dlc_fafow/ch/amy/chat.rpy:757
 translate russian amy_love_5_male_30eb0cfe:
@@ -1167,10 +995,6 @@ translate russian amy_love_5_male_152af768:
 # dlc_fafow/ch/amy/chat.rpy:795
 translate russian amy_love_5_male_f6d5e440:
     mike.say "Конечно, любишь. Я хорошо тебя выдрессировал, [amy.callname]."
-
-# dlc_fafow/ch/amy/chat.rpy:804
-translate russian amy_love_5_male_f84e451c:
-    amy.say "Твоя лучшая ученица, господин. И единственная."
 
 # dlc_fafow/ch/amy/chat.rpy:812
 translate russian amy_good_sweet_talk_male_70bfa70a:
@@ -1444,10 +1268,6 @@ translate russian amy_come_on_sex_male_1718578e:
 translate russian amy_come_on_sex_male_f0ac79c3:
     "Эми и правда начинает кончать!"
 
-# dlc_fafow/ch/amy/come_on.rpy:212
-translate russian amy_come_on_sex_male_b8079a06:
-    "Но мне это стоило таких усилий, что я тоже вот-вот сорвусь."
-
 # dlc_fafow/ch/amy/come_on.rpy:215
 translate russian amy_come_on_sex_male_53b613a7:
     "Я чуть не забываю выйти из неё, пока не поздно."
@@ -1563,10 +1383,6 @@ translate russian amy_come_on_sex_male_f0473844:
 # dlc_fafow/ch/amy/come_on.rpy:282
 translate russian amy_come_on_sex_male_87e6506e:
     "Только кончив, я понимаю, что сейчас произошло."
-
-# dlc_fafow/ch/amy/come_on.rpy:287
-translate russian amy_come_on_sex_male_db73c7d2:
-    "Я скатываюсь с неё, радуясь импланту, о котором она не знает."
 
 # dlc_fafow/ch/amy/come_on.rpy:289
 translate russian amy_come_on_sex_male_2363e8d2:
@@ -2948,10 +2764,6 @@ translate russian amy_come_on_sex_restroom_male_go_4a4cdd87:
 translate russian amy_come_on_sex_restroom_male_go_d143e869:
     "Я уже слишком близок, чтобы выйти, и пока до меня доходит, я уже кончаю глубоко в неё."
 
-# dlc_fafow/ch/amy/come_on.rpy:1418
-translate russian amy_come_on_sex_restroom_male_go_a3ba512c:
-    amy.say "О. О, это, эм. С этим ещё разбираться и разбираться."
-
 # dlc_fafow/ch/amy/come_on.rpy:1422
 translate russian amy_come_on_sex_restroom_male_go_554c6413:
     "Потом мы по одному выскальзываем из кабинки и протискиваемся обратно мимо очереди."
@@ -2988,10 +2800,6 @@ translate russian amy_come_on_sex_alley_male_ask_d5451dc4:
 translate russian amy_come_on_sex_alley_male_ask_4f8dc6e0:
     "Она улыбается понимающе и с иронией."
 
-# dlc_fafow/ch/amy/come_on.rpy:1447
-translate russian amy_come_on_sex_alley_male_ace06bb0:
-    amy.say "Никого вокруг. Ровно столько никого, что кто-нибудь может появиться в любую секунду."
-
 # dlc_fafow/ch/amy/come_on.rpy:1448
 translate russian amy_come_on_sex_alley_male_ce83010c:
     amy.say "Вот это самое то. Не даёт девушке расслабиться."
@@ -3020,10 +2828,6 @@ translate russian amy_come_on_sex_alley_male_go_3c54a924:
 translate russian amy_street_blowjob_41fcf681:
     "На полпути к дому Эми останавливается посреди тротуара и хватает меня обеими руками за рубашку."
 
-# dlc_fafow/ch/amy/come_on.rpy:1482
-translate russian amy_street_blowjob_ace06bb0:
-    amy.say "Никого вокруг. Ровно столько никого, что кто-нибудь может появиться в любую секунду."
-
 # dlc_fafow/ch/amy/come_on.rpy:1492
 translate russian amy_street_blowjob_7229839b:
     amy.say "Ну ты и придурок, молодец!"
@@ -3048,10 +2852,6 @@ translate russian amy_bj_street_sex_c4906867:
 translate russian amy_bj_street_sex_3c11589d:
     "Прежде чем продолжить, она замирает, держа меня в руке, и медленно, демонстративно оглядывает переулок."
 
-# dlc_fafow/ch/amy/come_on.rpy:1529
-translate russian amy_bj_street_sex_d66ab6c1:
-    amy.say "Откроется та дверь — хлопаешь меня по плечу, и мы просто двое, вышедшие подышать воздухом. Понял?"
-
 # dlc_fafow/ch/amy/come_on.rpy:1531
 translate russian amy_bj_street_sex_7998e06e:
     amy.say "Боже, представь их лица. Какой-нибудь бедолага-бармен выносит мусор, а за его баками местная готка вовсю отрывается."
@@ -3060,17 +2860,9 @@ translate russian amy_bj_street_sex_7998e06e:
 translate russian amy_bj_street_sex_d348cde4:
     "Прежде чем продолжить, она замирает, держа меня в руке, и медленно, демонстративно оглядывает улицу в обе стороны."
 
-# dlc_fafow/ch/amy/come_on.rpy:1535
-translate russian amy_bj_street_sex_1e5d508e:
-    amy.say "Кто-нибудь выйдет из-за того угла — хлопаешь меня по плечу, и мы просто двое, ждущие такси. Понял?"
-
 # dlc_fafow/ch/amy/come_on.rpy:1537
 translate russian amy_bj_street_sex_86ae7af4:
     amy.say "Боже, представь их лица. Какой-нибудь бедолага с собакой заворачивает за угол, а на скамейке местная готка вовсю отрывается."
-
-# dlc_fafow/ch/amy/come_on.rpy:1545
-translate russian amy_bj_street_sex_6e8cfdce:
-    amy.say "И чтоб ты знал: я делаю это, потому что сама хочу."
 
 # dlc_fafow/ch/amy/come_on.rpy:1547
 translate russian amy_bj_street_sex_25b6ab1f:
@@ -3120,10 +2912,6 @@ translate russian amy_bj_street_sex_484e9ea0:
 translate russian amy_bj_street_sex_bb2d42c1:
     "Но вместо того чтобы остановиться, она отстраняется ровно настолько, чтобы прошептать что-то, касаясь меня губами, и косится в сторону парочки."
 
-# dlc_fafow/ch/amy/come_on.rpy:1601
-translate russian amy_bj_street_sex_ed58732a:
-    amy.say "Расслабься. Сделай скучающее лицо, уткнись в телефон. Самую твёрдую часть я беру на себя."
-
 # dlc_fafow/ch/amy/come_on.rpy:1603
 translate russian amy_bj_street_sex_33af1ad3:
     "Так я и делаю: сижу с самым невинным видом, какой только могу изобразить, а она, пригнувшись за мусорным контейнером, продолжает своё дело."
@@ -3144,10 +2932,6 @@ translate russian amy_bj_street_sex_5df71ba4:
 translate russian amy_bj_street_sex_026e92ad:
     "Но если я сейчас кончу, нужно сделать выбор."
 
-# dlc_fafow/ch/amy/come_on.rpy:1644
-translate russian amy_bj_street_sex_4b42d3c7:
-    amy.say "Видишь? Тише мыши. Никто там и не знает, какая грязь только что творилась за их баром."
-
 # dlc_fafow/ch/amy/come_on.rpy:1654
 translate russian amy_bj_street_sex_c86fbcc4:
     "В самый последний момент я вынимаю член изо рта Эми."
@@ -3155,22 +2939,6 @@ translate russian amy_bj_street_sex_c86fbcc4:
 # dlc_fafow/ch/amy/come_on.rpy:1672
 translate russian amy_bj_street_sex_59fbfe0e:
     "Она на миг замирает, давая мне полюбоваться, и прекрасно понимает: любой, кто выйдет сейчас из той двери, увидит то ещё зрелище."
-
-# dlc_fafow/ch/amy/come_on.rpy:1682
-translate russian amy_bj_street_sex_b5645edb:
-    amy.say "Ты разукрасил меня посреди переулка. Смело."
-
-# dlc_fafow/ch/amy/come_on.rpy:1683
-translate russian amy_bj_street_sex_737774a2:
-    amy.say "Придётся привести себя в порядок, пока кто-нибудь не вынес мусор, но... оно того стоило. Ещё как стоило."
-
-# dlc_fafow/ch/amy/come_on.rpy:1685
-translate russian amy_bj_street_sex_f7bd9f0d:
-    amy.say "Ты разукрасил меня посреди улицы. Смело."
-
-# dlc_fafow/ch/amy/come_on.rpy:1686
-translate russian amy_bj_street_sex_b4815704:
-    amy.say "Придётся привести себя в порядок, пока кто-нибудь не прошёл мимо, но... оно того стоило. Ещё как стоило."
 
 # dlc_fafow/ch/amy/come_on.rpy:1692
 translate russian amy_bj_street_sex_ce4ad0fc:
@@ -3232,14 +3000,6 @@ translate russian amy_warn_condom_d740890f:
 translate russian amy_warn_condom_98de8229:
     "Я замираю и жду, когда она скажет."
 
-# dlc_fafow/ch/amy/condom.rpy:57
-translate russian amy_warn_condom_36aa17e9:
-    amy.say "Нет резинки — нет любви, [hero.name]. Мои правила."
-
-# dlc_fafow/ch/amy/condom.rpy:59
-translate russian amy_warn_condom_5ee200d1:
-    amy.say "Прости. Знаю, ты бы предпочёл без него. Но пожалуйста, ладно?"
-
 # dlc_fafow/ch/amy/condom.rpy:66
 translate russian amy_force_condom_381d1438:
     amy.say "Когда знаю, что увижусь с тобой, всегда ношу один с собой."
@@ -3276,10 +3036,6 @@ translate russian amy_mad_condom_a1e37271:
 translate russian amy_mad_condom_d916f4c5:
     mike.say "В этот раз только ты и я."
 
-# dlc_fafow/ch/amy/condom.rpy:98
-translate russian amy_mad_condom_f107c4ab:
-    amy.say "Я дам тебе почти всё. Но не это."
-
 # dlc_fafow/ch/amy/condom.rpy:100
 translate russian amy_mad_condom_cd3b47f8:
     mike.say "Стой! Я надену! Я два надену! Двойная защита!"
@@ -3291,10 +3047,6 @@ translate russian amy_mad_condom_9bb6cdb9:
 # dlc_fafow/ch/amy/condom.rpy:104
 translate russian amy_mad_condom_e7bc743a:
     "Я не бегу за ней. Ей решать."
-
-# dlc_fafow/ch/amy/date.rpy:4
-translate russian amy_date_eat_a_burger_36e13892:
-    amy.say "Не осуждай. Я ем за двоих, и нам обоим хочется картошки фри."
 
 # dlc_fafow/ch/amy/date.rpy:6
 translate russian amy_date_eat_a_burger_ed6dc044:
@@ -3331,10 +3083,6 @@ translate russian amy_date_buy_drink_45467f0b:
 # dlc_fafow/ch/amy/date.rpy:38
 translate russian amy_date_buy_drink_e354657e:
     mike.say "То же самое."
-
-# dlc_fafow/ch/amy/date.rpy:46
-translate russian amy_date_buy_drink_e3234785:
-    amy.say "И если потом я раскисну и полезу с нежностями, это бухло говорит. В основном."
 
 # dlc_fafow/ch/amy/date.rpy:52
 translate russian amy_date_play_darts_931e05c8:
@@ -3380,10 +3128,6 @@ translate russian amy_date_buy_a_round_19ae2440:
 translate russian amy_date_buy_a_round_03feac0b:
     "Она возвращается с моим напитком и газировкой для себя."
 
-# dlc_fafow/ch/amy/date.rpy:101
-translate russian amy_date_buy_a_round_0e9e12de:
-    amy.say "Не смотри на меня так. Я сегодня не налегаю."
-
 # dlc_fafow/ch/amy/date.rpy:105
 translate russian amy_date_buy_a_round_c7eae49a:
     mike.say "Ты угощаешь? Да! Мне что подешевле. Нет, самое дорогое! Нет, то же самое!"
@@ -3391,14 +3135,6 @@ translate russian amy_date_buy_a_round_c7eae49a:
 # dlc_fafow/ch/amy/date.rpy:107
 translate russian amy_date_buy_a_round_d9f09bb1:
     mike.say "Мне то же самое."
-
-# dlc_fafow/ch/amy/date.rpy:122
-translate russian amy_dance_with_09a53895:
-    mike.say "Танцы! Пошли танцевать! Я умею двигаться. Немного. Одно движение."
-
-# dlc_fafow/ch/amy/date.rpy:124
-translate russian amy_dance_with_18631064:
-    mike.say "Потанцуй со мной, [amy.callname]."
 
 # dlc_fafow/ch/amy/date.rpy:129
 translate russian amy_dance_with_e1d4554d:
@@ -3536,10 +3272,6 @@ translate russian amy_date_intro_valentine_male_8c07193f:
 translate russian amy_date_intro_valentine_male_c9af0fe0:
     mike.say "С Днём святого Валентина, Эми!"
 
-# dlc_fafow/ch/amy/date.rpy:279
-translate russian amy_date_intro_valentine_male_9946c230:
-    amy.say "Ну, веселья на двоих с половиной."
-
 # dlc_fafow/ch/amy/date.rpy:281
 translate russian amy_date_intro_valentine_male_a0c5b7a4:
     amy.say "А сегодня ночью можешь брать меня как захочешь, [hero.name]."
@@ -3580,10 +3312,6 @@ translate russian amy_date_intro_christmas_male_fb72bf02:
 translate russian amy_date_intro_christmas_male_64a46bfe:
     mike.say "Омела, значит?"
 
-# dlc_fafow/ch/amy/date.rpy:338
-translate russian amy_date_intro_christmas_male_52a05f70:
-    amy.say "И гоголь-моголь. Скучный, без рома. Фу..."
-
 # dlc_fafow/ch/amy/date.rpy:344
 translate russian amy_date_intro_birthday_male_5a3b37a2:
     mike.say "С днём рождения! У меня планы! Большие планы! Средние планы! Ты готова?"
@@ -3604,10 +3332,6 @@ translate russian amy_date_intro_birthday_male_8450470b:
 translate russian amy_date_intro_birthday_male_c7166c3d:
     amy.say "Да забей на него. Сегодня я всё равно вся твоя."
 
-# dlc_fafow/ch/amy/date.rpy:367
-translate russian amy_date_intro_birthday_male_bfaec157:
-    amy.say "Ага. Сегодня наш вечер. Пусть сам раскладывает товар по полкам."
-
 # dlc_fafow/ch/amy/date.rpy:375
 translate russian amy_date_intro_mc_birthday_male_d6a67c1d:
     mike.say "Ого! Ты знаешь, что у меня день рождения? Откуда? Ты экстрасенс? Готический экстрасенс?"
@@ -3623,10 +3347,6 @@ translate russian amy_date_intro_mc_birthday_male_96261aa8:
 # dlc_fafow/ch/amy/date.rpy:388
 translate russian amy_date_intro_mc_birthday_male_06585c96:
     mike.say "Я польщён, [amy.callname]."
-
-# dlc_fafow/ch/amy/date.rpy:395
-translate russian amy_date_intro_mc_birthday_male_7442e2e6:
-    amy.say "А потом распакуешь второй подарок. Подсказка: это я."
 
 # dlc_fafow/ch/amy/date.rpy:401
 translate russian amy_halloween_invitation_ac4f9408:
@@ -4340,10 +4060,6 @@ translate russian amy_halloween_sex_7e03d17d:
 translate russian amy_halloween_sex_5c2ccf8a:
     "Она запрокидывает голову с громким театральным стоном и посреди него фыркает от смеха."
 
-# dlc_fafow/ch/amy/date.rpy:1390
-translate russian amy_halloween_sex_30e2631a:
-    amy.say "...Не-а. Не могу. Каждый раз ржу. Это я сымитировала, прости. Давай дальше, ты уже почти."
-
 # dlc_fafow/ch/amy/date.rpy:1402
 translate russian amy_halloween_sex_8e75d110:
     amy.say "Боже мой... он целиком... он ЦЕЛИКОМ... я не могу... [hero.name]... хватит... не останавливайся..."
@@ -4900,10 +4616,6 @@ translate russian amy_date_forest_male_d18fc4a1:
 translate russian amy_date_forest_male_4a54798f:
     "Ужасная игра. Меня всё равно накрывает, и теперь мне решать, чем всё закончится."
 
-# dlc_fafow/ch/amy/date.rpy:2039
-translate russian amy_date_forest_male_4e676110:
-    amy.say "В попке... он весь там... [hero.name]... у меня была шутка... была, и пропала..."
-
 # dlc_fafow/ch/amy/date.rpy:2040
 translate russian amy_date_forest_male_729cf8d6:
     "Сухую усмешку начисто стёрло с её лица, и она пускает слюни в траву."
@@ -5112,10 +4824,6 @@ translate russian amy_date_amusement_park_male_02071e44:
 translate russian amy_date_amusement_park_male_bb8e0253:
     mike.say "Я думал, такие места любят все."
 
-# dlc_fafow/ch/amy/date.rpy:2305
-translate russian amy_date_amusement_park_male_88a96734:
-    amy.say "Только никаких кружилок. Мы с гремлином посмотрим со скамейки."
-
 # dlc_fafow/ch/amy/date.rpy:2307
 translate russian amy_date_amusement_park_male_9202b1eb:
     amy.say "Ты здесь, так что всё не может быть так уж плохо."
@@ -5256,14 +4964,6 @@ translate russian amy_date_haunted_house_male_217bbb2d:
 translate russian amy_date_haunted_house_male_8b6f6f43:
     mike.say "Значит, жуть не того сорта."
 
-# dlc_fafow/ch/amy/date.rpy:2471
-translate russian amy_date_haunted_house_male_1b56afb1:
-    amy.say "Зато ты мило притворялся, что пугаешься. Так уж и быть, прощу."
-
-# dlc_fafow/ch/amy/date.rpy:2473
-translate russian amy_date_haunted_house_male_63ea1bcd:
-    amy.say "Зато ты мило визжал. Так уж и быть, прощу."
-
 # dlc_fafow/ch/amy/date.rpy:2480
 translate russian amy_date_love_boat_male_ea905ba3:
     "Лодка любви. ЛОДКА ЛЮБВИ. В темноте. Только я и [amy.name]. Остальное мой мозг дорисовывает сам."
@@ -5348,10 +5048,6 @@ translate russian amy_date_hedge_maze_male_6bdce146:
 translate russian amy_date_hedge_maze_male_2c176822:
     mike.say "Попробуй меня найти."
 
-# dlc_fafow/ch/amy/date.rpy:2580
-translate russian amy_date_hedge_maze_male_fdeb0f63:
-    amy.say "Ладно, признаю. Это было реально весело."
-
 # dlc_fafow/ch/amy/date.rpy:2593
 translate russian amy_date_amusement_ice_cream_male_2be452a9:
     mike.say "Мороженое! Хочешь? Оно бывает цветное! Тебе можно цветное?"
@@ -5388,21 +5084,9 @@ translate russian amy_date_amusement_ice_cream_male_0b2621fc:
 translate russian amy_date_amusement_ice_cream_male_b29fec41:
     "Я не спеша иду к ларьку."
 
-# dlc_fafow/ch/amy/date.rpy:2626
-translate russian amy_date_amusement_ice_cream_male_5089c6dd:
-    amy.say "Не смотри на меня так. Малыш захотел посыпку."
-
 # dlc_fafow/ch/amy/date.rpy:2633
 translate russian amy_hottub_393e4577:
     "[amy.name] сидит на бортике, опустив ноги в воду, и чёрный топ туго обтягивает её живот."
-
-# dlc_fafow/ch/amy/date.rpy:2634
-translate russian amy_hottub_9edf6e5f:
-    amy.say "Малыша не варить, [hero.name]. Это единственное правило. Я вычитала его на трёх форумах."
-
-# dlc_fafow/ch/amy/date.rpy:2635
-translate russian amy_hottub_39770988:
-    amy.say "Так что тебе достаётся полный готский набор. Я сижу в темноте и осуждаю пузырьки."
 
 # dlc_fafow/ch/amy/date.rpy:2637
 translate russian amy_hottub_59ee2b7f:
@@ -8240,14 +7924,6 @@ translate russian amy_male_ending_00c41f3c:
 translate russian amy_male_ending_30f65ac7:
     "[amy.name] оказывается в моих руках: я беру её за талию и притягиваю к себе."
 
-# dlc_fafow/ch/amy/events.rpy:4693
-translate russian amy_male_ending_1d59d7f4:
-    amy.say "Потом какой-то коп выписал мне штраф за то, что я врезала коленом по яйцам одному уроду, и [heroname] пошёл ради меня в полицейский участок."
-
-# dlc_fafow/ch/amy/events.rpy:4694
-translate russian amy_male_ending_275c496a:
-    amy.say "Я попросила, и он пошёл. И я начала думать, о чём ещё могу его попросить."
-
 # dlc_fafow/ch/amy/events.rpy:4726
 translate russian amy_male_ending_016c2463:
     "Я всё дёргаю галстук, будто он пытается меня задушить."
@@ -8352,18 +8028,6 @@ translate russian amy_male_ending_5399daa9:
 translate russian amy_male_ending_17f149f7:
     "Когда мы наконец отрываемся друг от друга, её губы остаются у моего уха."
 
-# dlc_fafow/ch/amy/events.rpy:4871
-translate russian amy_male_ending_f4712a96:
-    amy.say "Это была версия для публики. А вот настоящая."
-
-# dlc_fafow/ch/amy/events.rpy:4872
-translate russian amy_male_ending_76b19d23:
-    amy.say "Я твоя рабыня, [hero.name]. Никто меня не уговаривал. Я сама это выбрала."
-
-# dlc_fafow/ch/amy/events.rpy:4873
-translate russian amy_male_ending_8533873f:
-    amy.say "Так что ты от меня не отделаешься. С этой штукой на шее я никуда не сбегу."
-
 # dlc_fafow/ch/amy/events.rpy:4875
 translate russian amy_male_ending_2d74c174:
     "Она только что сказала «рабыня» — в церкви, мне на ухо. Я какое-то время изучаю ботинки священника."
@@ -8376,49 +8040,9 @@ translate russian amy_male_ending_38c92e1c:
 translate russian amy_male_ending_f7c4214e:
     "Я незаметно для всех просовываю палец под ошейник, и она улыбается, прижавшись к моей щеке."
 
-# dlc_fafow/ch/amy/events.rpy:4929
-translate russian amy_male_ending_2d675f47:
-    amy.say "Видно, у него пунктик на вокзалы и участки. В полицейский он ради меня тоже пришёл — из-за штрафа за то, что я врезала коленом по яйцам одному уроду."
-
-# dlc_fafow/ch/amy/events.rpy:4945
-translate russian amy_male_ending_c8bef9e9:
-    amy.say "[shawn.name] ушёл из магазина и теперь колесит по дорогам: [palla.name] взяла его менеджером, и я до сих пор не понимаю, что они там продают."
-
-# dlc_fafow/ch/amy/events.rpy:4946
-translate russian amy_male_ending_96dbe3fc:
-    amy.say "После этого никто, кроме меня, не знал, где что лежит."
-
-# dlc_fafow/ch/amy/events.rpy:4947
-translate russian amy_male_ending_ae2ef078:
-    amy.say "На той же неделе позвонили из головного офиса, и с тех пор магазином заведую я."
-
-# dlc_fafow/ch/amy/events.rpy:4948
-translate russian amy_male_ending_a50b42a1:
-    amy.say "Он до сих пор звонит и учит меня, как это делать. А я до сих пор бросаю трубку."
-
 # dlc_fafow/ch/amy/events.rpy:4956
 translate russian amy_male_ending_72ed39f5:
     amy.say "Забавно только, что о том, как мы втроём оказались в одной постели, никто так и не упомянул."
-
-# dlc_fafow/ch/amy/events.rpy:4965
-translate russian amy_male_ending_12334a7c:
-    amy.say "Я даже вернулась в группу, и на этот раз всерьёз, чего никто не ожидал. Меньше всех — я сама."
-
-# dlc_fafow/ch/amy/events.rpy:4970
-translate russian amy_male_ending_e5e775b0:
-    amy.say "И это в самом старомодном смысле. Весь день в магазине все делают то, что говорю я."
-
-# dlc_fafow/ch/amy/events.rpy:4971
-translate russian amy_male_ending_ea7dafc5:
-    amy.say "А потом я прихожу домой, снова застёгиваю ошейник и стою на коленях у двери, пока он не разрешит мне встать."
-
-# dlc_fafow/ch/amy/events.rpy:4972
-translate russian amy_male_ending_06fc08e6:
-    amy.say "[heroname] говорит «прыгай», и я даже не спрашиваю, как высоко."
-
-# dlc_fafow/ch/amy/events.rpy:4974
-translate russian amy_male_ending_bb544c8d:
-    amy.say "И да, дома я до сих пор ношу его ошейник. Ему даже просить не приходится."
 
 # dlc_fafow/ch/amy/events.rpy:4992
 translate russian amy_birthday_date_male_9e2730b9:
@@ -9180,10 +8804,6 @@ translate russian amy_birthday_sex_male_3e095f79:
 translate russian amy_birthday_sex_male_44a1f6a9:
     "Это «у-ху» эхом отражается от надгробий. Она тоже его слышит, и её плечи начинают трястись."
 
-# dlc_fafow/ch/amy/events.rpy:6397
-translate russian amy_birthday_sex_male_3bd3b385:
-    amy.say "Ладно, никто ещё никогда не кончал с «у-ху». Это я облажалась. Продолжай, ты уже близко, я же чувствую."
-
 # dlc_fafow/ch/amy/events.rpy:6408
 translate russian amy_birthday_sex_male_536a036b:
     "И тут её накрывает, и накрывает, и не отпускает."
@@ -9203,10 +8823,6 @@ translate russian amy_birthday_sex_male_f3396a8f:
 # dlc_fafow/ch/amy/events.rpy:6422
 translate russian amy_birthday_sex_male_d6fd83ce:
     "[amy.name] смеётся, уткнувшись в сгиб локтя, и всё ещё дрожит."
-
-# dlc_fafow/ch/amy/events.rpy:6423
-translate russian amy_birthday_sex_male_a1d57b26:
-    amy.say "Двойная страховка. Очень ответственно."
 
 # dlc_fafow/ch/amy/events.rpy:6429
 translate russian amy_birthday_sex_male_7bae0375:
@@ -9380,10 +8996,6 @@ translate russian amy_frustration_mild_male_044cfc7c:
 translate russian amy_frustration_strong_male_562f6f85:
     "Здороваясь, Эми цепляет пальцем шлёвку моего ремня и легонько тянет."
 
-# dlc_fafow/ch/amy/frustration_cues.rpy:19
-translate russian amy_frustration_strong_male_3dda5860:
-    amy.say "Чтоб ты знал, у меня сегодня такое настроение. Только не делай из этого проблему."
-
 # dlc_fafow/ch/amy/frustration_cues.rpy:23
 translate russian amy_frustration_strong_male_891493ce:
     "Она всё переминается с ноги на ногу, крепко обхватив себя руками."
@@ -9403,10 +9015,6 @@ translate russian amy_frustration_desperate_male_37c367cf:
 # dlc_fafow/ch/amy/frustration_cues.rpy:39
 translate russian amy_frustration_desperate_male_3609cfe8:
     "Щёки у неё горят, а руки никак не могут от меня оторваться. Она даже не пытается делать вид, что сдерживается."
-
-# dlc_fafow/ch/amy/frustration_cues.rpy:41
-translate russian amy_frustration_desperate_male_38225156:
-    amy.say "Так. Новое правило. Ты, я и место с дверью. Типа, прямо сейчас."
 
 # dlc_fafow/ch/amy/fuck.rpy:66
 translate russian amy_hottub_sex_male_f9c2b835:
@@ -10448,17 +10056,9 @@ translate russian amy_fuck_date_missionary_1cbab38f:
 translate russian amy_fuck_date_missionary_0948af90:
     "Я скатываюсь с неё. Ой, нет. Ой, нет. Что я наделал? Я прекрасно знаю, что я наделал."
 
-# dlc_fafow/ch/amy/fuck.rpy:2694
-translate russian amy_fuck_date_missionary_01866c52:
-    "Я скатываюсь с неё и прижимаю её к себе. Что бы из этого ни вышло, мы справимся."
-
 # dlc_fafow/ch/amy/fuck.rpy:2714
 translate russian amy_fuck_date_missionary_ebc21679:
     "Я скатываюсь с неё. Ой, нет. Всё внутри. Всё до капли. Ой, нет."
-
-# dlc_fafow/ch/amy/fuck.rpy:2716
-translate russian amy_fuck_date_missionary_275f897a:
-    "Я скатываюсь с неё. Это на моей совести, и я это знаю."
 
 # dlc_fafow/ch/amy/fuck.rpy:2725
 translate russian amy_fuck_date_missionary_d0d90377:
@@ -10580,17 +10180,9 @@ translate russian amy_fuck_date_doggy_aef0723e:
 translate russian amy_fuck_date_doggy_439e297a:
     "А я тем временем в панике высчитываю в уме сроки беременности."
 
-# dlc_fafow/ch/amy/fuck.rpy:3188
-translate russian amy_fuck_date_doggy_6b2f94c0:
-    "Что бы из этого ни вышло, мы справимся."
-
 # dlc_fafow/ch/amy/fuck.rpy:3225
 translate russian amy_fuck_date_doggy_992fc0c0:
     "А я тем временем паникую, уткнувшись ей в поясницу."
-
-# dlc_fafow/ch/amy/fuck.rpy:3227
-translate russian amy_fuck_date_doggy_d01e276b:
-    "Это на моей совести, и я это знаю."
 
 # dlc_fafow/ch/amy/fuck.rpy:3233
 translate russian amy_fuck_date_doggy_dd942e57:
@@ -10708,17 +10300,9 @@ translate russian amy_fuck_date_cowgirl_08c09f7a:
 translate russian amy_fuck_date_cowgirl_439e297a:
     "А я тем временем в панике высчитываю в уме сроки беременности."
 
-# dlc_fafow/ch/amy/fuck.rpy:3830
-translate russian amy_fuck_date_cowgirl_0ce97052:
-    "Что бы из этого ни вышло, я буду рядом."
-
 # dlc_fafow/ch/amy/fuck.rpy:3877
 translate russian amy_fuck_date_cowgirl_39253e23:
     "О нет. О нет-нет-нет. Что я наделал? Я знаю, что я наделал."
-
-# dlc_fafow/ch/amy/fuck.rpy:3879
-translate russian amy_fuck_date_cowgirl_d01e276b:
-    "Это на моей совести, и я это знаю."
 
 # dlc_fafow/ch/amy/fuck.rpy:3887
 translate russian amy_fuck_date_cowgirl_e5f8790d:
@@ -11003,10 +10587,6 @@ translate russian amy_fuck_beach_doggy_3ed1c890:
 # dlc_fafow/ch/amy/fuck.rpy:4705
 translate russian amy_fuck_beach_doggy_b73777a7:
     "На втором «кончаю» голос у неё срывается, она начинает хрюкать от смеха, а попка вокруг меня остаётся совершенно спокойной."
-
-# dlc_fafow/ch/amy/fuck.rpy:4712
-translate russian amy_fuck_beach_doggy_5968980e:
-    amy.say "Я не могу... я даже не... [hero.name]... он у меня в заднице, и мне в голову не лезет ничего остроумного..."
 
 # dlc_fafow/ch/amy/fuck.rpy:4713
 translate russian amy_fuck_beach_doggy_8f9d95e2:
@@ -11696,10 +11276,6 @@ translate russian amy_gift_butt_plug_male_fea47158:
 translate russian amy_gift_butt_plug_male_41250b73:
     amy.say "Но по МОЕМУ расписанию."
 
-# dlc_fafow/ch/amy/gift.rpy:87
-translate russian amy_gift_butt_plug_male_09dcbc91:
-    amy.say "Или ты, господин. Тебе решать, когда её вставить."
-
 # dlc_fafow/ch/amy/gift.rpy:90
 translate russian amy_gift_butt_plug_male_82c6629b:
     "Она собирается вставить это... себе в... Вот чёрт. Мне надо присесть."
@@ -11820,10 +11396,6 @@ translate russian amy_gift_swimsuit_male_4c02462d:
 translate russian amy_gift_swimsuit_male_7cf7ee5e:
     mike.say "Надень его для меня, и поскорее, [amy.callname]."
 
-# dlc_fafow/ch/amy/gift.rpy:230
-translate russian amy_gift_swimsuit_male_542c875f:
-    amy.say "Когда рожу, ладно? Эта штука не рассчитана на пузо."
-
 # dlc_fafow/ch/amy/gift.rpy:240
 translate russian amy_gift_swimsuit_male_a7111495:
     mike.say "Ай! У меня есть чек! Где-то!"
@@ -11859,14 +11431,6 @@ translate russian amy_gift_sexy_dress_male_9c0d910d:
 # dlc_fafow/ch/amy/gift.rpy:282
 translate russian amy_gift_sexy_dress_male_dfee898f:
     mike.say "Но ты не вернёшь."
-
-# dlc_fafow/ch/amy/gift.rpy:296
-translate russian amy_gift_sexy_dress_male_9eaf4cab:
-    amy.say "Как только оно налезет на пузо, само собой."
-
-# dlc_fafow/ch/amy/gift.rpy:298
-translate russian amy_gift_sexy_dress_male_c3bb12ef:
-    amy.say "Только скажи когда, господин, и я его надену."
 
 # dlc_fafow/ch/amy/gift.rpy:305
 translate russian amy_gift_sexy_dress_male_6c0c6c71:
@@ -11915,10 +11479,6 @@ translate russian amy_gift_slutty_dress_male_d4dfba1e:
 # dlc_fafow/ch/amy/gift.rpy:366
 translate russian amy_gift_slutty_dress_male_e5871a05:
     mike.say "Но сначала надень разок. Потом решишь."
-
-# dlc_fafow/ch/amy/gift.rpy:380
-translate russian amy_gift_slutty_dress_male_584f3d7a:
-    amy.say "На людях это просто платье, ясно? А кто я для тебя — это останется между нами."
 
 # dlc_fafow/ch/amy/gift.rpy:387
 translate russian amy_gift_slutty_dress_male_d462d019:
@@ -11975,14 +11535,6 @@ translate russian amy_give_valentine_male_157ae0d3:
 # dlc_fafow/ch/amy/gift.rpy:467
 translate russian amy_give_valentine_male_71763b5c:
     "Я притягиваю её к себе и целую в лоб, и она краснеет до самых ушей."
-
-# dlc_fafow/ch/amy/gift.rpy:473
-translate russian amy_give_valentine_male_157b492d:
-    amy.say "Ну, кроме тебя и гремлина. Поделите их на двоих."
-
-# dlc_fafow/ch/amy/gift.rpy:476
-translate russian amy_give_valentine_male_e371f54b:
-    amy.say "Конфеты — тебе. И я тоже, господин."
 
 # dlc_fafow/ch/amy/gift.rpy:500
 translate russian amy_instrument_gift_02195c06:
@@ -12288,10 +11840,6 @@ translate russian amy_slap_ass_happy_male_c950b991:
 translate russian amy_slap_ass_happy_male_3fc5dd8e:
     "Потом, проходя мимо, она наклоняется ко мне поближе."
 
-# dlc_fafow/ch/amy/reactions.rpy:253
-translate russian amy_slap_ass_happy_male_0fc69c41:
-    amy.say "В следующий раз сильнее. Только не там, где люди видят."
-
 # dlc_fafow/ch/amy/reactions.rpy:261
 translate russian amy_slap_ass_angry_male_b9ab8eac:
     mike.say "Это была... муха! У тебя на... была муха... нет. Это был я. Прости!"
@@ -12360,14 +11908,6 @@ translate russian amy_breakup_male_96038925:
 translate russian amy_breakup_male_d28466ac:
     amy.say "Но ребёнок всё равно твой. Этим я одна заниматься не буду."
 
-# dlc_fafow/ch/amy/reactions.rpy:330
-translate russian amy_breakup_male_bededd8b:
-    amy.say "Забавно. Я всегда была уверена, что всё испорчу именно я."
-
-# dlc_fafow/ch/amy/reactions.rpy:332
-translate russian amy_breakup_male_ed44ac2b:
-    amy.say "Я бы сделала всё, что ты попросишь. Видимо, этого мало."
-
 # dlc_fafow/ch/amy/reactions.rpy:337
 translate russian amy_breakup_male_c1b87aa8:
     mike.say "Да! То есть ага. Это... ага. Очень даже. Не насчёт «заканчивать». Насчёт «выносить друг друга»."
@@ -12411,10 +11951,6 @@ translate russian amy_go_steady_intro_male_e9325192:
 # dlc_fafow/ch/amy/reactions.rpy:382
 translate russian amy_go_steady_intro_male_1fa5c7fd:
     mike.say "Именно это я и говорю."
-
-# dlc_fafow/ch/amy/reactions.rpy:395
-translate russian amy_go_steady_yes_male_ff8776a2:
-    amy.say "Как-то задом наперёд: сначала ребёнок, потом встречаться. Но это же мы."
 
 # dlc_fafow/ch/amy/reactions.rpy:397
 translate russian amy_go_steady_yes_male_0b107272:
@@ -12644,10 +12180,6 @@ translate russian amy_piercing_head_reaction_male_d20355ee:
 translate russian amy_piercing_head_reaction_male_61b63eb1:
     mike.say "Ещё как. Хочу узнать, каково это."
 
-# dlc_fafow/ch/amy/reactions.rpy:706
-translate russian amy_piercing_head_reaction_male_65c584dc:
-    amy.say "Подожди, вот почувствуешь его. Потом."
-
 # dlc_fafow/ch/amy/reactions.rpy:713
 translate russian amy_piercing_nose_reaction_male_a7a9a2ce:
     "[amy.name] суёт лицо прямо к моему. Это поцелуй? Я вытягиваю губы. Это не поцелуй."
@@ -12856,69 +12388,17 @@ translate russian amy_flash_ass_male_afe574a6:
 translate russian amy_flash_ass_male_63b693c1:
     "[amy.name] улыбается."
 
-# dlc_fafow/ch/amy/reactions.rpy:1041
-translate russian amy_flash_ass_male_ee138637:
-    amy.say "На людях можешь только смотреть. А дома делай что хочешь."
-
 # dlc_fafow/ch/amy/reactions.rpy:1055
 translate russian amy_life_fitness_male_58ffe9c3:
     amy.say "Аж хочется, чтобы ты прижал меня и доказал это."
-
-# dlc_fafow/ch/amy/reactions.rpy:1057
-translate russian amy_life_fitness_male_61365fda:
-    amy.say "Ладно, я пялюсь. Дай попялиться."
 
 # dlc_fafow/ch/amy/reactions.rpy:1069
 translate russian amy_stink_male_9acd24c9:
     amy.say "...Я подожду прямо тут. Обещаю."
 
-# dlc_fafow/ch/amy/reactions.rpy:1079
-translate russian amy_act_refuse_male_93f632ba:
-    amy.say "Я знаю, что должна делать то, что ты скажешь. Просто дай мне с этим ещё немного времени."
-
-# dlc_fafow/ch/amy/reactions.rpy:1097
-translate russian amy_act_backout_male_a7692c44:
-    amy.say "Погоди. Да, я на это соглашалась."
-
-# dlc_fafow/ch/amy/reactions.rpy:1098
-translate russian amy_act_backout_male_c8c69131:
-    amy.say "Это было до того, как между нами всё стало странно, [hero.name]. Я больше не готова."
-
-# dlc_fafow/ch/amy/reactions.rpy:1100
-translate russian amy_act_backout_male_2388f9f7:
-    amy.say "Я помню, что говорила. Просто настроения больше нет."
-
 # dlc_fafow/ch/amy/reactions.rpy:1101
 translate russian amy_act_backout_male_9d233588:
     amy.say "Только не делай из этого драму, ладно?"
-
-# dlc_fafow/ch/amy/reactions.rpy:1103
-translate russian amy_act_backout_male_56d0448c:
-    amy.say "Я говорила, что тут ты можешь вести."
-
-# dlc_fafow/ch/amy/reactions.rpy:1104
-translate russian amy_act_backout_male_f66a273a:
-    amy.say "Не сегодня. Когда — решаю я, помнишь?"
-
-# dlc_fafow/ch/amy/reactions.rpy:1106
-translate russian amy_act_backout_male_63d52a65:
-    amy.say "Я говорила, что сегодня буду тобой командовать. Я передумала."
-
-# dlc_fafow/ch/amy/reactions.rpy:1107
-translate russian amy_act_backout_male_c3d05c63:
-    amy.say "Мне сейчас неохота всем рулить, [hero.name]. Выбери что-нибудь другое."
-
-# dlc_fafow/ch/amy/reactions.rpy:1114
-translate russian amy_movie_disliked_reaction_male_9687bc60:
-    amy.say "Зато сидеть рядом с тобой было приятно. Так что пофиг."
-
-# dlc_fafow/ch/amy/reactions.rpy:1116
-translate russian amy_movie_disliked_reaction_male_c7fbf0aa:
-    amy.say "В следующий раз выбираю я. Что-нибудь с вампирами."
-
-# dlc_fafow/ch/amy/reactions.rpy:1129
-translate russian amy_movie_liked_reaction_male_9b3753c8:
-    amy.say "Даже несмотря на то, что малыш пинался всю вторую половину."
 
 # dlc_fafow/ch/amy/talk.rpy:10
 translate russian amy_talk_love_male_0d044d41:
@@ -12956,26 +12436,6 @@ translate russian amy_talk_love_male_409f6cb1:
 translate russian amy_talk_love_male_6216501d:
     mike.say "Меня всегда тянуло к готкам, которые знают, чего хотят."
 
-# dlc_fafow/ch/amy/talk.rpy:48
-translate russian amy_talk_love_male_983e08e8:
-    amy.say "Хотя в последнее время это я скорее твоя прислужница, чем ты мой."
-
-# dlc_fafow/ch/amy/talk.rpy:50
-translate russian amy_talk_love_male_1920fbfc:
-    amy.say "Забавно. Теперь это я делаю, что велят."
-
-# dlc_fafow/ch/amy/talk.rpy:52
-translate russian amy_talk_love_male_1e479ae3:
-    amy.say "Во власти? По-моему, теперь уже всё наоборот."
-
-# dlc_fafow/ch/amy/talk.rpy:56
-translate russian amy_talk_love_male_ed66b1cc:
-    amy.say "Жуткая королева. К такому я могла бы привыкнуть."
-
-# dlc_fafow/ch/amy/talk.rpy:58
-translate russian amy_talk_love_male_daf21f15:
-    amy.say "Знает, чего хочет, да? Ага. Знает."
-
 # dlc_fafow/ch/amy/talk.rpy:60
 translate russian amy_talk_love_male_b874dfbe:
     amy.say "Готическая принцесса... Ладно, это я напечатаю на футболке."
@@ -12995,18 +12455,6 @@ translate russian amy_talk_love_male_ce5d2bc6:
 # dlc_fafow/ch/amy/talk.rpy:70
 translate russian amy_talk_love_male_5f0abd97:
     mike.say "Готы чувствуют сильнее всех, [amy.callname]."
-
-# dlc_fafow/ch/amy/talk.rpy:81
-translate russian amy_talk_love_male_c646b902:
-    amy.say "Вот именно. Унылая готка не разгуливала бы беременной с идиотской улыбкой до ушей."
-
-# dlc_fafow/ch/amy/talk.rpy:85
-translate russian amy_talk_love_male_45050177:
-    amy.say "Сильнее всех — это точно. А почему, думаешь, я чуть от тебя не сбежала?"
-
-# dlc_fafow/ch/amy/talk.rpy:87
-translate russian amy_talk_love_male_78f37b2d:
-    amy.say "Страстно — это точно. Поэтому я чуть от тебя и не сбежала."
 
 # dlc_fafow/ch/amy/talk.rpy:90
 translate russian amy_talk_love_male_a2149855:
@@ -13036,10 +12484,6 @@ translate russian amy_talk_sex_male_92847d51:
 translate russian amy_talk_sex_male_8b2b8d77:
     amy.say "Попробуй, [hero.name]. Посмотрим, далеко ли зайдёшь."
 
-# dlc_fafow/ch/amy/talk.rpy:125
-translate russian amy_talk_sex_male_fdda651a:
-    amy.say "Уже, господин. Помнишь?"
-
 # dlc_fafow/ch/amy/talk.rpy:128
 translate russian amy_talk_sex_male_b44b32c4:
     amy.say "Не делай вид, будто ещё этого не сделал."
@@ -13064,10 +12508,6 @@ translate russian amy_talk_sex_male_01106c59:
 translate russian amy_talk_sex_male_28877c66:
     mike.say "Побольше бы девушек думали, как ты."
 
-# dlc_fafow/ch/amy/talk.rpy:151
-translate russian amy_talk_sex_male_1b082b8c:
-    amy.say "Ну, посмотри, куда меня завела вся эта свобода."
-
 # dlc_fafow/ch/amy/talk.rpy:154
 translate russian amy_talk_sex_male_7afb4239:
     amy.say "И с тобой тоже никаких игр. Это лучше всего."
@@ -13087,14 +12527,6 @@ translate russian amy_talk_sex_male_2e9d4cef:
 # dlc_fafow/ch/amy/talk.rpy:164
 translate russian amy_talk_sex_male_3c767722:
     mike.say "От беспечности и бывают залёты."
-
-# dlc_fafow/ch/amy/talk.rpy:175
-translate russian amy_talk_sex_male_0510b54e:
-    amy.say "Поздновато для нотаций, не думаешь?"
-
-# dlc_fafow/ch/amy/talk.rpy:178
-translate russian amy_talk_sex_male_63ac171f:
-    amy.say "Ладно. Я буду осторожна. Правила устанавливай ты."
 
 # dlc_fafow/ch/amy/talk.rpy:181
 translate russian amy_talk_sex_male_41a438e1:
@@ -13127,10 +12559,6 @@ translate russian amy_talk_politics_male_9c8b90d1:
 # dlc_fafow/ch/amy/talk.rpy:221
 translate russian amy_talk_politics_male_39cf3f51:
     mike.say "Поверю тебе на слово, [amy.callname]."
-
-# dlc_fafow/ch/amy/talk.rpy:231
-translate russian amy_talk_politics_male_b53e7868:
-    amy.say "Это что-то новенькое. Обычно это я верю тебе на слово."
 
 # dlc_fafow/ch/amy/talk.rpy:234
 translate russian amy_talk_politics_male_094e95c4:
@@ -13171,10 +12599,6 @@ translate russian amy_talk_politics_male_0699c684:
 # dlc_fafow/ch/amy/talk.rpy:265
 translate russian amy_talk_politics_male_9c327baa:
     mike.say "Всё изменится. Может, быстрее, чем ты думаешь."
-
-# dlc_fafow/ch/amy/talk.rpy:275
-translate russian amy_talk_politics_male_b243d316:
-    amy.say "Глянь на нас: сошлись во взглядах на политику. Только никому не говори."
 
 # dlc_fafow/ch/amy/talk.rpy:288
 translate russian amy_talk_food_male_90b76d23:
@@ -13220,10 +12644,6 @@ translate russian amy_talk_food_male_c118cd30:
 translate russian amy_talk_food_male_4b2570a4:
     mike.say "Мы бы не вылезали из кухни, [amy.callname]."
 
-# dlc_fafow/ch/amy/talk.rpy:333
-translate russian amy_talk_food_male_46ae1fd1:
-    amy.say "Я бы сломала его за неделю. Этот малыш хочет всё и сразу."
-
 # dlc_fafow/ch/amy/talk.rpy:336
 translate russian amy_talk_food_male_0a747b4f:
     amy.say "Мы бы вообще из дома не выходили. Меня это полностью устраивает."
@@ -13243,14 +12663,6 @@ translate russian amy_talk_food_male_cbb49f04:
 # dlc_fafow/ch/amy/talk.rpy:346
 translate russian amy_talk_food_male_d6a5fb0a:
     mike.say "И в еде, и в женщинах."
-
-# dlc_fafow/ch/amy/talk.rpy:356
-translate russian amy_talk_food_male_6acc8296:
-    amy.say "Женщины — не меню, [hero.name]. Попробуй ещё раз."
-
-# dlc_fafow/ch/amy/talk.rpy:359
-translate russian amy_talk_food_male_da3ebd0e:
-    amy.say "Ты выбрал меня, господин. Так что вкус у тебя, похоже, неплохой."
 
 # dlc_fafow/ch/amy/talk.rpy:362
 translate russian amy_talk_food_male_86f30890:
@@ -13276,10 +12688,6 @@ translate russian amy_talk_travels_male_43e76af0:
 translate russian amy_talk_travels_male_036d5bc2:
     amy.say "Только когда малыш родится. В таком положении долгий перелёт — ни за что."
 
-# dlc_fafow/ch/amy/talk.rpy:395
-translate russian amy_talk_travels_male_6a1f1000:
-    amy.say "Ты серьёзно? Ладно. Ты, я и Уитби, когда-нибудь. Ловлю на слове."
-
 # dlc_fafow/ch/amy/talk.rpy:398
 translate russian amy_talk_travels_male_2c9c5148:
     mike.say "Англия? Там же вечно дождь? И едят одни бобы?"
@@ -13299,10 +12707,6 @@ translate russian amy_talk_travels_male_4baa8e7b:
 # dlc_fafow/ch/amy/talk.rpy:416
 translate russian amy_talk_travels_male_a2548194:
     amy.say "...Туда, где тепло, тоже можно. Если ты будешь рядом."
-
-# dlc_fafow/ch/amy/talk.rpy:419
-translate russian amy_talk_travels_male_3442227a:
-    amy.say "Тепло? Я готка, [hero.name]. Тепло — мой враг."
 
 # dlc_fafow/ch/amy/talk.rpy:422
 translate russian amy_talk_travels_male_15d86e2c:
@@ -13344,14 +12748,6 @@ translate russian amy_talk_tv_male_dc1a37f2:
 translate russian amy_talk_tv_male_08c59c3c:
     mike.say "У тебя или у меня."
 
-# dlc_fafow/ch/amy/talk.rpy:473
-translate russian amy_talk_tv_male_81c6b1aa:
-    amy.say "Договорились. Я всё равно ближайшие несколько месяцев прикована к дивану."
-
-# dlc_fafow/ch/amy/talk.rpy:477
-translate russian amy_talk_tv_male_95df2f8e:
-    amy.say "У тебя. С закусками. Заметано."
-
 # dlc_fafow/ch/amy/talk.rpy:479
 translate russian amy_talk_tv_male_585d8559:
     amy.say "Договор? С закусками? Ладно, по рукам."
@@ -13375,10 +12771,6 @@ translate russian amy_talk_tv_male_ab888696:
 # dlc_fafow/ch/amy/talk.rpy:490
 translate russian amy_talk_tv_male_1b33e190:
     mike.say "Хватит пытаться посмотреть всё подряд, [amy.callname]!"
-
-# dlc_fafow/ch/amy/talk.rpy:496
-translate russian amy_talk_tv_male_7f334ebe:
-    amy.say "Никто не трогает мой список к просмотру, [hero.name]. Никто."
 
 # dlc_fafow/ch/amy/talk.rpy:499
 translate russian amy_talk_tv_male_681e0b06:
@@ -13428,14 +12820,6 @@ translate russian amy_talk_sports_male_108e8062:
 translate russian amy_talk_sports_male_14b1c880:
     mike.say "Я лучше потрачу силы на тебя, [amy.callname]."
 
-# dlc_fafow/ch/amy/talk.rpy:555
-translate russian amy_talk_sports_male_86878057:
-    amy.say "На меня? Я думала, ублажать тебя — теперь моя обязанность."
-
-# dlc_fafow/ch/amy/talk.rpy:557
-translate russian amy_talk_sports_male_968d617c:
-    amy.say "Ублажать меня? Мило. Ты же знаешь, теперь это моя работа."
-
 # dlc_fafow/ch/amy/talk.rpy:560
 translate russian amy_talk_sports_male_077a6156:
     amy.say "Вот ЗА ТАКОЙ спорт я готова болеть."
@@ -13472,10 +12856,6 @@ translate russian amy_talk_sports_male_c738bf6e:
 translate russian amy_talk_sports_male_ef8a3b10:
     amy.say "Оставь свой клуб себе. Просто я не делаю вид, что мне интересно то, что мне неинтересно."
 
-# dlc_fafow/ch/amy/talk.rpy:599
-translate russian amy_talk_sports_male_b571128f:
-    amy.say "Испортить? Мне скучно. Большая разница, [hero.name]."
-
 # dlc_fafow/ch/amy/talk.rpy:612
 translate russian amy_talk_fashion_male_355e6d85:
     mike.say "Люди такие мелкие! Как лужи! А ты скорее озеро. Глубокое тёмное озеро."
@@ -13487,10 +12867,6 @@ translate russian amy_talk_fashion_male_f756ffb7:
 # dlc_fafow/ch/amy/talk.rpy:617
 translate russian amy_talk_fashion_male_09e73969:
     mike.say "Они поверхностные, [amy.callname]. Видят чёрное и дальше не смотрят."
-
-# dlc_fafow/ch/amy/talk.rpy:629
-translate russian amy_talk_fashion_male_48cc90b4:
-    amy.say "А ты копнул глубже подводки. Мало кто утруждается."
 
 # dlc_fafow/ch/amy/talk.rpy:632
 translate russian amy_talk_fashion_male_83f93c9d:
@@ -13516,18 +12892,6 @@ translate russian amy_talk_fashion_male_5bc70153:
 translate russian amy_talk_fashion_male_d0ea9b38:
     amy.say "...Я могла бы надеть красное. Может быть. Тёмно-красное."
 
-# dlc_fafow/ch/amy/talk.rpy:656
-translate russian amy_talk_fashion_male_c302dd55:
-    amy.say "Нет, это не временное увлечение, [hero.name]. Это я."
-
-# dlc_fafow/ch/amy/talk.rpy:658
-translate russian amy_talk_fashion_male_4554453c:
-    amy.say "Навсегда. Как и я, [hero.name]."
-
-# dlc_fafow/ch/amy/talk.rpy:660
-translate russian amy_talk_fashion_male_8fef1c88:
-    amy.say "Перерасту? Я ношу чёрное с двенадцати лет, [hero.name]."
-
 # dlc_fafow/ch/amy/talk.rpy:663
 translate russian amy_talk_fashion_male_12527bd5:
     mike.say "Я всё понимаю! Этот образ — это ты! Я читаю тебя как открытую книгу!"
@@ -13543,14 +12907,6 @@ translate russian amy_talk_fashion_male_eece581b:
 # dlc_fafow/ch/amy/talk.rpy:670
 translate russian amy_talk_fashion_male_ae832e09:
     mike.say "Ты не найдёшь другого мужчину, который понимает тебя так, как я."
-
-# dlc_fafow/ch/amy/talk.rpy:681
-translate russian amy_talk_fashion_male_960e6309:
-    amy.say "Читаешь, господин. Лучше, чем я сама себя."
-
-# dlc_fafow/ch/amy/talk.rpy:684
-translate russian amy_talk_fashion_male_fad3f20a:
-    amy.say "...Ага. Вроде как читаешь. Аж страшно."
 
 # dlc_fafow/ch/amy/talk.rpy:696
 translate russian amy_talk_books_male_3bf1cdab:
@@ -13612,14 +12968,6 @@ translate russian amy_talk_books_male_49c64d48:
 translate russian amy_talk_books_male_e493bb18:
     mike.say "Скажи, что тебе сейчас по настроению, или я выберу за тебя."
 
-# dlc_fafow/ch/amy/talk.rpy:756
-translate russian amy_talk_books_male_b8bbcf1d:
-    amy.say "Что угодно, где нет ни одного младенца. Книг про беременность мне на всю жизнь хватит."
-
-# dlc_fafow/ch/amy/talk.rpy:759
-translate russian amy_talk_books_male_0b2876a6:
-    amy.say "Выбери то, что любишь сам. Хочу знать, что творится у тебя в голове."
-
 # dlc_fafow/ch/amy/talk.rpy:772
 translate russian amy_talk_people_male_eb51efd1:
     mike.say "Фу, люди! Они даже не пытаются тебя узнать! А ты классная! Ты как готская луковица. Слои!"
@@ -13680,10 +13028,6 @@ translate russian amy_talk_people_male_e3c2e340:
 translate russian amy_talk_people_male_6b548514:
     mike.say "Так что держись меня и делай всё по-моему."
 
-# dlc_fafow/ch/amy/talk.rpy:830
-translate russian amy_talk_people_male_332475d0:
-    amy.say "Я и так делаю, что ты говоришь, господин. И всё складывается хорошо."
-
 # dlc_fafow/ch/amy/talk.rpy:833
 translate russian amy_talk_people_male_ee5913d4:
     amy.say "...Ладно. Я смогу."
@@ -13704,14 +13048,6 @@ translate russian amy_talk_computers_male_4d4b4d73:
 translate russian amy_talk_computers_male_1a79dcce:
     mike.say "Когда застряну, спрошу тебя, [amy.callname]."
 
-# dlc_fafow/ch/amy/talk.rpy:859
-translate russian amy_talk_computers_male_d7786e59:
-    amy.say "В технике — конечно. А во всём остальном я бы лучше слушала тебя."
-
-# dlc_fafow/ch/amy/talk.rpy:862
-translate russian amy_talk_computers_male_9bf0f92d:
-    amy.say "Перестань. Ладно, не переставай."
-
 # dlc_fafow/ch/amy/talk.rpy:865
 translate russian amy_talk_computers_male_983d799c:
     mike.say "Люди в этом такие тупые! Видят девушку или готку — и всё!"
@@ -13728,17 +13064,9 @@ translate russian amy_talk_computers_male_0021b937:
 translate russian amy_talk_computers_male_513796e3:
     mike.say "Я знаю, какая ты на самом деле, [amy.callname]."
 
-# dlc_fafow/ch/amy/talk.rpy:884
-translate russian amy_talk_computers_male_94368047:
-    amy.say "Ботаничка посерединке, да? Ты единственный, кто с ней знаком, [hero.name]."
-
 # dlc_fafow/ch/amy/talk.rpy:886
 translate russian amy_talk_computers_male_b4370922:
     amy.say "Настоящая я, да? Ты видел её больше, чем кто-либо, [hero.name]."
-
-# dlc_fafow/ch/amy/talk.rpy:888
-translate russian amy_talk_computers_male_0291b12f:
-    amy.say "Друзья? По-моему, мы уже давно не просто друзья."
 
 # dlc_fafow/ch/amy/talk.rpy:891
 translate russian amy_talk_computers_male_f4fcac4c:
@@ -13764,10 +13092,6 @@ translate russian amy_talk_computers_male_beb81f49:
 translate russian amy_talk_computers_male_dea54c68:
     amy.say "...Тогда буду привыкать."
 
-# dlc_fafow/ch/amy/talk.rpy:914
-translate russian amy_talk_computers_male_51aa8ba4:
-    amy.say "Отличный совет. Правда. Спасибо."
-
 # dlc_fafow/ch/amy/talk.rpy:927
 translate russian amy_talk_music_male_085024b2:
     mike.say "Фолк-гот? Электро-гот? Разве это не просто парни в чёрном, которые шепчут о том, как им грустно?"
@@ -13784,10 +13108,6 @@ translate russian amy_talk_music_male_f739c8d2:
 translate russian amy_talk_music_male_7b3e89a1:
     amy.say "Шепчут о том, как им грустно? За это ты у меня прослушаешь целый альбом The Cure."
 
-# dlc_fafow/ch/amy/talk.rpy:946
-translate russian amy_talk_music_male_b6cc6100:
-    amy.say "Бледные парни? Ладно. Будешь слушать Disintegration. От начала до конца."
-
 # dlc_fafow/ch/amy/talk.rpy:949
 translate russian amy_talk_music_male_2ba89ba7:
     mike.say "Погоди, есть фолк-гот? Готы с банджо?! Мне надо послушать их всех!"
@@ -13803,10 +13123,6 @@ translate russian amy_talk_music_male_11253131:
 # dlc_fafow/ch/amy/talk.rpy:956
 translate russian amy_talk_music_male_265b9d02:
     mike.say "Хочу послушать, что нравится тебе, [amy.callname]."
-
-# dlc_fafow/ch/amy/talk.rpy:967
-translate russian amy_talk_music_male_e3555b0a:
-    amy.say "Сделаю тебе плейлист. А потом устрою по нему экзамен."
 
 # dlc_fafow/ch/amy/talk.rpy:970
 translate russian amy_talk_music_male_c7735e6c:
@@ -13864,18 +13180,6 @@ translate russian amy_talk_birthday_male_220ab5e5:
 translate russian amy_talk_birthday_male_5c17b2f3:
     mike.say "Или для тебя это слишком радостно?"
 
-# dlc_fafow/ch/amy/talk.rpy:1033
-translate russian amy_talk_birthday_male_63cb0f1d:
-    amy.say "В следующем году петь будет ещё и маленький гремлин. Мерзость, и я это обожаю."
-
-# dlc_fafow/ch/amy/talk.rpy:1035
-translate russian amy_talk_birthday_male_753f5a79:
-    amy.say "День рождения или нет, этой ночью я всё равно твоя, господин."
-
-# dlc_fafow/ch/amy/talk.rpy:1037
-translate russian amy_talk_birthday_male_5cc79133:
-    amy.say "Честно, лучшее в моём дне рождения — то, что ты о нём помнишь."
-
 # dlc_fafow/ch/amy/talk.rpy:1215
 translate russian amy_talk_work_male_99a8ab7e:
     mike.say "Так, магазин! Продала что-нибудь хорошее из... электроники? Вилки? Обожаю вилки. Кабели. Всё, молчу."
@@ -13888,41 +13192,17 @@ translate russian amy_talk_work_male_409b4728:
 translate russian amy_talk_work_male_7ba24c49:
     mike.say "Как работа в магазине, [amy.callname]?"
 
-# dlc_fafow/ch/amy/talk.rpy:1223
-translate russian amy_talk_work_male_467ae9ad:
-    amy.say "Как всегда. Один тип три раза просил объяснить, что такое HDMI, а потом всё равно купил самый дорогой кабель."
-
-# dlc_fafow/ch/amy/talk.rpy:1225
-translate russian amy_talk_work_male_8d221972:
-    amy.say "А менеджер хочет, чтобы я больше улыбалась. Покупателям. С этой помадой. Этому ТОЧНО не бывать."
-
 # dlc_fafow/ch/amy/talk.rpy:1231
 translate russian amy_talk_work_male_f148ddcd:
     mike.say "Тогда прибереги улыбки для меня."
-
-# dlc_fafow/ch/amy/talk.rpy:1233
-translate russian amy_talk_work_male_e49fb080:
-    amy.say "Ловко. ...Ладно, тут я улыбнулась. Только менеджеру не говори."
 
 # dlc_fafow/ch/amy/talk.rpy:1237
 translate russian amy_talk_work_male_44b23f37:
     mike.say "Можешь улыбаться мне! Для тренировки! Я покупатель. Вроде как. Я однажды купил батарейку."
 
-# dlc_fafow/ch/amy/talk.rpy:1239
-translate russian amy_talk_work_male_a2f2010b:
-    amy.say "Ха! Ладно, тут я улыбнулась. Но не из-за батарейки."
-
 # dlc_fafow/ch/amy/talk.rpy:1243
 translate russian amy_talk_work_male_8a409b05:
     mike.say "Можешь улыбаться мне. Я никому не скажу."
-
-# dlc_fafow/ch/amy/talk.rpy:1245
-translate russian amy_talk_work_male_c7e1ddba:
-    amy.say "Договорились. Ты всё равно единственный покупатель, который мне нравится."
-
-# dlc_fafow/ch/amy/talk.rpy:1249
-translate russian amy_talk_work_male_73d35fbc:
-    amy.say "Ага, работа, на которую я покупаю струны. Это не значит, что я обязана её любить."
 
 # dlc_fafow/ch/amy/talk.rpy:1256
 translate russian amy_talk_dreams_male_1429371c:
@@ -13936,26 +13216,6 @@ translate russian amy_talk_dreams_male_d2c3980c:
 translate russian amy_talk_dreams_male_d2c3980c_1:
     mike.say "О чём ты мечтаешь, [amy.callname]?"
 
-# dlc_fafow/ch/amy/talk.rpy:1264
-translate russian amy_talk_dreams_male_f4665e6d:
-    amy.say "Маленький клуб, сплошь свечи и дым, и моя группа на сцене. Настоящая группа, без драм, и никто не уходит."
-
-# dlc_fafow/ch/amy/talk.rpy:1265
-translate russian amy_talk_dreams_male_fd97c3e0:
-    amy.say "А по ночам снится что-то постраннее. Я в магазине, и на каждом телевизоре — другая версия меня."
-
-# dlc_fafow/ch/amy/talk.rpy:1268
-translate russian amy_talk_dreams_male_35772dec:
-    amy.say "Теперь на одном из телевизоров младенец. В крошечной футболке The Cure. Просыпаюсь и не знаю, страшно мне или я счастлива."
-
-# dlc_fafow/ch/amy/talk.rpy:1272
-translate russian amy_talk_dreams_male_d41d962b:
-    amy.say "...А в хороших снах ты говоришь мне, что делать, и мне не нужно ничего решать."
-
-# dlc_fafow/ch/amy/talk.rpy:1276
-translate russian amy_talk_dreams_male_d64faa81:
-    amy.say "...А иногда там есть ты, и всё хорошо, и я просыпаюсь и жду, когда сама всё испорчу."
-
 # dlc_fafow/ch/amy/talk.rpy:1285
 translate russian amy_talk_games_male_c5b92510:
     mike.say "Ты играешь? В видеоигры? У вас в магазине продаются игры! Спорим, ты переиграла во все. На перерывах."
@@ -13967,10 +13227,6 @@ translate russian amy_talk_games_male_a5fab84d:
 # dlc_fafow/ch/amy/talk.rpy:1291
 translate russian amy_talk_games_male_1c9c9e93:
     mike.say "Ты вообще играешь в игры, [amy.callname]?"
-
-# dlc_fafow/ch/amy/talk.rpy:1293
-translate russian amy_talk_games_male_4900172e:
-    amy.say "В хорроры, при выключенном свете! И в ритм-игры. В гитарные играю на эксперте и сужу всех остальных."
 
 # dlc_fafow/ch/amy/talk.rpy:1300
 translate russian amy_talk_work_female_b1c9dbba:
@@ -14008,10 +13264,6 @@ translate russian amy_talk_work_female_26cd64f7:
 translate russian amy_talk_work_female_74ab568a:
     bree.say "Никакого дресс-кода, и можно стебаться над людьми? Это работа моей мечты."
 
-# dlc_fafow/ch/amy/talk.rpy:1323
-translate russian amy_talk_work_female_aed8b5dc:
-    amy.say "Скажи? Никто не понимает. Тут спокойно. Спокойствие недооценивают."
-
 # dlc_fafow/ch/amy/talk.rpy:1328
 translate russian amy_talk_work_female_2e9f8509:
     bree.say "Всё представляю, как ты нагибаешься поправить кабели. Ради науки."
@@ -14019,14 +13271,6 @@ translate russian amy_talk_work_female_2e9f8509:
 # dlc_fafow/ch/amy/talk.rpy:1330
 translate russian amy_talk_work_female_526701bd:
     bree.say "Я бы каждый день покупала сломанный телефон, лишь бы смотреть, как ты нагибаешься над прилавком."
-
-# dlc_fafow/ch/amy/talk.rpy:1332
-translate russian amy_talk_work_female_9b6a8b85:
-    amy.say "Ха! Ты ходячая неприятность, [hero.name]. А я люблю неприятности."
-
-# dlc_fafow/ch/amy/talk.rpy:1340
-translate russian amy_talk_dreams_female_1f9a30bc:
-    bree.say "О чём ты мечтаешь, [amy.callname]? Ну, по-крупному. О жизни."
 
 # dlc_fafow/ch/amy/talk.rpy:1342
 translate russian amy_talk_dreams_female_18925752:
@@ -14039,10 +13283,6 @@ translate russian amy_talk_dreams_female_d2cbf08f:
 # dlc_fafow/ch/amy/talk.rpy:1345
 translate russian amy_talk_dreams_female_ef29faa4:
     amy.say "А потом смотрю вниз, а гитара у меня из желе. Каждый раз."
-
-# dlc_fafow/ch/amy/talk.rpy:1348
-translate russian amy_talk_dreams_female_16d2ac0b:
-    amy.say "Иногда по ночам бывает хуже. Случается что-то хорошее, и я всё рушу. Просыпаюсь и проверяю телефон, чтобы убедиться, что ты всё ещё со мной разговариваешь."
 
 # dlc_fafow/ch/amy/talk.rpy:1350
 translate russian amy_talk_dreams_female_4c14f4ef:
@@ -14060,25 +13300,9 @@ translate russian amy_talk_games_female_09eadc93:
 translate russian amy_talk_games_female_312d12ca:
     bree.say "Ты геймерша, [amy.callname]? Скажи «да», пожалуйста. Мне нужна напарница для кооператива, которая не ноет."
 
-# dlc_fafow/ch/amy/talk.rpy:1365
-translate russian amy_talk_games_female_be05833c:
-    bree.say "Покер на раздевание, [amy.callname]. Ты, я и колода карт. Чувствую, мне повезёт."
-
-# dlc_fafow/ch/amy/talk.rpy:1368
-translate russian amy_talk_games_female_ed8080a1:
-    amy.say "В видеоигры я играю отстойно. Просто долблю по кнопкам и ору."
-
 # dlc_fafow/ch/amy/talk.rpy:1369
 translate russian amy_talk_games_female_edd9adcc:
     amy.say "Зато дай мне игру для вечеринки, и я тебя уничтожу."
-
-# dlc_fafow/ch/amy/talk.rpy:1373
-translate russian amy_talk_games_female_1b2eafcd:
-    amy.say "Ха! Ты же знаешь, что белья у меня немного? Это быстро закончится."
-
-# dlc_fafow/ch/amy/talk.rpy:1374
-translate russian amy_talk_games_female_1248c39a:
-    amy.say "...Я в деле."
 
 # dlc_fafow/ch/amy/texts.rpy:64
 translate russian amy_friendly_texts_male_cf38221d:
@@ -14095,10 +13319,6 @@ translate russian amy_friendly_texts_male_ee83b57b:
 # dlc_fafow/ch/amy/texts.rpy:76
 translate russian amy_friendly_texts_male_ca71356d:
     mchero_nvl "[shawn.name] тебя ещё не заговорил до смерти?"
-
-# dlc_fafow/ch/amy/texts.rpy:82
-translate russian amy_friendly_texts_male_709f6dcb:
-    amy_nvl "Малыш пинается каждый раз, когда он открывает рот. Умный ребёнок."
 
 # dlc_fafow/ch/amy/texts.rpy:84
 translate russian amy_friendly_texts_male_ed0843df:
@@ -14124,10 +13344,6 @@ translate russian amy_friendly_texts_male_62190a84:
 translate russian amy_friendly_texts_male_7274e51f:
     amy_nvl "Скажи, куда подойти после смены, и я буду там."
 
-# dlc_fafow/ch/amy/texts.rpy:113
-translate russian amy_friendly_texts_male_58dca56d:
-    amy_nvl "А завтра? Прибереги для меня время."
-
 # dlc_fafow/ch/amy/texts.rpy:122
 translate russian amy_friendly_texts_male_9a7a9f8f:
     mchero_nvl "[amy.callname]! Ну и жара, да?? Ты там жива во всём чёрном?? Я обожаю чёрное, просто не хочу, чтобы ты растаяла!!"
@@ -14135,10 +13351,6 @@ translate russian amy_friendly_texts_male_9a7a9f8f:
 # dlc_fafow/ch/amy/texts.rpy:124
 translate russian amy_friendly_texts_male_176bc16b:
     mchero_nvl "Жарко сегодня, [amy.callname]. Как держишься?"
-
-# dlc_fafow/ch/amy/texts.rpy:134
-translate russian amy_friendly_texts_male_4055d4ae:
-    amy_nvl "Беременная И в чёрном в такую жару. Шли лёд. Много льда."
 
 # dlc_fafow/ch/amy/texts.rpy:150
 translate russian amy_flirty_texts_male_9c1a12c1:
@@ -14155,10 +13367,6 @@ translate russian amy_flirty_texts_male_250e84fe:
 # dlc_fafow/ch/amy/texts.rpy:162
 translate russian amy_flirty_texts_male_157ed7c9:
     mchero_nvl "В тех, что с рваными чулками."
-
-# dlc_fafow/ch/amy/texts.rpy:174
-translate russian amy_flirty_texts_male_06e70694:
-    amy_nvl "Прямо сейчас в них, господин. Прислать фото?"
 
 # dlc_fafow/ch/amy/texts.rpy:183
 translate russian amy_flirty_texts_male_7b783003:
@@ -14196,10 +13404,6 @@ translate russian amy_flirty_texts_male_da31dd70:
 translate russian amy_flirty_texts_male_b36fc1a7:
     mchero_nvl "Будем танцевать до закрытия."
 
-# dlc_fafow/ch/amy/texts.rpy:241
-translate russian amy_flirty_texts_male_e00e63ef:
-    amy_nvl "Только медляки. Я танцую за двоих."
-
 # dlc_fafow/ch/amy/texts.rpy:257
 translate russian amy_dirty_texts_male_e473739c:
     mchero_nvl "[amy.callname]! Важный вопрос!!"
@@ -14215,10 +13419,6 @@ translate russian amy_dirty_texts_male_4be41a13:
 # dlc_fafow/ch/amy/texts.rpy:269
 translate russian amy_dirty_texts_male_eb63296f:
     mchero_nvl "Как выглядит готское бельё? Твоё, если точнее."
-
-# dlc_fafow/ch/amy/texts.rpy:284
-translate russian amy_dirty_texts_male_c8b39ec0:
-    amy_nvl "Чёрное и облегающее. И твоё, господин."
 
 # dlc_fafow/ch/amy/texts.rpy:295
 translate russian amy_dirty_texts_male_a31b1c6e:

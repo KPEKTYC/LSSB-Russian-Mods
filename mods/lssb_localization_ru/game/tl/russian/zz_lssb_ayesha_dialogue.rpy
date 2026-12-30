@@ -420,10 +420,6 @@ translate russian ayesha_sleep_date_fuck_8f894751:
 translate russian ayesha_sleep_date_fuck_8c1758c3:
     mike.say "И тебе спокойной ночи, моя миленькая маленькая рабыня."
 
-# ch/ayesha/base.rpy:335
-translate russian ayesha_sleep_date_fuck_ee93a6d2:
-    "Мы оба молча обнимаемся, засыпая в объятиях друг друга."
-
 # ch/ayesha/base.rpy:343
 translate russian ayesha_propose_male_4864c962:
     "Кто бы мог подумать, когда ты встретишь девушку, которая окажется «той самой»?"
@@ -7536,10 +7532,6 @@ translate russian ayesha_event_02_70e93060:
 translate russian ayesha_event_02_f6632937:
     "Это довольно странно — видеть, как кто-то такой уверенный и дерзкий на ринге реагирует именно так."
 
-# ch/ayesha/events.rpy:591
-translate russian ayesha_event_02_0662e49a:
-    "Но я быстро вспоминаю, что реальный мир очень сильно отличается от мира профессионального рестлинга."
-
 # ch/ayesha/events.rpy:592
 translate russian ayesha_event_02_9799ef2f:
     "И сейчас Айше просто нужно, чтобы кто-то вмешался, как это сделал бы её напарник на ринге!"
@@ -10968,10 +10960,6 @@ translate russian ayesha_event_08a_90211d4a:
 translate russian ayesha_event_08a_9767c07f:
     mike.say "А чем я могу помочь в этом, Айша?"
 
-# ch/ayesha/events.rpy:1661
-translate russian ayesha_event_08a_18854128:
-    mike.say "Ну, я немного смотрел профессиональную борьбу по телевизору."
-
 # ch/ayesha/events.rpy:1662
 translate russian ayesha_event_08a_0bb98ae8:
     mike.say "Но я не совсем мировой класс в борьбе."
@@ -11352,10 +11340,6 @@ translate russian ayesha_event_08b_1e969a85:
 translate russian ayesha_event_08b_bfd18015:
     ayesha.say "Прости, [lssb_ayesha.hero_name()], но на завтрашний вечер у меня уже есть планы."
 
-# ch/ayesha/events.rpy:1800
-translate russian ayesha_event_08b_692bc379:
-    ayesha.say "Там будет профессиональное рестлинг-шоу, и я хочу посмотреть, как оно проходит."
-
 # ch/ayesha/events.rpy:1802
 translate russian ayesha_event_08b_34c368e9:
     ayesha.say "Но знаешь, почему бы тебе не пойти со мной?"
@@ -11387,10 +11371,6 @@ translate russian ayesha_event_08b_date_f837541b:
 # ch/ayesha/events.rpy:1827
 translate russian ayesha_event_08b_date_88718446:
     "И если ты хочешь, чтобы он был доволен, тебе придётся смириться с этим и потакать ему."
-
-# ch/ayesha/events.rpy:1831
-translate russian ayesha_event_08b_date_bc0ce23d:
-    "Именно поэтому я сейчас сижу в первом ряду на местном рестлинг-шоу."
 
 # ch/ayesha/events.rpy:1832
 translate russian ayesha_event_08b_date_8d00de0a:
@@ -15719,10 +15699,6 @@ translate russian ayesha_birthday_date_male_05165356:
 # ch/ayesha/events.rpy:3326
 translate russian ayesha_birthday_date_male_f747f216:
     "Айша на мгновение выглядит растерянной."
-
-# ch/ayesha/events.rpy:3327
-translate russian ayesha_birthday_date_male_d40d1352:
-    "Но затем она чувствует, как мои ноги начинают массировать её ступни под столом."
 
 # ch/ayesha/events.rpy:3328
 translate russian ayesha_birthday_date_male_44456ce4:
@@ -20516,10 +20492,6 @@ translate russian ayesha_fuck_date_cunnilingus_a53c5ca7_1:
 translate russian ayesha_fuck_date_cunnilingus_f124aff9_1:
     "И я слышу, как Айша стонет и восклицает, выражая свою благодарность за мои усилия."
 
-# ch/ayesha/fuck.rpy:1460
-translate russian ayesha_fuck_date_cunnilingus_53da9053_1:
-    "Она продолжает так до самого конца, когда я совершенно израсходован и просто больше не могу продолжать."
-
 # ch/ayesha/fuck.rpy:1462
 translate russian ayesha_fuck_date_cunnilingus_024e21f9_1:
     "После этого она мурлычет, как довольная кошка, поглаживая себя при этом."
@@ -21803,10 +21775,6 @@ translate russian ayesha_fuck_date_reversecowgirl_45011621:
 # ch/ayesha/fuck.rpy:2076
 translate russian ayesha_fuck_date_reversecowgirl_8cdff2c0:
     "Все мои силы направлены на то, чтобы дать Айше то, что она хочет."
-
-# ch/ayesha/fuck.rpy:2077
-translate russian ayesha_fuck_date_reversecowgirl_cc00c613:
-    "И наблюдая за её реакцией, кажется, что это время потрачено не зря."
 
 # ch/ayesha/fuck.rpy:2078
 translate russian ayesha_fuck_date_reversecowgirl_4fb6949c:
@@ -26639,10 +26607,6 @@ translate russian ayesha_breakup_male_c60c6f74:
 # ch/ayesha/reactions.rpy:151
 translate russian ayesha_breakup_male_d3ab1731:
     "Я почти готов закрыть глаза и сжаться от страха."
-
-# ch/ayesha/reactions.rpy:152
-translate russian ayesha_breakup_male_bf63d829:
-    "Ожидая, что со мной произойдёт то же самое, что и с одним из её противников на профессиональном рестлинг-шоу."
 
 # ch/ayesha/reactions.rpy:153
 translate russian ayesha_breakup_male_c79567b5:

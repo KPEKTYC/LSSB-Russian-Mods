@@ -12,10 +12,6 @@ translate russian aletta_bye_872183f4:
 translate russian aletta_bye_74e9d2ab:
     aletta.say "Проводи меня до лифта. Хочу урвать с тобой ещё пять минут."
 
-# ch/aletta/base.rpy:55
-translate russian aletta_bye_8495b67e:
-    aletta.say "Я ем за двоих, а у второго никаких манер."
-
 # ch/aletta/base.rpy:60
 translate russian aletta_bye_6bbff024:
     aletta.say "Встречаюсь с командой в пабе. Мне, увы, только апельсиновый сок. Увидимся."
@@ -507,10 +503,6 @@ translate russian aletta_desire_0_male_08c06bbd:
 # ch/aletta/chat.rpy:96
 translate russian aletta_desire_0_male_7b3d2746:
     aletta.say "Всё на моём этаже — моё дело, [hero.name]. И ты тоже."
-
-# ch/aletta/chat.rpy:98
-translate russian aletta_desire_0_male_39c34fb6:
-    aletta.say "...Прости. Перестану стоять у тебя над душой."
 
 # ch/aletta/chat.rpy:108
 translate russian aletta_desire_1_male_9cbd497a:
@@ -1820,10 +1812,6 @@ translate russian aletta_come_on_sex_office_male_7fb21e21:
 translate russian aletta_come_on_sex_office_male_f9e5dec5:
     aletta.say "Я всю неделю работаю на износ, [hero.name]."
 
-# ch/aletta/come_on.rpy:433
-translate russian aletta_come_on_sex_office_male_8cab946c:
-    aletta.say "Может, ты кое-что для меня сделаешь... чтобы я немного отвлеклась?"
-
 # ch/aletta/come_on.rpy:434
 translate russian aletta_come_on_sex_office_male_cc4af8bf:
     aletta.say "Как насчёт того, чтобы снова пошалить в кабинете?"
@@ -1896,10 +1884,6 @@ translate russian aletta_come_on_sex_street_male_ef0a0bf5:
 translate russian aletta_come_on_sex_street_male_b8b7094b:
     "Она даже не понижает голос. Парочка за соседним столиком перестаёт есть и смотрит на нас."
 
-# ch/aletta/come_on.rpy:499
-translate russian aletta_come_on_sex_street_male_1aed8f30:
-    aletta.say "Выведи меня на улицу, [hero.name]. А потом скажи, что делать."
-
 # ch/aletta/come_on.rpy:501
 translate russian aletta_come_on_sex_street_male_0667d9c3:
     "Алетта останавливается посреди тротуара и хватает меня за рубашку обеими руками."
@@ -1919,10 +1903,6 @@ translate russian aletta_come_on_sex_street_male_c968f6a2:
 # ch/aletta/come_on.rpy:505
 translate russian aletta_come_on_sex_street_male_55810ac5:
     "Она даже не понижает голос. Проходящая мимо парочка замедляет шаг, чтобы поглазеть."
-
-# ch/aletta/come_on.rpy:507
-translate russian aletta_come_on_sex_street_male_6b10a92d:
-    aletta.say "Я вообще не хочу ждать, [hero.name]. Скажи мне, что делать."
 
 # ch/aletta/come_on.rpy:508
 translate russian aletta_come_on_sex_street_male_4c5bd913:
@@ -1959,14 +1939,6 @@ translate russian aletta_come_on_sex_street_male_go_7f56be1a:
 # ch/aletta/come_on.rpy:538
 translate russian aletta_come_on_sex_street_male_go_eddb6e5b:
     mike.say "И, скорее всего, не один."
-
-# ch/aletta/come_on.rpy:540
-translate russian aletta_come_on_sex_street_male_go_4665ce59:
-    aletta.say "Хорошо."
-
-# ch/aletta/come_on.rpy:542
-translate russian aletta_come_on_sex_street_male_go_1e811ae3:
-    aletta.say "В следующий раз хочу больше зрителей."
 
 # ch/aletta/come_on.rpy:543
 translate russian aletta_come_on_sex_street_male_go_ac8e2c71:
@@ -3363,10 +3335,6 @@ translate russian aletta_come_on_sex_office_ropeplay_male_6bd864f0:
 # ch/aletta/come_on.rpy:1307
 translate russian aletta_come_on_sex_office_ropeplay_male_f9e5dec5:
     aletta.say "Всю неделю я работаю на износ, [hero.name]."
-
-# ch/aletta/come_on.rpy:1308
-translate russian aletta_come_on_sex_office_ropeplay_male_ebe7ab24:
-    aletta.say "Мне нужно, чтобы кто-то другой побыл главным хотя бы час."
 
 # ch/aletta/come_on.rpy:1310
 translate russian aletta_come_on_sex_office_ropeplay_male_755ae2dd:
@@ -9344,18 +9312,6 @@ translate russian aletta_male_ending_6cb7f93e:
 translate russian aletta_male_ending_4f5db93c:
     aletta.say "Во всяком случае, это версия для акционеров."
 
-# ch/aletta/events.rpy:9856
-translate russian aletta_male_ending_1d5de4f5:
-    aletta.say "Меня боялись в каждой комнате, куда я входила, и меня это устраивает."
-
-# ch/aletta/events.rpy:9857
-translate russian aletta_male_ending_ca10c746:
-    aletta.say "А потом я прихожу домой, снимаю каблуки и стою на коленях у двери, пока он не разрешит мне встать."
-
-# ch/aletta/events.rpy:9858
-translate russian aletta_male_ending_a82b6e2f:
-    aletta.say "Это единственная часть дня, где мне не нужно всем руководить."
-
 # ch/aletta/events.rpy:9860
 translate russian aletta_male_ending_d86732e7:
     aletta.say "И да, я по-прежнему получаю свою еженедельную дрессировку. В календаре она записана как заседание совета директоров."
@@ -11108,10 +11064,6 @@ translate russian aletta_birthday_gift_male_20757a52:
 translate russian aletta_birthday_gift_male_4f0eb420:
     aletta.say "Хорошо. Если бы ты забыл, я бы заметила."
 
-# ch/aletta/gift.rpy:92
-translate russian aletta_birthday_gift_male_a39b9edc:
-    aletta.say "Я надеялась, что ты вспомнишь, [hero.name]. Не решалась напомнить."
-
 # ch/aletta/gift.rpy:96
 translate russian aletta_birthday_gift_male_42e394db:
     mike.say "Чистое везение! Или судьба. Скорее судьба."
@@ -11119,14 +11071,6 @@ translate russian aletta_birthday_gift_male_42e394db:
 # ch/aletta/gift.rpy:98
 translate russian aletta_birthday_gift_male_0db632c7:
     mike.say "Угадал."
-
-# ch/aletta/gift.rpy:114
-translate russian aletta_gift_swimsuit_male_381a73e9:
-    aletta.say "Когда снова смогу видеть собственные ноги, разумеется."
-
-# ch/aletta/gift.rpy:137
-translate russian aletta_gift_sexy_dress_male_b7cc6bdc:
-    aletta.say "Только сначала его придётся расставить. Это ты виноват."
 
 # ch/aletta/gift.rpy:152
 translate russian aletta_gift_slutty_dress_male_f3f72f5c:
@@ -11319,10 +11263,6 @@ translate russian aletta_ice_cream_reaction_male_2a485912:
 # ch/aletta/reactions.rpy:5
 translate russian aletta_ice_cream_reaction_male_dae80925:
     mike.say "Пойдём за мороженым, [aletta.callname]."
-
-# ch/aletta/reactions.rpy:11
-translate russian aletta_ice_cream_reaction_male_fed32ac3:
-    aletta.say "И мне большую порцию. Я не собираюсь считать калории за двоих."
 
 # ch/aletta/reactions.rpy:13
 translate russian aletta_ice_cream_reaction_male_573e66eb:
@@ -11612,10 +11552,6 @@ translate russian aletta_massage_intro_male_8d10a821:
 translate russian aletta_massage_intro_male_56802105:
     mike.say "Садись. Дай мне снять с тебя часть груза."
 
-# ch/aletta/reactions.rpy:439
-translate russian aletta_piercing_nipples_reaction_male_2a9eef4f:
-    aletta.say "Тяни за них, когда захочешь, господин. Для этого они и нужны."
-
 # ch/aletta/reactions.rpy:441
 translate russian aletta_piercing_nipples_reaction_male_45fdb965:
     aletta.say "Смотреть можешь. Трогать — по записи."
@@ -11816,10 +11752,6 @@ translate russian aletta_stink_male_b90c6663:
 translate russian aletta_act_refuse_male_be1277f1:
     aletta.say "Только не это. Я к этому пока не готова, и ты знаешь, что я бы сказала, если бы была готова."
 
-# ch/aletta/reactions.rpy:785
-translate russian aletta_act_refuse_male_a8af73f1:
-    aletta.say "Попроси о чём-нибудь другом. О чём угодно другом."
-
 # ch/aletta/reactions.rpy:804
 translate russian aletta_act_backout_male_ed51c26a:
     aletta.say "Хм... Я помню, что тебе говорила, [hero.name]."
@@ -11828,33 +11760,9 @@ translate russian aletta_act_backout_male_ed51c26a:
 translate russian aletta_act_backout_male_a98ace1b:
     aletta.say "Но это было до того, как ты стал так со мной обращаться. Сейчас ты этого от меня не получишь."
 
-# ch/aletta/reactions.rpy:806
-translate russian aletta_act_backout_male_83d61eeb:
-    aletta.say "Выбери что-нибудь другое. У нас нет в запасе всего дня."
-
-# ch/aletta/reactions.rpy:808
-translate russian aletta_act_backout_male_e5dd326b:
-    aletta.say "Я на это соглашалась. Я помню."
-
 # ch/aletta/reactions.rpy:809
 translate russian aletta_act_backout_male_9870b89d:
     aletta.say "В последнее время я работаю особенно много, и настроения на это у меня больше нет."
-
-# ch/aletta/reactions.rpy:811
-translate russian aletta_act_backout_male_10965089:
-    aletta.say "Я говорила, что в этом ты можешь командовать. Предложение истекло."
-
-# ch/aletta/reactions.rpy:812
-translate russian aletta_act_backout_male_4bc661a8:
-    aletta.say "Скажу предельно ясно. Сегодня здесь решаю я, и решаю не это."
-
-# ch/aletta/reactions.rpy:814
-translate russian aletta_act_backout_male_a8696c94:
-    aletta.say "Я говорила, что тут командовать буду я. Сегодня я не хочу ничем командовать, [hero.name]."
-
-# ch/aletta/reactions.rpy:815
-translate russian aletta_act_backout_male_110faa70:
-    aletta.say "Выбери что-нибудь другое, и не заставляй меня решать, что именно."
 
 # ch/aletta/street.rpy:40
 translate russian aletta_date_order_wine_male_6fe52dcb:
@@ -12336,10 +12244,6 @@ translate russian aletta_talk_politics_male_2da811f5:
 translate russian aletta_talk_politics_male_50d6c670:
     aletta.say "Не умничай, [hero.name]."
 
-# ch/aletta/talk.rpy:175
-translate russian aletta_talk_food_male_19b2b8da:
-    aletta.say "В последнее время меню выбирает малыш, и моя диета его ничуть не волнует."
-
 # ch/aletta/talk.rpy:177
 translate russian aletta_talk_food_male_3e699292:
     aletta.say "И своей тарелкой я не делюсь, [hero.name]. Ты ешь, когда я скажу, что ты это заслужил."
@@ -12360,10 +12264,6 @@ translate russian aletta_talk_travels_male_35f3cf72:
 translate russian aletta_talk_travels_male_2212fa8d:
     aletta.say "То, чего я жажду, само приходит в мой кабинет, когда я за ним посылаю. Тебе ли не знать."
 
-# ch/aletta/talk.rpy:194
-translate russian aletta_talk_travels_male_f3b329e1:
-    aletta.say "Оно там, где ты, [hero.name]. Я просто жду, когда мне скажут, где именно."
-
 # ch/aletta/talk.rpy:196
 translate russian aletta_talk_travels_male_3374efea:
     aletta.say "Когда я наконец возьму отпуск, ты поедешь со мной. Это не вопрос."
@@ -12375,10 +12275,6 @@ translate russian aletta_talk_tv_male_86fd010b:
 # ch/aletta/talk.rpy:206
 translate russian aletta_talk_tv_male_0f7a7eea:
     aletta.say "Телевизор — для тех, кому больше нечем руководить. Следующая тема, [hero.name]."
-
-# ch/aletta/talk.rpy:208
-translate russian aletta_talk_tv_male_3ab3d50f:
-    aletta.say "Я его не смотрю, [hero.name]. Выбери, пожалуйста, другую тему."
 
 # ch/aletta/talk.rpy:219
 translate russian aletta_talk_sports_male_e8db0fb4:
@@ -12395,10 +12291,6 @@ translate russian aletta_talk_sports_male_62f34973:
 # ch/aletta/talk.rpy:225
 translate russian aletta_talk_sports_male_c6ee9c57:
     aletta.say "Я собираюсь держать тебя при себе очень долго. Сделай мне одолжение."
-
-# ch/aletta/talk.rpy:234
-translate russian aletta_talk_fashion_male_f0c71160:
-    aletta.say "Только не сейчас. На меня ничего не налезает, а вести совет директоров в палатке я отказываюсь."
 
 # ch/aletta/talk.rpy:236
 translate russian aletta_talk_fashion_male_3ce65ff5:
@@ -12432,10 +12324,6 @@ translate russian aletta_talk_people_male_d4a3ff80:
 translate russian aletta_talk_people_male_c46bb735:
     mike.say "Кто в этом офисе тебе приглянулся, [aletta.callname]?"
 
-# ch/aletta/talk.rpy:282
-translate russian aletta_talk_people_male_36a6edcc:
-    aletta.say "...Ты прав, [hero.name]. Я постараюсь, чтобы меня стоило слушать."
-
 # ch/aletta/talk.rpy:293
 translate russian aletta_talk_computers_male_fb8a93d9:
     aletta.say "Для этого есть айтишники. У меня есть на это люди, и у тебя тоже."
@@ -12451,10 +12339,6 @@ translate russian aletta_talk_music_male_b4963add:
 # ch/aletta/talk.rpy:305
 translate russian aletta_talk_music_male_6279360f:
     aletta.say "Что там у тебя в наушниках, пусть там и остаётся. Свободен."
-
-# ch/aletta/talk.rpy:307
-translate russian aletta_talk_music_male_9779eb8b:
-    aletta.say "...Прости. Я не в настроении. Выбери что-нибудь другое, и я послушаю."
 
 # ch/aletta/talk.rpy:317
 translate russian aletta_talk_birthday_male_7096a0ca:
@@ -12608,10 +12492,6 @@ translate russian aletta_talk_work_male_f97b4062:
 translate russian aletta_talk_work_male_d4acc562:
     aletta.say "Как и ты, [hero.name]. Почти всегда."
 
-# ch/aletta/talk.rpy:548
-translate russian aletta_talk_work_male_05c6664d:
-    aletta.say "На работе приказы отдаю я. Когда ты рядом, я с облегчением перестаю."
-
 # ch/aletta/talk.rpy:550
 translate russian aletta_talk_work_male_5b88e60c:
     aletta.say "И впервые никто из начальства не дышит мне в затылок. К этому я могла бы привыкнуть."
@@ -12667,22 +12547,6 @@ translate russian aletta_talk_dreams_male_def54984:
 # ch/aletta/talk.rpy:592
 translate russian aletta_talk_dreams_male_53b71768:
     aletta.say "Чаще всего совет директоров. Я встаю, чтобы выступить, а изо рта не выходит ни звука."
-
-# ch/aletta/talk.rpy:593
-translate russian aletta_talk_dreams_male_12443816:
-    aletta.say "Я просыпаюсь в четыре и работаю, пока не зазвонит будильник. Очень продуктивно."
-
-# ch/aletta/talk.rpy:596
-translate russian aletta_talk_dreams_male_b591ca8a:
-    aletta.say "Теперь мне снится малыш. Крошечная ручка сжимает мой палец. Я просыпаюсь и всё равно проверяю почту."
-
-# ch/aletta/talk.rpy:599
-translate russian aletta_talk_dreams_male_217a6805:
-    aletta.say "Иногда мне снишься ты: велишь мне встать на колени перед всем советом директоров. Я просыпаюсь мокрой, и мне ни капли не стыдно."
-
-# ch/aletta/talk.rpy:603
-translate russian aletta_talk_dreams_male_ec512b94:
-    aletta.say "Иногда мне снится дом, в нём ребёнок, а ты сжигаешь ужин. Я просыпаюсь раздражённой оттого, как сильно мне это понравилось."
 
 # ch/aletta/talk.rpy:605
 translate russian aletta_talk_dreams_male_2080de29:

@@ -356,10 +356,6 @@ translate russian ayesha_beats_master_female_1243ab22:
 translate russian ayesha_beats_master_female_cecc4aa3:
     shawn.say "Мне лгали!"
 
-# dlc_breemc/ch/ayesha/base.rpy:183
-translate russian ayesha_beats_master_female_a0dd58a6:
-    shawn.say "Профессиональный рестлинг — всё по-настоящему..."
-
 # dlc_breemc/ch/ayesha/base.rpy:184
 translate russian ayesha_beats_master_female_8da5b4d4:
     shawn.say "И больно до чёртиков!"
@@ -1403,10 +1399,6 @@ translate russian ayesha_after_dance_success_with_female_b1cc98b3:
 # dlc_breemc/ch/ayesha/date.rpy:9
 translate russian ayesha_after_dance_success_with_female_19144bd9:
     "Изо всех сил изображая невинность, я оглядываюсь по сторонам."
-
-# dlc_breemc/ch/ayesha/date.rpy:10
-translate russian ayesha_after_dance_success_with_female_d297ff3b:
-    "А потом снова поворачиваюсь к Айше."
 
 # dlc_breemc/ch/ayesha/date.rpy:11
 translate russian ayesha_after_dance_success_with_female_d448f406:
@@ -3692,10 +3684,6 @@ translate russian ayesha_female_event_02_e4679fb8:
 translate russian ayesha_female_event_02_e164bfda:
     "Ну, теперь мне любопытно."
 
-# dlc_breemc/ch/ayesha/events.rpy:450
-translate russian ayesha_female_event_02_1b41790e:
-    "Красавица-амазонка из спортзала рада меня видеть."
-
 # dlc_breemc/ch/ayesha/events.rpy:451
 translate russian ayesha_female_event_02_7fd20c90:
     "Я не могу не улыбнуться Айше в ответ, и мне хочется услышать больше."
@@ -3943,10 +3931,6 @@ translate russian ayesha_female_event_03_missed_b78a7055:
 # dlc_breemc/ch/ayesha/events.rpy:541
 translate russian ayesha_female_event_03_f8b4bc23:
     "Должна признаться, я изрядно нервничаю перед походом на рестлинг."
-
-# dlc_breemc/ch/ayesha/events.rpy:542
-translate russian ayesha_female_event_03_f75ddca3:
-    "Во-первых, я почти ничего не знаю о рестлинге: как он устроен и что там вообще должно происходить."
 
 # dlc_breemc/ch/ayesha/events.rpy:544
 translate russian ayesha_female_event_03_bf02f6a4:
@@ -7487,10 +7471,6 @@ translate russian ayesha_ice_cream_reaction_female_261a4604:
 # dlc_breemc/ch/ayesha/reactions.rpy:17
 translate russian ayesha_ice_cream_reaction_female_809321f5:
     bree.say "Очень вкусно!"
-
-# dlc_breemc/ch/ayesha/reactions.rpy:18
-translate russian ayesha_ice_cream_reaction_female_c2f0211a:
-    ayesha.say "Твоё тоже очень даже ничего, [hero.name]!"
 
 # dlc_breemc/ch/ayesha/reactions.rpy:19
 translate russian ayesha_ice_cream_reaction_female_cea70d8a:

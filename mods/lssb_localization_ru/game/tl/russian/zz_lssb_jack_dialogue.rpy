@@ -448,10 +448,6 @@ translate russian jack_murder_talk_4f5a19d5_1:
 translate russian jack_murder_talk_889f6c73_1:
     mike.say "Я так привык, что она рядом."
 
-# ch/jack/events.rpy:299
-translate russian jack_murder_talk_cf73c976_1:
-    mike.say "Она была для меня не просто соседкой."
-
 # ch/jack/events.rpy:300
 translate russian jack_murder_talk_6e58f6dd_1:
     mike.say "Она была настоящим другом."

@@ -8560,10 +8560,6 @@ translate russian sasha_b_event_04_ccb046bd:
 translate russian sasha_b_event_04_25fee913:
     "Возвращаюсь на кухню, оставляя Сашу репетировать."
 
-# ch/sasha/events/events_male.rpy:1399
-translate russian sasha_b_event_04_1d6ec2ec:
-    "Из любопытства открываю дверь и заглядываю внутрь. Саша сидит на краю кровати."
-
 # ch/sasha/events/events_male.rpy:1400
 translate russian sasha_b_event_04_6dc99b6a:
     "Мне везёт: она ко мне спиной и не заметит, что я подглядываю."
@@ -9992,10 +9988,6 @@ translate russian sasha_event_01_a213d2bf:
 translate russian sasha_event_01_62df0dcf:
     mike.say "Нет, это не кажется хорошей идеей."
 
-# ch/sasha/events/events_male.rpy:2028
-translate russian sasha_event_01_32b5d464:
-    "Как только я произнёс эти слова, я увидел, как они на неё подействовали. Её улыбка немного померкла, её плечи опустились."
-
 # ch/sasha/events/events_male.rpy:2030
 translate russian sasha_event_01_8fd99a8c:
     sasha.say "Ну, хорошо, если ты не думаешь, что это будет хорошая идея..."
@@ -11312,10 +11304,6 @@ translate russian sasha_band_event_02_c4f5b20d:
 translate russian sasha_band_event_02_952d3cc2:
     "Саша замечает, как Анна флиртует, и бесцеремонно отталкивает её в сторону, к другой женщине в комнате."
 
-# ch/sasha/events/events_male.rpy:2647
-translate russian sasha_band_event_02_9c6280b2:
-    "Она выглядит гораздо более сдержанной и, кажется, очень недовольна моим присутствием."
-
 # ch/sasha/events/events_male.rpy:2648
 translate russian sasha_band_event_02_eba5f083:
     kleio.say "Это нелепо, Саша, нам не нужен он, чтобы делать это."
@@ -11715,10 +11703,6 @@ translate russian sasha_band_event_02_44922e3f:
 # ch/sasha/events/events_male.rpy:2794
 translate russian sasha_band_event_02_03e8bc24:
     "Я ложусь на свою кровать и почти сразу же засыпаю, моя голова наполнена образами красивых, панк-девушек и бесконечными, прекрасными звуками их хард-рок группы."
-
-# ch/sasha/events/events_male.rpy:2798
-translate russian sasha_practice_01_28dc0ee6:
-    "С приближением конкурса музыкальных групп мы репетировали в каждую свободную минуту."
 
 # ch/sasha/events/events_male.rpy:2799
 translate russian sasha_practice_01_493a3c27:
@@ -16496,10 +16480,6 @@ translate russian sasha_shower_BJ_ef3a2dfa:
 translate russian sasha_shower_BJ_40153b95:
     sasha.say "Горячая вода и моё хорошее настроение имеют свой предел. Тик-так."
 
-# ch/sasha/events/events_male.rpy:4976
-translate russian sasha_shower_BJ_49ef1510:
-    "Я делаю извиняющий жест и пытаюсь стянуть с себя одежду, всё ещё стараясь сосредоточить своё внимание на Саше, которая теперь полностью обнажена."
-
 # ch/sasha/events/events_male.rpy:4977
 translate russian sasha_shower_BJ_dfaabc52:
     "Она всё ещё качает головой из-за моей медлительности, открывает дверь в душ и заходит внутрь."
@@ -18760,10 +18740,6 @@ translate russian sasha_pool_foreplay_b30d49bf:
 translate russian sasha_pool_foreplay_b95ea607:
     "Они, похоже, не мешают ей плавать, и я снова восхищаюсь тем, какую уверенность, а может, даже счастье, они ей, кажется, подарили."
 
-# ch/sasha/fuck.rpy:292
-translate russian sasha_pool_foreplay_f9cffe27:
-    "На самом деле, они так хорошо держатся на воде, что я не могу не задуматься, понадобится ли ей какой-нибудь другой спасательный жилет, если она попадёт в беду."
-
 # ch/sasha/fuck.rpy:294
 translate russian sasha_pool_foreplay_f1358c3e:
     "Всё ещё немного странно видеть длинные, блестящие волосы Саши, окрашенные в светлые тона, а не её естественный чёрный цвет."
@@ -18875,10 +18851,6 @@ translate russian sasha_pool_foreplay_d1b9316f:
 # ch/sasha/fuck.rpy:331
 translate russian sasha_pool_foreplay_9feccaa4:
     "Я стою в воде, которая находится во дворе моего собственного дома."
-
-# ch/sasha/fuck.rpy:332
-translate russian sasha_pool_foreplay_cf46d526:
-    "И даже если бы кто-то мог меня увидеть, у меня достаточно отвлекающих факторов в виде Саши, чтобы я забыл об этом в кратчайшие сроки."
 
 # ch/sasha/fuck.rpy:333
 translate russian sasha_pool_foreplay_95587e54:
@@ -21222,7 +21194,7 @@ translate russian sasha_sleep_date_fuck_32318b76:
 
 # ch/sasha/fuck.rpy:1555
 translate russian sasha_sleep_date_fuck_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # ch/sasha/fuck.rpy:1557
 translate russian sasha_sleep_date_fuck_d5fab7ec:
@@ -21327,10 +21299,6 @@ translate russian sasha_fuck_date_cunnilingus_intro_4edb1a30:
 # ch/sasha/fuck.rpy:1602
 translate russian sasha_fuck_date_cunnilingus_intro_56c2b4c5:
     "Это действительно зрелищно!"
-
-# ch/sasha/fuck.rpy:1603
-translate russian sasha_fuck_date_cunnilingus_intro_f177a196:
-    "Я не могу удержаться и киваю, соглашаясь."
 
 # ch/sasha/fuck.rpy:1604
 translate russian sasha_fuck_date_cunnilingus_intro_fd5d0faf:
@@ -21703,10 +21671,6 @@ translate russian sasha_fuck_date_cunnilingus_d6f2a0fb:
 # ch/sasha/fuck.rpy:1795
 translate russian sasha_fuck_date_cunnilingus_233608ac:
     "И вскоре она начинает подёргиваться."
-
-# ch/sasha/fuck.rpy:1796
-translate russian sasha_fuck_date_cunnilingus_7b36fa04:
-    "На самом деле, кажется, что все её тело готово взорваться!"
 
 # ch/sasha/fuck.rpy:1800
 translate russian sasha_fuck_date_cunnilingus_67887057:
@@ -25460,10 +25424,6 @@ translate russian sasha_fuck_date_missionary_99c62ab1:
 translate russian sasha_fuck_date_missionary_0b1ea4e3:
     "Моё внимание заставляет все тело Саши дрожать, её грудь подпрыгивает вверх и вниз."
 
-# ch/sasha/fuck.rpy:3354
-translate russian sasha_fuck_date_missionary_9c011cc6:
-    "Я понимаю, что она достигает оргазма, когда она выгибает спину, а её рот приоткрывается."
-
 # ch/sasha/fuck.rpy:3355
 translate russian sasha_fuck_date_missionary_5eabd18b:
     "Но при этом она не издаёт ни звука, просто молча шевелит губами."
@@ -25475,10 +25435,6 @@ translate russian sasha_fuck_date_missionary_abd5a60e:
 # ch/sasha/fuck.rpy:3360
 translate russian sasha_fuck_date_missionary_db25ac7d:
     "И поэтому я очень удивляюсь, когда чувствую, что начинаю дёргаться и подёргиваться сам."
-
-# ch/sasha/fuck.rpy:3361
-translate russian sasha_fuck_date_missionary_08f78eef:
-    "К счастью, я понимаю, что она увлекла меня за собой, что я тоже собираюсь к оргазму!"
 
 # ch/sasha/fuck.rpy:3364
 translate russian sasha_fuck_date_missionary_b34e56f9:
@@ -25904,10 +25860,6 @@ translate russian sasha_fuck_date_missionary_99c62ab1_1:
 translate russian sasha_fuck_date_missionary_0b1ea4e3_1:
     "Моё внимание заставляет все тело Саши дрожать, её грудь подпрыгивает вверх и вниз."
 
-# ch/sasha/fuck.rpy:3556
-translate russian sasha_fuck_date_missionary_9c011cc6_1:
-    "Я понимаю, что она достигает оргазма, когда её спина выгибается, а рот приоткрывается."
-
 # ch/sasha/fuck.rpy:3557
 translate russian sasha_fuck_date_missionary_5eabd18b_1:
     "Но в то же время она не издаёт ни звука, просто шевелит губами в тишине."
@@ -25919,10 +25871,6 @@ translate russian sasha_fuck_date_missionary_abd5a60e_1:
 # ch/sasha/fuck.rpy:3562
 translate russian sasha_fuck_date_missionary_db25ac7d_1:
     "И поэтому я был искренне удивлён, когда почувствовал, что начинаю дёргаться и подёргиваться сам."
-
-# ch/sasha/fuck.rpy:3563
-translate russian sasha_fuck_date_missionary_08f78eef_1:
-    "К счастью, я понял, что она увлекла меня за собой, что я тоже начинаю достигать оргазма!"
 
 # ch/sasha/fuck.rpy:3566
 translate russian sasha_fuck_date_missionary_3deae460_1:
@@ -28295,10 +28243,6 @@ translate russian sasha_bondage_sex_d4b837fe:
 # ch/sasha/fuck.rpy:4713
 translate russian sasha_bondage_sex_87f22614:
     "Удивлённая этим движением, она кусает его кончик зубами."
-
-# ch/sasha/fuck.rpy:4719
-translate russian sasha_bondage_sex_a34a2948:
-    "Этот неожиданный жест — всё, что нужно, чтобы я переполнился, и я мгновенно кончаю, глядя на её ошеломлённое лицо."
 
 # ch/sasha/fuck.rpy:4722
 translate russian sasha_bondage_sex_a536e986:
@@ -31371,10 +31315,6 @@ translate russian sasha_talk_fashion_male_6762865f:
 # ch/sasha/talk.rpy:175
 translate russian sasha_talk_fashion_male_05607e96:
     sasha.say "Обожаю новую одежду."
-
-# ch/sasha/talk.rpy:176
-translate russian sasha_talk_fashion_male_fefc0f2a:
-    sasha.say "Если бы все могли каждый день носить что-нибудь новое, депрессия бы, наверное, исчезла."
 
 # ch/sasha/talk.rpy:179
 translate russian sasha_talk_fashion_male_5abf1ce2:

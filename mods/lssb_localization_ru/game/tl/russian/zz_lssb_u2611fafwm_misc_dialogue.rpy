@@ -5112,22 +5112,6 @@ translate russian alexis_flash_ass_male_47d38082:
 translate russian alexis_flash_ass_male_85940d86:
     alexis.say "Смотри сколько хочешь. Трогать — за отдельную плату, [hero.name]."
 
-# dlc_fafwm/ch/alexis/reactions.rpy:76
-translate russian alexis_flash_ass_male_df8f54e9:
-    alexis.say "«Прости» — это для начала. Глаза выше, [hero.name]."
-
-# dlc_fafwm/ch/alexis/reactions.rpy:79
-translate russian alexis_flash_ass_male_a94a243c:
-    alexis.say "Смотри сколько хочешь. Я надела эту юбку для тебя."
-
-# dlc_fafwm/ch/alexis/reactions.rpy:81
-translate russian alexis_flash_ass_male_e150461a:
-    alexis.say "Не извиняйся. Я надела эту юбку для тебя."
-
-# dlc_fafwm/ch/alexis/reactions.rpy:83
-translate russian alexis_flash_ass_male_1ace3755:
-    alexis.say "Знаю. Это одна из тех вещей, которые мне в тебе нравятся."
-
 # dlc_fafwm/ch/anna/reactions.rpy:7
 translate russian anna_flash_ass_male_00259563:
     "Каждый раз, когда она двигается, мой взгляд прыгает прямо на её попку. Незаметно. Я — сама незаметность."
@@ -5199,14 +5183,6 @@ translate russian anna_flash_ass_male_1754cc75:
 # dlc_fafwm/ch/anna/reactions.rpy:69
 translate russian anna_flash_ass_male_a250f898:
     mike.say "Смотрел, [anna.callname]."
-
-# dlc_fafwm/ch/anna/reactions.rpy:92
-translate russian anna_flash_ass_male_20489685:
-    anna.say "Тебе никогда не нужно подглядывать украдкой, господин. Я вся твоя, смотри сколько хочешь."
-
-# dlc_fafwm/ch/anna/reactions.rpy:94
-translate russian anna_flash_ass_male_b5158354:
-    anna.say "И тебе не нужно подглядывать украдкой. Просто попроси."
 
 # dlc_fafwm/ch/bree/reactions.rpy:78
 translate russian bree_flash_ass_male_e175cff4:
@@ -7236,10 +7212,6 @@ translate russian claire_male_ending_94b5c64c:
 translate russian claire_male_ending_611deab0:
     claire.say "А он просто сказал, что был бы счастлив услышать, как мой пасынок называет его отчимом."
 
-# dlc_fafwm/ch/claire/events.rpy:2864
-translate russian claire_male_ending_24d16c28:
-    claire.say "Кстати, этого пока не случилось. Он всё ещё ждёт."
-
 # dlc_fafwm/ch/claire/frustration_cues.rpy:7
 translate russian claire_frustration_mild_male_9a40409c:
     "Клэр разглаживает на себе одежду, потом разглаживает снова, хотя разглаживать там нечего."
@@ -7275,14 +7247,6 @@ translate russian claire_frustration_desperate_male_330c78a2:
 # dlc_fafwm/ch/claire/frustration_cues.rpy:39
 translate russian claire_frustration_desperate_male_2d904fe4:
     "Она притягивает меня к себе и прижимается всем телом. Я слышу, как у неё перехватывает дыхание."
-
-# dlc_fafwm/ch/claire/frustration_cues.rpy:41
-translate russian claire_frustration_desperate_male_5c3b5d0f:
-    claire.say "Прости... я веду себя ужасно нескромно. Просто сегодня ничего не могу с собой поделать."
-
-# dlc_fafwm/ch/claire/fuck.rpy:219
-translate russian claire_hottub_sex_male_020e7124:
-    claire.say "Мне нельзя, помнишь? Я же жду малыша."
 
 # dlc_fafwm/ch/claire/fuck.rpy:220
 translate russian claire_hottub_sex_male_3230663f:
@@ -7335,10 +7299,6 @@ translate russian claire_fuck_date_intro_place_male_d108c42e:
 # dlc_fafwm/ch/claire/fuck.rpy:759
 translate russian claire_fuck_date_intro_place_male_dea7e358:
     mike.say "Ладно. Только тихо."
-
-# dlc_fafwm/ch/claire/fuck.rpy:762
-translate russian claire_fuck_date_intro_place_male_268f549b:
-    claire.say "После пары банок пива он спит как убитый. Надеюсь."
 
 # dlc_fafwm/ch/claire/fuck.rpy:765
 translate russian claire_fuck_date_intro_place_male_3d9b22a0:
@@ -7400,10 +7360,6 @@ translate russian claire_fuck_date_intro_place_male_895116ab:
 translate russian claire_fuck_date_intro_place_male_7949e5fc:
     claire.say "Знаю. Я приносила вам двоим бутерброды, помнишь?"
 
-# dlc_fafwm/ch/claire/fuck.rpy:800
-translate russian claire_fuck_date_intro_place_male_ec9b09f4:
-    claire.say "А теперь посмотри на себя."
-
 # dlc_fafwm/ch/claire/fuck.rpy:802
 translate russian claire_fuck_date_intro_place_male_6faef39a:
     claire.say "Мне даже нравится мысль, что я твой маленький секрет, да ещё и именно здесь."
@@ -7459,10 +7415,6 @@ translate russian claire_place_hector_beat_22d1ac4f:
 # dlc_fafwm/ch/claire/fuck.rpy:833
 translate russian claire_place_hector_beat_d4dafae1:
     "Больше ничего не происходит: это просто дом поскрипывает."
-
-# dlc_fafwm/ch/claire/fuck.rpy:835
-translate russian claire_place_hector_beat_3d98861e:
-    claire.say "Не останавливайся. Прошу. Он не поднимется."
 
 # dlc_fafwm/ch/claire/fuck.rpy:837
 translate russian claire_place_hector_beat_c26d7835:
@@ -7530,15 +7482,11 @@ translate russian claire_fuck_date_sleep_place_4c604dcf:
 
 # dlc_fafwm/ch/claire/fuck.rpy:888
 translate russian claire_fuck_date_sleep_place_4498d9e0:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # dlc_fafwm/ch/claire/fuck.rpy:889
 translate russian claire_fuck_date_sleep_place_89cb2735:
     "Клэр разочарованно хмурится, явно пытаясь отмахнуться от чувства, что её отвергли."
-
-# dlc_fafwm/ch/claire/fuck.rpy:890
-translate russian claire_fuck_date_sleep_place_10497bc6:
-    claire.say "Ладно... тогда осторожнее за рулём."
 
 # dlc_fafwm/ch/claire/fuck.rpy:891
 translate russian claire_fuck_date_sleep_place_5a09c2ca:
@@ -7550,7 +7498,7 @@ translate russian claire_fuck_date_sleep_place_1e5ef99d:
 
 # dlc_fafwm/ch/claire/fuck.rpy:898
 translate russian claire_fuck_date_sleep_place_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # dlc_fafwm/ch/claire/fuck.rpy:901
 translate russian claire_fuck_date_sleep_place_465ef9d4:
@@ -7603,38 +7551,6 @@ translate russian claire_offer_a_drink_male_01938e1a:
 # dlc_fafwm/ch/claire/reactions.rpy:207
 translate russian claire_slap_ass_angry_male_36981ca5:
     "Едва признание срывается с моих губ, как внимание Клэр впивается в меня, словно лазерный луч."
-
-# dlc_fafwm/ch/claire/reactions.rpy:586
-translate russian claire_act_backout_male_d1650186:
-    claire.say "Ох, [hero.name]... знаю, я на это соглашалась."
-
-# dlc_fafwm/ch/claire/reactions.rpy:587
-translate russian claire_act_backout_male_567c3994:
-    claire.say "Но в последнее время ты был со мной не очень-то ласков. Сейчас мне хочется чего-нибудь попроще."
-
-# dlc_fafwm/ch/claire/reactions.rpy:589
-translate russian claire_act_backout_male_abe86fc8:
-    claire.say "Я ведь сказала, что сделаю это, правда?"
-
-# dlc_fafwm/ch/claire/reactions.rpy:590
-translate russian claire_act_backout_male_cc8c4b03:
-    claire.say "Просто мне уже не хочется. Будь умницей, предложи что-нибудь другое, а?"
-
-# dlc_fafwm/ch/claire/reactions.rpy:592
-translate russian claire_act_backout_male_79da2f1c:
-    claire.say "Я говорила, что тут позволю тебе вести."
-
-# dlc_fafwm/ch/claire/reactions.rpy:593
-translate russian claire_act_backout_male_b7f76d80:
-    claire.say "Не сегодня, [hero.name]. У меня нет настроения выполнять приказы."
-
-# dlc_fafwm/ch/claire/reactions.rpy:595
-translate russian claire_act_backout_male_a457528b:
-    claire.say "Я говорила, что не против взять инициативу на себя."
-
-# dlc_fafwm/ch/claire/reactions.rpy:596
-translate russian claire_act_backout_male_89e53f6c:
-    claire.say "Сегодня мне не хочется. Выбери что-нибудь другое, ладно?"
 
 # dlc_fafwm/ch/claire/talk.rpy:22
 translate russian claire_talk_love_male_b5d509d3:
@@ -7728,10 +7644,6 @@ translate russian claire_talk_work_male_9f01537c:
 translate russian claire_talk_work_male_fd870597:
     claire.say "Хотя теперь, когда я одна, я приглядываюсь к объявлениям в пекарне. Им нужен кто-то по утрам."
 
-# dlc_fafwm/ch/claire/talk.rpy:560
-translate russian claire_talk_work_male_12522436:
-    claire.say "Я! С маленьким бейджиком. Представляешь?"
-
 # dlc_fafwm/ch/claire/talk.rpy:564
 translate russian claire_talk_work_male_cb289cf2:
     claire.say "Гектору никогда не нравилась мысль, что его жена будет работать. Он говорит, все решат, что он не может нас обеспечить."
@@ -7748,17 +7660,9 @@ translate russian claire_talk_work_male_0a33bced:
 translate russian claire_talk_work_male_f9e5dd3d:
     claire.say "Боже мой... мне никто никогда такого не говорит."
 
-# dlc_fafwm/ch/claire/talk.rpy:577
-translate russian claire_talk_work_male_a50ff80f:
-    claire.say "Спасибо, [hero.name]. Я подумаю. Правда подумаю."
-
 # dlc_fafwm/ch/claire/talk.rpy:581
 translate russian claire_talk_work_male_460ec8e3:
     claire.say "Ох, перестань! ...Ты правда так думаешь?"
-
-# dlc_fafwm/ch/claire/talk.rpy:583
-translate russian claire_talk_work_male_e50deef4:
-    claire.say "Тогда первый кусочек всего, что я испеку, — твой. Плата пирогами."
 
 # dlc_fafwm/ch/claire/talk.rpy:591
 translate russian claire_talk_dreams_male_e4eb185a:
@@ -7775,22 +7679,6 @@ translate russian claire_talk_dreams_male_5b7c884e:
 # dlc_fafwm/ch/claire/talk.rpy:599
 translate russian claire_talk_dreams_male_c9f2a0d7:
     claire.say "Ох, о всяких глупостях. О маленьком домике у моря, чтобы по стенам вились розы."
-
-# dlc_fafwm/ch/claire/talk.rpy:601
-translate russian claire_talk_dreams_male_9a490e8c:
-    claire.say "И о малыше в корзинке в тени. Теперь я каждый вечер молюсь об этом, и Господь уже ответил."
-
-# dlc_fafwm/ch/claire/talk.rpy:605
-translate russian claire_talk_dreams_male_d5a65e98:
-    claire.say "А ночью... мне снится, что я твоя. Что ты говоришь мне, что надеть и что сказать, и мне вообще не нужно думать."
-
-# dlc_fafwm/ch/claire/talk.rpy:606
-translate russian claire_talk_dreams_male_d03b8859:
-    claire.say "Я просыпаюсь такой умиротворённой, [hero.name]. Это грешно с моей стороны?"
-
-# dlc_fafwm/ch/claire/talk.rpy:609
-translate russian claire_talk_dreams_male_816311c7:
-    claire.say "И ты тоже в этом домике, [hero.name]. Теперь ты там всегда."
 
 # dlc_fafwm/ch/claire/talk.rpy:611
 translate russian claire_talk_dreams_male_345f74ed:
@@ -7815,14 +7703,6 @@ translate russian claire_talk_games_male_8f8c76dd:
 # dlc_fafwm/ch/claire/talk.rpy:630
 translate russian claire_talk_games_male_2169c2c2:
     mike.say "Ты во что-нибудь играешь, [claire.callname]?"
-
-# dlc_fafwm/ch/claire/talk.rpy:632
-translate russian claire_talk_games_male_7f260d31:
-    claire.say "В бинго в церкви по четвергам! Однажды я выиграла форму для запеканки. До сих пор ею пользуюсь."
-
-# dlc_fafwm/ch/claire/talk.rpy:633
-translate russian claire_talk_games_male_e1894b1a:
-    claire.say "А когда вы с Адамом были помладше, мне приходилось судить все ваши видеоигры. Ты жульничал, [hero.name]. Не думай, что я не видела."
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:100
 translate russian archibald_death_event_01_b7db7d48:
@@ -8196,10 +8076,6 @@ translate russian archibald_death_event_02_8d409dbe:
 translate russian archibald_death_event_02_bae29c68:
     mike.say "Вроде да? Может быть?"
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:501
-translate russian archibald_death_event_02_98c71dc4:
-    mike.say "Его звали, эм, «Конрад»? Что-то на К?"
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:502
 translate russian archibald_death_event_02_c3730a21:
     mike.say "Такой берсерк? Много орал?"
@@ -8208,17 +8084,9 @@ translate russian archibald_death_event_02_c3730a21:
 translate russian archibald_death_event_02_6c2dd957:
     mike.say "Помню."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:505
-translate russian archibald_death_event_02_8943765e:
-    mike.say "Конрад или что-то похожее."
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:506
 translate russian archibald_death_event_02_77e33dde:
     mike.say "Берсерк."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:514
-translate russian archibald_death_event_02_6376b3b2:
-    jack.say "Его звали «Коналл-Варвар»!"
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:521
 translate russian archibald_death_event_02_c1b855f8:
@@ -8251,14 +8119,6 @@ translate russian archibald_death_event_02_e7bdc7dd:
 # dlc_fafwm/ch/gen/archibald_death.rpy:535
 translate russian archibald_death_event_02_3e9ecc86:
     mike.say "Тот, ещё с детского сада."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:547
-translate russian archibald_death_event_02_70c9675d:
-    mike.say "Ага! С ним Коналл казался суперкрутым! Ну, почти!"
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:549
-translate russian archibald_death_event_02_4ab966c5:
-    mike.say "С ним Коналл выглядел довольно круто."
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:557
 translate russian archibald_death_event_02_75496923:
@@ -13160,25 +13020,13 @@ translate russian DD_harem_event_03_95a3d6b5:
 translate russian DD_harem_event_03_dd1ffc30:
     shiori.say "Мне так жаль... Я просто не могу."
 
-# dlc_fafwm/ch/harems/DD/events.rpy:1246
-translate russian DD_harem_event_03_4643809d:
-    claire.say "Я не убегаю, [hero.name]."
-
 # dlc_fafwm/ch/harems/DD/events.rpy:1247
 translate russian DD_harem_event_03_9fff1fd7:
     claire.say "Но четверо в одних отношениях? Сегодня я не могу на это согласиться."
 
-# dlc_fafwm/ch/harems/DD/events.rpy:1249
-translate russian DD_harem_event_03_d3e03c2e:
-    claire.say "Только не сейчас, когда я жду твоего ребёнка и вокруг этого надо заново устраивать жизнь."
-
 # dlc_fafwm/ch/harems/DD/events.rpy:1251
 translate russian DD_harem_event_03_0f7e50eb:
     claire.say "Если бы ты мне приказал, думаю, я бы попробовала. Так что, пожалуйста, не приказывай."
-
-# dlc_fafwm/ch/harems/DD/events.rpy:1253
-translate russian DD_harem_event_03_be9bbab2:
-    claire.say "Я и без того наломала дров, чтобы подписываться ещё и на это."
 
 # dlc_fafwm/ch/harems/DD/events.rpy:1256
 translate russian DD_harem_event_03_655dc9c7:
@@ -13408,10 +13256,6 @@ translate russian copstory_harem_event_03_48125cf0:
 translate russian copstory_harem_event_03_8403fb9b:
     camila.say "Мы обещали всё обдумать, [hero.name]."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:677
-translate russian copstory_harem_event_03_f84fe90b:
-    kiara.say "И я обдумала. А ты?"
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:679
 translate russian copstory_harem_event_03_206cb21c:
     mike.say "Я? Да! Ещё как! Я теперь, по сути, сплошное обдумывание! Кто-нибудь из вас вооружён? Спрашиваю для себя."
@@ -13428,21 +13272,9 @@ translate russian copstory_harem_event_03_c4e9f617:
 translate russian copstory_harem_event_03_82c861cb:
     kiara.say "Я спрашивала себя, смогу ли терпеть полицейскую за своим столом."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:687
-translate russian copstory_harem_event_03_dd080a04:
-    camila.say "А я спрашивала себя, на что ещё готова закрыть глаза."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:688
 translate russian copstory_harem_event_03_83835cd6:
     "[camila.name] и [kiara.name] смотрят друг на друга, и пока что никто ни за что не хватается."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:1067
-translate russian copstory_harem_event_03_c943b9fe:
-    camila.say "Не прокатит, [hero.name]. И на этой неделе тоже."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:1070
-translate russian copstory_harem_event_03_882dab8a:
-    kiara.say "Мой ответ не изменился."
 
 # dlc_fafwm/ch/harems/copstory/event.rpy:1071
 translate russian copstory_harem_event_03_c0c3860f:
@@ -13456,18 +13288,6 @@ translate russian copstory_harem_event_03_fa3b900b:
 translate russian copstory_harem_event_03_08aa8586:
     camila.say "И не собираюсь потом приходить домой и делить постель с одной из них."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:1078
-translate russian copstory_harem_event_03_4f82e675:
-    camila.say "Хочешь надеть на меня наручники — валяй. Но приковать меня к ней не выйдет."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:1080
-translate russian copstory_harem_event_03_19856a24:
-    camila.say "Спроси, когда это перестанет попахивать конфликтом интересов."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:1084
-translate russian copstory_harem_event_03_d60be8ff:
-    kiara.say "Не тебе у меня что-то просить, [hero.name]. Я сама решаю, что тебе давать."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:1086
 translate russian copstory_harem_event_03_3c9caf28:
     kiara.say "Я не делюсь тем, что принадлежит мне, [hero.name]."
@@ -13475,10 +13295,6 @@ translate russian copstory_harem_event_03_3c9caf28:
 # dlc_fafwm/ch/harems/copstory/event.rpy:1087
 translate russian copstory_harem_event_03_ee576da7:
     kiara.say "И уж тем более с женщиной, которая держит на меня досье."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:1088
-translate russian copstory_harem_event_03_f362f544:
-    kiara.say "Ты получишь мой ответ, когда он изменится."
 
 # dlc_fafwm/ch/harems/copstory/event.rpy:1090
 translate russian copstory_harem_event_03_9cd3f8ec:
@@ -15920,10 +15736,6 @@ translate russian cassidy_cherie_male_ending_db913ec4:
 translate russian cassidy_cherie_male_ending_3421fa04:
     cassidy.say "Не хочется признавать, Шери, но ты права."
 
-# dlc_fafwm/ch/harems/luxury/events.rpy:1616
-translate russian cassidy_cherie_male_ending_f10c5a52:
-    cassidy.say "Я не помню мамочку, я была совсем маленькой, когда она умерла."
-
 # dlc_fafwm/ch/harems/luxury/events.rpy:1617
 translate russian cassidy_cherie_male_ending_724ed98c:
     cassidy.say "Но помню, что они с папочкой ругались уже тогда."
@@ -16124,14 +15936,6 @@ translate russian milf_harem_event_01_a3d83be6:
 translate russian milf_harem_event_01_6008e2fd:
     kiara.say "Так что не будем делать вид, будто мы пришли сюда ради еды."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:161
-translate russian milf_harem_event_01_ed2b9877:
-    claire.say "Я накрыла на троих. Не придавай этому значения."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:163
-translate russian milf_harem_event_01_b2de2d3d:
-    kiara.say "Придай этому значение. Я бы придала."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:165
 translate russian milf_harem_event_01_9c434dbb:
     mike.say "Точно! Хотя еда... отличная! Это тимьян? Я не знаю, что такое тимьян."
@@ -16184,10 +15988,6 @@ translate russian milf_harem_event_01_d614a823:
 translate russian milf_harem_event_01_refused_383c5623:
     claire.say "Я молилась об этом, [hero.name], и всё равно не могу."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:701
-translate russian milf_harem_event_01_refused_51f36bd3:
-    kiara.say "Я сказала тебе, кто я такая. Неделя этого не меняет."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:704
 translate russian milf_harem_event_01_refused_256b524a:
     mike.say "Конечно. Ладно. Это... Я возьму пальто. Я же тут живу. Я останусь."
@@ -16204,22 +16004,6 @@ translate russian milf_harem_event_01_refused_c1fe5a5b:
 translate russian milf_harem_event_01_refused_3277fad3:
     claire.say "Твои объяснения звучат очень складно, [hero.name]..."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:717
-translate russian milf_harem_event_01_refused_357892a9:
-    claire.say "Но я только-только научилась хотеть чего-то для себя."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:718
-translate russian milf_harem_event_01_refused_7d05bffe:
-    claire.say "Я не могу делить это пополам. Ни с кем."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:720
-translate russian milf_harem_event_01_refused_07c8d127:
-    claire.say "А раз у нас будет ребёнок, я хочу, чтобы ты был дома, за столом, а не высчитывал, кому сколько достанется."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:722
-translate russian milf_harem_event_01_refused_1560d603:
-    claire.say "Знаю, обычно я делаю, как ты скажешь. Мне так жаль, но я не могу."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:726
 translate russian milf_harem_event_01_refused_d45655cc:
     kiara.say "Я не имею привычки делиться тем, что принадлежит мне."
@@ -16231,10 +16015,6 @@ translate russian milf_harem_event_01_refused_dca9ea6e:
 # dlc_fafwm/ch/harems/milf/events.rpy:729
 translate russian milf_harem_event_01_refused_9693661a:
     kiara.say "И я не стану вынашивать ребёнка мужчине, который всё ещё не может решиться."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:731
-translate russian milf_harem_event_01_refused_ed4b09f2:
-    kiara.say "Я встала бы перед тобой на колени, [hero.name]. Но не встану на колени рядом с другой женщиной."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:733
 translate russian milf_harem_event_01_refused_45639403:
@@ -16348,18 +16128,6 @@ translate russian milf_harem_event_02_refused_63495937:
 translate russian milf_harem_event_02_refused_55cc92cd:
     claire.say "Прости, [hero.name]..."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:1256
-translate russian milf_harem_event_02_refused_4a2e8ca7:
-    claire.say "Может, ты мужчина для двух женщин, и с этим я могу смириться."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:1257
-translate russian milf_harem_event_02_refused_3e652d93:
-    claire.say "Но я не могу сесть за этот стол одной из них."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:1259
-translate russian milf_harem_event_02_refused_c7639610:
-    claire.say "Только не теперь, когда будет ребёнок. У меня всего две руки."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:1261
 translate russian milf_harem_event_02_refused_d6558ca8:
     "[claire.name] накрывает корзинку салфеткой и не сводит с неё глаз."
@@ -16403,10 +16171,6 @@ translate russian milf_harem_event_03_93a15cd1:
 # dlc_fafwm/ch/harems/milf/events.rpy:1298
 translate russian milf_harem_event_03_ed6522e0:
     cherie.say "Мы дали себе неделю, мон ами."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:1301
-translate russian milf_harem_event_03_f053af56:
-    claire.say "И мы всё обсудили, втроём. Весьма подробно."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:1303
 translate russian milf_harem_event_03_a9c559d1:
@@ -16456,10 +16220,6 @@ translate russian milf_harem_event_03_refused_559a518b:
 translate russian milf_harem_event_03_refused_85730df0:
     cherie.say "Нон. Мне жаль, но нон."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:1855
-translate russian milf_harem_event_03_refused_83d71807:
-    kiara.say "У нас дома мужчина спрашивает один раз. Ты спросил дважды. Ответ всё равно — нет."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:1857
 translate russian milf_harem_event_03_refused_3928b800:
     mike.say "Но дважды — это же хорошо? За старание? Старание засчитывается?"
@@ -16476,10 +16236,6 @@ translate russian milf_harem_event_03_refused_0f5b4d87:
 translate russian milf_harem_event_03_refused_cc4a824f:
     claire.say "Я годами ждала, когда [hero.name] станет моим."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:1872
-translate russian milf_harem_event_03_refused_ae3f2121:
-    claire.say "Не могу же я теперь взять и делить его на троих."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:1876
 translate russian milf_harem_event_03_refused_0cf46492:
     cherie.say "Я уже жила под одной крышей с мужчиной, рядом с которым становилась меньше, мон ами."
@@ -16487,18 +16243,6 @@ translate russian milf_harem_event_03_refused_0cf46492:
 # dlc_fafwm/ch/harems/milf/events.rpy:1877
 translate russian milf_harem_event_03_refused_42fada11:
     cherie.say "И я не стану делить крышу с двумя другими женщинами."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:1881
-translate russian milf_harem_event_03_refused_ed37f005:
-    kiara.say "У нас дома женщина давно бы ушла, оставив тебя стоять столбом."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:1882
-translate russian milf_harem_event_03_refused_9f14acb6:
-    kiara.say "Будь благодарен, что я ещё сижу здесь и говорю тебе «нет»."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:1884
-translate russian milf_harem_event_03_refused_352767b6:
-    kiara.say "Во всём остальном я тебе покорна. Не трать мою покорность на это."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:1886
 translate russian milf_harem_event_03_refused_872e7e74:
@@ -16612,17 +16356,9 @@ translate russian stripclub_harem_event_01_ff20d8e4:
 translate russian stripclub_harem_event_01_2c606fc3:
     kiara.say "Ты просишь меня делиться. Здесь, в моём собственном клубе."
 
-# dlc_fafwm/ch/harems/stripclub/events.rpy:387
-translate russian stripclub_harem_event_01_4212fb73:
-    kiara.say "Мужчины приходят сюда, чтобы услышать «нет», [hero.name]. Ты не станешь исключением."
-
 # dlc_fafwm/ch/harems/stripclub/events.rpy:389
 translate russian stripclub_harem_event_01_f3eec0fd:
     kiara.say "Не думаю, [hero.name]."
-
-# dlc_fafwm/ch/harems/stripclub/events.rpy:390
-translate russian stripclub_harem_event_01_08f27695:
-    kiara.say "Пока нет."
 
 # dlc_fafwm/ch/harems/stripclub/events.rpy:393
 translate russian stripclub_harem_event_01_b38cab72:
@@ -16723,10 +16459,6 @@ translate russian kiara_shiori_male_ending_45304360:
 # dlc_fafwm/ch/kiara/base.rpy:207
 translate russian kiara_kiss_me_89cf9ae5:
     kiara.say "Ты заставил меня ждать, [hero.name]."
-
-# dlc_fafwm/ch/kiara/base.rpy:208
-translate russian kiara_kiss_me_0cb253e5:
-    kiara.say "Мужчине не следует заставлять женщину ждать."
 
 # dlc_fafwm/ch/kiara/base.rpy:210
 translate russian kiara_kiss_me_e5a5a53f:
@@ -17944,14 +17676,6 @@ translate russian kiara_birthday_date_male_1063a239:
 translate russian kiara_birthday_date_male_7602dcbb:
     mike.say "Ничего себе, Киара, я и не знал, что твоя жизнь может быть такой одинокой."
 
-# dlc_fafwm/ch/kiara/date.rpy:1357
-translate russian kiara_birthday_date_male_2f0b8c60:
-    kiara.say "Была. В этом году — нет."
-
-# dlc_fafwm/ch/kiara/date.rpy:1360
-translate russian kiara_birthday_date_male_00791a7e:
-    kiara.say "«Одинокая» — сильное слово. Я предпочитаю называть это эффективностью."
-
 # dlc_fafwm/ch/kiara/date.rpy:1366
 translate russian kiara_birthday_date_male_fcfd6670:
     "Не спеша мы вместе обходим весь торговый центр по кругу."
@@ -18668,10 +18392,6 @@ translate russian kiara_birthday_sex_male_1d7a66b8:
 translate russian kiara_birthday_sex_male_3126047d:
     "Киара издаёт мне в ухо долгий низкий вздох, будто произносит заученную реплику."
 
-# dlc_fafwm/ch/kiara/date.rpy:1695
-translate russian kiara_birthday_sex_male_170b916d:
-    kiara.say "Ох, [hero.name]. Да. С днём рождения меня."
-
 # dlc_fafwm/ch/kiara/date.rpy:1696
 translate russian kiara_birthday_sex_male_90366b91:
     "Её ноги, обхватившие мою талию, даже не вздрагивают, но моему телу на это наплевать."
@@ -18916,10 +18636,6 @@ translate russian kiara_birthday_sex_male_7e2415f0:
 translate russian kiara_birthday_sex_male_f575646e:
     "Киара точно по расписанию тихо ахает и дважды сжимает мои плечи, словно подаёт сигнал."
 
-# dlc_fafwm/ch/kiara/date.rpy:1827
-translate russian kiara_birthday_sex_male_4b574bb4:
-    kiara.say "М-м-м. Вот так. Идеально. Именно то, чего я хотела на день рождения."
-
 # dlc_fafwm/ch/kiara/date.rpy:1832
 translate russian kiara_birthday_sex_male_aad9ca6b_1:
     "Обхватив ладонями ягодицы Киары, я одновременно подаюсь назад."
@@ -19080,25 +18796,9 @@ translate russian kiara_male_ending_29b6cb4f:
 translate russian kiara_male_ending_13239131:
     "С этим платьем на ней мой ошейник. Никто на скамьях не задерживает на нём взгляд надолго."
 
-# dlc_fafwm/ch/kiara/events.rpy:2654
-translate russian kiara_male_ending_bb704b6a:
-    kiara.say "Там, снаружи, я по-прежнему та, кого боятся, [hero.name]. Я сохраню это ради тебя."
-
-# dlc_fafwm/ch/kiara/events.rpy:2655
-translate russian kiara_male_ending_a7b8a121:
-    kiara.say "Но я принадлежу тебе, вся, без остатка, и я хотела, чтобы они все это увидели."
-
 # dlc_fafwm/ch/kiara/events.rpy:2665
 translate russian kiara_male_ending_c346f0f6:
     kiara.say "Поймите, он был всего лишь очередным парнем с корпоративной картой у барной стойки моего клуба."
-
-# dlc_fafwm/ch/kiara/events.rpy:2666
-translate russian kiara_male_ending_07d18e62:
-    kiara.say "Одним из многих, кто сорит деньгами в зале и называет это лидерством, понимаете?"
-
-# dlc_fafwm/ch/kiara/events.rpy:2667
-translate russian kiara_male_ending_30630bf4:
-    kiara.say "Но он привёл с собой своих людей, и они, похоже, его любили, а это встречается реже, чем деньги."
 
 # dlc_fafwm/ch/kiara/events.rpy:2668
 translate russian kiara_male_ending_da26de5b:
@@ -19123,18 +18823,6 @@ translate russian kiara_male_ending_28035bd1:
 # dlc_fafwm/ch/kiara/events.rpy:2721
 translate russian kiara_male_ending_4474bf7c:
     kiara.say "[heroname] вышел из того переулка, и после этого я перестала за него волноваться."
-
-# dlc_fafwm/ch/kiara/events.rpy:2729
-translate russian kiara_male_ending_9160626b:
-    kiara.say "И когда мы будем разъезжать по улицам, я буду держаться на шаг позади него, с его ошейником на шее."
-
-# dlc_fafwm/ch/kiara/events.rpy:2730
-translate russian kiara_male_ending_6f491442:
-    kiara.say "Родина ещё не видела такой женщины, как я, на поводке. Об этом будут говорить сто лет."
-
-# dlc_fafwm/ch/kiara/events.rpy:2732
-translate russian kiara_male_ending_86d31b55:
-    kiara.say "А когда мы уедем, я буду носить его ошейник. Пусть родина думает об этом что хочет."
 
 # dlc_fafwm/ch/kiara/events.rpy:3610
 translate russian kiara_male_ending_b_ddffb15e:
@@ -19164,25 +18852,9 @@ translate russian kiara_male_ending_b_4b76daf2:
 translate russian kiara_male_ending_b_eac50dac:
     "Единственное, что в ней нескромно, — ошейник, и она носит его так, будто он прилагался к платью."
 
-# dlc_fafwm/ch/kiara/events.rpy:3676
-translate russian kiara_male_ending_b_d2b48d94:
-    kiara.say "Я отказалась от империи, [hero.name], и сделала бы это снова."
-
-# dlc_fafwm/ch/kiara/events.rpy:3677
-translate russian kiara_male_ending_b_931be03c:
-    kiara.say "Теперь у меня один господин. Такой расклад гораздо лучше."
-
 # dlc_fafwm/ch/kiara/events.rpy:3687
 translate russian kiara_male_ending_b_c346f0f6:
     kiara.say "Поймите, он был всего лишь очередным парнем с корпоративной картой у барной стойки моего клуба."
-
-# dlc_fafwm/ch/kiara/events.rpy:3688
-translate russian kiara_male_ending_b_07d18e62:
-    kiara.say "Одним из многих, кто сорит деньгами в зале и называет это лидерством, понимаете?"
-
-# dlc_fafwm/ch/kiara/events.rpy:3689
-translate russian kiara_male_ending_b_30630bf4:
-    kiara.say "Но он привёл с собой своих людей, и они, похоже, его любили, а это встречается реже, чем деньги."
 
 # dlc_fafwm/ch/kiara/events.rpy:3690
 translate russian kiara_male_ending_b_da26de5b:
@@ -19212,10 +18884,6 @@ translate russian kiara_male_ending_b_644a9c31:
 translate russian kiara_male_ending_b_b2b9ad1d:
     kiara.say "Но в шесть часов я снимаю фартук, надеваю ошейник и жду у двери, чтобы спросить его, хорошо ли я справилась."
 
-# dlc_fafwm/ch/kiara/events.rpy:3751
-translate russian kiara_male_ending_b_6bdd6a64:
-    kiara.say "В прежней жизни мужчины стояли передо мной на коленях и умоляли. Оказалось, мне больше нравится по эту сторону."
-
 # dlc_fafwm/ch/kiara/events.rpy:3753
 translate russian kiara_male_ending_b_27877a7b:
     kiara.say "Дома я ношу его ошейник, если вам так нужно знать. Институт пока не осмелился спросить."
@@ -19243,10 +18911,6 @@ translate russian kiara_frustration_strong_male_c9cba5ab:
 # dlc_fafwm/ch/kiara/frustration_cues.rpy:23
 translate russian kiara_frustration_strong_male_71d7bf80:
     "Она без спроса вторгается в моё личное пространство. Она никогда не спрашивает."
-
-# dlc_fafwm/ch/kiara/frustration_cues.rpy:25
-translate russian kiara_frustration_strong_male_862d2694:
-    kiara.say "Ты напряжён. Я тоже. Нам стоит что-то с этим сделать."
 
 # dlc_fafwm/ch/kiara/frustration_cues.rpy:33
 translate russian kiara_frustration_desperate_male_4c46dac1:
@@ -19340,14 +19004,6 @@ translate russian kiara_office_party_483ebc0a:
 translate russian kiara_office_party_55e28bd3:
     audrey.say "Это уже считается сексуальным домогательством, или мне надо начать самой?"
 
-# dlc_fafwm/ch/kiara/office_party.rpy:88
-translate russian kiara_office_party_5dbaa308:
-    lavish.say "Уверена, это очень полезно для командного духа, [hero.name]."
-
-# dlc_fafwm/ch/kiara/office_party.rpy:89
-translate russian kiara_office_party_0d77c586:
-    lavish.say "Здесь есть винная карта, или мне просто ткнуть пальцем?"
-
 # dlc_fafwm/ch/kiara/office_party.rpy:94
 translate russian kiara_office_party_d57a2b14:
     shiori.say "Ой, прости, босс! Кажется, я только что дала чаевые вышибале!"
@@ -19368,14 +19024,6 @@ translate russian kiara_office_party_bda083d0:
 translate russian kiara_office_party_f73dd2f3:
     "Она здесь единственная, кто не смотрит на сцену."
 
-# dlc_fafwm/ch/kiara/office_party.rpy:112
-translate russian kiara_office_party_3e1b3846:
-    kiara.say "Десять тысяч за один вечер — на людей, которые и так на тебя работают."
-
-# dlc_fafwm/ch/kiara/office_party.rpy:113
-translate russian kiara_office_party_86d26afb:
-    kiara.say "В моей стране мужчина тратит столько, когда хочет, чтобы его заметили."
-
 # dlc_fafwm/ch/kiara/office_party.rpy:120
 translate russian kiara_office_party_42a6d169:
     mike.say "И как, сработало? Потому что я ещё умею показывать карточный фокус. Плохо."
@@ -19387,10 +19035,6 @@ translate russian kiara_office_party_fead8306:
 # dlc_fafwm/ch/kiara/office_party.rpy:126
 translate russian kiara_office_party_71d7b63a:
     mike.say "И? Сработало?"
-
-# dlc_fafwm/ch/kiara/office_party.rpy:128
-translate russian kiara_office_party_15eb2fd8:
-    kiara.say "Ты всё ещё со мной разговариваешь — значит, пожалуй, немного."
 
 # dlc_fafwm/ch/kiara/office_party.rpy:133
 translate russian kiara_office_party_beda469e:
@@ -19412,14 +19056,6 @@ translate russian kiara_office_party_dbbe1fd7:
 translate russian kiara_office_party_b0486ff2:
     "Я ведь не называл ей своего имени."
 
-# dlc_fafwm/ch/kiara/office_party.rpy:146
-translate russian kiara_office_party_2de134b3:
-    kiara.say "Я [kiara.name]. Ты это запомнишь."
-
-# dlc_fafwm/ch/kiara/office_party.rpy:148
-translate russian kiara_office_party_f2739210:
-    kiara.say "А теперь возвращайся к своим сотрудникам. Они уже начинают веселиться без тебя."
-
 # dlc_fafwm/ch/kiara/office_party.rpy:151
 translate russian kiara_office_party_d6578df2:
     "Когда я оглядываюсь, место в конце стойки уже пустует."
@@ -19427,38 +19063,6 @@ translate russian kiara_office_party_d6578df2:
 # dlc_fafwm/ch/kiara/office_party.rpy:152
 translate russian kiara_office_party_5edb03bf:
     "И никто за этой стойкой ничего мне о ней не расскажет."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:575
-translate russian kiara_act_backout_male_c9203f84:
-    kiara.say "Я знаю, что согласилась, [hero.name]."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:576
-translate russian kiara_act_backout_male_cdb6f463:
-    kiara.say "Но в последнее время ты был со мной небрежен. Выбери другое."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:578
-translate russian kiara_act_backout_male_3ae0f582:
-    kiara.say "Да, я на это соглашалась. Я не забыла."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:579
-translate russian kiara_act_backout_male_522702ab:
-    kiara.say "Но сейчас у меня нет на это настроения. Выбери другое."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:581
-translate russian kiara_act_backout_male_f29ddb15:
-    kiara.say "Я говорила, что позволю тебе командовать мной в этом."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:582
-translate russian kiara_act_backout_male_72c4655f:
-    kiara.say "Не сегодня. Помни, кто из нас держит поводок, [hero.name]."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:584
-translate russian kiara_act_backout_male_045d56de:
-    kiara.say "Знаю, я говорила, что всё будет по-моему."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:585
-translate russian kiara_act_backout_male_30cced89:
-    kiara.say "В глубине души мне не хочется сегодня вести. Выбери другое."
 
 # dlc_fafwm/ch/kiara/talk.rpy:188
 translate russian kiara_talk_travels_male_6ca6113f:
@@ -19500,33 +19104,9 @@ translate russian kiara_talk_work_male_8e61749b:
 translate russian kiara_talk_work_male_1aa11d7a:
     mike.say "Как бизнес, [kiara.callname]?"
 
-# dlc_fafwm/ch/kiara/talk.rpy:519
-translate russian kiara_talk_work_male_f42e2593:
-    kiara.say "Растёт. В следующем месяце открывается ещё один клуб, а один человек, решивший, что может сбить мои цены, надумал пораньше уйти на покой."
-
-# dlc_fafwm/ch/kiara/talk.rpy:520
-translate russian kiara_talk_work_male_296f8514:
-    kiara.say "Совершенно добровольно, разумеется."
-
-# dlc_fafwm/ch/kiara/talk.rpy:522
-translate russian kiara_talk_work_male_2f6af1f5:
-    kiara.say "Мои управляющие думают, что ребёнок меня замедлит. Я не мешаю им так думать. Это полезно."
-
-# dlc_fafwm/ch/kiara/talk.rpy:524
-translate russian kiara_talk_work_male_2ca4affa:
-    kiara.say "А ты, [hero.name], по-прежнему моё любимое вложение. Продолжай оправдывать ожидания."
-
-# dlc_fafwm/ch/kiara/talk.rpy:526
-translate russian kiara_talk_work_male_cc2b7293:
-    kiara.say "Там, снаружи, я весь день отдаю приказы. С тобой я с радостью их выполняю."
-
 # dlc_fafwm/ch/kiara/talk.rpy:532
 translate russian kiara_talk_work_male_de1611cc:
     mike.say "Отдай мне один из этих клубов. Я удвою его доход."
-
-# dlc_fafwm/ch/kiara/talk.rpy:534
-translate russian kiara_talk_work_male_351c439a:
-    kiara.say "Уверенность. Мне это нравится в мужчине, если ему есть чем её подкрепить. Посмотрим, [hero.name]."
 
 # dlc_fafwm/ch/kiara/talk.rpy:538
 translate russian kiara_talk_work_male_2b699723:
@@ -19535,10 +19115,6 @@ translate russian kiara_talk_work_male_2b699723:
 # dlc_fafwm/ch/kiara/talk.rpy:540
 translate russian kiara_talk_work_male_88619097:
     kiara.say "Современный мужчина, который не боится женщины в бизнесе. Ты редкий зверь, [hero.name]."
-
-# dlc_fafwm/ch/kiara/talk.rpy:544
-translate russian kiara_talk_work_male_4a5167e2:
-    kiara.say "Любопытство — прелестное качество для кошки, [hero.name]. Но не для мужчины, который хочет сохранить коленные чашечки."
 
 # dlc_fafwm/ch/kiara/talk.rpy:551
 translate russian kiara_talk_dreams_male_04ead8f2:
@@ -19552,18 +19128,6 @@ translate russian kiara_talk_dreams_male_aae25da2:
 translate russian kiara_talk_dreams_male_364cbced:
     mike.say "Что тебе снится, [kiara.callname]?"
 
-# dlc_fafwm/ch/kiara/talk.rpy:559
-translate russian kiara_talk_dreams_male_53001053:
-    kiara.say "На родине моя бабушка читала сны, как газету. Змеи — к деньгам. Вода — к любовнику."
-
-# dlc_fafwm/ch/kiara/talk.rpy:560
-translate russian kiara_talk_dreams_male_f995bcf2:
-    kiara.say "В последнее время мне каждую ночь снится море. Выводы делай сам, [hero.name]."
-
-# dlc_fafwm/ch/kiara/talk.rpy:562
-translate russian kiara_talk_dreams_male_b6783af1:
-    kiara.say "И ребёнок, который бежит по пляжу, где я не была двадцать лет. Я хотела бы отвезти его туда."
-
 # dlc_fafwm/ch/kiara/talk.rpy:573
 translate russian kiara_talk_games_male_f8d3cce5:
     mike.say "Ты играешь в игры? Например, в покер? С гангстерами? С деловыми партнёрами! Я имел в виду деловых партнёров."
@@ -19575,19 +19139,4 @@ translate russian kiara_talk_games_male_e606e996:
 # dlc_fafwm/ch/kiara/talk.rpy:579
 translate russian kiara_talk_games_male_521d2d02:
     mike.say "Ты во что-нибудь играешь, [kiara.callname]?"
-
-# dlc_fafwm/ch/kiara/talk.rpy:581
-translate russian kiara_talk_games_male_972ba99d:
-    kiara.say "В нарды, как играли мои дяди. Шумно и всегда на деньги."
-
-# dlc_fafwm/ch/kiara/talk.rpy:586
-translate russian kiara_talk_games_male_ec109287:
-    kiara.say "Я научу тебя, а потом отберу у тебя всё, что у тебя есть. Так меня учили мои дяди."
-
-# dlc_fafwm/ch/kiara/talk.rpy:592
-translate russian kiara_talk_games_male_c2b93330:
-    kiara.say "Вот это ставка, ради которой стоит бросить кости. Но когда я выиграю, [hero.name], раздеваться будешь ты. Медленно."
-
-# dlc_fafwm/ch/kiara/talk.rpy:595
-translate russian kiara_talk_games_male_3b2fc4af:
-    kiara.say "Ты мелко мыслишь, [hero.name]. Я играю на недвижимость, а не на нижнее бельё."
+

@@ -216,6 +216,19 @@ screen preferences():
                         use text_tooltip(_("New UI"), _("Enable new UI"), "lspref_label_text")
                         textbutton _("On") action SetField(persistent, 'new_ui', True)
                         textbutton _("Off") action SetField(persistent, 'new_ui', False)
+                    if renpy.variant("pc"):
+                        vbox:
+                            xysize (230, 60)
+                            use text_tooltip(text_tag_resize(_("Shortcut hints"), 230, 30), _("Show the keyboard shortcuts on the action and location buttons"), "lspref_label_text")
+                            textbutton _("On") action SetField(persistent, 'keyboard_shortcuts_display', True)
+                            textbutton _("Off") action SetField(persistent, 'keyboard_shortcuts_display', False)
+                    if renpy.variant("pc"):
+                        vbox:
+                            xysize (230, 99)
+                            use text_tooltip(text_tag_resize(_("Map scrolling"), 230, 30), _("Follow mouse: the city map scrolls toward the pointer.\nEdge scroll: the city map scrolls while the pointer is at an edge of the screen.\nClick and drag: the city map only moves when you drag it."), "lspref_label_text")
+                            textbutton text_tag_resize(_("Follow mouse"), 230, 25) action SetField(persistent, 'map_scrolling', None) selected persistent.map_scrolling not in ("edge", "drag")
+                            textbutton text_tag_resize(_("Edge scroll"), 230, 25) action SetField(persistent, 'map_scrolling', "edge")
+                            textbutton text_tag_resize(_("Click and drag"), 230, 25) action SetField(persistent, 'map_scrolling', "drag")
                     vbox:
                         xysize (230, 60)
                         use text_tooltip(_("X-Ray"), _("Allow to see through body during some scenes"), "lspref_label_text")
@@ -487,6 +500,19 @@ screen preferences():
                         use text_tooltip(_lssb_ui_resize("New UI", 215, 22), _("Enable new UI"), "lspref_label_text")
                         textbutton _("On") action SetField(persistent, 'new_ui', True)
                         textbutton _("Off") action SetField(persistent, 'new_ui', False)
+                    if renpy.variant("pc"):
+                        vbox:
+                            xysize (230, 60)
+                            use text_tooltip(_lssb_ui_resize(_("Shortcut hints"), 215, 22), _("Show the keyboard shortcuts on the action and location buttons"), "lspref_label_text")
+                            textbutton _("On") action SetField(persistent, 'keyboard_shortcuts_display', True)
+                            textbutton _("Off") action SetField(persistent, 'keyboard_shortcuts_display', False)
+                    if renpy.variant("pc"):
+                        vbox:
+                            xysize (230, 99)
+                            use text_tooltip(_lssb_ui_resize(_("Map scrolling"), 215, 22), _("Follow mouse: the city map scrolls toward the pointer.\nEdge scroll: the city map scrolls while the pointer is at an edge of the screen.\nClick and drag: the city map only moves when you drag it."), "lspref_label_text")
+                            textbutton _lssb_ui_resize(_("Follow mouse"), 215) action SetField(persistent, 'map_scrolling', None) selected persistent.map_scrolling not in ("edge", "drag")
+                            textbutton _lssb_ui_resize(_("Edge scroll"), 215) action SetField(persistent, 'map_scrolling', "edge")
+                            textbutton _lssb_ui_resize(_("Click and drag"), 215) action SetField(persistent, 'map_scrolling', "drag")
                     vbox:
                         xysize (230, 60)
                         use text_tooltip(_lssb_ui_resize(_("X-Ray"), 215, 22), _("Allow to see through body during some scenes"), "lspref_label_text")

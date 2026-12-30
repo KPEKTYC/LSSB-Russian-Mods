@@ -240,10 +240,6 @@ translate russian DD_harem_event_01_4fb7c1c0:
 translate russian DD_harem_event_01_db102f7c:
     "Но только я собираюсь залить кипяток в кружки, как в дверь стучат."
 
-# dlc_fafwm/ch/harems/DD/events.rpy:253
-translate russian DD_harem_event_01_1800c7ed:
-    "Я поднимаю голову и невольно хмурюсь: нам помешали."
-
 # dlc_fafwm/ch/harems/DD/events.rpy:255
 translate russian DD_harem_event_01_c0f07055:
     mike.say "Интересно, кто это может быть в такой час?"
@@ -263,10 +259,6 @@ translate russian DD_harem_event_01_fc76e34c:
 # dlc_fafwm/ch/harems/DD/events.rpy:261
 translate russian DD_harem_event_01_3845a9dc:
     mike.say "Доделаешь чай, пока я открою?"
-
-# dlc_fafwm/ch/harems/DD/events.rpy:263
-translate russian DD_harem_event_01_ff4f47aa:
-    "Сиори кивает с улыбкой и охотно забирает у меня чайник."
 
 # dlc_fafwm/ch/harems/DD/events.rpy:265
 translate russian DD_harem_event_01_42b3e781:
@@ -2180,14 +2172,6 @@ translate russian DD_harem_event_03_c2b1cdba:
 translate russian DD_harem_event_03_4dbd498d:
     shiori.say "И лучше бы ты поторопился, мистер!"
 
-# dlc_fafwm/ch/harems/DD/events.rpy:1045
-translate russian DD_harem_event_03_8cd0342f:
-    "Я уже поднимаюсь и кладу Библию, которую держал, на соседнюю скамью."
-
-# dlc_fafwm/ch/harems/DD/events.rpy:1046
-translate russian DD_harem_event_03_e53e37c8:
-    "К счастью для меня, в церкви почти пусто: только я и они трое."
-
 # dlc_fafwm/ch/harems/DD/events.rpy:1047
 translate russian DD_harem_event_03_427712e8:
     "А значит, у той неприятной сцены, что вот-вот разыграется, не будет свидетелей."
@@ -2339,10 +2323,6 @@ translate russian DD_harem_event_03_95e702da:
 # dlc_fafwm/ch/harems/DD/events.rpy:1104
 translate russian DD_harem_event_03_ed812280:
     "И сажусь на ближайшую скамью, пытаясь привести мысли в порядок."
-
-# dlc_fafwm/ch/harems/DD/events.rpy:1110
-translate russian DD_harem_event_03_a4387380:
-    "Глядя на меня, Клэр, Хармони и Сиори тоже садятся."
 
 # dlc_fafwm/ch/harems/DD/events.rpy:1111
 translate russian DD_harem_event_03_fbbdbf59:

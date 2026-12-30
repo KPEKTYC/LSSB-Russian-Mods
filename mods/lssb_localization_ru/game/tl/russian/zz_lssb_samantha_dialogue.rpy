@@ -12428,10 +12428,6 @@ translate russian samantha_event_05_3f14feee:
 translate russian samantha_event_05_ad55af46:
     mike.say "Подожди, Сэм!"
 
-# ch/samantha/events.rpy:3136
-translate russian samantha_event_05_ecd023ae:
-    "Я встаю и вздыхаю."
-
 # ch/samantha/events.rpy:3137
 translate russian samantha_event_05_3bd9fe72:
     "Если она захочет снова об этом поговорить, то заговорит. В этом я не сомневаюсь."
@@ -12447,10 +12443,6 @@ translate russian samantha_event_05_2c7e9983:
 # ch/samantha/events.rpy:3143
 translate russian samantha_event_05_ad5fad82:
     "Крепко сжав телефон, я ухожу без единого слова, оставляя её в счастливом неведении."
-
-# ch/samantha/events.rpy:3159
-translate russian samantha_event_A01_1a11e05e:
-    "На мгновение я отвлекаюсь: в кармане вибрирует телефон."
 
 # ch/samantha/events.rpy:3160
 translate russian samantha_event_A01_ed73238c:
@@ -15152,10 +15144,6 @@ translate russian samantha_event_B01_cd8e728f:
 translate russian samantha_event_B01_d934e3c9:
     "Девушка" "Или просто за булочки с корицей."
 
-# ch/samantha/events.rpy:4190
-translate russian samantha_event_B01_99b0cfca:
-    "Девушка" "Помню, каждый день приносила такую на обед."
-
 # ch/samantha/events.rpy:4191
 translate russian samantha_event_B01_af21ec2d:
     "Девушка" "Потом мама запретила: она каждый раз возвращалась домой вся на взводе от сладкого."
@@ -16224,10 +16212,6 @@ translate russian samantha_event_B01_6211a8d5:
 # ch/samantha/events.rpy:4560
 translate russian samantha_event_B01_6b756945:
     "Решаю просто смотреть в пол, стараясь не замечать парочку прямо за дверью."
-
-# ch/samantha/events.rpy:4561
-translate russian samantha_event_B01_fb013c65:
-    "Не знаю, сколько проходит времени, но, когда я заканчиваю пересчитывать все квадратные плитки на полу, дверь туалета снова закрывается и наступает тишина."
 
 # ch/samantha/events.rpy:4562
 translate russian samantha_event_B01_b61957a8:
@@ -18757,10 +18741,6 @@ translate russian samantha_event_B03_90097073:
 translate russian samantha_event_B03_73d4eded:
     samantha.say "Нет, нет..."
 
-# ch/samantha/events.rpy:5590
-translate russian samantha_event_B03_cfc28be3:
-    "Слёзы бесконечно текут по её лицу. Она яростно вытирает щёки, но бесполезно: появляются новые."
-
 # ch/samantha/events.rpy:5591
 translate russian samantha_event_B03_63307067:
     "Саманта хватает с пола телефон, видимо, упавший туда вместе с одеждой."
@@ -21016,10 +20996,6 @@ translate russian samantha_event_D01_5d255f92:
 # ch/samantha/events.rpy:6394
 translate russian samantha_event_D01_fff773cf:
     samantha.say "[lssb_samantha.hero_name()] тут занимался выпечкой и решил, что что-то подгорело. Только и всего!"
-
-# ch/samantha/events.rpy:6395
-translate russian samantha_event_D01_6157ba66:
-    samantha.say "Знаю, знаю. Он такой растяпа!"
 
 # ch/samantha/events.rpy:6396
 translate russian samantha_event_D01_c2077be9:
@@ -26905,10 +26881,6 @@ translate russian samantha_side_event_02_22180164:
 translate russian samantha_side_event_02_13d11cd9:
     "Но я не сомневался, что Райан за ужином подробно мне всё об этом расскажет."
 
-# ch/samantha/events.rpy:8923
-translate russian samantha_side_event_02_1e4f06cc:
-    "К моему удивлению, дверь открыла Сэм."
-
 # ch/samantha/events.rpy:8925
 translate russian samantha_side_event_02_0626a738:
     "Она улыбается, увидев меня, и принимает бутылку вина."
@@ -27032,10 +27004,6 @@ translate russian samantha_side_event_02_b9938fb8:
 # ch/samantha/events.rpy:8966
 translate russian samantha_side_event_02_be5881a9:
     "Поворачиваясь, чтобы уйти, Сэм беззвучно произносит для меня: «Приходи на кухню»."
-
-# ch/samantha/events.rpy:8970
-translate russian samantha_side_event_02_44e141e3:
-    "Дальше начинается, кажется, бесконечное хождение из комнаты в комнату, пока Райан расписывает достоинства всего, что ему принадлежит."
 
 # ch/samantha/events.rpy:8971
 translate russian samantha_side_event_02_3369f70a:
@@ -27760,10 +27728,6 @@ translate russian samantha_ryan_dead_ee00c67b:
 # ch/samantha/events.rpy:9254
 translate russian samantha_ryan_dead_d1de09e3:
     samantha.say "Но с этим мы ведь ещё нескоро разберёмся, правда?"
-
-# ch/samantha/events.rpy:9255
-translate russian samantha_ryan_dead_6f75cb60:
-    samantha.say "Так что давай поговорим о том, что важно сейчас."
 
 # ch/samantha/events.rpy:9257
 translate russian samantha_ryan_dead_80da2f68:
@@ -28645,10 +28609,6 @@ translate russian samantha_ryan_funeral_missed_ed1ff1e0:
 translate russian samantha_ryan_funeral_missed_b46effb4_1:
     samantha.say "Что ты сказал, [lssb_samantha.hero_name()]?"
 
-# ch/samantha/events.rpy:9578
-translate russian samantha_ryan_funeral_missed_33e8f8bc:
-    samantha.say "Что может быть важнее похорон твоего друга?"
-
 # ch/samantha/events.rpy:9579
 translate russian samantha_ryan_funeral_missed_28badc85:
     mike.say "Прости меня, ладно?"
@@ -29428,10 +29388,6 @@ translate russian samantha_talk_confess_male_9789ddfb:
 # ch/samantha/events.rpy:9841
 translate russian samantha_talk_confess_male_cd761384:
     samantha.say "О... о боже!"
-
-# ch/samantha/events.rpy:9842
-translate russian samantha_talk_confess_male_fcc02eb3:
-    samantha.say "Он за ними подглядывал?"
 
 # ch/samantha/events.rpy:9843
 translate russian samantha_talk_confess_male_fc449fa9:
@@ -31609,14 +31565,6 @@ translate russian samantha_fuck_date_intro_male_883a774c:
 translate russian samantha_fuck_date_intro_male_5b110102:
     "Наконец полностью раздевшись, она поворачивается ко мне спиной."
 
-# ch/samantha/fuck.rpy:799
-translate russian samantha_fuck_date_foreplay_male_884149a8:
-    "Когда я уложил её на кровать, она поняла смысл моих слов."
-
-# ch/samantha/fuck.rpy:800
-translate russian samantha_fuck_date_foreplay_male_e2a1a61c:
-    "Она начинает извиваться, пока я прижимаюсь лицом между её грудей и медленно спускаюсь ниже."
-
 # ch/samantha/fuck.rpy:802
 translate russian samantha_fuck_date_foreplay_male_d0dc20c9:
     "Теперь мне хочется большего."
@@ -33260,10 +33208,6 @@ translate russian samantha_date_fuck_beads_b5c07478:
 # ch/samantha/fuck.rpy:1568
 translate russian samantha_date_fuck_beads_eda4ddea:
     "Она подкладывает подушку под бёдра и кивает, разрешая продолжать."
-
-# ch/samantha/fuck.rpy:1569
-translate russian samantha_date_fuck_beads_2959658a:
-    samantha.say "В... вот, [lssb_samantha.hero_name()]. Надеюсь, вид не слишком ужасный."
 
 # ch/samantha/fuck.rpy:1570
 translate russian samantha_date_fuck_beads_efa7b456:
@@ -35533,10 +35477,6 @@ translate russian samantha_fuck_date_cowgirl_c00cf3e4:
 translate russian samantha_fuck_date_cowgirl_ab28369e:
     "Я пытаюсь выйти, а Сэм — слезть с меня."
 
-# ch/samantha/fuck.rpy:2778
-translate russian samantha_fuck_date_cowgirl_8b20c0a7:
-    "Но остановить происходящее уже слишком поздно."
-
 # ch/samantha/fuck.rpy:2792
 translate russian samantha_fuck_date_cowgirl_2bf4c563:
     "Сэм стонет и вздрагивает, пока я изливаюсь в неё."
@@ -36805,10 +36745,6 @@ translate russian samantha_fuck_flat_doggy_dcd5cb3b:
 translate russian samantha_fuck_flat_doggy_da112dca:
     "Она извивается подо мной, словно тщетно пытается уползти."
 
-# ch/samantha/fuck.rpy:3345
-translate russian samantha_fuck_flat_doggy_0ac436fe:
-    "Её руки комкают постельное бельё, будто собираются разорвать его в клочья."
-
 # ch/samantha/fuck.rpy:3346
 translate russian samantha_fuck_flat_doggy_6946be1c:
     "В другое время и в другом месте всё это можно было бы принять за признаки страдания."
@@ -37036,10 +36972,6 @@ translate russian samantha_fuck_flat_doggy_2dd36026:
 # ch/samantha/fuck.rpy:3432
 translate russian samantha_fuck_flat_doggy_c0cf8fc2:
     "Словно её намёк недостаточно ясен, Сэм покачивает передо мной попкой."
-
-# ch/samantha/fuck.rpy:3433
-translate russian samantha_fuck_flat_doggy_e25f2d2b:
-    "Эти идеально округлые ягодицы вмиг меня гипнотизируют."
 
 # ch/samantha/fuck.rpy:3434
 translate russian samantha_fuck_flat_doggy_260b30ad:

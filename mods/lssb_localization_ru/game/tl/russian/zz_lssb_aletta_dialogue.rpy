@@ -2268,10 +2268,6 @@ translate russian aletta_halloween_invitation_cb9f5333:
 translate russian aletta_halloween_invitation_c98ec304:
     mike.say "Ха... ну..."
 
-# ch/aletta/date.rpy:303
-translate russian aletta_halloween_invitation_858e1938:
-    mike.say "Мы собирались... вообще-то это скорее идея моих соседей..."
-
 # ch/aletta/date.rpy:304
 translate russian aletta_halloween_invitation_797b5601:
     mike.say "Мы устраиваем вечеринку на Хэллоуин, просто повеселиться."
@@ -4155,10 +4151,6 @@ translate russian aletta_stress_2b_26ff60cc:
 # ch/aletta/events.rpy:1041
 translate russian aletta_stress_2b_24bef3f9:
     "Не уверен, принял ли правильное решение для неё."
-
-# ch/aletta/events.rpy:1042
-translate russian aletta_stress_2b_4aea918d:
-    "Но для меня оно кажется правильным."
 
 # ch/aletta/events.rpy:1043
 translate russian aletta_stress_2b_2f631a9e:
@@ -8108,10 +8100,6 @@ translate russian aletta_preg_talk_ba7af27f:
 translate russian aletta_preg_talk_433b30a9:
     "Нельзя сказать, что Алетта выглядит счастливой или хотя бы облегчённой моим согласием."
 
-# ch/aletta/events.rpy:2452
-translate russian aletta_preg_talk_cf78e58b:
-    "В лучшем случае она кажется странно печальной, но смирившейся с тем, как всё сложилось."
-
 # ch/aletta/events.rpy:2453
 translate russian aletta_preg_talk_e5a787b8:
     aletta.say "Что ж, если это всё, что ты хотел сказать..."
@@ -11252,10 +11240,6 @@ translate russian aletta_event_04_2fbdaba8:
 translate russian aletta_event_04_512827b2:
     "Мы снова работали сверхурочно, и всё это время она была в отвратительном настроении."
 
-# ch/aletta/events.rpy:3767
-translate russian aletta_event_04_b0e55d53:
-    aletta.say "Ненавижу, что каждый день приходится носить эти дурацкие каблуки."
-
 # ch/aletta/events.rpy:3769
 translate russian aletta_event_04_db3ead12:
     mike.say "Почему бы тебе тогда не надевать обувь без каблука?"
@@ -14232,14 +14216,6 @@ translate russian aletta_event_09_59970c73:
 translate russian aletta_event_09_5b7c021b:
     "Но новость настолько неожиданна, что лишь запутывает ещё сильнее."
 
-# ch/aletta/events.rpy:5294
-translate russian aletta_event_09_9dac05af:
-    "Я собственными глазами видел, как Алетта разрядила в Дуэйна чёртов пистолет."
-
-# ch/aletta/events.rpy:5295
-translate russian aletta_event_09_4692a78c:
-    "Видел, как пули вошли в его тело."
-
 # ch/aletta/events.rpy:5296
 translate russian aletta_event_09_4507bdab:
     "И почти уверен, что видел, как бедняга умер!"
@@ -14539,18 +14515,6 @@ translate russian aletta_event_10_1c78b6ff:
 # ch/aletta/events.rpy:5409
 translate russian aletta_event_10_e3476e05:
     "Она словно хочет не просто поставить точку, а по-настоящему отпраздновать то, что нам всё сошло с рук."
-
-# ch/aletta/events.rpy:5410
-translate russian aletta_event_10_53fa385f:
-    "Наверное, именно поэтому она пригласила меня в кабинет Дуэйна, буквально на место преступления."
-
-# ch/aletta/events.rpy:5412
-translate russian aletta_event_10_9db74699:
-    "Стоит мне войти, как я мысленно снова возвращаюсь в тот самый момент."
-
-# ch/aletta/events.rpy:5413
-translate russian aletta_event_10_e31952fc:
-    "Кабинет профессионально убрали, и здесь не осталось ни малейшего следа случившегося."
 
 # ch/aletta/events.rpy:5414
 translate russian aletta_event_10_b9390970:
@@ -16267,10 +16231,6 @@ translate russian aletta_event_09_alt_0ee6a8e8:
 # ch/aletta/events.rpy:6006
 translate russian aletta_event_09_alt_b7643c0f:
     "Одни инстинкты заставляют меня отбиваться и пытаться ударить его по больному месту."
-
-# ch/aletta/events.rpy:6010
-translate russian aletta_event_09_alt_e96f9cdd:
-    "Но всё бесполезно, а он лишь сжимает всё сильнее."
 
 # ch/aletta/events.rpy:6014
 translate russian aletta_event_09_alt_83e16024:

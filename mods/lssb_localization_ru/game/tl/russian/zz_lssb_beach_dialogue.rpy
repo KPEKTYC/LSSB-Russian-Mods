@@ -1520,10 +1520,6 @@ translate russian home_harem_bree_lexi_beach_date_a561a61b:
 translate russian home_harem_bree_lexi_beach_date_c7e69dda:
     "В ответ [lssb_beach.bree_name()] и Лекси лишь смеются."
 
-# ch/harems/home/events/home_harem_beach_date.rpy:724
-translate russian home_harem_bree_lexi_beach_date_751c4058:
-    "Ни у одной, кажется, нет ко мне ни капли сочувствия."
-
 # ch/harems/home/events/home_harem_beach_date.rpy:725
 translate russian home_harem_bree_lexi_beach_date_4baeb8a2:
     bree.say "Похоже, стоило что-нибудь обуть, [lssb_common.hero_name()]!"
@@ -3176,10 +3172,6 @@ translate russian home_harem_bree_lexi_beach_fuck_5310303d:
 translate russian home_harem_bree_lexi_beach_fuck_92c0b55d:
     "Поэтому мгновение спустя без колебаний набрасываюсь на неё."
 
-# ch/harems/home/events/home_harem_beach_date.rpy:1356
-translate russian home_harem_bree_lexi_beach_fuck_7e5e93a1:
-    "Она удивлённо вскрикивает и пытается отползти."
-
 # ch/harems/home/events/home_harem_beach_date.rpy:1357
 translate russian home_harem_bree_lexi_beach_fuck_5ee85854:
     "Но так мне только проще схватить её за бёдра."
@@ -3359,10 +3351,6 @@ translate russian home_harem_bree_lexi_beach_fuck_d41b2d4a:
 # ch/harems/home/events/home_harem_beach_date.rpy:1415
 translate russian home_harem_bree_lexi_beach_fuck_92c0b55d_1:
     "Поэтому мгновение спустя без колебаний набрасываюсь на неё."
-
-# ch/harems/home/events/home_harem_beach_date.rpy:1419
-translate russian home_harem_bree_lexi_beach_fuck_e2107b03:
-    "Она удивлённо вскрикивает, а затем непристойно хихикает."
 
 # ch/harems/home/events/home_harem_beach_date.rpy:1420
 translate russian home_harem_bree_lexi_beach_fuck_01fd0e11:
@@ -4880,10 +4868,6 @@ translate russian home_harem_lexi_minami_samantha_beach_date_68eb6d09:
 translate russian home_harem_lexi_minami_samantha_beach_date_e496fee5:
     minami.say "Я тоже хочу с тобой."
 
-# ch/harems/home/events/home_harem_beach_date.rpy:2116
-translate russian home_harem_lexi_minami_samantha_beach_date_b6b47426:
-    samantha.say "Ну, пожалуй, мне не помешает размять ноги."
-
 # ch/harems/home/events/home_harem_beach_date.rpy:2118
 translate russian home_harem_lexi_minami_samantha_beach_date_46082e8f:
     samantha.say "Я тоже иду!"
@@ -5452,10 +5436,6 @@ translate russian home_harem_lexi_minami_samantha_beach_date_96a5fe0d:
 translate russian home_harem_lexi_minami_samantha_beach_date_53d8c0e8:
     "Все слишком вымотаны для чего-то более энергичного, чем просто лежать, сплетясь друг с другом."
 
-# ch/harems/home/events/home_harem_beach_date.rpy:2405
-translate russian home_harem_lexi_minami_samantha_beach_date_4e5f2315:
-    "Но я чувствую, как к моей обнажённой коже прижимаются тёплые груди и всё ещё влажные киски."
-
 # ch/harems/home/events/home_harem_beach_date.rpy:2406
 translate russian home_harem_lexi_minami_samantha_beach_date_9f7c59fe:
     "И это очень приятно, когда ты слишком измотан, чтобы даже пошевелиться."
@@ -5651,10 +5631,6 @@ translate russian home_harem_lexi_minami_samantha_beach_fuck_intro_b50dae42:
 # ch/harems/home/events/home_harem_beach_date.rpy:2468
 translate russian home_harem_lexi_minami_samantha_beach_fuck_intro_22b1c723:
     mike.say "По-моему, пора возвращаться к машине."
-
-# ch/harems/home/events/home_harem_beach_date.rpy:2469
-translate russian home_harem_lexi_minami_samantha_beach_fuck_intro_61c4f97e:
-    "Девушки растянулись на песке, наслаждаясь последними лучами солнца."
 
 # ch/harems/home/events/home_harem_beach_date.rpy:2470
 translate russian home_harem_lexi_minami_samantha_beach_fuck_intro_0f3e7913:
@@ -6664,10 +6640,6 @@ translate russian home_harem_lexi_minami_samantha_beach_fuck_db0c0c4d:
 translate russian home_harem_lexi_minami_samantha_beach_fuck_5dd204f2:
     "Их взгляды прикованы к нам с Минами: они следят за каждым нашим движением."
 
-# ch/harems/home/events/home_harem_beach_date.rpy:2819
-translate russian home_harem_lexi_minami_samantha_beach_fuck_f7d90468:
-    "И всё это время продолжают тереться кисками!"
-
 # ch/harems/home/events/home_harem_beach_date.rpy:2821
 translate russian home_harem_lexi_minami_samantha_beach_fuck_7a8bcef0:
     "Я просто не могу поверить своим глазам."
@@ -6935,10 +6907,6 @@ translate russian home_harem_lexi_minami_samantha_beach_fuck_db0c0c4d_1:
 # ch/harems/home/events/home_harem_beach_date.rpy:2903
 translate russian home_harem_lexi_minami_samantha_beach_fuck_5dd204f2_1:
     "Их взгляды прикованы к нам с Минами: они следят за каждым нашим движением."
-
-# ch/harems/home/events/home_harem_beach_date.rpy:2904
-translate russian home_harem_lexi_minami_samantha_beach_fuck_f7d90468_1:
-    "И всё это время продолжают тереться кисками!"
 
 # ch/harems/home/events/home_harem_beach_date.rpy:2906
 translate russian home_harem_lexi_minami_samantha_beach_fuck_7a8bcef0_1:
@@ -7455,10 +7423,6 @@ translate russian home_harem_samantha_sasha_beach_date_47366b2a:
 # ch/harems/home/events/home_harem_beach_date.rpy:3099
 translate russian home_harem_samantha_sasha_beach_date_0d57d057:
     "Саша и Сэм поворачиваются ко мне."
-
-# ch/harems/home/events/home_harem_beach_date.rpy:3100
-translate russian home_harem_samantha_sasha_beach_date_0d88af3f:
-    samantha.say "[lssb_common.hero_name()], мне кажется, я сейчас в обморок упаду!"
 
 # ch/harems/home/events/home_harem_beach_date.rpy:3102
 translate russian home_harem_samantha_sasha_beach_date_20010208:

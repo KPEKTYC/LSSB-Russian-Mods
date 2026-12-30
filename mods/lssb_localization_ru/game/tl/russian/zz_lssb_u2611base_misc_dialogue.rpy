@@ -1,109 +1,5 @@
 # Game update 26.11: base, misc. Native identifiers; translation only.
 
-# ac/baby_labor.rpy:38
-translate russian baby_labor_ce69f2ba:
-    "[labor_girl.name] хватает меня за руку и сгибается пополам."
-
-# ac/baby_labor.rpy:42
-translate russian baby_labor_b8c00cd8:
-    "У меня звонит телефон. Это [labor_girl.name]."
-
-# ac/baby_labor.rpy:46
-translate russian baby_labor_181d7cad:
-    labor_girl.say "Твой ребёнок решил появиться прямо сейчас."
-
-# ac/baby_labor.rpy:47
-translate russian baby_labor_830031fe:
-    labor_girl.say "В больницу. Живо, [hero.name]. Я не собираюсь проходить через это одна."
-
-# ac/baby_labor.rpy:49
-translate russian baby_labor_b1a3d5c2:
-    labor_girl.say "Пора! Наш малыш на подходе!"
-
-# ac/baby_labor.rpy:50
-translate russian baby_labor_c3e76a19:
-    labor_girl.say "Я всегда представляла, что в этот момент ты будешь рядом. Пожалуйста, будь со мной."
-
-# ac/baby_labor.rpy:52
-translate russian baby_labor_20370178:
-    labor_girl.say "Прости, что дёргаю тебя, [hero.name]. Малыш вот-вот появится."
-
-# ac/baby_labor.rpy:53
-translate russian baby_labor_ec59d164:
-    labor_girl.say "Ты будешь рядом? Пожалуйста."
-
-# ac/baby_labor.rpy:55
-translate russian baby_labor_fdafd7de:
-    labor_girl.say "[hero.name], пора. Малыш на подходе."
-
-# ac/baby_labor.rpy:56
-translate russian baby_labor_d27d3ace:
-    labor_girl.say "Ты поедешь со мной?"
-
-# ac/baby_labor.rpy:60
-translate russian baby_labor_bff3101f:
-    mike.say "Я с тобой! Я с тобой! Это тот момент, когда надо кипятить воду? Пусть мне никто не говорит кипятить воду!"
-
-# ac/baby_labor.rpy:63
-translate russian baby_labor_4f76ede3:
-    mike.say "Дыши, [labor_girl.callname]. Я этого не пропущу."
-
-# ac/baby_labor.rpy:66
-translate russian baby_labor_1e4f4c7a:
-    mike.say "Держись, [labor_girl.callname]. Я этого не пропущу."
-
-# ac/baby_labor.rpy:70
-translate russian baby_labor_00d5e708:
-    mike.say "Не могу! Правда не могу вырваться! Передай малышу привет!"
-
-# ac/baby_labor.rpy:72
-translate russian baby_labor_740b43dc:
-    mike.say "Сегодня я не приеду, [labor_girl.callname]. Ты и без меня справишься."
-
-# ac/baby_labor.rpy:74
-translate russian baby_labor_0b31eb78:
-    mike.say "Прости, [labor_girl.callname]. Не могу вырваться."
-
-# ac/baby_labor.rpy:76
-translate russian baby_labor_86c5ff3d:
-    labor_girl.say "Ну конечно, не можешь. Забудь, что я сказала."
-
-# ac/baby_labor.rpy:78
-translate russian baby_labor_cb38d53c:
-    labor_girl.say "...Понятно. Я скажу нашему малышу, что ты был занят."
-
-# ac/baby_labor.rpy:80
-translate russian baby_labor_390b4313:
-    labor_girl.say "О. Ясно."
-
-# ac/baby_labor.rpy:81
-translate russian baby_labor_b1b91ab6:
-    labor_girl.say "Справлюсь."
-
-# ac/baby_labor.rpy:88
-translate russian baby_labor_6141a0cd:
-    "[labor_girl.name] родила в тот же день. Меня рядом не было."
-
-# ac/baby_labor.rpy:100
-translate russian baby_labor_attend_7a7f83f6:
-    "[date_girl.name] бросает один взгляд на моё лицо и не спорит."
-
-# ac/baby_labor.rpy:105
-translate russian baby_labor_attend_28802141:
-    "Остаток дня проходит в коридорах, за паршивым кофе, пока [labor_girl.name] стискивает мою руку."
-
-# ac/baby_labor.rpy:107
-translate russian baby_labor_attend_43a7d9ef:
-    "Когда всё заканчивается, оказывается, что я ревел больше младенца, и медсестра без всяких просьб протягивает мне второй платок."
-
-# ac/baby_labor.rpy:109
-translate russian baby_labor_attend_ddf66a31:
-    "Когда всё заканчивается, я держу малыша на руках и не двигаюсь с места, пока медсестра не выставляет меня за дверь."
-
-# ac/baby_labor.rpy:111
-translate russian baby_labor_attend_2678ef04:
-    "Когда всё заканчивается, кто-то кладёт мне на руки этого крошечного, разгневанного человечка."
-
 # ac/baby_labor.rpy:112
 translate russian baby_labor_attend_b9a889e2:
     "[labor_girl.name] совсем без сил, но я никогда ещё не видел её такой счастливой."
@@ -4884,14 +4780,6 @@ translate russian gig_6a00451f:
 translate russian gig_b23a0af1:
     "Камера сняла весь сегодняшний вечер. Кто-нибудь заплатил бы, чтобы это посмотреть."
 
-# bg/studio/studio.rpy:595
-translate russian gig_414cb217:
-    "[lssb_dlc.names(', '.join(stunt_liked), ', ')] — хоть завтра снова."
-
-# bg/studio/studio.rpy:597
-translate russian gig_6cccc6ff:
-    "[lssb_dlc.names(', '.join(stunt_hated), ', ')] — ни за что, и говорить это вслух не понадобилось."
-
 # bg/studio/studio.rpy:607
 translate russian gig_b8c39438:
     "Мы остаёмся до самого конца, потому что так принято и потому что никто не хочет быть группой, которая отыграла и уехала."
@@ -5319,10 +5207,6 @@ translate russian band_road_outro_9044cb9d:
 # bg/studio/touring.rpy:110
 translate russian band_road_outro_d24b2b37:
     "Меня не было неделю. На телефоне куча непрочитанных сообщений."
-
-# bg/studio/touring.rpy:113
-translate russian band_road_outro_d3279860:
-    "Меня не было две недели. Телефон забит тем, что случилось здесь без меня."
 
 # bg/university/university.rpy:60
 translate russian reona_teaser_888afed8:
@@ -9554,7 +9438,7 @@ translate russian audrey_sleep_date_fuck_b3905371:
 
 # ch/audrey/fuck.rpy:882
 translate russian audrey_sleep_date_fuck_4498d9e0_1:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # ch/audrey/fuck.rpy:884
 translate russian audrey_sleep_date_fuck_99972069_1:
@@ -9574,7 +9458,7 @@ translate russian audrey_sleep_date_fuck_1e5ef99d:
 
 # ch/audrey/fuck.rpy:897
 translate russian audrey_sleep_date_fuck_a19d79f5_1:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # ch/audrey/fuck.rpy:901
 translate russian audrey_sleep_date_fuck_c3d3612f:
@@ -10236,10 +10120,6 @@ translate russian ayesha_come_on_sex_male_40fcee9f:
 translate russian ayesha_come_on_sex_male_fef3cd98:
     "Через мгновение я кончаю в неё, но восторг омрачён тем, что она сейчас сделала."
 
-# ch/ayesha/come_on.rpy:192
-translate russian ayesha_come_on_sex_male_dd7f280f:
-    "И пока [ayesha.name] ловит последние мгновения моего оргазма, я радуюсь импланту, о котором она не знает."
-
 # ch/ayesha/come_on.rpy:194
 translate russian ayesha_come_on_sex_male_84169095:
     "И пока Айша ловит последние мгновения моего оргазма, я уже думаю о последствиях..."
@@ -10340,14 +10220,6 @@ translate russian ayesha_male_ending_04f4e11b:
 translate russian ayesha_male_ending_37b7c045:
     ayesha.say "Ещё одна клятва, [hero.name]. Каждая моя мышца в твоём распоряжении, на ринге и за его пределами."
 
-# ch/ayesha/events.rpy:2736
-translate russian ayesha_male_ending_1acb55b6:
-    ayesha.say "Там я побью любого, кого против меня выставят. А дома я стою на коленях, и ни на одном ринге я не была так счастлива."
-
-# ch/ayesha/events.rpy:2737
-translate russian ayesha_male_ending_bae286cb:
-    ayesha.say "Просто это кажется правильным. До сих пор не могу объяснить почему."
-
 # ch/ayesha/events.rpy:2740
 translate russian ayesha_male_ending_d58417be:
     mike.say "Ого. Так. Принято! Очень-очень принято!"
@@ -10395,10 +10267,6 @@ translate russian ayesha_male_ending_e8a5a18b:
 # ch/ayesha/events.rpy:2831
 translate russian ayesha_male_ending_8fb5bae1:
     ayesha.say "У нашей входной двери на крючке висит поводок с самым большим карабином, какой нашёлся в магазине."
-
-# ch/ayesha/events.rpy:2832
-translate russian ayesha_male_ending_6174afad:
-    ayesha.say "Человек моих размеров тянет сильно, но он ни разу не выпустил поводок."
 
 # ch/ayesha/events.rpy:3173
 translate russian ayesha_sub_event_04_4c61460d:
@@ -10488,10 +10356,6 @@ translate russian ayesha_valentine_gift_male_7f11c1a5:
 translate russian ayesha_act_backout_male_8346eb30:
     ayesha.say "Эй, погоди-ка, [hero.name]."
 
-# ch/ayesha/reactions.rpy:449
-translate russian ayesha_act_backout_male_b7b1045e:
-    ayesha.say "Да, я на это соглашалась. Но это было до того, как между нами всё стало странно."
-
 # ch/ayesha/reactions.rpy:450
 translate russian ayesha_act_backout_male_ad7a9032:
     ayesha.say "Не сейчас, так что хватит так на меня смотреть!"
@@ -10499,26 +10363,6 @@ translate russian ayesha_act_backout_male_ad7a9032:
 # ch/ayesha/reactions.rpy:452
 translate russian ayesha_act_backout_male_293c4b5a:
     ayesha.say "Знаю, я говорила, что буду."
-
-# ch/ayesha/reactions.rpy:453
-translate russian ayesha_act_backout_male_06e8307b:
-    ayesha.say "Просто мне больше не хочется. Может, как-нибудь в ближайшее время."
-
-# ch/ayesha/reactions.rpy:455
-translate russian ayesha_act_backout_male_ebea452d:
-    ayesha.say "Знаю, я говорила, что в этом буду тебя слушаться."
-
-# ch/ayesha/reactions.rpy:456
-translate russian ayesha_act_backout_male_10ed0a92:
-    ayesha.say "Не сегодня. Мне не хочется, чтобы мной так командовали, [hero.name]."
-
-# ch/ayesha/reactions.rpy:458
-translate russian ayesha_act_backout_male_04108d3c:
-    ayesha.say "Знаю, я говорила: просто делай, как я скажу."
-
-# ch/ayesha/reactions.rpy:459
-translate russian ayesha_act_backout_male_9ab37fb5:
-    ayesha.say "Мне сегодня не хочется командовать, ясно? Выбери что-нибудь другое."
 
 # ch/ayesha/talk.rpy:231
 translate russian ayesha_talk_work_male_87fe3ae9:
@@ -10535,10 +10379,6 @@ translate russian ayesha_talk_work_male_184a7721:
 # ch/ayesha/talk.rpy:239
 translate russian ayesha_talk_work_male_80890a36:
     ayesha.say "Ринг — лучшее, что есть. Всегда находится какой-нибудь идиот, который думает, что сможет меня одолеть. Второй раз так никто не думал."
-
-# ch/ayesha/talk.rpy:240
-translate russian ayesha_talk_work_male_3f907f7b:
-    ayesha.say "Тренерство оплачивает счета. Большинство моих клиентов сдаются через неделю. Ты пока жив, так что это уже кое-что."
 
 # ch/ayesha/talk.rpy:243
 translate russian ayesha_talk_work_male_e26319ab:
@@ -10572,29 +10412,9 @@ translate russian ayesha_talk_dreams_male_ec9c6a74:
 translate russian ayesha_talk_dreams_male_4e846a74:
     ayesha.say "Чемпионский пояс. Большая арена. Моё лицо на афише, и хоть раз мне не уменьшают руки в фотошопе."
 
-# ch/ayesha/talk.rpy:272
-translate russian ayesha_talk_dreams_male_168365a0:
-    ayesha.say "А потом ты велишь мне встать на колени. Мне. На колени. Я просыпаюсь и не знаю, куда себя деть."
-
-# ch/ayesha/talk.rpy:276
-translate russian ayesha_talk_dreams_male_d36f66dc:
-    ayesha.say "Иногда всё тише. Кто-то ждёт меня дома, когда я возвращаюсь. Кому всё равно, сколько я поднимаю."
-
-# ch/ayesha/talk.rpy:278
-translate russian ayesha_talk_dreams_male_902a23ba:
-    ayesha.say "...Кто-то вроде тебя, [hero.name]. Забудь."
-
-# ch/ayesha/talk.rpy:281
-translate russian ayesha_talk_dreams_male_5857e5e8:
-    ayesha.say "Вот и всё. Вот такая мечта. Не делай из этого ничего странного, [hero.name]."
-
 # ch/ayesha/talk.rpy:289
 translate russian ayesha_talk_games_male_1877d880:
     mike.say "Ты играешь в видеоигры? Я бы тебе точно поддался. Не поддался. Ты бы и так выиграла. Наверное."
-
-# ch/ayesha/talk.rpy:292
-translate russian ayesha_talk_games_male_3befbf2b:
-    mike.say "Спорим, проигрывать ты не умеешь, [ayesha.callname]."
 
 # ch/ayesha/talk.rpy:295
 translate russian ayesha_talk_games_male_9e960013:
@@ -11060,10 +10880,6 @@ translate russian camila_come_on_sex_male_649b04aa:
 translate russian camila_come_on_sex_male_01b0c503:
     "Она ловит оба моих запястья и на миг прижимает их к кровати — ровно настолько, чтобы показать, что может."
 
-# ch/camila/come_on.rpy:33
-translate russian camila_come_on_sex_male_62aaeec8:
-    camila.say "Не двигайся, [hero.name]. Ты именно там, где я и хотела."
-
 # ch/camila/come_on.rpy:34
 translate russian camila_come_on_sex_male_fe714d88:
     "Затем довольно отпускает, а я понимаю, что сейчас позволил бы ей надеть на меня наручники, попроси она об этом."
@@ -11092,10 +10908,6 @@ translate russian camila_come_on_sex_male_42ffc58a:
 translate russian camila_come_on_sex_male_fab6292d:
     "Самый грозный детектив в полиции просит у меня разрешения двигаться. Кажется, я никогда к этому не привыкну."
 
-# ch/camila/come_on.rpy:46
-translate russian camila_come_on_sex_male_dc5f946e:
-    camila.say "Ну же... заставь меня это заслужить, [hero.name]."
-
 # ch/camila/come_on.rpy:47
 translate russian camila_come_on_sex_male_dd608a89:
     camila.say "Обращайся со мной как с преступницей, которую только что притащил в участок."
@@ -11107,10 +10919,6 @@ translate russian camila_come_on_sex_male_5ce2efb7:
 # ch/camila/come_on.rpy:50
 translate russian camila_come_on_sex_male_edb3e32b:
     camila.say "Посмотри на себя, уже весь завёлся."
-
-# ch/camila/come_on.rpy:51
-translate russian camila_come_on_sex_male_0e638df8:
-    camila.say "Вот что бывает, когда отдаёшь руль копу, [hero.name]."
 
 # ch/camila/come_on.rpy:52
 translate russian camila_come_on_sex_male_9c30768a:
@@ -11179,10 +10987,6 @@ translate russian camila_come_on_sex_male_98d802c9:
 # ch/camila/come_on.rpy:76
 translate russian camila_come_on_sex_male_7c370d98:
     camila.say "Ох, блядь, да..."
-
-# ch/camila/come_on.rpy:77
-translate russian camila_come_on_sex_male_1258d169:
-    camila.say "Вот так, [hero.name]. Не смей двигаться."
 
 # ch/camila/come_on.rpy:78
 translate russian camila_come_on_sex_male_7f540d25:
@@ -11368,10 +11172,6 @@ translate russian camila_come_on_sex_male_edb5a6fd:
 translate russian camila_come_on_sex_male_d216f2ba:
     camila.say "Да... это ты со мной сделал, [hero.name]."
 
-# ch/camila/come_on.rpy:142
-translate russian camila_come_on_sex_male_04454857:
-    camila.say "И я бы не раздумывая позволила тебе сделать это снова."
-
 # ch/camila/come_on.rpy:143
 translate russian camila_come_on_sex_male_f1d8a63c:
     mike.say "Эм..."
@@ -11392,25 +11192,13 @@ translate russian camila_come_on_sex_male_df5d59c4:
 translate russian camila_come_on_sex_male_8a609ccd:
     camila.say "Ох, блядь... ох, блядь... он у меня в животе, [hero.name]... я чувствую его прямо в..."
 
-# ch/camila/come_on.rpy:151
-translate russian camila_come_on_sex_male_e9c27047:
-    camila.say "К чёрту бумажки... к чёрту подонков... к чёрту моё имя..."
-
 # ch/camila/come_on.rpy:152
 translate russian camila_come_on_sex_male_96ecfde7:
     "Она валится мне на грудь, а её бёдра всё ещё сами собой дёргаются; она пускает слюну мне на плечо и смеётся, будто в неё выстрелили чем-то чудесным."
 
-# ch/camila/come_on.rpy:157
-translate russian camila_come_on_sex_male_6b995d57:
-    camila.say "Уже? Я даже не вспотела."
-
 # ch/camila/come_on.rpy:158
 translate russian camila_come_on_sex_male_3c92c09b:
     "Она продолжает скакать, но лишь так, как добивала бы подход в спортзале, отсчитывая повторения."
-
-# ch/camila/come_on.rpy:159
-translate russian camila_come_on_sex_male_8d762a9c:
-    camila.say "Ну давай уже. Стреляй. Хуже, чем ещё пять минут этого, всё равно не будет."
 
 # ch/camila/come_on.rpy:161
 translate russian camila_come_on_sex_male_3ff05848:
@@ -11419,10 +11207,6 @@ translate russian camila_come_on_sex_male_3ff05848:
 # ch/camila/come_on.rpy:162
 translate russian camila_come_on_sex_male_685005c3:
     "Громко, быстро — и примерно через десять секунд после того, как она глянула на часы на моей тумбочке."
-
-# ch/camila/come_on.rpy:163
-translate russian camila_come_on_sex_male_0f9afa4e:
-    camila.say "Эй. Не смотри на меня так. В следующий раз сначала отожмёшься."
 
 # ch/camila/come_on.rpy:168
 translate russian camila_come_on_sex_male_8545ae68:
@@ -11652,37 +11436,9 @@ translate russian camila_male_ending_d20546d5:
 translate russian camila_male_ending_84fa5968:
     "Дав мне наконец вздохнуть, она прячет губы у моей шеи, чтобы никто на скамьях не прочитал по ним ни слова."
 
-# ch/camila/events.rpy:4095
-translate russian camila_male_ending_1fc89890:
-    camila.say "То, что я хотела сказать, пока священник не влез..."
-
-# ch/camila/events.rpy:4096
-translate russian camila_male_ending_e040916a:
-    camila.say "То, что я сказала там, — для протокола. Твоя жена, ага, ладно. Подшей к делу."
-
-# ch/camila/events.rpy:4097
-translate russian camila_male_ending_fe7ce030:
-    camila.say "А всё остальное во мне ни в одно дело не попадёт. Я твоя, [hero.name]. Ошейник, поводок, весь этот чёртов комплект."
-
-# ch/camila/events.rpy:4098
-translate russian camila_male_ending_885307a0:
-    camila.say "Что скажешь и когда скажешь. Пока меня не закопают."
-
-# ch/camila/events.rpy:4099
-translate russian camila_male_ending_bbcbb882:
-    camila.say "А теперь хватит лыбиться, тут копы смотрят."
-
 # ch/camila/events.rpy:4101
 translate russian camila_male_ending_88da86b2:
     "Дав мне наконец вздохнуть, она прячет губы у моей шеи."
-
-# ch/camila/events.rpy:4103
-translate russian camila_male_ending_1fc89890_1:
-    camila.say "То, что я хотела сказать, пока священник не влез..."
-
-# ch/camila/events.rpy:4104
-translate russian camila_male_ending_16112758:
-    camila.say "Дома поводок ведь по-прежнему у тебя, да? Свадьба этого не меняет."
 
 # ch/camila/events.rpy:4183
 translate russian camila_male_ending_fb2e5f93:
@@ -11692,21 +11448,9 @@ translate russian camila_male_ending_fb2e5f93:
 translate russian camila_male_ending_0607640f:
     camila.say "Ага, я трахнула его прямо у неё на глазах."
 
-# ch/camila/events.rpy:4185
-translate russian camila_male_ending_266136b9:
-    camila.say "Я закрыла кучу дел, но ни одно не доставило мне такого удовольствия."
-
 # ch/camila/events.rpy:4198
 translate russian camila_male_ending_d2a061ac:
     camila.say "Он и сам повидал эту работу вблизи. Я дала ему пистолет и отправила на склад 7."
-
-# ch/camila/events.rpy:4199
-translate russian camila_male_ending_0b418f84:
-    camila.say "Я велела ему не высовываться. Он не послушал. Парень без всякой подготовки, а всё равно справился."
-
-# ch/camila/events.rpy:4201
-translate russian camila_male_ending_7ec6be63:
-    camila.say "Пока мы встречались, меня подстрелили. Может, слышали."
 
 # ch/camila/events.rpy:4202
 translate russian camila_male_ending_c9d6ca1c:
@@ -11723,30 +11467,6 @@ translate russian camila_male_ending_11eb5983:
 # ch/camila/events.rpy:4227
 translate russian camila_male_ending_fb5ea214:
     camila.say "Как только выпадет нормальный снег, эти двое поедут кататься с горки в парке, где я сама каталась на санках."
-
-# ch/camila/events.rpy:4228
-translate russian camila_male_ending_6ec00c11:
-    camila.say "А [heroname] будет мишенью. Опыт у него есть."
-
-# ch/camila/events.rpy:4260
-translate russian camila_male_ending_1b04ed5c:
-    camila.say "Ладно, ещё одно, и это уж точно не для протокола."
-
-# ch/camila/events.rpy:4261
-translate russian camila_male_ending_8a3a4bbb:
-    camila.say "На смене ошейник лежит у меня в куртке, рядом со значком. Двенадцать часов гоняю новичков, а он у меня в кармане."
-
-# ch/camila/events.rpy:4262
-translate russian camila_male_ending_12e9e313:
-    camila.say "Потом прихожу домой, вешаю кобуру и стою на коленях у двери, пока он снова его на меня не застегнёт."
-
-# ch/camila/events.rpy:4263
-translate russian camila_male_ending_043b80f8:
-    camila.say "Он называет меня хорошей девочкой, и, клянусь, вся смена тут же из меня уходит."
-
-# ch/camila/events.rpy:4264
-translate russian camila_male_ending_76e2e409:
-    camila.say "Расскажете кому-нибудь в участке — прострелю вам то самое место, где больнее всего."
 
 # ch/camila/events.rpy:4437
 translate russian camila_birthday_date_male_d0fe9c51:
@@ -11812,10 +11532,6 @@ translate russian camila_birthday_date_male_44f4c7af:
 translate russian camila_birthday_date_male_08717aae:
     "Потом смотрю на пустые стаканы перед нами — большая часть из них мои."
 
-# ch/camila/events.rpy:4847
-translate russian camila_birthday_date_male_335cb6d9:
-    camila.say "Последний заказ! Сходи возьми себе ещё одно, [hero.name]."
-
 # ch/camila/events.rpy:4848
 translate russian camila_birthday_date_male_7b14572f:
     camila.say "Хоть кто-то из нас должен выпить в мой день рождения."
@@ -11827,10 +11543,6 @@ translate russian camila_birthday_date_male_5d1552e1:
 # ch/camila/events.rpy:4853
 translate russian camila_birthday_date_male_08717aae_1:
     "Потом смотрю на пустые стаканы перед нами — большая часть из них мои."
-
-# ch/camila/events.rpy:4855
-translate russian camila_birthday_date_male_335cb6d9_1:
-    camila.say "Последний заказ! Сходи возьми себе ещё одно, [hero.name]."
 
 # ch/camila/events.rpy:4856
 translate russian camila_birthday_date_male_9bfd25aa:
@@ -11936,49 +11648,25 @@ translate russian camila_frustration_mild_male_d280eace:
 translate russian camila_frustration_strong_male_7cfe99ef:
     "Камила хлопает меня по плечу, слишком сильно, а потом не убирает руку и сжимает."
 
-# ch/camila/frustration_cues.rpy:23
-translate russian camila_frustration_strong_male_5394b93a:
-    camila.say "Расслабься. Хотела проверить, дёрнешься ли ты. Не дёрнулся. Молодец."
-
 # ch/camila/frustration_cues.rpy:27
 translate russian camila_frustration_strong_male_52716353:
     "Она стоит вплотную ко мне. Челюсти сжаты, щёки красные."
-
-# ch/camila/frustration_cues.rpy:29
-translate russian camila_frustration_strong_male_02f44c65:
-    camila.say "Не спрашивай. Тяжёлая неделя. Слишком много часов, слишком мало... всего."
 
 # ch/camila/frustration_cues.rpy:33
 translate russian camila_frustration_strong_male_be577793:
     "Она проводит языком по зубам и оглядывает меня с ног до головы, как улику."
 
-# ch/camila/frustration_cues.rpy:35
-translate russian camila_frustration_strong_male_b945a256:
-    camila.say "Тебя когда-нибудь обыскивали с раздеванием, [hero.name]? Просто спрашиваю. Профессиональное любопытство."
-
 # ch/camila/frustration_cues.rpy:43
 translate russian camila_frustration_desperate_male_c3647077:
     "Камила упирается ладонью мне в грудь и оттесняет на шаг назад, прижимаясь ко мне всем телом."
-
-# ch/camila/frustration_cues.rpy:45
-translate russian camila_frustration_desperate_male_55e6194c:
-    camila.say "У тебя десять минут, чтобы придумать, куда ты меня ведёшь, [hero.name]. Потом место выберу я сама."
 
 # ch/camila/frustration_cues.rpy:49
 translate russian camila_frustration_desperate_male_a8df9b44:
     "Она тяжело дышит, раскраснелась до самой шеи, а рука то и дело тянется к бедру, будто хочет что-то схватить. Скорее всего, меня."
 
-# ch/camila/frustration_cues.rpy:51
-translate russian camila_frustration_desperate_male_a175f53c:
-    camila.say "Хватит улыбаться. Богом клянусь, ещё одна улыбка — и я пристегну тебя наручниками к ближайшей кровати."
-
 # ch/camila/frustration_cues.rpy:54
 translate russian camila_frustration_desperate_male_90b4ca19:
     "Она наклоняется ко мне, и её голос падает почти до шёпота."
-
-# ch/camila/frustration_cues.rpy:56
-translate russian camila_frustration_desperate_male_56631996:
-    camila.say "Я слишком устала, чтобы юлить. Мне нужно, чтобы меня трахнули. Жёстко. И скоро. Ты в деле или нет?"
 
 # ch/camila/gift.rpy:30
 translate russian camila_give_valentine_male_50c4a58a:
@@ -11987,38 +11675,6 @@ translate russian camila_give_valentine_male_50c4a58a:
 # ch/camila/gift.rpy:87
 translate russian camila_valentine_gift_male_d85c3c20:
     mike.say "С Днём святого Валентина, Камила."
-
-# ch/camila/reactions.rpy:508
-translate russian camila_act_backout_male_d91ba7e8:
-    camila.say "Стоп. Притормози-ка, [hero.name]."
-
-# ch/camila/reactions.rpy:509
-translate russian camila_act_backout_male_ed89eb49:
-    camila.say "Знаю, на это я дала добро. Но после того, как ты со мной в последнее время обращаешься, я его забираю."
-
-# ch/camila/reactions.rpy:511
-translate russian camila_act_backout_male_b6c71e35:
-    camila.say "Да, я согласилась. Помню."
-
-# ch/camila/reactions.rpy:512
-translate russian camila_act_backout_male_725314bf:
-    camila.say "У меня был тяжёлый день, и настроения на это у меня больше нет."
-
-# ch/camila/reactions.rpy:514
-translate russian camila_act_backout_male_e8696072:
-    camila.say "Я говорила, что тут буду выполнять приказы. Но это было в другой день."
-
-# ch/camila/reactions.rpy:515
-translate russian camila_act_backout_male_4b633a8e:
-    camila.say "Не вздумай решить, что теперь ты мной командуешь."
-
-# ch/camila/reactions.rpy:517
-translate russian camila_act_backout_male_82d36b5c:
-    camila.say "Знаю, я говорила, что сама буду всем заправлять."
-
-# ch/camila/reactions.rpy:518
-translate russian camila_act_backout_male_66975160:
-    camila.say "Не сегодня. Сегодня мне хочется просто слушаться, а там нужно, чтобы командовала я."
 
 # ch/camila/talk.rpy:576
 translate russian camila_talk_work_male_e181c27b:
@@ -12032,37 +11688,13 @@ translate russian camila_talk_work_male_cb58ce99:
 translate russian camila_talk_work_male_3f3140e0:
     mike.say "Как дела на работе, [camila.callname]?"
 
-# ch/camila/talk.rpy:584
-translate russian camila_talk_work_male_c431b4eb:
-    camila.say "Две смены подряд, два трупа, один хот-дог. Живу мечтой, [hero.name]."
-
-# ch/camila/talk.rpy:585
-translate russian camila_talk_work_male_ef1ff72a:
-    camila.say "Кофе в участке на вкус такой, будто его сварили в сапоге мертвеца. Я выпила шесть чашек."
-
-# ch/camila/talk.rpy:591
-translate russian camila_talk_work_male_28ddff02:
-    camila.say "...Ага. Может быть. Если бы кто-то заставил меня взять выходной, я бы, может, не так уж сильно сопротивлялась."
-
-# ch/camila/talk.rpy:595
-translate russian camila_talk_work_male_046acc6f:
-    camila.say "Хватит со мной нянчиться, [hero.name]. У преступников выходных нет, значит, и у меня тоже."
-
 # ch/camila/talk.rpy:599
 translate russian camila_talk_work_male_89bb8ea2:
     camila.say "Ха! Наконец-то кто-то задаёт правильные вопросы."
 
-# ch/camila/talk.rpy:600
-translate russian camila_talk_work_male_5fd289e3:
-    camila.say "Парень клянётся, что всю ночь был дома. Собака в грязи, машина в грязи, ботинки в грязи. Прямо криминальный гений."
-
 # ch/camila/talk.rpy:602
 translate russian camila_talk_work_male_78348dde:
     mike.say "Ты уже знаешь, что это он. Тебе просто нужно признание."
-
-# ch/camila/talk.rpy:604
-translate russian camila_talk_work_male_c74f04da:
-    camila.say "Ишь ты, детектив. Продолжай в том же духе, и я возьму тебя в помощники."
 
 # ch/camila/talk.rpy:613
 translate russian camila_talk_dreams_male_498c736d:
@@ -12076,30 +11708,6 @@ translate russian camila_talk_dreams_male_4259badd:
 translate russian camila_talk_dreams_male_1fa28c2a:
     mike.say "Тебе вообще что-нибудь снится, [camila.callname]? Или ты слишком устаёшь?"
 
-# ch/camila/talk.rpy:621
-translate russian camila_talk_dreams_male_cedfe21c:
-    camila.say "Чаще всего я гонюсь за кем-то по переулку, а ноги не двигаются. Классический кошмар копа. Он снится всем в участке."
-
-# ch/camila/talk.rpy:624
-translate russian camila_talk_dreams_male_c78df073:
-    camila.say "Теперь переулок упирается в детскую. Просыпаюсь и не понимаю, что напугало меня сильнее."
-
-# ch/camila/talk.rpy:628
-translate russian camila_talk_dreams_male_2bfedd88:
-    camila.say "А иногда в наручниках я. Ты надеваешь их на меня и называешь хорошей девочкой."
-
-# ch/camila/talk.rpy:629
-translate russian camila_talk_dreams_male_6a66be73:
-    camila.say "Только посмей засмеяться, [hero.name]."
-
-# ch/camila/talk.rpy:632
-translate russian camila_talk_dreams_male_08a6dd77:
-    camila.say "Иногда там бываешь ты. Ждёшь в конце переулка с кофе. С хорошим."
-
-# ch/camila/talk.rpy:636
-translate russian camila_talk_dreams_male_aa2e9827:
-    camila.say "Больше ничего не скажу. Дневник снов я не веду."
-
 # ch/camila/talk.rpy:644
 translate russian camila_talk_games_male_b8472557:
     mike.say "Ты играешь в игры? Спорим, ты жульничаешь. То есть не жульничаешь! Допрашиваешь. Ты допрашиваешь кубики."
@@ -12112,41 +11720,17 @@ translate russian camila_talk_games_male_9fa96d67:
 translate russian camila_talk_games_male_fbc9fad2:
     mike.say "Ты во что-нибудь играешь, [camila.callname]? В карты, во что угодно?"
 
-# ch/camila/talk.rpy:652
-translate russian camila_talk_games_male_5675e85a:
-    camila.say "Покер в участке по пятницам. Однажды я выиграла у сержанта часы. Он до сих пор ноет."
-
 # ch/camila/talk.rpy:656
 translate russian camila_talk_games_male_9bebb40f:
     mike.say "Давай сыграем! У меня есть часы! Электронные. Это ничего?"
-
-# ch/camila/talk.rpy:658
-translate russian camila_talk_games_male_5a006c02:
-    camila.say "Оставь их себе, [hero.name]. Я лучше заберу твоё достоинство."
 
 # ch/camila/talk.rpy:661
 translate russian camila_talk_games_male_43df9e21:
     mike.say "Сдавай. Ныть будешь ты."
 
-# ch/camila/talk.rpy:663
-translate russian camila_talk_games_male_61ea9e50:
-    camila.say "Громкие слова. Люблю такое в преступниках."
-
 # ch/camila/talk.rpy:666
 translate russian camila_talk_games_male_0013b8f0:
     mike.say "Я в деле. В карты я играю неплохо."
-
-# ch/camila/talk.rpy:668
-translate russian camila_talk_games_male_d25a286f:
-    camila.say "Сержант говорил то же самое."
-
-# ch/camila/talk.rpy:673
-translate russian camila_talk_games_male_17efabb5:
-    camila.say "Так сильно хочешь увидеть мои шрамы? Ладно. Но значок я оставлю. Правила есть правила."
-
-# ch/camila/talk.rpy:677
-translate russian camila_talk_games_male_cc75a152:
-    camila.say "Размечтался, [hero.name]. Я бы надела на тебя наручники ещё до флопа."
 
 # ch/camila/texts.rpy:3
 translate russian camila_friendly_texts_d41d8cd9:
@@ -12892,17 +12476,9 @@ translate russian cassidy_fuck_beach_go_f3910047:
 translate russian cassidy_cowgirl_d4714d23:
     "Она улыбается, и я тоже. Лучшее, на что я потратил деньги в той больнице."
 
-# ch/cassidy/fuck.rpy:1673
-translate russian cassidy_cowgirl_5dc9e5a7:
-    "Она выглядит довольной. Про имплант расскажу ей как-нибудь потом."
-
 # ch/cassidy/fuck.rpy:2797
 translate russian cassidy_fuck_office_reverse_cowgirl_49e28678:
     "Через секунду до мозга доходит. Имплант. Я же поставил имплант. Я гений с отличной медицинской предусмотрительностью."
-
-# ch/cassidy/fuck.rpy:2799
-translate russian cassidy_fuck_office_reverse_cowgirl_a6c86842:
-    "Она не знает про имплант. Расскажу ей позже. Может быть."
 
 # ch/cassidy/gift.rpy:33
 translate russian cassidy_give_valentine_male_55110253:
@@ -26332,10 +25908,6 @@ translate russian jack_frustration_mild_male_11c516dd:
 translate russian jack_frustration_mild_male_e2cca759:
     "Джек всё стучит ногой, быстро-быстро, будто застрял на бесконечном экране загрузки."
 
-# ch/jack/frustration_cues.rpy:18
-translate russian jack_frustration_mild_male_98381213:
-    jack.say "Тут вообще кондиционер работает? Как в сауне. Только мне жарко? Отлично."
-
 # ch/jack/frustration_cues.rpy:27
 translate russian jack_frustration_strong_male_268be174:
     "Каждая проходящая мимо девушка получает от Джека полный комплект: взгляд, судорожный глоток, а потом внезапный глубокий интерес к собственным ботинкам."
@@ -26344,57 +25916,25 @@ translate russian jack_frustration_strong_male_268be174:
 translate russian jack_frustration_strong_male_e170c64e:
     "Джек испускает долгий страдальческий вздох человека, которого три последних мэтча в приложении для знакомств взяли и удалили."
 
-# ch/jack/frustration_cues.rpy:32
-translate russian jack_frustration_strong_male_14ef84a1:
-    jack.say "Мне надо чаще выбираться из дома, [hero.name]. Типа, НАМНОГО чаще."
-
-# ch/jack/frustration_cues.rpy:36
-translate russian jack_frustration_strong_male_f546039b:
-    jack.say "Если честно... сколько можно обходиться без... ну, ты в курсе."
-
-# ch/jack/frustration_cues.rpy:37
-translate russian jack_frustration_strong_male_98819abc:
-    jack.say "Спрашиваю для друга. Друг — это я."
-
 # ch/jack/frustration_cues.rpy:41
 translate russian jack_frustration_strong_male_687e9120:
     "Колено Джека ходит ходуном. Он что-то листает в телефоне и шлёпает его экраном вниз, стоит мне взглянуть."
-
-# ch/jack/frustration_cues.rpy:43
-translate russian jack_frustration_strong_male_75052c5d:
-    jack.say "Аниме! Это было аниме. Совершенно нормальное аниме."
 
 # ch/jack/frustration_cues.rpy:51
 translate russian jack_frustration_desperate_male_6c47eaf1:
     "Лицо у Джека раскраснелось, а глаза остекленели, как бывает у него в игровом зале в три часа ночи."
 
-# ch/jack/frustration_cues.rpy:53
-translate russian jack_frustration_desperate_male_3f498bfd:
-    jack.say "Я умру в одиночестве, [hero.name]. Девяносто девятый уровень, ноль человек в пати."
-
 # ch/jack/frustration_cues.rpy:58
 translate russian jack_frustration_desperate_male_3df718f0:
     "Какая-то девушка задевает нас, проходя мимо, и Джек вздрагивает, будто его ударило током, а потом оборачивается и провожает её взглядом, разинув рот."
-
-# ch/jack/frustration_cues.rpy:60
-translate russian jack_frustration_desperate_male_54bac98d:
-    jack.say "Нет, ты это видишь? Она коснулась моей руки. Это считается, да? Это, считай, свидание."
 
 # ch/jack/frustration_cues.rpy:63
 translate russian jack_frustration_desperate_male_535adf9e:
     "Джек долго и подробно рассказывает мне о девушке, которая задела его рукой в очереди в магазине. Длилось это от силы секунду."
 
-# ch/jack/frustration_cues.rpy:65
-translate russian jack_frustration_desperate_male_60873596:
-    jack.say "Целую секунду, [hero.name]. Это считается, да? Это, считай, свидание."
-
 # ch/jack/frustration_cues.rpy:69
 translate russian jack_frustration_desperate_male_86b31107:
     "Джек снова и снова вытирает ладони о джинсы."
-
-# ch/jack/frustration_cues.rpy:71
-translate russian jack_frustration_desperate_male_5ba8e07a:
-    jack.say "Клянусь, если на этой неделе мне улыбнётся ещё хоть одна девушка, я сделаю ей предложение прямо на месте."
 
 # ch/kleio/base.rpy:220
 translate russian kleio_kiss_me_e4bbbe73:
@@ -26508,18 +26048,6 @@ translate russian kleio_come_on_sex_male_3ac14575:
 translate russian kleio_come_on_sex_male_c8bdc137:
     "Она смотрит снизу вверх с кривой вызывающей ухмылкой, словно требуя доказать, на что я способен."
 
-# ch/kleio/come_on.rpy:48
-translate russian kleio_come_on_sex_male_e1a2a337:
-    kleio.say "Так вот твой великий план, [hero.name]?"
-
-# ch/kleio/come_on.rpy:49
-translate russian kleio_come_on_sex_male_616d7265:
-    kleio.say "Уложить на спину и поднять колени к ушам?"
-
-# ch/kleio/come_on.rpy:50
-translate russian kleio_come_on_sex_male_65c0ac55:
-    kleio.say "Мило. А теперь хватит позировать, покажи дело."
-
 # ch/kleio/come_on.rpy:51
 translate russian kleio_come_on_sex_male_a7b2a24c:
     "Даже прижатая к кровати, Клео болтает так, будто держит меня на поводке."
@@ -26531,14 +26059,6 @@ translate russian kleio_come_on_sex_male_87440e96:
 # ch/kleio/come_on.rpy:54
 translate russian kleio_come_on_sex_male_fe1cd1d8:
     "Но даже прижатая и огрызающаяся, она замирает под моими руками и ждёт. Будто комментарии — лишь шум, а руль она уже отдала мне."
-
-# ch/kleio/come_on.rpy:56
-translate russian kleio_come_on_sex_male_d0aaa076:
-    kleio.say "...что угодно, господин. Скажи — сделаю."
-
-# ch/kleio/come_on.rpy:58
-translate russian kleio_come_on_sex_male_a245bf90:
-    kleio.say "...что угодно. Просто скажи — сделаю, [hero.name]."
 
 # ch/kleio/come_on.rpy:60
 translate russian kleio_come_on_sex_male_a988f636:
@@ -26555,10 +26075,6 @@ translate russian kleio_come_on_sex_male_6bcdcce0:
 # ch/kleio/come_on.rpy:67
 translate russian kleio_come_on_sex_male_25283906:
     "Когда я устраиваюсь над ней, округлый живот оказывается между нами. Рука сама находит его, и она позволяет ей остаться."
-
-# ch/kleio/come_on.rpy:68
-translate russian kleio_come_on_sex_male_d3404a78:
-    kleio.say "Осторожно, [hero.name]. Ценный груз. Но это не значит, что нужно сбавлять темп."
 
 # ch/kleio/come_on.rpy:76
 translate russian kleio_come_on_sex_male_4b6af83a:
@@ -26588,10 +26104,6 @@ translate russian kleio_come_on_sex_male_996010dd:
 translate russian kleio_come_on_sex_male_e9de5b27:
     kleio.say "Блядь, да... вот там!"
 
-# ch/kleio/come_on.rpy:84
-translate russian kleio_come_on_sex_male_48262037:
-    kleio.say "Сильнее. Я не для того пришла, чтобы со мной нянчились."
-
 # ch/kleio/come_on.rpy:86
 translate russian kleio_come_on_sex_male_37da3c95:
     "Клео упирается пятками мне в поясницу и тянет меня глубже."
@@ -26600,14 +26112,6 @@ translate russian kleio_come_on_sex_male_37da3c95:
 translate russian kleio_come_on_sex_male_76a6d058:
     "Её ногти царапают мне рёбра, и жжение простреливает весь позвоночник."
 
-# ch/kleio/come_on.rpy:89
-translate russian kleio_come_on_sex_male_6f2240fe:
-    kleio.say "Вот так, [hero.name]... затрахай меня по-настоящему."
-
-# ch/kleio/come_on.rpy:91
-translate russian kleio_come_on_sex_male_5bdae86c:
-    kleio.say "Вот так, сердцеед... затрахай меня по-настоящему."
-
 # ch/kleio/come_on.rpy:94
 translate russian kleio_come_on_sex_male_f3a3fb5c:
     "Дерзость уходит из голоса, уступая чему-то более низкому и обнажённому."
@@ -26615,14 +26119,6 @@ translate russian kleio_come_on_sex_male_f3a3fb5c:
 # ch/kleio/come_on.rpy:95
 translate russian kleio_come_on_sex_male_c7c71423:
     "Я кладу ладонь у основания её горла, не сжимая, лишь обозначая власть, и она протяжно стонет."
-
-# ch/kleio/come_on.rpy:97
-translate russian kleio_come_on_sex_male_be26442c:
-    kleio.say "Используй меня, господин. Я твоя — затрахай меня как хочешь."
-
-# ch/kleio/come_on.rpy:99
-translate russian kleio_come_on_sex_male_c5431c1c:
-    kleio.say "Используй меня. Пожалуйста... скажи, что делать, и я сделаю."
 
 # ch/kleio/come_on.rpy:100
 translate russian kleio_come_on_sex_male_74ed8bf2:
@@ -26664,14 +26160,6 @@ translate russian kleio_come_on_sex_male_26efef26:
 translate russian kleio_come_on_sex_male_aeef22cc:
     "Она вцепляется мне в волосы и рывком притягивает моё ухо к своим губам."
 
-# ch/kleio/come_on.rpy:116
-translate russian kleio_come_on_sex_male_51adf438:
-    kleio.say "Секс есть секс, [hero.name]. Так что постарайся для меня."
-
-# ch/kleio/come_on.rpy:117
-translate russian kleio_come_on_sex_male_9dc2e2ec:
-    kleio.say "Трахай меня так, будто хочешь что-то доказать."
-
 # ch/kleio/come_on.rpy:120
 translate russian kleio_come_on_sex_male_5e94f51c:
     "На полсекунды сарказм исчезает с её лица."
@@ -26680,25 +26168,9 @@ translate russian kleio_come_on_sex_male_5e94f51c:
 translate russian kleio_come_on_sex_male_2c8d9ccd:
     "Под ним то, в чём она не признается при свете дня: нежность, страх и желание."
 
-# ch/kleio/come_on.rpy:122
-translate russian kleio_come_on_sex_male_57e70e83:
-    kleio.say "У меня кончились шутки, [hero.name]."
-
-# ch/kleio/come_on.rpy:123
-translate russian kleio_come_on_sex_male_8ed22194:
-    kleio.say "Просто... останься во мне. Останься."
-
 # ch/kleio/come_on.rpy:126
 translate russian kleio_come_on_sex_male_b68edbf6:
     "Она притягивает меня, пока наши лбы не соприкасаются, и впервые обходится без колкостей."
-
-# ch/kleio/come_on.rpy:127
-translate russian kleio_come_on_sex_male_c011d9d1:
-    kleio.say "Ты ходячая катастрофа, знаешь?"
-
-# ch/kleio/come_on.rpy:128
-translate russian kleio_come_on_sex_male_7e028532:
-    kleio.say "Катастрофа, которую я всё равно снова и снова подпускаю к себе."
 
 # ch/kleio/come_on.rpy:131
 translate russian kleio_come_on_sex_male_8d96d011:
@@ -27020,14 +26492,6 @@ translate russian kleio_come_on_sex_male_d1419d7f:
 translate russian kleio_come_on_sex_male_c1c0a110:
     kleio.say "Кончи в меня... пожалуйста?"
 
-# ch/kleio/come_on.rpy:316
-translate russian kleio_come_on_sex_male_0ac613ab:
-    kleio.say "Оплодотвори меня, [hero.name]. Сделай мне ребёнка, если хочешь. Я в любом случае твоя."
-
-# ch/kleio/come_on.rpy:318
-translate russian kleio_come_on_sex_male_19ee720e:
-    kleio.say "Без игр, без шуток. Я серьёзно. Хочу тебя целиком."
-
 # ch/kleio/come_on.rpy:319
 translate russian kleio_come_on_sex_male_a042ed67:
     "Девушка, которая клялась, что любовь — обман, просит сделать ей ребёнка, и от этого я теряю контроль."
@@ -27072,14 +26536,6 @@ translate russian kleio_come_on_sex_male_e51fb0b6:
 translate russian kleio_come_on_sex_male_765679f6:
     "Она продолжает обвивать меня руками и ногами, удерживая на месте и ожидая похвалы, прежде чем окончательно расслабиться."
 
-# ch/kleio/come_on.rpy:346
-translate russian kleio_come_on_sex_male_7f7de847:
-    kleio.say "Я была хорошей, господин? Скажи, что хорошей."
-
-# ch/kleio/come_on.rpy:348
-translate russian kleio_come_on_sex_male_3dde1c4a:
-    kleio.say "Скажи, что я была хорошей, [hero.name]."
-
 # ch/kleio/come_on.rpy:349
 translate russian kleio_come_on_sex_male_fa20add4:
     mike.say "Ты была идеальна, [kleio.name]."
@@ -27088,25 +26544,13 @@ translate russian kleio_come_on_sex_male_fa20add4:
 translate russian kleio_come_on_sex_male_1e429458:
     "Напряжение разом уходит, и она словно тает в матрасе, наконец замирая подо мной."
 
-# ch/kleio/come_on.rpy:352
-translate russian kleio_come_on_sex_male_6689880f:
-    kleio.say "...только не вздумай зазнаваться, сердцеед."
-
 # ch/kleio/come_on.rpy:353
 translate russian kleio_come_on_sex_male_ce73fc2a:
     "Но рук не размыкает. Вскоре прячет лицо у меня на шее и остаётся так, скрывая его выражение."
 
-# ch/kleio/come_on.rpy:355
-translate russian kleio_come_on_sex_male_4f810813:
-    kleio.say "Ладно. Ага. Ради этого стоило остаться в постели."
-
 # ch/kleio/come_on.rpy:356
 translate russian kleio_come_on_sex_male_15ea8a73:
     "Она улыбается мне, расслабленная и открытая, какой больше ни одной живой душе не позволила бы себя увидеть."
-
-# ch/kleio/come_on.rpy:358
-translate russian kleio_come_on_sex_male_34dfce87:
-    kleio.say "Ну вот. Убили час, [hero.name]."
 
 # ch/kleio/come_on.rpy:359
 translate russian kleio_come_on_sex_male_9a022cb5:
@@ -27115,10 +26559,6 @@ translate russian kleio_come_on_sex_male_9a022cb5:
 # ch/kleio/come_on.rpy:361
 translate russian kleio_come_on_sex_male_8bcdfd06:
     "Кладёт мою ладонь на живот и прижимает своей, совсем не спеша отпускать меня."
-
-# ch/kleio/come_on.rpy:362
-translate russian kleio_come_on_sex_male_505e1bbf:
-    kleio.say "Ребёнок будет ещё тот сорванец. Весь в нас обоих. Только не цитируй."
 
 # ch/kleio/come_on.rpy:367
 translate russian kleio_come_on_sex_male_fa9ef025:
@@ -27272,50 +26712,6 @@ translate russian kleio_male_ending_2dcd5b2c:
 translate russian kleio_male_ending_05819883:
     "Всё белое, кроме ошейника. Его она оставила застёгнутым."
 
-# ch/kleio/events.rpy:3349
-translate russian kleio_male_ending_28ba1321:
-    kleio.say "Любить, почитать и слушаться, да? Забавно, что дома это работает только в одну сторону."
-
-# ch/kleio/events.rpy:3350
-translate russian kleio_male_ending_247f4906:
-    kleio.say "Я принадлежу тебе, и все эти парни — мои свидетели, даже если понятия не имеют, свидетелями чего стали."
-
-# ch/kleio/events.rpy:3397
-translate russian kleio_male_ending_85d400e8:
-    kleio.say "Ну ладно, ещё он подкатил к моей мастерской на спортивной тачке. Это зацепило меня аж на целых пять минут."
-
-# ch/kleio/events.rpy:3399
-translate russian kleio_male_ending_d5394c27:
-    kleio.say "Ну ладно, ещё он подкатил к моей мастерской на самой благоразумной тачке на свете. Мне его почти жалко стало."
-
-# ch/kleio/events.rpy:3401
-translate russian kleio_male_ending_54aebabd:
-    kleio.say "А потом я захожу в паб, а он там сидит, выпивает, и с ним [morgan.name]. Моя бывшая. Из всех людей в этом городе!"
-
-# ch/kleio/events.rpy:3402
-translate russian kleio_male_ending_b1b2ab91:
-    kleio.say "Любой другой парень свалил бы из города. А он на следующий день заявился как ни в чём не бывало."
-
-# ch/kleio/events.rpy:3409
-translate russian kleio_male_ending_8ae6f761:
-    kleio.say "Я отрастила волосы из-за [bree.name] и сказала ему, что это ерунда. Он сделал вид, что поверил."
-
-# ch/kleio/events.rpy:3423
-translate russian kleio_male_ending_41bc0451:
-    kleio.say "Победа в «Битве групп» тоже не помешала, и да, [heroname] был там, на сцене, вместе с нами."
-
-# ch/kleio/events.rpy:3455
-translate russian kleio_male_ending_46088781:
-    kleio.say "И да, ошейник настоящий. Я в нём выступаю. Группа думает, что это такой образ."
-
-# ch/kleio/events.rpy:3456
-translate russian kleio_male_ending_0ece875a:
-    kleio.say "Каждую ночь, когда публика расходится, я встаю на колени на ковёр в каком-нибудь дерьмовом мотеле и зову его господином."
-
-# ch/kleio/events.rpy:3458
-translate russian kleio_male_ending_82fcb37e:
-    kleio.say "Секс есть секс, говорила я раньше. Тут я тоже ошибалась. Процитируете меня — сломаю челюсть."
-
 # ch/kleio/events.rpy:3519
 translate russian kleio_event_talk_murder_fd84fb41:
     kleio.say "Пойдём, чувак, пропустим по стаканчику."
@@ -27332,10 +26728,6 @@ translate russian kleio_birthday_date_male_88afd154:
 translate russian kleio_frustration_mild_male_47ac25d4:
     "Клео окидывает меня взглядом с ног до головы и только потом вспоминает, что надо делать скучающий вид."
 
-# ch/kleio/frustration_cues.rpy:9
-translate russian kleio_frustration_mild_male_1c393509:
-    kleio.say "Что? У тебя что-то на рубашке. Наверное."
-
 # ch/kleio/frustration_cues.rpy:12
 translate russian kleio_frustration_mild_male_afe17792:
     "Она выстукивает на бедре быстрые риффы и никак не может решить, где ей встать."
@@ -27348,45 +26740,17 @@ translate russian kleio_frustration_mild_male_4792bba1:
 translate russian kleio_frustration_strong_male_0fd3c437:
     "Разговаривая, Клео цепляет пальцем шлёвку моего ремня, будто это самая обычная вещь на свете."
 
-# ch/kleio/frustration_cues.rpy:24
-translate russian kleio_frustration_strong_male_aa342e0f:
-    kleio.say "Расслабься. Это ручка. А тебя, судя по виду, пора взять в руки."
-
-# ch/kleio/frustration_cues.rpy:28
-translate russian kleio_frustration_strong_male_5bc58a0e:
-    kleio.say "Ничего особенного. Просто я всю неделю на взводе."
-
-# ch/kleio/frustration_cues.rpy:29
-translate russian kleio_frustration_strong_male_16ce7e8c:
-    kleio.say "Мотор застрял в красной зоне. И ехать некуда."
-
 # ch/kleio/frustration_cues.rpy:33
 translate russian kleio_frustration_strong_male_b0a2aa4f:
     "Пока я говорю, она закусывает нижнюю губу. Когда я замолкаю, она замечает это только через секунду."
-
-# ch/kleio/frustration_cues.rpy:35
-translate russian kleio_frustration_strong_male_3b1a46a3:
-    kleio.say "Прости. Отключилась. Продолжай."
 
 # ch/kleio/frustration_cues.rpy:43
 translate russian kleio_frustration_desperate_male_92a12074:
     "Клео притягивает меня за рубашку так близко, что я чувствую её дыхание."
 
-# ch/kleio/frustration_cues.rpy:45
-translate russian kleio_frustration_desperate_male_5a5a85ce:
-    kleio.say "Секс — это просто секс, так? Значит, нет причин им не заняться. Прямо сейчас."
-
 # ch/kleio/frustration_cues.rpy:49
 translate russian kleio_frustration_desperate_male_9e56f4cd:
     "Зрачки у неё огромные, и она всё ёрзает бёдрами, будто джинсы сели на два размера."
-
-# ch/kleio/frustration_cues.rpy:51
-translate russian kleio_frustration_desperate_male_d36b1cd5:
-    kleio.say "Ни. Слова. Просто найди нам место, где запирается дверь."
-
-# ch/kleio/frustration_cues.rpy:55
-translate russian kleio_frustration_desperate_male_2a63c047:
-    kleio.say "Ненавижу это. Ненавижу, что ты мне так нужен."
 
 # ch/kleio/frustration_cues.rpy:57
 translate russian kleio_frustration_desperate_male_31b4aeaa:
@@ -27520,38 +26884,6 @@ translate russian kleio_piercing_nose_reaction_male_ee7b546b:
 translate russian kleio_belly_kiss_male_e3f7a0be:
     "Теперь глаза Клео нацелены на меня, словно два лазера."
 
-# ch/kleio/reactions.rpy:457
-translate russian kleio_act_backout_male_b2c298ae:
-    kleio.say "Да, я на это соглашалась. Не раздувай из этого историю, [hero.name]."
-
-# ch/kleio/reactions.rpy:458
-translate russian kleio_act_backout_male_452f766d:
-    kleio.say "Ты в последнее время вёл себя со мной как настоящий мудак. Сейчас ты этого от меня не получишь."
-
-# ch/kleio/reactions.rpy:460
-translate russian kleio_act_backout_male_27e20097:
-    kleio.say "Я помню, что говорила."
-
-# ch/kleio/reactions.rpy:461
-translate russian kleio_act_backout_male_a48bdbfa:
-    kleio.say "Но мне уже не хочется. Дай мне то, чего я реально хочу."
-
-# ch/kleio/reactions.rpy:463
-translate russian kleio_act_backout_male_8b487b56:
-    kleio.say "Я говорила, что тут ты можешь мной командовать. Помню."
-
-# ch/kleio/reactions.rpy:464
-translate russian kleio_act_backout_male_79306495:
-    kleio.say "Не сегодня. Я никому не собачонка, [hero.name]."
-
-# ch/kleio/reactions.rpy:466
-translate russian kleio_act_backout_male_40bc6724:
-    kleio.say "Да, я говорила, что поведу я."
-
-# ch/kleio/reactions.rpy:467
-translate russian kleio_act_backout_male_ad653154:
-    kleio.say "Но сегодня мне неохота делать всю работу. Что ещё у тебя есть?"
-
 # ch/kleio/talk.rpy:68
 translate russian kleio_talk_love_male_8a97d7d1:
     mike.say "Выходит, Cockroaches ошибались? Одной любви недостаточно."
@@ -27580,14 +26912,6 @@ translate russian kleio_talk_work_male_76427a11:
 translate russian kleio_talk_work_male_306f9478:
     mike.say "Как дела в мастерской, [kleio.callname]?"
 
-# ch/kleio/talk.rpy:619
-translate russian kleio_talk_work_male_514120c5:
-    kleio.say "По локоть в масле, а какой-то тип спросил, не может ли мой парень объяснить ему, что с его тормозами."
-
-# ch/kleio/talk.rpy:620
-translate russian kleio_talk_work_male_8b674dac:
-    kleio.say "Я объяснила ему, что с его тормозами. Заплатил вдвойне."
-
 # ch/kleio/talk.rpy:625
 translate russian kleio_talk_work_male_ec5a6193:
     kleio.say "Серьёзно? ...Ладно. Заходи в воскресенье. Уронишь мне гаечный ключ на ногу — убью."
@@ -27608,18 +26932,6 @@ translate russian kleio_talk_dreams_male_c1149174:
 translate russian kleio_talk_dreams_male_79648252:
     mike.say "У тебя есть мечта, [kleio.callname]?"
 
-# ch/kleio/talk.rpy:644
-translate russian kleio_talk_dreams_male_6c49e364:
-    kleio.say "Ни о чём. Мечты — это развод, чтобы ты и дальше вкалывал."
-
-# ch/kleio/talk.rpy:647
-translate russian kleio_talk_dreams_male_b94a4f46:
-    kleio.say "...Ладно. Иногда я мечтаю, что ты привязываешь меня к верстаку. Только попробуй что-нибудь сказать."
-
-# ch/kleio/talk.rpy:651
-translate russian kleio_talk_dreams_male_fa0a81f3:
-    kleio.say "...О своей мастерской. Мотоциклы, радио, и на двери ничьё имя, кроме моего. Вот. Доволен?"
-
 # ch/kleio/talk.rpy:660
 translate russian kleio_talk_games_male_908e3399:
     mike.say "Ты играешь в игры? В видеоигры? Я неплохо играю. Ладно, средненько."
@@ -27631,14 +26943,6 @@ translate russian kleio_talk_games_male_fed1c71e:
 # ch/kleio/talk.rpy:666
 translate russian kleio_talk_games_male_07819e46:
     mike.say "Ты во что-нибудь играешь, [kleio.callname]?"
-
-# ch/kleio/talk.rpy:668
-translate russian kleio_talk_games_male_e326be48:
-    kleio.say "В бильярд, в баре. Развожу туристов. Делаю вид, что не знаю, за какой конец кия держаться."
-
-# ch/kleio/talk.rpy:669
-translate russian kleio_talk_games_male_c18ed8a6:
-    kleio.say "В иные недели это приносит больше, чем мастерская."
 
 # ch/kleio/texts.rpy:3
 translate russian kleio_friendly_texts_d41d8cd9:
@@ -27975,10 +27279,6 @@ translate russian kylie_come_on_sex_jail_male_93631c69:
 # ch/kylie/come_on.rpy:172
 translate russian kylie_come_on_sex_jail_male_98b9b916:
     kylie.say "Ты же знаешь, что разнесла бы. Я ради тебя уже делала кое-что и похлеще."
-
-# ch/kylie/come_on.rpy:174
-translate russian kylie_come_on_sex_jail_male_c781d15a:
-    kylie.say "Они думают, что эта решётка держит меня взаперти. А она просто не подпускает к тебе всех остальных."
 
 # ch/kylie/come_on.rpy:179
 translate russian kylie_come_on_sex_jail_male_1091484b:
@@ -29388,10 +28688,6 @@ translate russian kylie_breakup_3_680b5676:
 translate russian kylie_breakup_3_4fdb39db:
     alexis.say "И ненавижу себя за то, что всё равно хочу, чтобы ты меня сейчас обнял."
 
-# ch/kylie/events.rpy:1729
-translate russian kylie_breakup_3_d3682954:
-    alexis.say "И тебе придётся заново заслужить моё доверие. Медленно."
-
 # ch/kylie/events.rpy:1730
 translate russian kylie_breakup_3_d3c6404e:
     alexis.say "Но лучше уж знать."
@@ -29604,10 +28900,6 @@ translate russian kylie_breakup_3_missed_05648bef:
 translate russian kylie_breakup_3_missed_d88cdd15:
     alexis.say "Мы сегодня её похоронили, [hero.name]."
 
-# ch/kylie/events.rpy:1839
-translate russian kylie_breakup_3_missed_f030de7d:
-    alexis.say "Я всё смотрела на ворота. Всё утро."
-
 # ch/kylie/events.rpy:1840
 translate russian kylie_breakup_3_missed_4ac6de36:
     alexis.say "Мама спросила, где ты... Я не знала, что ей ответить."
@@ -29732,69 +29024,9 @@ translate russian kylie_male_ending_0667398d:
 translate russian kylie_male_ending_7ad639c2:
     "Никто здесь не забыл, что она сделала. И она сама тоже."
 
-# ch/kylie/events.rpy:8661
-translate russian kylie_male_ending_8c8d5b17:
-    kylie.say "Я хотела от тебя кольцо, а ты сначала подарил мне ошейник, [hero.name]..."
-
-# ch/kylie/events.rpy:8662
-translate russian kylie_male_ending_887b1ed9:
-    kylie.say "Теперь у меня есть и то и другое. Ты мой муж и мой господин, а я твоя, и никто никогда этого не изменит."
-
-# ch/kylie/events.rpy:8663
-translate russian kylie_male_ending_b9593070:
-    kylie.say "Я буду той, кем ты скажешь. Всегда. Обещаю, я буду такой хорошей."
-
-# ch/kylie/events.rpy:8674
-translate russian kylie_male_ending_7347cc6d:
-    kylie.say "[bree.name]... Я знаю, что с ней сделала. И буду знать это каждый день, пока жива."
-
-# ch/kylie/events.rpy:8676
-translate russian kylie_male_ending_7bfd3f34:
-    kylie.say "[sasha.name]... Я знаю, что с ней сделала. И буду знать это каждый день, пока жива."
-
-# ch/kylie/events.rpy:8702
-translate russian kylie_male_ending_4f409218:
-    kylie.say "Я протыкала его презервативы. Вот, я это сказала. Кто так делает?!"
-
 # ch/kylie/events.rpy:8703
 translate russian kylie_male_ending_bd4b31d1:
     kylie.say "Он пришёл ко мне за ответами, а я сказала ему, что так предначертано звёздами!"
-
-# ch/kylie/events.rpy:8718
-translate russian kylie_male_ending_8ccbf392:
-    kylie.say "Он даже встал в зале суда и выступил в мою защиту, когда вся публика требовала справедливости."
-
-# ch/kylie/events.rpy:8719
-translate russian kylie_male_ending_9380f05d:
-    kylie.say "После того, что я сделала. Я до сих пор не понимаю, как так можно."
-
-# ch/kylie/events.rpy:8727
-translate russian kylie_male_ending_1176e296:
-    kylie.say "Я начала ходить к психотерапевту только потому, что мы так договорились. Я лечусь — и мы можем быть вместе."
-
-# ch/kylie/events.rpy:8728
-translate russian kylie_male_ending_d5c19f10:
-    kylie.say "А потом однажды он посмотрел на меня и сказал, что гордится мной. Это я берегу для плохих дней."
-
-# ch/kylie/events.rpy:8753
-translate russian kylie_male_ending_c65b50b3:
-    kylie.say "Ой! И ошейник я не снимаю. Таков уговор. Днём и ночью, вместе и порознь."
-
-# ch/kylie/events.rpy:8754
-translate russian kylie_male_ending_3263a300:
-    kylie.say "Раньше мне нужно было каждую минуту знать, где он."
-
-# ch/kylie/events.rpy:8755
-translate russian kylie_male_ending_302aa5db:
-    kylie.say "Теперь это он знает, где я, и мне больше не нужно так крепко за него держаться. Другой конец — у него."
-
-# ch/kylie/events.rpy:8756
-translate russian kylie_male_ending_dc50c9e0:
-    kylie.say "Когда становится плохо, я трогаю пальцами пряжку, вспоминаю, чья я, и тогда снова могу дышать."
-
-# ch/kylie/events.rpy:8758
-translate russian kylie_male_ending_249029e3:
-    kylie.say "Ой! И ошейник я не снимаю. Когда становится плохо, я трогаю пальцами пряжку, и тогда снова могу дышать."
 
 # ch/kylie/frustration_cues.rpy:8
 translate russian kylie_frustration_mild_male_d14ac0a3:
@@ -29804,61 +29036,29 @@ translate russian kylie_frustration_mild_male_d14ac0a3:
 translate russian kylie_frustration_mild_male_b0c48dab:
     "Она стоит так близко, что её рукав касается моего, и тихо, счастливо вздыхает, будто в этом и был весь смысл."
 
-# ch/kylie/frustration_cues.rpy:14
-translate russian kylie_frustration_mild_male_626d9b6f:
-    kylie.say "Ты пахнешь собой. Я по этому скучала."
-
 # ch/kylie/frustration_cues.rpy:22
 translate russian kylie_frustration_strong_male_6032f5a8:
     "Кайли обхватывает мою руку обеими ладонями, сжимает её и подпрыгивает на носочках."
-
-# ch/kylie/frustration_cues.rpy:24
-translate russian kylie_frustration_strong_male_c69c6edb:
-    kylie.say "Я была ТАКОЙ хорошей, [hero.name]. Я ждала, и ждала, и ждала."
 
 # ch/kylie/frustration_cues.rpy:28
 translate russian kylie_frustration_strong_male_76193181:
     "Щёки у неё порозовели, а взгляд то и дело соскальзывает ниже моего ремня и обратно."
 
-# ch/kylie/frustration_cues.rpy:30
-translate russian kylie_frustration_strong_male_5210c9eb:
-    kylie.say "Прости! Я просто на тебя смотрела. Это можно. Ты ведь мой."
-
 # ch/kylie/frustration_cues.rpy:33
 translate russian kylie_frustration_strong_male_17abe948:
     "Кайли кончиком пальца рисует маленькие круги на тыльной стороне моей ладони, снова и снова."
-
-# ch/kylie/frustration_cues.rpy:35
-translate russian kylie_frustration_strong_male_ec8d4f25:
-    kylie.say "Ты думаешь обо мне по ночам? Я о тебе по ночам думаю."
 
 # ch/kylie/frustration_cues.rpy:43
 translate russian kylie_frustration_desperate_male_127e03c3:
     "Кайли прижимается ко мне и не отпускает. Её сердце колотится так, что я чувствую его сквозь топ."
 
-# ch/kylie/frustration_cues.rpy:45
-translate russian kylie_frustration_desperate_male_bfe142a2:
-    kylie.say "Ты нужен мне, [hero.name]. Больше воздуха. Я не могу нормально дышать, когда ты меня не трогаешь."
-
 # ch/kylie/frustration_cues.rpy:49
 translate russian kylie_frustration_desperate_male_395fc925:
     "Её пальцы впиваются мне в руку вместе с ногтями, а улыбка даже не дрогнет."
 
-# ch/kylie/frustration_cues.rpy:51
-translate russian kylie_frustration_desperate_male_5f11ed33:
-    kylie.say "Ты был занят. Другими людьми. А я считала дни."
-
-# ch/kylie/frustration_cues.rpy:53
-translate russian kylie_frustration_desperate_male_0555d1f7:
-    kylie.say "Но теперь ты здесь. Значит, всё хорошо. Правда? Всё ведь хорошо?"
-
 # ch/kylie/frustration_cues.rpy:57
 translate russian kylie_frustration_desperate_male_0e07c526:
     "Горячее, прерывистое дыхание Кайли касается моей шеи."
-
-# ch/kylie/frustration_cues.rpy:59
-translate russian kylie_frustration_desperate_male_41224538:
-    kylie.say "Отведи меня куда-нибудь. Куда угодно. Я буду хорошей, обещаю, я буду ТАКОЙ хорошей."
 
 # ch/kylie/fuck.rpy:547
 translate russian kylie_sleep_date_fuck_5868735e:
@@ -29876,29 +29076,9 @@ translate russian kylie_fuck_date_intro_place_male_afa55d07:
 translate russian kylie_fuck_date_intro_place_male_d29bf72f:
     "На диване бок о бок стоят две подушки с моим мультяшным лицом."
 
-# ch/kylie/fuck.rpy:607
-translate russian kylie_fuck_date_intro_place_male_4d04f8f6:
-    kylie.say "Я сказала им, что сегодня ты придёшь ко мне домой."
-
-# ch/kylie/fuck.rpy:608
-translate russian kylie_fuck_date_intro_place_male_e2c7ae62:
-    kylie.say "Они мне никогда не верят. Теперь придётся."
-
 # ch/kylie/fuck.rpy:610
 translate russian kylie_fuck_date_intro_place_male_6d244f64:
     "Она разговаривает с подушками."
-
-# ch/kylie/fuck.rpy:613
-translate russian kylie_fuck_date_intro_place_male_181bc56a:
-    kylie.say "Не обращай на них внимания. Они тоже не ложатся, пока тебя ждут."
-
-# ch/kylie/fuck.rpy:617
-translate russian kylie_fuck_date_intro_place_male_2b97499d:
-    kylie.say "Не смотри на подушки. Ладно, можно чуть-чуть."
-
-# ch/kylie/fuck.rpy:618
-translate russian kylie_fuck_date_intro_place_male_2a06d562:
-    kylie.say "Их я оставлю. [alexis.name] говорит, что это нормально, если я не буду с ними разговаривать."
 
 # ch/kylie/fuck.rpy:621
 translate russian kylie_fuck_date_intro_place_male_e3339994:
@@ -29932,37 +29112,9 @@ translate russian kylie_fuck_date_intro_place_male_8311a68f:
 translate russian kylie_fuck_date_intro_place_male_2065842c:
     "[kylie.name] захлопывает за нами дверь ногой, и десятки меня наблюдают за этим."
 
-# ch/kylie/fuck.rpy:645
-translate russian kylie_fuck_date_intro_place_male_ed6a739b:
-    kylie.say "Вот. Теперь вы все в сборе."
-
-# ch/kylie/fuck.rpy:646
-translate russian kylie_fuck_date_intro_place_male_426c5343:
-    kylie.say "Настоящему достаётся кровать. А остальные пусть смотрят."
-
-# ch/kylie/fuck.rpy:650
-translate russian kylie_fuck_date_intro_place_male_e4deb1bb:
-    kylie.say "На этой неделе я повесила новую. Спорим, не найдёшь?"
-
-# ch/kylie/fuck.rpy:651
-translate russian kylie_fuck_date_intro_place_male_7cf5fdac:
-    kylie.say "Ты покупал кофе. Ты меня совсем не заметил."
-
-# ch/kylie/fuck.rpy:655
-translate russian kylie_fuck_date_intro_place_male_dac0b2a7:
-    kylie.say "Я сняла несколько штук. Мой психотерапевт говорит, что это считается."
-
 # ch/kylie/fuck.rpy:656
 translate russian kylie_fuck_date_intro_place_male_8ab38c2e:
     kylie.say "Но самые хорошие я оставила."
-
-# ch/kylie/fuck.rpy:660
-translate russian kylie_fuck_date_intro_place_male_7ba03efb:
-    kylie.say "Всё равно многовато, да? Я знаю, что многовато."
-
-# ch/kylie/fuck.rpy:661
-translate russian kylie_fuck_date_intro_place_male_b2c7acd4:
-    kylie.say "Мне просто нравится, что ты здесь. В смысле, настоящий ты."
 
 # ch/kylie/fuck.rpy:664
 translate russian kylie_fuck_date_intro_place_male_a23a5eb4:
@@ -29992,26 +29144,6 @@ translate russian kylie_fuck_date_intro_place_male_a9edc64a:
 translate russian kylie_fuck_date_intro_place_male_a6657905:
     "Она расстёгивает лифчик, и её тяжёлая грудь вырывается на свободу."
 
-# ch/kylie/fuck.rpy:680
-translate russian kylie_fuck_date_intro_place_male_c8e73b19:
-    kylie.say "Я тысячу раз представляла тебя в этой постели, [hero.name]."
-
-# ch/kylie/fuck.rpy:681
-translate russian kylie_fuck_date_intro_place_male_c306801e:
-    kylie.say "А сегодня это правда ты."
-
-# ch/kylie/fuck.rpy:684
-translate russian kylie_fuck_date_intro_place_male_130a55ab:
-    kylie.say "Скажи, что мне сделать, [hero.name]. Я сделаю."
-
-# ch/kylie/fuck.rpy:687
-translate russian kylie_fuck_date_intro_place_male_5b647995:
-    kylie.say "Будь с нами осторожен, [hero.name]. Только не слишком."
-
-# ch/kylie/fuck.rpy:690
-translate russian kylie_fuck_date_intro_place_male_3ed5a933:
-    kylie.say "Я всегда представляла тебя здесь. В смысле, в моей постели."
-
 # ch/kylie/fuck.rpy:691
 translate russian kylie_fuck_date_intro_place_male_78699dcc:
     kylie.say "Так что лучше не заставляй меня ждать!"
@@ -30040,30 +29172,6 @@ translate russian kylie_fuck_date_intro_place_male_e034b916:
 translate russian kylie_fuck_date_intro_place_male_6beecd0a:
     "[kylie.name] садится на край кровати и похлопывает по покрывалу рядом с собой."
 
-# ch/kylie/fuck.rpy:717
-translate russian kylie_sleep_date_fuck_place_dc6a779f:
-    kylie.say "Ты остаёшься. Я поставила для тебя зубную щётку рядом со своей."
-
-# ch/kylie/fuck.rpy:718
-translate russian kylie_sleep_date_fuck_place_62524682:
-    kylie.say "Она стоит там уже несколько недель. Синяя. Ты же любишь синий."
-
-# ch/kylie/fuck.rpy:721
-translate russian kylie_sleep_date_fuck_place_2b1dad54:
-    kylie.say "Можно я оставлю тебя себе на эту ночь, [hero.name]? Я буду хорошей. Я буду такой хорошей."
-
-# ch/kylie/fuck.rpy:724
-translate russian kylie_sleep_date_fuck_place_782c2de8:
-    kylie.say "Останешься на ночь? Хочу проснуться и первым делом увидеть настоящего тебя, а не фотографии."
-
-# ch/kylie/fuck.rpy:728
-translate russian kylie_sleep_date_fuck_place_35788768:
-    kylie.say "Останешься с нами на ночь? Ты не обязан. Нам просто очень этого хочется."
-
-# ch/kylie/fuck.rpy:730
-translate russian kylie_sleep_date_fuck_place_db21732e:
-    kylie.say "Останешься на ночь? Ты не обязан. Мне просто очень этого хочется."
-
 # ch/kylie/fuck.rpy:736
 translate russian kylie_sleep_date_fuck_place_88657269:
     mike.say "Я... эм, сегодня не могу. Мне вставать ну очень рано."
@@ -30075,14 +29183,6 @@ translate russian kylie_sleep_date_fuck_place_5c98c609:
 # ch/kylie/fuck.rpy:742
 translate russian kylie_sleep_date_fuck_place_81ae6dd3:
     mike.say "Сегодня не могу. Мне завтра очень рано вставать."
-
-# ch/kylie/fuck.rpy:745
-translate russian kylie_sleep_date_fuck_place_46421551:
-    kylie.say "Ничего. Через двадцать минут ты будешь дома."
-
-# ch/kylie/fuck.rpy:746
-translate russian kylie_sleep_date_fuck_place_f2be515e:
-    kylie.say "Я узнаю, когда ты доберёшься. Я всегда знаю."
 
 # ch/kylie/fuck.rpy:748
 translate russian kylie_sleep_date_fuck_place_9f662d89:
@@ -30096,17 +29196,9 @@ translate russian kylie_sleep_date_fuck_place_2972dc7d:
 translate russian kylie_sleep_date_fuck_place_6f65507a:
     "В её спальне горит свет, а она стоит у окна и смотрит, как я ухожу."
 
-# ch/kylie/fuck.rpy:757
-translate russian kylie_sleep_date_fuck_place_d7251c63:
-    kylie.say "Но я застелила постель на двоих. Ещё утром."
-
 # ch/kylie/fuck.rpy:759
 translate russian kylie_sleep_date_fuck_place_3be67cfd:
     "Она садится на край кровати, подтянув колени, и смотрит, как я одеваюсь."
-
-# ch/kylie/fuck.rpy:761
-translate russian kylie_sleep_date_fuck_place_bdda2c44:
-    kylie.say "Напиши мне, как только доберёшься домой, ладно? А не завтра."
 
 # ch/kylie/fuck.rpy:763
 translate russian kylie_sleep_date_fuck_place_15c39889:
@@ -30115,14 +29207,6 @@ translate russian kylie_sleep_date_fuck_place_15c39889:
 # ch/kylie/fuck.rpy:769
 translate russian kylie_sleep_date_fuck_place_b99f9eaa:
     "По её лицу пробегает что-то сложное, а потом она снова берёт себя в руки."
-
-# ch/kylie/fuck.rpy:771
-translate russian kylie_sleep_date_fuck_place_d96b8696:
-    kylie.say "Ладно. Всё нормально."
-
-# ch/kylie/fuck.rpy:772
-translate russian kylie_sleep_date_fuck_place_77f71811:
-    kylie.say "Я не собираюсь психовать. Видишь? Не психую."
 
 # ch/kylie/fuck.rpy:774
 translate russian kylie_sleep_date_fuck_place_4831dff3:
@@ -30147,10 +29231,6 @@ translate russian kylie_sleep_date_fuck_place_6751ed99:
 # ch/kylie/fuck.rpy:791
 translate russian kylie_sleep_date_fuck_place_e0e19155:
     kylie.say "Конечно, останешься."
-
-# ch/kylie/fuck.rpy:792
-translate russian kylie_sleep_date_fuck_place_f989af82:
-    kylie.say "Теперь мне не придётся стоять ночью у твоего дома."
 
 # ch/kylie/fuck.rpy:794
 translate russian kylie_sleep_date_fuck_place_e73ee160:
@@ -30464,38 +29544,6 @@ translate russian kylie_university_blowjob_1091484b:
 translate russian kylie_give_valentine_male_245546fe:
     kylie.say "С Днём святого Валентина, [hero.name]..."
 
-# ch/kylie/reactions.rpy:661
-translate russian kylie_act_backout_male_f2164628:
-    kylie.say "Я помню, что сказала «да», [hero.name]. Я всё помню."
-
-# ch/kylie/reactions.rpy:662
-translate russian kylie_act_backout_male_f23210d8:
-    kylie.say "И помню, как ты обращался со мной в последнее время. Сейчас уже не время."
-
-# ch/kylie/reactions.rpy:664
-translate russian kylie_act_backout_male_3f499a3b:
-    kylie.say "Я ведь сказала «да», правда? И говорила всерьёз."
-
-# ch/kylie/reactions.rpy:665
-translate russian kylie_act_backout_male_e90b6f2a:
-    kylie.say "Что-то настроение пропало. Ты же на меня не злишься?"
-
-# ch/kylie/reactions.rpy:667
-translate russian kylie_act_backout_male_efa56deb:
-    kylie.say "Я говорила, что ты можешь мной командовать. Но не так."
-
-# ch/kylie/reactions.rpy:668
-translate russian kylie_act_backout_male_d8e0fa65:
-    kylie.say "Сегодня мной никто не командует, [hero.name]."
-
-# ch/kylie/reactions.rpy:670
-translate russian kylie_act_backout_male_c5604bcd:
-    kylie.say "Я ведь говорила, что сама тебя возьму? Я хотела."
-
-# ch/kylie/reactions.rpy:671
-translate russian kylie_act_backout_male_f57e8d42:
-    kylie.say "Только сегодня мне не хочется делать это самой. Я буду хорошей, вот увидишь."
-
 # ch/kylie/talk.rpy:344
 translate russian kylie_talk_work_male_ba3fa762:
     mike.say "Ну, как колледж? Пары? Много... учёбы? Мне нравилось учиться. Кое-чему."
@@ -30507,22 +29555,6 @@ translate russian kylie_talk_work_male_73d74f78:
 # ch/kylie/talk.rpy:350
 translate russian kylie_talk_work_male_5184a7c4:
     mike.say "Как тебе в колледже, [kylie.callname]?"
-
-# ch/kylie/talk.rpy:352
-translate russian kylie_talk_work_male_09c92f43:
-    kylie.say "Скукота! Кроме психологии. Мы проходим теорию привязанности. У меня там пятёрка."
-
-# ch/kylie/talk.rpy:355
-translate russian kylie_talk_work_male_c0138e15:
-    kylie.say "В моей учебной группе была девушка, которая однажды произнесла твоё имя. Она больше не приходит к нам заниматься."
-
-# ch/kylie/talk.rpy:357
-translate russian kylie_talk_work_male_b79a41dc:
-    kylie.say "Больше места за столом!"
-
-# ch/kylie/talk.rpy:361
-translate russian kylie_talk_work_male_36ba3460:
-    kylie.say "У нас на курсе есть девушки, которые точно запали бы на парня постарше вроде тебя. Я им о тебе не рассказываю. Никогда."
 
 # ch/kylie/talk.rpy:365
 translate russian kylie_talk_work_male_8bf7f427:
@@ -30544,37 +29576,13 @@ translate russian kylie_talk_dreams_male_cc9f30f7:
 translate russian kylie_talk_dreams_male_3cefbedf:
     mike.say "Что тебе снится, [kylie.callname]?"
 
-# ch/kylie/talk.rpy:384
-translate russian kylie_talk_dreams_male_8cf592e9:
-    kylie.say "Ты. Каждую ночь. Белое платье, маленький домик, и ты возвращаешься домой ко мне. Только ко мне."
-
-# ch/kylie/talk.rpy:389
-translate russian kylie_talk_dreams_male_51059475:
-    kylie.say "Это не мило, это обязательно случится! Я уже знаю, какой дом. Я слежу за ним уже несколько недель."
-
 # ch/kylie/talk.rpy:393
 translate russian kylie_talk_dreams_male_12f68935:
     kylie.say "Правда? Ты не считаешь это глупым? Ох, [hero.name], ты самый лучший!"
 
-# ch/kylie/talk.rpy:398
-translate russian kylie_talk_dreams_male_b80e40c3:
-    kylie.say "Что-то другое? Это кто же? В твоих снах есть кто-то ещё, [hero.name]? Скажи, как её зовут."
-
-# ch/kylie/talk.rpy:402
-translate russian kylie_talk_dreams_male_763c90c7:
-    kylie.say "...Ладно. Я попробую. Просто это трудно, когда в каждом из них ты — самое лучшее."
-
 # ch/kylie/talk.rpy:406
 translate russian kylie_talk_dreams_male_2d1856b9:
     mike.say "Расскажи в точности, что происходит, когда я вхожу в дверь."
-
-# ch/kylie/talk.rpy:409
-translate russian kylie_talk_dreams_male_c3bd8e3b:
-    kylie.say "Ты целуешь меня, подхватываешь на руки, несёшь в постель и не отпускаешь до самого утра."
-
-# ch/kylie/talk.rpy:411
-translate russian kylie_talk_dreams_male_d9c959c9:
-    kylie.say "И говоришь, что я хорошая. Что я твоя."
 
 # ch/kylie/talk.rpy:418
 translate russian kylie_talk_games_male_ba10dbf0:
@@ -30587,22 +29595,6 @@ translate russian kylie_talk_games_male_864c05fc:
 # ch/kylie/talk.rpy:424
 translate russian kylie_talk_games_male_b3330064:
     mike.say "Ты вообще во что-нибудь играешь, [kylie.callname]?"
-
-# ch/kylie/talk.rpy:426
-translate russian kylie_talk_games_male_8ee1eed8:
-    kylie.say "В «правду или действие»! На вечеринках в общаге. Я всегда выбираю правду, так что все спрашивают, кого я люблю, а я говорю: тебя."
-
-# ch/kylie/talk.rpy:430
-translate russian kylie_talk_games_male_e7f461dc:
-    kylie.say "Ладно! А если мне загадают кого-нибудь поцеловать, я пойду искать тебя. Где бы ты ни был."
-
-# ch/kylie/talk.rpy:433
-translate russian kylie_talk_games_male_9b20a995:
-    kylie.say "Я всегда знаю, где ты, [hero.name]."
-
-# ch/kylie/talk.rpy:439
-translate russian kylie_talk_games_male_96ae9c79:
-    kylie.say "Правда: я сделаю всё, что ты мне загадаешь. Вообще всё. Твой ход."
 
 # ch/kylie/texts.rpy:3
 translate russian kylie_friendly_texts_d41d8cd9:
@@ -30656,14 +29648,6 @@ translate russian lavish_come_on_sex_male_fd176454:
 translate russian lavish_come_on_sex_male_986e246f:
     "У неё перехватывает дыхание, когда моя ладонь спускается по изгибу талии. Она выгибается навстречу, словно годами ждала этого прикосновения."
 
-# ch/lavish/come_on.rpy:38
-translate russian lavish_come_on_sex_male_aee2885b:
-    lavish.say "Я столько об этом думала..."
-
-# ch/lavish/come_on.rpy:39
-translate russian lavish_come_on_sex_male_eb38ca82:
-    lavish.say "За столом, на совещаниях — не могла сосредоточиться ни на чём, кроме тебя."
-
 # ch/lavish/come_on.rpy:40
 translate russian lavish_come_on_sex_male_aced0a5e:
     "Я ещё не видел её такой открытой. Собранной профессионалки больше нет, а под ней — дрожащая девушка."
@@ -30676,17 +29660,9 @@ translate russian lavish_come_on_sex_male_ba615b77:
 translate russian lavish_come_on_sex_male_7b6de797:
     "Она неловко и торопливо возится с моим ремнём, выдавая, насколько всё это для неё ещё внове."
 
-# ch/lavish/come_on.rpy:44
-translate russian lavish_come_on_sex_male_cc121659:
-    lavish.say "Скажи, что делать, [hero.name]... я хочу быть для тебя хорошей."
-
 # ch/lavish/come_on.rpy:45
 translate russian lavish_come_on_sex_male_72adf475:
     "В голосе снова та жадная, зависимая нотка, которую она никому в офисе не позволила бы услышать."
-
-# ch/lavish/come_on.rpy:46
-translate russian lavish_come_on_sex_male_543ec004:
-    lavish.say "Я твоя. Делай со мной что хочешь."
 
 # ch/lavish/come_on.rpy:50
 translate russian lavish_come_on_sex_male_99a23d43:
@@ -30740,10 +29716,6 @@ translate russian lavish_come_on_sex_male_6651a486:
 translate russian lavish_come_on_sex_male_899ae922:
     "Наклоняюсь и беру твёрдый сосок в рот. Она ахает и вздрагивает всем телом, словно никогда не чувствовала ничего столь острого и сладкого одновременно."
 
-# ch/lavish/come_on.rpy:74
-translate russian lavish_come_on_sex_male_4f4743c1:
-    lavish.say "О... о, это... я не знала, что бывает так."
-
 # ch/lavish/come_on.rpy:75
 translate russian lavish_come_on_sex_male_7a6dc920:
     "Её неопытность почти осязаема, каждое новое ощущение ясно отражается на лице."
@@ -30751,10 +29723,6 @@ translate russian lavish_come_on_sex_male_7a6dc920:
 # ch/lavish/come_on.rpy:76
 translate russian lavish_come_on_sex_male_d25067d4:
     "Я обвожу клитор большим пальцем, пока бёдра не начинают следовать за рукой, а сдержанная стажёрка подо мной не превращается в извивающуюся, умоляющую девушку."
-
-# ch/lavish/come_on.rpy:77
-translate russian lavish_come_on_sex_male_1b2534ae:
-    lavish.say "Пожалуйста, [hero.name]... больше не могу ждать. Хочу тебя внутри."
 
 # ch/lavish/come_on.rpy:78
 translate russian lavish_come_on_sex_male_ca357b97:
@@ -30812,25 +29780,13 @@ translate russian lavish_come_on_sex_male_b80edb9d:
 translate russian lavish_come_on_sex_male_64894108:
     "Подхватываю обе ноги и складываю её почти пополам, проникая невероятно глубоко. Она издаёт звук между всхлипом и смехом."
 
-# ch/lavish/come_on.rpy:97
-translate russian lavish_come_on_sex_male_f39a0b2d:
-    lavish.say "Я никогда... никто ещё... о боже, не останавливайся, пожалуйста!"
-
 # ch/lavish/come_on.rpy:98
 translate russian lavish_come_on_sex_male_8b6ee834:
     "Она хватается за мои предплечья, оставляя ухоженными ногтями полукруглые следы, словно иначе её унесёт."
 
-# ch/lavish/come_on.rpy:100
-translate russian lavish_come_on_sex_male_0ee8c4f8:
-    lavish.say "Я такая похотливая малышка с тобой... скажи это, скажи, кто я!"
-
 # ch/lavish/come_on.rpy:101
 translate russian lavish_come_on_sex_male_8e0f5615:
     mike.say "Ты моя развратная маленькая стажёрка, правда?"
-
-# ch/lavish/come_on.rpy:102
-translate russian lavish_come_on_sex_male_582b3fe6:
-    lavish.say "Да... да, и мне это нравится! Обожаю быть твоей!"
 
 # ch/lavish/come_on.rpy:106
 translate russian lavish_come_on_sex_male_cbc45874:
@@ -30847,10 +29803,6 @@ translate russian lavish_come_on_sex_male_a2d828e6:
 # ch/lavish/come_on.rpy:109
 translate russian lavish_come_on_sex_male_a68f684a:
     "Я намеренно замедляюсь, глубоко прижимаюсь и задерживаюсь. Она недовольно скулит, подаваясь бёдрами в поисках движения, которого я её лишил."
-
-# ch/lavish/come_on.rpy:110
-translate russian lavish_come_on_sex_male_c195a5f6:
-    lavish.say "Нет, не дразни, я не выдержу... пожалуйста, [hero.name], мне нужно быстрее!"
 
 # ch/lavish/come_on.rpy:111
 translate russian lavish_come_on_sex_male_a2edd15c:
@@ -31000,14 +29952,6 @@ translate russian lavish_male_ending_0d325b91:
 translate russian lavish_male_ending_7be618d0:
     "Белый ошейник она тоже не сняла. С таким платьем он сходит за чокер."
 
-# ch/lavish/events.rpy:2518
-translate russian lavish_male_ending_b31dd9d8:
-    lavish.say "Это был договор для публики, [hero.name]."
-
-# ch/lavish/events.rpy:2519
-translate russian lavish_male_ending_7b4cf307:
-    lavish.say "А вот наш личный. Я твоя. Без срока уведомления, без пункта о расторжении."
-
 # ch/lavish/events.rpy:2520
 translate russian lavish_male_ending_e26ad171:
     lavish.say "Я хорошо справилась? Я..."
@@ -31036,45 +29980,9 @@ translate russian lavish_male_ending_0ac209c4:
 translate russian lavish_male_ending_76d324b6:
     "Румянец начинается у ушей и спускается до самого ошейника."
 
-# ch/lavish/events.rpy:2543
-translate russian lavish_male_ending_219c05b9:
-    lavish.say "[aletta.name] даже поручила юристам составить для нас соглашение о личных отношениях между сотрудниками, и обошлось это недёшево."
-
-# ch/lavish/events.rpy:2545
-translate russian lavish_male_ending_c2561581:
-    lavish.say "Я думала, мне придётся уговаривать его подписать, а у него уже была ручка в руке, прежде чем я успела открыть рот."
-
-# ch/lavish/events.rpy:2547
-translate russian lavish_male_ending_e505e1ed:
-    lavish.say "[hero.name] так его и не подписал. Насколько я знаю, она до сих пор ждёт!"
-
-# ch/lavish/events.rpy:2572
-translate russian lavish_male_ending_1a50788d:
-    lavish.say "Ладно, скажу сама, раз уж вы всё равно услышали бы это в офисе."
-
-# ch/lavish/events.rpy:2573
-translate russian lavish_male_ending_d4384bb0:
-    lavish.say "Ради той первой должности я сделала ему одно предложение, и на званых ужинах эту историю я не рассказываю."
-
-# ch/lavish/events.rpy:2574
-translate russian lavish_male_ending_25eb4c98:
-    lavish.say "Всего, что было после этого первого шага, я добилась сама."
-
 # ch/lavish/events.rpy:2604
 translate russian lavish_male_ending_8991f208:
     lavish.say "Я и сама долго кое-что скрывала."
-
-# ch/lavish/events.rpy:2605
-translate russian lavish_male_ending_16794837:
-    lavish.say "Весь офис считал меня профессионалом на все сто, а [hero.name] всё равно меня раскусил."
-
-# ch/lavish/events.rpy:2606
-translate russian lavish_male_ending_02f8e527:
-    lavish.say "Я до сих пор провожу совещания с этим кулоном на шее, и мне говорят, как это элегантно."
-
-# ch/lavish/events.rpy:2607
-translate russian lavish_male_ending_8c8fd031:
-    lavish.say "А потом прихожу домой, встаю на колени у его кресла и отчитываюсь о прошедшем дне, а он говорит мне, была ли я хорошей девочкой."
 
 # ch/lavish/frustration_cues.rpy:7
 translate russian lavish_frustration_mild_male_63bedb06:
@@ -31088,33 +29996,17 @@ translate russian lavish_frustration_mild_male_0e8fa284:
 translate russian lavish_frustration_mild_male_747fc55c:
     "Она открывает рот, закрывает его и заправляет прядь волос на место."
 
-# ch/lavish/frustration_cues.rpy:15
-translate russian lavish_frustration_mild_male_f545146e:
-    lavish.say "Простите, я сбилась с мысли. На чём мы остановились?"
-
 # ch/lavish/frustration_cues.rpy:24
 translate russian lavish_frustration_strong_male_ede75339:
     "Лавиш расстёгивает верхнюю пуговицу блузки и обмахивается ладонью."
-
-# ch/lavish/frustration_cues.rpy:26
-translate russian lavish_frustration_strong_male_1012bb75:
-    lavish.say "Здесь не жарко? Надо бы вызвать техников."
 
 # ch/lavish/frustration_cues.rpy:29
 translate russian lavish_frustration_strong_male_e4594213:
     "Лавиш оттягивает вырез и обмахивается ладонью."
 
-# ch/lavish/frustration_cues.rpy:31
-translate russian lavish_frustration_strong_male_77905dfa:
-    lavish.say "Сегодня так жарко, правда? Не отвечайте."
-
 # ch/lavish/frustration_cues.rpy:35
 translate russian lavish_frustration_strong_male_7a6944ec:
     "Она встаёт совсем близко, её пальцы ложатся мне на рукав и там и остаются."
-
-# ch/lavish/frustration_cues.rpy:37
-translate russian lavish_frustration_strong_male_451a24d8:
-    lavish.say "Простите. Это было непрофессионально с моей стороны."
 
 # ch/lavish/frustration_cues.rpy:41
 translate russian lavish_frustration_strong_male_89f0721e:
@@ -31128,17 +30020,9 @@ translate russian lavish_frustration_strong_male_7ee9863d:
 translate russian lavish_frustration_desperate_male_badacf4e:
     "Когда я подхожу ближе, у Лавиш перехватывает дыхание, и она уже не может смотреть никуда, кроме меня."
 
-# ch/lavish/frustration_cues.rpy:51
-translate russian lavish_frustration_desperate_male_be5236ff:
-    lavish.say "Я ни на чём не могу сосредоточиться, [hero.name]. Ни на работе. Ни на чём. Только на вас."
-
 # ch/lavish/frustration_cues.rpy:55
 translate russian lavish_frustration_desperate_male_44317378:
     lavish.say "Я знаю, что это совершенно неуместно..."
-
-# ch/lavish/frustration_cues.rpy:56
-translate russian lavish_frustration_desperate_male_231df6d9:
-    lavish.say "Но если бы вы сейчас позвали меня за собой, я бы даже не спросила куда."
 
 # ch/lavish/frustration_cues.rpy:60
 translate russian lavish_frustration_desperate_male_840b29a0:
@@ -31147,10 +30031,6 @@ translate russian lavish_frustration_desperate_male_840b29a0:
 # ch/lavish/frustration_cues.rpy:61
 translate russian lavish_frustration_desperate_male_3d82449f:
     "И всё равно не отпускает."
-
-# ch/lavish/frustration_cues.rpy:63
-translate russian lavish_frustration_desperate_male_759d63cc:
-    lavish.say "Я никогда такого не чувствовала. Пожалуйста, сделайте так, чтобы это прекратилось. Или не надо."
 
 # ch/lavish/fuck.rpy:113
 translate russian lavish_fuck_date_livingroom_go_8e886ff7:
@@ -31428,38 +30308,6 @@ translate russian lavish_fuck_date_livingroom_go_71b97f37:
 translate russian lavish_fuck_date_livingroom_go_167e818a:
     "Час или два она лежит, прижавшись ко мне под моей рукой, разомлевшая и довольная, прежде чем кто-то из нас удосуживается одеться."
 
-# ch/lavish/reactions.rpy:464
-translate russian lavish_act_backout_male_711ac790:
-    lavish.say "Хм... знаю, я на это соглашалась, [hero.name]."
-
-# ch/lavish/reactions.rpy:465
-translate russian lavish_act_backout_male_7de84c58:
-    lavish.say "Но в последнее время ты был со мной не очень-то мил. Так что я пас. Пока что."
-
-# ch/lavish/reactions.rpy:467
-translate russian lavish_act_backout_male_f8bc2e2d:
-    lavish.say "Я ведь правда так сказала, да?"
-
-# ch/lavish/reactions.rpy:468
-translate russian lavish_act_backout_male_00148179:
-    lavish.say "Мне уже не хочется. Может, как-нибудь в другой вечер."
-
-# ch/lavish/reactions.rpy:470
-translate russian lavish_act_backout_male_f132d15a:
-    lavish.say "Я говорила, что ты можешь так мной командовать..."
-
-# ch/lavish/reactions.rpy:471
-translate russian lavish_act_backout_male_9159f52a:
-    lavish.say "Не сегодня, [hero.name]. Сейчас мне не хочется, чтобы мной командовали."
-
-# ch/lavish/reactions.rpy:473
-translate russian lavish_act_backout_male_254a9850:
-    lavish.say "Я обещала, что тут буду сверху."
-
-# ch/lavish/reactions.rpy:474
-translate russian lavish_act_backout_male_03c64aa0:
-    lavish.say "Сегодня мне лень. Считай, что я отлыниваю."
-
 # ch/lavish/talk.rpy:258
 translate russian lavish_talk_work_male_400a04e3:
     mike.say "Так, стажировка! Как она? Трудно? Быть стажёром? Я тоже был стажёром. Ну, не совсем."
@@ -31471,34 +30319,6 @@ translate russian lavish_talk_work_male_9b5481bd:
 # ch/lavish/talk.rpy:264
 translate russian lavish_talk_work_male_51532cd6:
     mike.say "Как проходит стажировка, [lavish.callname]?"
-
-# ch/lavish/talk.rpy:266
-translate russian lavish_talk_work_male_c8d298cb:
-    lavish.say "Я сидела до девяти, чтобы переделать отчёт, который никто не просил переделывать. Теперь он намного лучше. Его никто не прочтёт."
-
-# ch/lavish/talk.rpy:267
-translate russian lavish_talk_work_male_cf571db7:
-    lavish.say "Но однажды кто-нибудь прочтёт и спросит, кто его написал."
-
-# ch/lavish/talk.rpy:271
-translate russian lavish_talk_work_male_876620fa:
-    lavish.say "Буду. Спасибо, [hero.name]. Приятно, когда кто-то замечает работу."
-
-# ch/lavish/talk.rpy:277
-translate russian lavish_talk_work_male_1514f12c:
-    lavish.say "Нужные люди... вроде тебя, [hero.name]? Я буду настолько дружелюбной, насколько ты захочешь."
-
-# ch/lavish/talk.rpy:281
-translate russian lavish_talk_work_male_d3e5bb6b:
-    lavish.say "Вы про нетворкинг? Я и так хожу выпить с другими стажёрами. И делаю заметки."
-
-# ch/lavish/talk.rpy:282
-translate russian lavish_talk_work_male_0b7b928b:
-    lavish.say "Не во время выпивки. После. В такси."
-
-# ch/lavish/talk.rpy:286
-translate russian lavish_talk_work_male_28144bd3:
-    lavish.say "Спасибо. Именно это мне и нужно было услышать в девять вечера."
 
 # ch/lavish/talk.rpy:294
 translate russian lavish_talk_dreams_male_2a436894:
@@ -31512,22 +30332,6 @@ translate russian lavish_talk_dreams_male_646d4c80:
 translate russian lavish_talk_dreams_male_b8061e8e:
     mike.say "О чём ты мечтаешь, [lavish.callname]?"
 
-# ch/lavish/talk.rpy:302
-translate russian lavish_talk_dreams_male_04d2e91b:
-    lavish.say "Угловой кабинет. Костюм на заказ. Париж на выходные просто потому, что захотелось."
-
-# ch/lavish/talk.rpy:305
-translate russian lavish_talk_dreams_male_8a6c681b:
-    lavish.say "И кого-нибудь, кого можно взять с собой в Париж. Кажется, я уже знаю кого. Не заставляйте меня говорить это здесь."
-
-# ch/lavish/talk.rpy:309
-translate russian lavish_talk_dreams_male_e9a6a568:
-    lavish.say "А по ночам... в последнее время мои сны совсем не элегантны, [hero.name]. Это вы виноваты."
-
-# ch/lavish/talk.rpy:312
-translate russian lavish_talk_dreams_male_1e806127:
-    lavish.say "А по ночам мне в основном снится, что я забыла прикрепить файл. Каждый раз. Это такой стресс."
-
 # ch/lavish/talk.rpy:320
 translate russian lavish_talk_games_male_838f0f85:
     mike.say "Ты во что-нибудь играешь? Ну, в офисные игры? Бумажный баскетбол? Я в бумажном баскетболе ас."
@@ -31539,10 +30343,6 @@ translate russian lavish_talk_games_male_898e263b:
 # ch/lavish/talk.rpy:326
 translate russian lavish_talk_games_male_54d29cf8:
     mike.say "Ты играешь в какие-нибудь игры, [lavish.callname]?"
-
-# ch/lavish/talk.rpy:328
-translate russian lavish_talk_games_male_fcb1cb7c:
-    lavish.say "Немного в шахматы. Хорошая тренировка перед совещаниями. Думаешь на три хода вперёд и всё время улыбаешься."
 
 # ch/lavish/texts.rpy:3
 translate russian lavish_friendly_texts_d41d8cd9:
@@ -32399,10 +31199,6 @@ translate russian lexi_male_ending_b37a253d:
 # ch/lexi/events.rpy:2837
 translate russian lexi_male_ending_01c2ba45:
     "Не выйдет ли этот ублюдок [danny.name] из тюрьмы, чтобы испортить праздник?"
-
-# ch/lexi/events.rpy:2843
-translate russian lexi_male_ending_4c25770a:
-    "Или меня?! Я видел фильмы про тюрьму, мне там не выжить."
 
 # ch/lexi/events.rpy:2845
 translate russian lexi_male_ending_b6f96624:
@@ -38036,21 +36832,9 @@ translate russian morgan_male_ending_bd573b6e_1:
 translate russian morgan_male_ending_5081efdc:
     morgan.say "Не заставляй меня повторять, [hero.name]."
 
-# ch/morgan/events.rpy:3155
-translate russian morgan_male_ending_1144742f:
-    morgan.say "Священник получил свою версию. А эта — только для тебя."
-
-# ch/morgan/events.rpy:3156
-translate russian morgan_male_ending_7de99af7:
-    morgan.say "Я твоя. Вместе с ошейником и всем прочим. Если кто спросит — буду всё отрицать."
-
 # ch/morgan/events.rpy:3158
 translate russian morgan_male_ending_bb309dc6:
     morgan.say "Я говорила там всерьёз, каждое слово, [hero.name]."
-
-# ch/morgan/events.rpy:3159
-translate russian morgan_male_ending_f986228b:
-    morgan.say "И те слова, что не сказала вслух, тоже. Я твоя, вместе с ошейником."
 
 # ch/morgan/events.rpy:3162
 translate russian morgan_male_ending_bfe2329a:
@@ -38084,14 +36868,6 @@ translate russian morgan_male_ending_d261bae3:
 translate russian morgan_male_ending_7546240b:
     morgan.say "Ах да, ошейник, кстати, не часть образа."
 
-# ch/morgan/events.rpy:3322
-translate russian morgan_male_ending_ccbd96fd:
-    morgan.say "Жвачку и хихиканье я придумала. А это — нет."
-
-# ch/morgan/events.rpy:3323
-translate russian morgan_male_ending_d4c77314:
-    morgan.say "Когда он велит мне встать на колени, никто уже не играет на публику."
-
 # ch/morgan/events.rpy:3378
 translate russian morgan_male_ending_5a863e97:
     morgan.say "А воспользовалась я им, бросив [kleio.name] у алтаря в русалочьем хвосте, так что не думайте, будто я героиня этой истории."
@@ -38103,14 +36879,6 @@ translate russian morgan_male_ending_97562b9d:
 # ch/morgan/events.rpy:3394
 translate russian morgan_male_ending_17fecce0:
     morgan.say "И ещё кое-что, раз уж я тут совсем откровенничаю."
-
-# ch/morgan/events.rpy:3395
-translate russian morgan_male_ending_b5dbaa52:
-    morgan.say "Да, это ошейник. И да, у современной девушки во мне на этот счёт есть своё мнение."
-
-# ch/morgan/events.rpy:3396
-translate russian morgan_male_ending_f16954dd:
-    morgan.say "А всё остальное во мне приходит домой, скидывает туфли и делает ровно то, что ему велят."
 
 # ch/morgan/events.rpy:3397
 translate russian morgan_male_ending_7fd093b3:
@@ -38175,10 +36943,6 @@ translate russian morgan_frustration_desperate_male_0a2d0267:
 # ch/morgan/frustration_cues.rpy:40
 translate russian morgan_frustration_desperate_male_1861a701:
     "Лицо Морган пылает, а сама она ёрзает, будто выпила пять энергетиков."
-
-# ch/morgan/frustration_cues.rpy:42
-translate russian morgan_frustration_desperate_male_634a7b7b:
-    morgan.say "Сопли — не моё, [hero.name]. Так что скажу прямо. Ты мне нужен. Сегодня."
 
 # ch/morgan/frustration_cues.rpy:46
 translate russian morgan_frustration_desperate_male_318a7a66:
@@ -38396,25 +37160,9 @@ translate russian morgan_fuck_nightclub_go_de2910c8:
 translate russian morgan_fuck_nightclub_go_6ac4068f:
     "Я поворачиваю голову, чтобы проникнуть дальше, и слышу, как Морган отзывается."
 
-# ch/morgan/fuck.rpy:482
-translate russian morgan_fuck_nightclub_go_6ee429da:
-    morgan.say "Блядь... да... что хочешь от меня, [hero.name], просто бери!"
-
 # ch/morgan/fuck.rpy:484
 translate russian morgan_fuck_nightclub_go_bee26932:
     morgan.say "Ах, чёрт... скажи мне молчать, и я буду молчать... только не останавливайся, [hero.name]..."
-
-# ch/morgan/fuck.rpy:486
-translate russian morgan_fuck_nightclub_go_96a5fafb:
-    morgan.say "О... Я буду такой хорошей, [hero.name]... Сделаю что угодно... только продолжай!"
-
-# ch/morgan/fuck.rpy:488
-translate russian morgan_fuck_nightclub_go_867f90e4:
-    morgan.say "О-ох... Я так хочу потом отплатить тебе тем же, [hero.name]... Обещаю..."
-
-# ch/morgan/fuck.rpy:490
-translate russian morgan_fuck_nightclub_go_28c70930:
-    morgan.say "Ах... Я твоя, [hero.name]... Используй меня, потом мой рот, всё, что захочешь..."
 
 # ch/morgan/fuck.rpy:493
 translate russian morgan_fuck_nightclub_go_53d4e627:
@@ -38536,38 +37284,6 @@ translate russian morgan_act_backout_male_5cdf914e:
 translate russian morgan_act_backout_male_3fbdf2b2:
     morgan.say "После того, как ты себя в последнее время вёл? Не-а. Не будет такого."
 
-# ch/morgan/reactions.rpy:1152
-translate russian morgan_act_backout_male_2ee27c67:
-    morgan.say "Знаю, я соглашалась, [hero.name]."
-
-# ch/morgan/reactions.rpy:1153
-translate russian morgan_act_backout_male_ce953906:
-    morgan.say "Но у нас в последнее время всё не очень. Мы уже не там, где были."
-
-# ch/morgan/reactions.rpy:1155
-translate russian morgan_act_backout_male_c443de9a:
-    morgan.say "Ох, [hero.name]... Я ведь на это соглашалась."
-
-# ch/morgan/reactions.rpy:1156
-translate russian morgan_act_backout_male_dd8be0a4:
-    morgan.say "Но ты в последнее время очень меня обидел. Я сейчас СОВСЕМ к этому не готова."
-
-# ch/morgan/reactions.rpy:1159
-translate russian morgan_act_backout_male_4b752e29:
-    morgan.say "Знаю, я обещала, [hero.name]."
-
-# ch/morgan/reactions.rpy:1160
-translate russian morgan_act_backout_male_4817358d:
-    morgan.say "Настроение пропало. Ничего личного."
-
-# ch/morgan/reactions.rpy:1162
-translate russian morgan_act_backout_male_556e2f03:
-    morgan.say "Хм... Я ведь на это соглашалась."
-
-# ch/morgan/reactions.rpy:1163
-translate russian morgan_act_backout_male_c3308bb6:
-    morgan.say "Просто сейчас нет настроения."
-
 # ch/morgan/reactions.rpy:1165
 translate russian morgan_act_backout_male_7cc3b57d:
     morgan.say "Ой, нет, я знаю, что обещала!"
@@ -38575,50 +37291,6 @@ translate russian morgan_act_backout_male_7cc3b57d:
 # ch/morgan/reactions.rpy:1166
 translate russian morgan_act_backout_male_02b7601e:
     morgan.say "Просто настроение пропало. Прости!"
-
-# ch/morgan/reactions.rpy:1169
-translate russian morgan_act_backout_male_2ed5409c:
-    morgan.say "Я разрешила тебе командовать мной в этом."
-
-# ch/morgan/reactions.rpy:1170
-translate russian morgan_act_backout_male_6759195a:
-    morgan.say "Не сегодня. Мне не нужно, чтобы ты мне указывал."
-
-# ch/morgan/reactions.rpy:1172
-translate russian morgan_act_backout_male_8cf5946d:
-    morgan.say "Я сказала, что там решаешь ты. Помню."
-
-# ch/morgan/reactions.rpy:1173
-translate russian morgan_act_backout_male_be94dafc:
-    morgan.say "Не сейчас, [hero.name]. Не указывай мне."
-
-# ch/morgan/reactions.rpy:1175
-translate russian morgan_act_backout_male_10c028ad:
-    morgan.say "Знаю, я разрешила тебе покомандовать..."
-
-# ch/morgan/reactions.rpy:1176
-translate russian morgan_act_backout_male_188425a0:
-    morgan.say "Пожалуйста, не надо, не сегодня. Мне сейчас от этого очень не по себе."
-
-# ch/morgan/reactions.rpy:1179
-translate russian morgan_act_backout_male_3de4e5f2:
-    morgan.say "Ага, я сказала, что тут командую я."
-
-# ch/morgan/reactions.rpy:1180
-translate russian morgan_act_backout_male_31eb4f33:
-    morgan.say "Не в настроении. Не хочу сейчас командовать."
-
-# ch/morgan/reactions.rpy:1182
-translate russian morgan_act_backout_male_8a9a9872:
-    morgan.say "Я сказала, что буду вести, знаю."
-
-# ch/morgan/reactions.rpy:1183
-translate russian morgan_act_backout_male_396182f3:
-    morgan.say "Сегодня не хочется. Может, выберешь что-нибудь другое?"
-
-# ch/morgan/reactions.rpy:1185
-translate russian morgan_act_backout_male_ef7469b8:
-    morgan.say "Знаю, я сказала, что главной буду я..."
 
 # ch/morgan/reactions.rpy:1186
 translate russian morgan_act_backout_male_de1bb1f8:
@@ -38656,10 +37328,6 @@ translate russian morgan_talk_work_male_846b8151:
 translate russian morgan_talk_work_male_4b920ae9:
     morgan.say "Это круто, чувак. Всем плевать, в чём я хожу, и никто не заставляет меня улыбаться посетителям."
 
-# ch/morgan/talk.rpy:784
-translate russian morgan_talk_work_male_f0360719:
-    morgan.say "Ага! Я даже начала вести экскурсии для школьных групп. Один раз — в юбке. Никто не умер."
-
 # ch/morgan/talk.rpy:789
 translate russian morgan_talk_work_male_26c6c219:
     morgan.say "Ух ты. Спасибо, [hero.name]. А от тебя пахнет парнем, который сейчас получит в морду."
@@ -38679,22 +37347,6 @@ translate russian morgan_talk_dreams_male_64ae5cec:
 # ch/morgan/talk.rpy:804
 translate russian morgan_talk_dreams_male_5551cd90:
     morgan.say "В школе — постоянно. Раздевалка, все пялятся, а я зашла не в ту."
-
-# ch/morgan/talk.rpy:807
-translate russian morgan_talk_dreams_male_2da6d71c:
-    morgan.say "А теперь снится малыш. Крошечный, в крошечных ботиночках. Просыпаюсь вся растаявшая."
-
-# ch/morgan/talk.rpy:811
-translate russian morgan_talk_dreams_male_318a80d4:
-    morgan.say "Сейчас мне снится только еда. Бесконечный шведский стол. Лучший сон на свете."
-
-# ch/morgan/talk.rpy:815
-translate russian morgan_talk_dreams_male_e9af68d6:
-    morgan.say "А теперь я в платье, и пялишься на меня ты, и я совсем не против."
-
-# ch/morgan/talk.rpy:819
-translate russian morgan_talk_dreams_male_23a7ae44:
-    morgan.say "Да ладно. Это просто сон. Я не по этим соплям, [hero.name]."
 
 # ch/morgan/talk.rpy:826
 translate russian morgan_talk_games_male_5fadb7d2:
@@ -42300,10 +40952,6 @@ translate russian samantha_sub_event_01_0350f904:
 translate russian samantha_sub_event_01_223bbe7c:
     "Я коротко киваю на кексики, которые ещё ждут, и она снова берёт мешок, не дожидаясь указаний."
 
-# ch/samantha/sub_arc.rpy:305
-translate russian samantha_sub_event_01_4d160bb5:
-    "Я радостно киваю, а [samantha.name] показывает на неукрашенные кексики перед собой."
-
 # ch/samantha/sub_arc.rpy:307
 translate russian samantha_sub_event_01_958017e5:
     mike.say "Держи крепко, [samantha.callname]."
@@ -44727,10 +43375,6 @@ translate russian sasha_male_ending_cee47693:
 # ch/sasha/events/events_male.rpy:5027
 translate russian sasha_male_ending_5868544c:
     sasha.say "А потом появилась Далия и захватила всё, шкафы в том числе."
-
-# ch/sasha/events/events_male.rpy:5043
-translate russian sasha_male_ending_d04a3d29:
-    sasha.say "Мы выиграли «Битву групп», и я не стесняюсь вспоминать об этом на вечеринках."
 
 # ch/sasha/events/events_male.rpy:5045
 translate russian sasha_male_ending_1abc6c45:
@@ -48943,10 +47587,6 @@ translate russian ayesha_teaser_c2218dc4_1:
 # ev/general_events.rpy:2512
 translate russian ayesha_teaser_2_2131fe63:
     "Я сомневался насчёт билетов на рестлинг-шоу, которые мне дала [ayesha.name]."
-
-# ev/general_events.rpy:2514
-translate russian ayesha_teaser_2_ac147101:
-    "Билеты на рестлинг-шоу, которые дала Айша, меня тревожили. Я никак не мог решить, стоит ли идти."
 
 # ev/general_events.rpy:2518
 translate russian ayesha_teaser_2_c02de6d1:

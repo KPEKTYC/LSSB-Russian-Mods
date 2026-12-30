@@ -128,10 +128,6 @@ translate russian kylie_attack_ayesha_168b304f:
 translate russian kylie_attack_ayesha_e7b1a6c6:
     "Даже в суматохе и пару от горячей воды её невозможно с кем-то спутать."
 
-# ch/harems_full/taming/events.rpy:228
-translate russian kylie_attack_ayesha_3edcff09:
-    "Кайли прижимает к полу не кто иная, как Айша."
-
 # ch/harems_full/taming/events.rpy:229
 translate russian kylie_attack_ayesha_14ccf4ff:
     "И надо сказать, справляется весьма неплохо!"
@@ -416,10 +412,6 @@ translate russian kylie_attack_ayesha_96f5476c:
 translate russian kylie_attack_ayesha_05980c3b:
     "Она нежно прижимается лбом к моему лбу, и мы стоим вместе под струями душа..."
 
-# ch/harems_full/taming/events.rpy:333
-translate russian kylie_attack_ayesha_1b58191f:
-    "Понятия не имею, что здесь происходит и как вообще могло дойти до такого безумия."
-
 # ch/harems_full/taming/events.rpy:334
 translate russian kylie_attack_ayesha_0ffaeee0:
     "Остаётся лишь недоверчиво покачать головой и потребовать объяснений."
@@ -447,10 +439,6 @@ translate russian kylie_attack_ayesha_080eebed_2:
 # ch/harems_full/taming/events.rpy:340
 translate russian kylie_attack_ayesha_f381bcc3_2:
     "Отвечая мне, Айша вынуждена немного ослабить хватку."
-
-# ch/harems_full/taming/events.rpy:341
-translate russian kylie_attack_ayesha_23b1da28_1:
-    "Кайли судорожно втягивает воздух и начинает оправдываться."
 
 # ch/harems_full/taming/events.rpy:342
 translate russian kylie_attack_ayesha_94ac9618_2:
@@ -988,10 +976,6 @@ translate russian taming_event_1_d39f62aa:
 translate russian taming_event_1_c91ce2c6:
     "Она нервно улыбается и смеётся."
 
-# ch/harems_full/taming/events.rpy:571
-translate russian taming_event_1_b5d1ca8c:
-    "Но по её глазам видно: Айша, пожалуй, напугала её ещё сильнее!"
-
 # ch/harems_full/taming/events.rpy:572
 translate russian taming_event_1_dc0ad082:
     mike.say "Может, дадите нам пару минут ознакомиться с картой?"
@@ -1083,10 +1067,6 @@ translate russian taming_event_1_b7d8f817:
 # ch/harems_full/taming/events.rpy:609
 translate russian taming_event_1_977c693f:
     "Но какой ещё выбор они мне оставили?"
-
-# ch/harems_full/taming/events.rpy:610
-translate russian taming_event_1_72a99437:
-    mike.say "Кайли, мы ведь договорились, что больше никаких безумных выходок?"
 
 # ch/harems_full/taming/events.rpy:612
 translate russian taming_event_1_091fdd6d:
@@ -3275,10 +3255,6 @@ translate russian taming_threesome_kylie_fuck_2811fd75:
 # ch/harems_full/taming/events.rpy:1504
 translate russian taming_threesome_kylie_fuck_c9ae4e78_1:
     "Она оглядывается через плечо, пытаясь понять, что, чёрт возьми, произошло."
-
-# ch/harems_full/taming/events.rpy:1506
-translate russian taming_threesome_kylie_fuck_2f47d394_1:
-    "Как раз вовремя, чтобы получить всю порцию прямо в лицо."
 
 # ch/harems_full/taming/events.rpy:1507
 translate russian taming_threesome_kylie_fuck_fdd84ee3_1:
@@ -9192,10 +9168,6 @@ translate russian taming_event_04_fe228db2:
 translate russian taming_event_05_2af784be:
     "Когда мы трое только начинали этот путь, я бы никогда не поверил, что такое возможно."
 
-# ch/harems_full/taming/events.rpy:3613
-translate russian taming_event_05_09ae7b94:
-    "Но судя по тому, как в последнее время складывается всё между мной, Айшей и Кайли..."
-
 # ch/harems_full/taming/events.rpy:3614
 translate russian taming_event_05_ac603de6:
     "Кажется, это и правда начинает превращаться в настоящие отношения, понимаете?"
@@ -9431,10 +9403,6 @@ translate russian taming_event_05_20098bdf:
 # ch/harems_full/taming/events.rpy:3691
 translate russian taming_event_05_aba96050:
     "Прежде чем Айша успевает воспротивиться, Кайли набрасывается на неё сзади."
-
-# ch/harems_full/taming/events.rpy:3692
-translate russian taming_event_05_b0f2001d:
-    "Вместе мы утягиваем её на кровать."
 
 # ch/harems_full/taming/events.rpy:3693
 translate russian taming_event_05_f8e972c9:
@@ -9879,10 +9847,6 @@ translate russian taming_event_05_009af2b3:
 # ch/harems_full/taming/events.rpy:3851
 translate russian taming_event_05_7f17ad9b:
     "Я не имею в виду расстроить её. Я же не злобный ублюдок!"
-
-# ch/harems_full/taming/events.rpy:3852
-translate russian taming_event_05_3b95be9e:
-    "Просто собираюсь заменить эту улыбку совсем другой, вот и всё!"
 
 # ch/harems_full/taming/events.rpy:3853
 translate russian taming_event_05_833df9e5:
@@ -10504,10 +10468,6 @@ translate russian ayesha_kylie_propose_male_4137bbae:
 translate russian ayesha_kylie_propose_male_c105cc69:
     "Но каким-то образом я ошибся."
 
-# ch/harems_full/taming/events.rpy:4062
-translate russian ayesha_kylie_propose_male_ea52fb9d:
-    "Айша стала сдерживать безумные выходки Кайли."
-
 # ch/harems_full/taming/events.rpy:4064
 translate russian ayesha_kylie_propose_male_ffa876ad:
     "А Кайли сумела пробиться сквозь защиту Айши."
@@ -10583,10 +10543,6 @@ translate russian ayesha_kylie_propose_male_ab9d6540:
 # ch/harems_full/taming/events.rpy:4088
 translate russian ayesha_kylie_propose_male_caf6697d:
     mike.say "И держу в руке два одинаковых кольца!"
-
-# ch/harems_full/taming/events.rpy:4089
-translate russian ayesha_kylie_propose_male_b2b9f11b:
-    mike.say "Знаю, это неожиданно, девушки."
 
 # ch/harems_full/taming/events.rpy:4090
 translate russian ayesha_kylie_propose_male_89a82580:

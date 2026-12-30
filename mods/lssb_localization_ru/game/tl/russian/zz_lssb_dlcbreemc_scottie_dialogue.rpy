@@ -444,10 +444,6 @@ translate russian scottie_kiss_female_39d0e30d:
 translate russian scottie_kiss_female_21317466:
     "Значит, я не кручу с ним у неё за спиной, правда?"
 
-# dlc_breemc/ch/scottie/base.rpy:245
-translate russian scottie_kiss_female_cd117fc7:
-    "Да, я знаю, что он туповат и иногда бывает придурком."
-
 # dlc_breemc/ch/scottie/base.rpy:246
 translate russian scottie_kiss_female_ffa34f48:
     "Но разве можно меня винить, когда он такой красавчик?"
@@ -1092,10 +1088,6 @@ translate russian scottie_desire_1_female_c6d06421:
 translate russian scottie_desire_2_female_3e636d8b:
     scottie.say "[hero.name]..."
 
-# dlc_breemc/ch/scottie/chat.rpy:35
-translate russian scottie_desire_2_female_a6bf71c1:
-    scottie.say "Зачем тебе тусить и играть в видеоигры с таким, как [mike.name]?"
-
 # dlc_breemc/ch/scottie/chat.rpy:36
 translate russian scottie_desire_2_female_2f457e82:
     scottie.say "Он же полный балбес. Лучше бы со мной время проводила!"
@@ -1735,10 +1727,6 @@ translate russian scottie_mad_condom_252ab8d1:
 # dlc_breemc/ch/scottie/condom.rpy:81
 translate russian scottie_mad_condom_69969e04:
     "Я ошарашенно молчу и смотрю, как Скотти одевается."
-
-# dlc_breemc/ch/scottie/condom.rpy:82
-translate russian scottie_mad_condom_96cf64ef:
-    "А потом он уходит, оставив меня одну и неудовлетворённую."
 
 # dlc_breemc/ch/scottie/condom.rpy:83
 translate russian scottie_mad_condom_2972aef1:
@@ -3127,10 +3115,6 @@ translate russian scottie_female_event_01_662e7e49:
 # dlc_breemc/ch/scottie/events.rpy:211
 translate russian scottie_female_event_01_217a01f8:
     bree.say "Да уж, извиняйся! Ты кто, чёрт возьми, такой и что тебе надо?!"
-
-# dlc_breemc/ch/scottie/events.rpy:212
-translate russian scottie_female_event_01_4b8cabca:
-    "Хозяин кулака — внезапно растерявшийся парень в бейсболке, футболке с логотипом группы и шортах."
 
 # dlc_breemc/ch/scottie/events.rpy:213
 translate russian scottie_female_event_01_8abc5596:
@@ -4588,10 +4572,6 @@ translate russian scottie_female_event_04_174e187e:
 translate russian scottie_female_event_04_7e5671da:
     "Если это кто-то, с кем мне хочется поговорить, — отвечу."
 
-# dlc_breemc/ch/scottie/events.rpy:819
-translate russian scottie_female_event_04_ea2653b0:
-    "А если нет, то, видимо, придётся им пообщаться с автоответчиком!"
-
 # dlc_breemc/ch/scottie/events.rpy:820
 translate russian scottie_female_event_04_93ce8c67:
     "Но, взглянув на экран, я вижу, что это Скотти."
@@ -4776,10 +4756,6 @@ translate russian scottie_female_event_04_61b949d6:
 translate russian scottie_female_event_04_a20c52a1:
     scottie.say "Полегче!"
 
-# dlc_breemc/ch/scottie/events.rpy:896
-translate russian scottie_female_event_04_faafaa5b:
-    scottie.say "Большинство девчонок с ума сходят от одной мысли о свидании со мной, любимым!"
-
 # dlc_breemc/ch/scottie/events.rpy:897
 translate russian scottie_female_event_04_7401c999:
     scottie.say "А ты меня типа как-то напрягаешь..."
@@ -4919,10 +4895,6 @@ translate russian scottie_female_event_04_cd8d779d:
 # dlc_breemc/ch/scottie/events.rpy:956
 translate russian scottie_female_event_04_6f309677:
     "И ведёт себя так, будто это он делает мне одолжение, приглашая!"
-
-# dlc_breemc/ch/scottie/events.rpy:957
-translate russian scottie_female_event_04_d81ace21:
-    "Со Скотти определённо пора сбить спесь!"
 
 # dlc_breemc/ch/scottie/events.rpy:959
 translate russian scottie_female_event_04_945b9b4b:
@@ -8232,10 +8204,6 @@ translate russian scottie_birthday_date_female_9fc54827:
 translate russian scottie_birthday_date_female_0f6add7f:
     "И, как назло, случилось это всего за несколько дней до праздника."
 
-# dlc_breemc/ch/scottie/events.rpy:2163
-translate russian scottie_birthday_date_female_18632677:
-    "Так что, пораскинув вместе мозгами, мы решили как-нибудь отметить это событие."
-
 # dlc_breemc/ch/scottie/events.rpy:2164
 translate russian scottie_birthday_date_female_2c111c46:
     "Ну, вернее, это я решила, что нужно устроить что-нибудь особенное."
@@ -8623,10 +8591,6 @@ translate russian scottie_birthday_date_female_03ef74e6:
 # dlc_breemc/ch/scottie/events.rpy:2281
 translate russian scottie_birthday_date_female_b27e726c:
     scottie.say "Супер, [hero.name]!"
-
-# dlc_breemc/ch/scottie/events.rpy:2282
-translate russian scottie_birthday_date_female_213207c2:
-    scottie.say "Это значит, мне можно тебя намазать?"
 
 # dlc_breemc/ch/scottie/events.rpy:2283
 translate russian scottie_birthday_date_female_a163d3b9:
@@ -10044,10 +10008,6 @@ translate russian scottie_birthday_date_female_84391b36:
 translate russian scottie_birthday_date_female_57e5f3b8:
     "Но меня Скотти не обманет: он как пёс, который пытается что-то скрыть."
 
-# dlc_breemc/ch/scottie/events.rpy:2726
-translate russian scottie_birthday_date_female_928e6ec6:
-    "Как он ни старается, всё написано у него на лице и видно по каждому движению."
-
 # dlc_breemc/ch/scottie/events.rpy:2727
 translate russian scottie_birthday_date_female_acd8d75c:
     bree.say "Ну же, Скотти..."
@@ -10075,10 +10035,6 @@ translate russian scottie_birthday_date_female_d39776b0:
 # dlc_breemc/ch/scottie/events.rpy:2734
 translate russian scottie_birthday_date_female_a851dbe5:
     "Скотти смотрит на меня так, будто и правда думает, что я говорю всерьёз."
-
-# dlc_breemc/ch/scottie/events.rpy:2735
-translate russian scottie_birthday_date_female_e6d154d1:
-    "А потом выкладывает всё как на духу."
 
 # dlc_breemc/ch/scottie/events.rpy:2737
 translate russian scottie_birthday_date_female_468a7924:
@@ -11135,10 +11091,6 @@ translate russian scottie_hottub_sex_female_728fe844:
 # dlc_breemc/ch/scottie/fuck.rpy:98
 translate russian scottie_hottub_sex_female_aa82b39d:
     "То ли он просто слишком туп, чтобы вообще что-то улавливать."
-
-# dlc_breemc/ch/scottie/fuck.rpy:99
-translate russian scottie_hottub_sex_female_e105c7c9:
-    "Потому что мой голос манит его, как пчелу на цветок."
 
 # dlc_breemc/ch/scottie/fuck.rpy:100
 translate russian scottie_hottub_sex_female_11219674:
@@ -12828,10 +12780,6 @@ translate russian scottie_fuck_date_missionary_a038ef95:
 translate russian scottie_fuck_date_missionary_f7a4b055:
     "Он во многом похож на самого Скотти: большой, твёрдый и толстый."
 
-# dlc_breemc/ch/scottie/fuck.rpy:691
-translate russian scottie_fuck_date_missionary_490f1e76:
-    "И суёт головку во всё, что окажется перед ним."
-
 # dlc_breemc/ch/scottie/fuck.rpy:692
 translate russian scottie_fuck_date_missionary_d8ca6a0b:
     "А сейчас перед ним как раз моя киска."
@@ -13151,10 +13099,6 @@ translate russian scottie_fuck_date_missionary_1d03122e:
 # dlc_breemc/ch/scottie/fuck.rpy:938
 translate russian scottie_fuck_date_missionary_f7a4b055_1:
     "Он во многом похож на самого Скотти: большой, твёрдый и толстый."
-
-# dlc_breemc/ch/scottie/fuck.rpy:940
-translate russian scottie_fuck_date_missionary_490f1e76_1:
-    "И суёт головку во всё, что окажется перед ним."
 
 # dlc_breemc/ch/scottie/fuck.rpy:941
 translate russian scottie_fuck_date_missionary_ef7195e4:
@@ -13576,10 +13520,6 @@ translate russian scottie_fuck_date_spoon_e80b179d:
 translate russian scottie_fuck_date_spoon_a387a3a1:
     "Через несколько секунд он кончает, заливая спермой мои ягодицы и поясницу."
 
-# dlc_breemc/ch/scottie/fuck.rpy:1248
-translate russian scottie_fuck_date_spoon_06b44654:
-    "Кажется, будто у меня там сзади что-то вот-вот порвётся или сломается, но в то же время ощущения просто потрясающие."
-
 # dlc_breemc/ch/scottie/fuck.rpy:1249
 translate russian scottie_fuck_date_spoon_562d30c7:
     bree.say "Скотти, не останавливайся... сломай меня, если придётся!"
@@ -13607,10 +13547,6 @@ translate russian scottie_fuck_date_spoon_30335a48:
 # dlc_breemc/ch/scottie/fuck.rpy:1257
 translate russian scottie_fuck_date_spoon_c1d1ab57:
     "Ну да, я баловалась там пальцами и игрушками, но ни разу членом парня!"
-
-# dlc_breemc/ch/scottie/fuck.rpy:1258
-translate russian scottie_fuck_date_spoon_197a2e97:
-    "Сначала мне интересно, будет ли это хоть немного похоже на секс в киску, но как только член Скотти оказывается между моими ягодицами, я понимаю, что нет."
 
 # dlc_breemc/ch/scottie/fuck.rpy:1260
 translate russian scottie_fuck_date_spoon_a8eda0db:
@@ -14103,10 +14039,6 @@ translate russian scottie_fuck_date_spoon_1e17f877:
 # dlc_breemc/ch/scottie/fuck.rpy:1466
 translate russian scottie_fuck_date_spoon_6d4b9b75:
     bree.say "Ты собираешься пустить в дело свой ослиный член или как?"
-
-# dlc_breemc/ch/scottie/fuck.rpy:1467
-translate russian scottie_fuck_date_spoon_ff031d5a:
-    "Как будто я обращаюсь к его члену, а не к самому Скотти: я вижу, как он с каждой секундой твердеет всё заметнее."
 
 # dlc_breemc/ch/scottie/fuck.rpy:1468
 translate russian scottie_fuck_date_spoon_29db2929:
@@ -14915,10 +14847,6 @@ translate russian scottie_fuck_date_doggy_577b06ad_1:
 # dlc_breemc/ch/scottie/fuck.rpy:1777
 translate russian scottie_fuck_date_doggy_8948e94b:
     "Я решаю, что не хочу, чтобы Скотти кончал мне в попку."
-
-# dlc_breemc/ch/scottie/fuck.rpy:1778
-translate russian scottie_fuck_date_doggy_abb085a9_1:
-    "Так что надо действовать, пока не поздно."
 
 # dlc_breemc/ch/scottie/fuck.rpy:1779
 translate russian scottie_fuck_date_doggy_a0ab395b_1:
@@ -18632,10 +18560,6 @@ translate russian scottie_ice_cream_reaction_female_a967fd40:
 translate russian scottie_ice_cream_reaction_female_8c0e4a8a:
     bree.say "М-м-м... и правда вкусно!"
 
-# dlc_breemc/ch/scottie/reactions.rpy:104
-translate russian scottie_ice_cream_reaction_female_1260708e:
-    scottie.say "Эм... твоё тоже ничего, [hero.name]."
-
 # dlc_breemc/ch/scottie/reactions.rpy:105
 translate russian scottie_ice_cream_reaction_female_3c46ca02:
     scottie.say "Ясное дело, не такое крутое, как моё, но всё равно ничего..."
@@ -18831,10 +18755,6 @@ translate russian scottie_breakup_female_d38b626d:
 # dlc_breemc/ch/scottie/reactions.rpy:188
 translate russian scottie_breakup_female_09ff6e6a:
     bree.say "Закончить наши отношения, понимаешь?"
-
-# dlc_breemc/ch/scottie/reactions.rpy:189
-translate russian scottie_breakup_female_862eb329:
-    scottie.say "Конечно, понимаю, о чём ты, [hero.name]."
 
 # dlc_breemc/ch/scottie/reactions.rpy:190
 translate russian scottie_breakup_female_3af19e33:
@@ -19907,10 +19827,6 @@ translate russian scottie_talk_love_female_68ca4ec7:
 # dlc_breemc/ch/scottie/talk.rpy:26
 translate russian scottie_talk_love_female_9ce7fa85:
     scottie.say "Я знаю, чего хочет девушка, [hero.name]."
-
-# dlc_breemc/ch/scottie/talk.rpy:27
-translate russian scottie_talk_love_female_9bd96d6f:
-    scottie.say "И это длина, а не глубина!"
 
 # dlc_breemc/ch/scottie/talk.rpy:35
 translate russian scottie_talk_sex_female_c48e3118:

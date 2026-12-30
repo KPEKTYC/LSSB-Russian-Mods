@@ -1004,10 +1004,6 @@ translate russian office_christmas_dancing_93da7c1c_1:
 translate russian office_christmas_dancing_6a5bd6e3:
     "Мне не приходится долго думать, с кем именно я хочу потанцевать."
 
-# ch/harems_full/office/events/office_christmas_party.rpy:514
-translate russian office_christmas_dancing_6f4a518e:
-    "Подходя к Лавиш, я невольно улыбаюсь её взгляду."
-
 # ch/harems_full/office/events/office_christmas_party.rpy:515
 translate russian office_christmas_dancing_569e0a8c:
     "Она так спокойна и уверена, так собранна и грациозна."
@@ -3216,10 +3212,6 @@ translate russian office_christmas_dwayne_antics_e6fc3d65:
 translate russian office_christmas_dwayne_antics_e42f2ac8:
     mike.say "Эй, Одри!"
 
-# ch/harems_full/office/events/office_christmas_party.rpy:1386
-translate russian office_christmas_dwayne_antics_f5471d42:
-    mike.say "Я нашёл свободную кладовку с канцтоварами!"
-
 # ch/harems_full/office/events/office_christmas_party.rpy:1387
 translate russian office_christmas_dwayne_antics_c9ebd334:
     mike.say "Можем пойти и..."
@@ -3239,10 +3231,6 @@ translate russian office_christmas_dwayne_antics_1ba18dc4:
 # ch/harems_full/office/events/office_christmas_party.rpy:1392
 translate russian office_christmas_dwayne_antics_1eeb0f82:
     audrey.say "А... а, да!"
-
-# ch/harems_full/office/events/office_christmas_party.rpy:1393
-translate russian office_christmas_dwayne_antics_ad95462d:
-    audrey.say "Кладовка с канцтоварами!"
 
 # ch/harems_full/office/events/office_christmas_party.rpy:1394
 translate russian office_christmas_dwayne_antics_f99c6b82:
@@ -3287,10 +3275,6 @@ translate russian office_christmas_dwayne_antics_bf75673a:
 # ch/harems_full/office/events/office_christmas_party.rpy:1409
 translate russian office_christmas_dwayne_antics_48c3cde8:
     audrey.say "Ничего страшного, [lssb_common.hero_name()]."
-
-# ch/harems_full/office/events/office_christmas_party.rpy:1410
-translate russian office_christmas_dwayne_antics_f1e5e910:
-    audrey.say "На самом деле свободной кладовки нет, да?"
 
 # ch/harems_full/office/events/office_christmas_party.rpy:1411
 translate russian office_christmas_dwayne_antics_c341aa6b:
@@ -4376,10 +4360,6 @@ translate russian office_christmas_sex_df0b33e0:
 translate russian office_christmas_sex_66aef114:
     "И вскоре я уже сомневаюсь, надолго ли меня хватит!"
 
-# ch/harems_full/office/events/office_christmas_party.rpy:1894
-translate russian office_christmas_sex_9136c60f:
-    "Но тут вспоминаю, сколько раз Одри меня дразнила."
-
 # ch/harems_full/office/events/office_christmas_party.rpy:1895
 translate russian office_christmas_sex_c9a2d40a:
     "Сколько раз доводила почти до безумия."
@@ -4455,10 +4435,6 @@ translate russian office_christmas_sex_eddc1a3b:
 # ch/harems_full/office/events/office_christmas_party.rpy:1917
 translate russian office_christmas_sex_3f980537:
     "И в её глазах всё ещё виден вызов."
-
-# ch/harems_full/office/events/office_christmas_party.rpy:1918
-translate russian office_christmas_sex_0b03556d:
-    "Даже когда я так её трахаю, она не сдаётся."
 
 # ch/harems_full/office/events/office_christmas_party.rpy:1919
 translate russian office_christmas_sex_4b6fb410:
@@ -5399,10 +5375,6 @@ translate russian office_christmas_sex_0d8f6130:
 # ch/harems_full/office/events/office_christmas_party.rpy:2239
 translate russian office_christmas_sex_644dfe9d:
     "Вскоре головка моего члена оказывается плотно зажата между ягодицами Кэссиди."
-
-# ch/harems_full/office/events/office_christmas_party.rpy:2240
-translate russian office_christmas_sex_fd1c4ac4:
-    "Почувствовав это, она похабно хихикает и начинает устраиваться."
 
 # ch/harems_full/office/events/office_christmas_party.rpy:2241
 translate russian office_christmas_sex_893a1d1a:
@@ -6676,10 +6648,6 @@ translate russian office_christmas_dwayne_sex_99d6080c:
 translate russian office_christmas_dwayne_sex_66e49d93:
     "Я разворачиваюсь и как можно тише отхожу от двери."
 
-# ch/harems_full/office/events/office_christmas_party.rpy:2750
-translate russian office_christmas_dwayne_sex_5b822650:
-    "Возвращаюсь на вечеринку, надеясь, что потом смогу смотреть им обоим в лицо."
-
 # ch/harems_full/office/events/office_christmas_party.rpy:2752
 translate russian office_christmas_dwayne_sex_e6717ac7:
     "Теперь я чувствую себя худшим человеком на свете за то, что не вмешался раньше."
@@ -7180,10 +7148,6 @@ translate russian office_christmas_dwayne_sex_c8a544f9:
 translate russian office_christmas_dwayne_sex_519eee16:
     "Глядя на эти пышные полушария, я сглатываю пересохшим горлом."
 
-# ch/harems_full/office/events/office_christmas_party.rpy:2938
-translate russian office_christmas_dwayne_sex_26b6f481:
-    "Столько раз я разглядывал их под блузкой Сиори."
-
 # ch/harems_full/office/events/office_christmas_party.rpy:2942
 translate russian office_christmas_dwayne_sex_0f4aee41:
     "А теперь от их обнажённого вида у меня встаёт!"
@@ -7207,10 +7171,6 @@ translate russian office_christmas_dwayne_sex_92912a3c_3:
 # ch/harems_full/office/events/office_christmas_party.rpy:2954
 translate russian office_christmas_dwayne_sex_73f64dd4:
     "Пока Дуэйн изливается в неё, Сиори начинает вскрикивать."
-
-# ch/harems_full/office/events/office_christmas_party.rpy:2956
-translate russian office_christmas_dwayne_sex_e38fb935:
-    "Она взвизгивает и судорожно вздыхает, словно кончает и ничего не может с этим поделать."
 
 # ch/harems_full/office/events/office_christmas_party.rpy:2958
 translate russian office_christmas_dwayne_sex_500f8c19_3:

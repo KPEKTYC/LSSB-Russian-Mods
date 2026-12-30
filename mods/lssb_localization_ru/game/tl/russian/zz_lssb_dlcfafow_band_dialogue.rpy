@@ -296,10 +296,6 @@ translate russian band_harem_amy_event_01_a360a7f2:
 translate russian band_harem_amy_event_01_c0948b03:
     amy.say "И, как ты, наверное, уже догадался, ничего не вышло!"
 
-# dlc_fafow/ch/harems/band/events.rpy:458
-translate russian band_harem_amy_event_01_f4a25526:
-    kleio.say "Ага, и кто в этом виноват?!"
-
 # dlc_fafow/ch/harems/band/events.rpy:460
 translate russian band_harem_amy_event_01_a4669005_1:
     mike.say "Понимаю, Клео, понимаю!"
@@ -1463,10 +1459,6 @@ translate russian band_harem_amy_event_02_a0df6145:
 # dlc_fafow/ch/harems/band/events.rpy:944
 translate russian band_harem_amy_event_02_b09c4480:
     kleio.say "Погоди-ка, [hero.name]..."
-
-# dlc_fafow/ch/harems/band/events.rpy:945
-translate russian band_harem_amy_event_02_77be7027:
-    kleio.say "А ты на чьей стороне будешь?"
 
 # dlc_fafow/ch/harems/band/events.rpy:947
 translate russian band_harem_amy_event_02_e95a9599:
@@ -2716,10 +2708,6 @@ translate russian band_harem_amy_event_03_26c88c32:
 translate russian band_harem_amy_event_03_89e82169:
     "Но при этом слышу, как Эми посмеивается себе под нос."
 
-# dlc_fafow/ch/harems/band/events.rpy:1461
-translate russian band_harem_amy_event_03_0accc141:
-    "И чувствую, как у меня от смущения горят щёки."
-
 # dlc_fafow/ch/harems/band/events.rpy:1467
 translate russian band_harem_amy_event_04_e0f0f004:
     "Отличный денёк для аквапарка."
@@ -3012,10 +3000,6 @@ translate russian band_harem_amy_event_04_dd2855bc:
 translate russian band_harem_amy_event_04_45022d34:
     mike.say "А, и заодно у нас есть шанс навести мосты."
 
-# dlc_fafow/ch/harems/band/events.rpy:1590
-translate russian band_harem_amy_event_04_4ffb8fc4:
-    "За это последнее уточнение и Анна, и Эми награждают меня свирепыми взглядами."
-
 # dlc_fafow/ch/harems/band/events.rpy:1591
 translate russian band_harem_amy_event_04_1d9a7471:
     "Так что я делаю глубокий вдох и пытаюсь собраться с силами перед тем, что меня ждёт."
@@ -3251,10 +3235,6 @@ translate russian band_harem_amy_event_04_e6505e65:
 # dlc_fafow/ch/harems/band/events.rpy:1687
 translate russian band_harem_amy_event_04_cb7f96ff:
     mike.say "Но сначала я очень хочу на нижнюю."
-
-# dlc_fafow/ch/harems/band/events.rpy:1688
-translate russian band_harem_amy_event_04_3c5b91bf_1:
-    mike.say "Она выглядит куда веселее!"
 
 # dlc_fafow/ch/harems/band/events.rpy:1690
 translate russian band_harem_amy_event_04_926be998:
@@ -6332,10 +6312,6 @@ translate russian band_harem_amy_event_06_fd1c2446:
 translate russian band_harem_amy_event_06_0e8fff0b:
     "Говоря это, Саша смотрит прямо на Эми."
 
-# dlc_fafow/ch/harems/band/events.rpy:3072
-translate russian band_harem_amy_event_06_da88c358:
-    "И в награду за старания получает в ответ весьма враждебный взгляд."
-
 # dlc_fafow/ch/harems/band/events.rpy:3074
 translate russian band_harem_amy_event_06_6075c002:
     amy.say "А мне нет."
@@ -6383,10 +6359,6 @@ translate russian band_harem_amy_event_06_2cabb7d7:
 # dlc_fafow/ch/harems/band/events.rpy:3091
 translate russian band_harem_amy_event_06_1893df4f:
     "Говоря это, Эми смотрит прямо на Сашу."
-
-# dlc_fafow/ch/harems/band/events.rpy:3093
-translate russian band_harem_amy_event_06_da88c358_1:
-    "И в награду за старания получает в ответ весьма враждебный взгляд."
 
 # dlc_fafow/ch/harems/band/events.rpy:3094
 translate russian band_harem_amy_event_06_ba4319bf:
@@ -8156,10 +8128,6 @@ translate russian band_harem_amy_event_10_5cb8cbac:
 translate russian band_harem_amy_event_10_5f804309:
     sasha.say "Если это насчёт того, как я застукала тебя со своим бельём..."
 
-# dlc_fafow/ch/harems/band/events.rpy:3751
-translate russian band_harem_amy_event_10_1ae087fb:
-    sasha.say "Я же сказала, всё нормально!"
-
 # dlc_fafow/ch/harems/band/events.rpy:3754
 translate russian band_harem_amy_event_10_139af26b:
     mike.say "Ещё раз спасибо, Саша..."
@@ -9664,10 +9632,6 @@ translate russian amy_anna_kleio_sasha_male_ending_4eaa9c4c:
 translate russian amy_anna_kleio_sasha_male_ending_5c974c5e:
     "Priest" "По которой эти люди не могут быть соединены узами брака..."
 
-# dlc_fafow/ch/harems/band/events.rpy:4631
-translate russian amy_anna_kleio_sasha_male_ending_85c18b3a:
-    "Priest" "Скажите сейчас или молчите вечно!"
-
 # dlc_fafow/ch/harems/band/events.rpy:4636
 translate russian amy_anna_kleio_sasha_male_ending_990c0224:
     "Следует обычная пауза, по рядам гостей пробегает нервный смешок."
@@ -10148,10 +10112,6 @@ translate russian band_fivesome_intro_d0e55a5a:
 translate russian amy_kleio_park_threesome_1de8cecc:
     "Я изо всех сил стараюсь сделать вид, будто мы втроём просто идём домой из паба."
 
-# dlc_fafow/ch/harems/band/events.rpy:4821
-translate russian amy_kleio_park_threesome_f7adcb70:
-    "Но всё время верчу головой, высматривая, где бы нам остановиться."
-
 # dlc_fafow/ch/harems/band/events.rpy:4822
 translate russian amy_kleio_park_threesome_14fa7cc8:
     "Потому что Клео и Эми вполне ясно дали понять, что настроены поразвлечься."
@@ -10352,10 +10312,6 @@ translate russian amy_kleio_park_threesome_8def73c0:
 translate russian amy_kleio_park_threesome_9b6dffa2:
     "Так что я решаю, что даже пытаться протестовать бессмысленно."
 
-# dlc_fafow/ch/harems/band/events.rpy:4900
-translate russian amy_kleio_park_threesome_baa32f9e:
-    "Вместо этого я позволяю увести себя по одной из многочисленных дорожек парка."
-
 # dlc_fafow/ch/harems/band/events.rpy:4901
 translate russian amy_kleio_park_threesome_6a39f57c:
     "И довольно скоро мы сворачиваем с неё в одно из тех самых укромных мест."
@@ -10423,10 +10379,6 @@ translate russian amy_kleio_park_threesome_f24c6ac4:
 # dlc_fafow/ch/harems/band/events.rpy:4931
 translate russian amy_kleio_park_threesome_f83913a5:
     "Сначала девушки раздеваются без затей: просто стаскивают с себя вещи и отбрасывают в сторону."
-
-# dlc_fafow/ch/harems/band/events.rpy:4933
-translate russian amy_kleio_park_threesome_03be1989:
-    "Но как только они замечают, что я смотрю, это превращается в борьбу за моё внимание."
 
 # dlc_fafow/ch/harems/band/events.rpy:4934
 translate russian amy_kleio_park_threesome_820e936f:

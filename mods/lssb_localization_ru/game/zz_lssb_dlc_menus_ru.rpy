@@ -2851,10 +2851,13 @@ init 1118 python:
             "Your generation really has its finger on the pulse": "Твоё поколение и правда держит руку на пульсе",
             "Your take on things is quite refreshing": "У тебя очень свежий взгляд на вещи",
         },
+        "ch/samantha/events.rpy": {
+            "Can we talk later?": "Можем поговорить позже?",
+        },
         "dlc_fafwm/ch/gen/archibald_death.rpy": {
-            "Agree that Konall was pretty cool": "Согласиться, что Коналл был крутым",
+            "Agree that Branall was pretty cool": "Согласиться, что Браналл был крутым",
             "Agree that they were the best of times": "Согласиться, что это были лучшие времена",
-            "Confess that you never really liked Konall": "Признаться, что Коналл никогда особо не нравился",
+            "Confess that you never really liked Branall": "Признаться, что Браналл никогда особо не нравился",
             "Decide to ask a girl to attend the funeral with him": "Позвать девушку с собой на похороны",
             "Decide to attend the funeral alone": "Пойти на похороны в одиночку",
             "Indulge Jack out of sympathy": "Подыграть Джеку из сочувствия",

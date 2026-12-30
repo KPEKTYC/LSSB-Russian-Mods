@@ -6220,10 +6220,6 @@ translate russian kylie_investigation_2_c0997106_2:
 translate russian kylie_investigation_2_813d9a50_2:
     mike.say "Кайли безумная, ясно?"
 
-# ch/kylie/events.rpy:1792
-translate russian kylie_investigation_2_232fd390:
-    camila.say "И эту девушку ты обвиняешь в попытке тебя изнасиловать?"
-
 # ch/kylie/events.rpy:1794
 translate russian kylie_investigation_2_3ad97b39_2:
     mike.say "Нет, ты меня вообще слушаешь?"
@@ -6367,10 +6363,6 @@ translate russian kylie_investigation_2_aa8c0fd2:
 # ch/kylie/events.rpy:1847
 translate russian kylie_investigation_2_5e6fee7e:
     camila.say "Не стоило мне так реагировать. Дело серьёзное."
-
-# ch/kylie/events.rpy:1849
-translate russian kylie_investigation_2_8fc35edf:
-    "Я слабо улыбаюсь, с трудом веря, что ради извинений Камила вышла из образа крутого копа."
 
 # ch/kylie/events.rpy:1850
 translate russian kylie_investigation_2_e145f2b8:
@@ -11139,10 +11131,6 @@ translate russian kylie_preg_talk_6c26af13:
 # ch/kylie/events.rpy:3698
 translate russian kylie_preg_talk_9e2b289a:
     "Могу думать лишь о Кайли с округляющимся животом, внутри которого растёт наш ребёнок."
-
-# ch/kylie/events.rpy:3699
-translate russian kylie_preg_talk_d30c8854:
-    "Не верится, что я стал настолько подозрительным и принял её искреннюю любовь за что-то зловещее!"
 
 # ch/kylie/events.rpy:3700
 translate russian kylie_preg_talk_78bbbc86:
@@ -16800,10 +16788,6 @@ translate russian kylie_event_05_2c0344bc:
 translate russian kylie_event_05_cb237c33:
     "Вдруг огонь в её глазах гаснет, а хватка на моём воротнике почти исчезает."
 
-# ch/kylie/events.rpy:5751
-translate russian kylie_event_05_2ca6b043:
-    "Она вздыхает так глубоко и горестно, словно на плечи опускается тяжесть всего мира."
-
 # ch/kylie/events.rpy:5753
 translate russian kylie_event_05_d07973f8:
     kylie.say "Нет... ты прав. Я не могу заставить тебя пойти со мной."
@@ -18551,10 +18535,6 @@ translate russian kylie_birthday_date_male_0d90aa25:
 # ch/kylie/events.rpy:6449
 translate russian kylie_birthday_date_male_a6dfb53c:
     mike.say "У нас же нет строгого расписания на вечер."
-
-# ch/kylie/events.rpy:6450
-translate russian kylie_birthday_date_male_da2a576d:
-    mike.say "Тогда пойдём..."
 
 # ch/kylie/events.rpy:6453
 translate russian kylie_birthday_date_male_0e244297:
@@ -21011,10 +20991,6 @@ translate russian kylie_propose_male_f6c5bddc:
 # ch/kylie/events.rpy:7291
 translate russian kylie_propose_male_5dbb0433:
     kylie.say "Просто в твоей жизни есть кое-что."
-
-# ch/kylie/events.rpy:7292
-translate russian kylie_propose_male_98da6eab:
-    kylie.say "Кое-что, с чем мне сначала нужно... разобраться."
 
 # ch/kylie/events.rpy:7293
 translate russian kylie_propose_male_ddbb8e9d:

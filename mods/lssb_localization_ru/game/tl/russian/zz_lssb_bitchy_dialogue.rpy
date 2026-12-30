@@ -1908,10 +1908,6 @@ translate russian cassidy_audrey_showdown_ef35ada2:
 translate russian cassidy_audrey_showdown_3e78556e:
     "И что будет дальше."
 
-# ch/harems_full/bitchy/events.rpy:978
-translate russian cassidy_audrey_showdown_5f26a4e0:
-    audrey.say "Мне плевать, чья она дочь."
-
 # ch/harems_full/bitchy/events.rpy:980
 translate russian cassidy_audrey_showdown_1c5d1fc8:
     audrey.say "В этом офисе главная стерва — я."
@@ -3183,10 +3179,6 @@ translate russian bitchy_harem_foursome_request_1b7d444d:
 # ch/harems_full/bitchy/events.rpy:1530
 translate russian bitchy_harem_foursome_request_f77cb48f:
     "Я всё-таки считаю, что нужно сдержать обещание самому себе."
-
-# ch/harems_full/bitchy/events.rpy:1532
-translate russian bitchy_harem_foursome_request_26aec78f:
-    mike.say "Не думаю, что это хорошая идея."
 
 # ch/harems_full/bitchy/events.rpy:1535
 translate russian bitchy_harem_foursome_request_bf711d26:
@@ -8528,10 +8520,6 @@ translate russian audrey_cassidy_palla_male_ending_b2e0bb9b:
 translate russian audrey_cassidy_palla_male_ending_8066c59a:
     "А её платье заодно напоминает обо всех достоинствах её фигуры."
 
-# ch/harems_full/bitchy/events.rpy:3527
-translate russian audrey_cassidy_palla_male_ending_a482080e:
-    "Кажется, даже свой беременный живот она выставляет напоказ как вызов."
-
 # ch/harems_full/bitchy/events.rpy:3528
 translate russian audrey_cassidy_palla_male_ending_0ba9e9f9:
     "Будто ей совершенно плевать, что о ней подумают."
@@ -9347,10 +9335,6 @@ translate russian audrey_palla_male_ending_deb6d23b:
 # ch/harems_full/bitchy/events.rpy:3779
 translate russian audrey_palla_male_ending_5f9b1688:
     audrey.say "И он сделал нас обеих до отвращения счастливыми."
-
-# ch/harems_full/bitchy/events.rpy:3780
-translate russian audrey_palla_male_ending_c3468ac4:
-    palla.say "На все сто."
 
 # ch/harems_full/bitchy/events.rpy:3781
 translate russian audrey_palla_male_ending_26978c12:

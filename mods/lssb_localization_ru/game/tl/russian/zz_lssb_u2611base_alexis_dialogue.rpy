@@ -4,26 +4,6 @@
 translate russian alexis_bye_b12ca8f1:
     alexis.say "Если только ты не хочешь, чтобы этой ночью я легла в твою, [hero.name]."
 
-# ch/alexis/base.rpy:47
-translate russian alexis_bye_e4b08285:
-    alexis.say "Я встречаюсь с друзьями в пабе. Мне, увы, только лимонад. Увидимся."
-
-# ch/alexis/base.rpy:55
-translate russian alexis_bye_5c51517a:
-    alexis.say "На этот раз за детской одеждой. И не делай такое испуганное лицо."
-
-# ch/alexis/base.rpy:57
-translate russian alexis_bye_edc5b736:
-    alexis.say "Твоя карточка была бы очень кстати, если предлагаешь."
-
-# ch/alexis/base.rpy:63
-translate russian alexis_bye_1e67acd3:
-    alexis.say "Найди меня потом на танцполе. Один танец я оставлю для тебя."
-
-# ch/alexis/base.rpy:67
-translate russian alexis_bye_b23c5c42:
-    alexis.say "Тренироваться буду потихоньку, сразу говорю. Врач велел."
-
 # ch/alexis/base.rpy:121
 translate russian alexis_cheated_079b52d9:
     "Ой-ой. Знаю я этот взгляд. Это взгляд, который бывает перед другим взглядом."
@@ -31,10 +11,6 @@ translate russian alexis_cheated_079b52d9:
 # ch/alexis/base.rpy:124
 translate russian alexis_cheated_c49f4f1f:
     "Я встречаю её взгляд через всю комнату и не отвожу глаз. Отворачивается она."
-
-# ch/alexis/base.rpy:165
-translate russian alexis_greet_2212b479:
-    alexis.say "Я всё ещё ношу твой ошейник, [hero.name]. Как ты и велел."
 
 # ch/alexis/base.rpy:179
 translate russian alexis_greet_dialogues_male_94eca3f0:
@@ -268,14 +244,6 @@ translate russian alexis_propose_male_d5087038:
 translate russian alexis_propose_male_6a5dcd52:
     "[alexis.name] то и дело поглядывает на меня искоса. Чувствует, что что-то назревает."
 
-# ch/alexis/base.rpy:552
-translate russian alexis_propose_male_21413375:
-    alexis.say "Ты весь день мне улыбаешься, [hero.name]."
-
-# ch/alexis/base.rpy:554
-translate russian alexis_propose_male_2971ca80:
-    alexis.say "Как будто знаешь что-то, чего не знаю я. Что такое?"
-
 # ch/alexis/base.rpy:557
 translate russian alexis_propose_male_fc9478b9:
     "Тянуть нет смысла. Я беру её за руку, опускаюсь на одно колено и достаю кольцо."
@@ -412,10 +380,6 @@ translate russian alexis_desire_0_male_42d09459:
 translate russian alexis_desire_0_male_e7639ef0:
     mike.say "Зная то, что я знаю сейчас? Кое-что я бы сделал иначе, [alexis.callname]."
 
-# ch/alexis/chat.rpy:19
-translate russian alexis_desire_0_male_068d028b:
-    alexis.say "Хотя тогда я не носила в себе твоего ребёнка. Так что я выбираю сейчас, спасибо."
-
 # ch/alexis/chat.rpy:21
 translate russian alexis_desire_0_male_d6c3e2f7:
     alexis.say "Одно я бы сделала иначе. Сказала бы тебе правду в ту же неделю, а не позволяла бы тебе годами меня ненавидеть."
@@ -431,22 +395,6 @@ translate russian alexis_desire_0_male_c60a8889:
 # ch/alexis/chat.rpy:30
 translate russian alexis_desire_0_male_bbe38004:
     mike.say "Ни на секунду. С этим местом я покончил."
-
-# ch/alexis/chat.rpy:37
-translate russian alexis_desire_0_male_2abd9c5a:
-    alexis.say "Голос у тебя ломался, потому что ты говорил со мной. Ты ходил за мной по тем коридорам, как щенок, [hero.name]."
-
-# ch/alexis/chat.rpy:39
-translate russian alexis_desire_0_male_25ca1a6e:
-    alexis.say "Покончил? Ты ходил за мной по тем коридорам, как щенок, [hero.name]. Я там была."
-
-# ch/alexis/chat.rpy:41
-translate russian alexis_desire_0_male_6a490e73:
-    alexis.say "Каждую минуту? Ты ходил за мной по тем коридорам, как щенок, [hero.name]. Я там была."
-
-# ch/alexis/chat.rpy:43
-translate russian alexis_desire_0_male_15a712c1:
-    alexis.say "...Прости. Не стоит мне всё время тащить тебя туда обратно."
 
 # ch/alexis/chat.rpy:45
 translate russian alexis_desire_0_male_ff58ffa7:
@@ -464,26 +412,6 @@ translate russian alexis_desire_1_male_20995e75:
 translate russian alexis_desire_1_male_9ed81977:
     mike.say "По-моему, он очень... тебе идёт!"
 
-# ch/alexis/chat.rpy:70
-translate russian alexis_desire_1_male_edf05a24:
-    alexis.say "Кофточки. Ну конечно. Я надела её, чтобы ты заметил, [hero.name]."
-
-# ch/alexis/chat.rpy:72
-translate russian alexis_desire_1_male_bb85d87d:
-    alexis.say "Я знаю, что идёт. Я надела её, чтобы ты заметил, [hero.name]."
-
-# ch/alexis/chat.rpy:74
-translate russian alexis_desire_1_male_f9945694:
-    alexis.say "Я и сама знаю. Я надела её, чтобы ты заметил, [hero.name]."
-
-# ch/alexis/chat.rpy:76
-translate russian alexis_desire_1_male_b3fedb84:
-    alexis.say "Тогда я буду и дальше носить её для тебя, господин."
-
-# ch/alexis/chat.rpy:78
-translate russian alexis_desire_1_male_799a425c:
-    alexis.say "Хорошо. Я покупала её, думая о тебе."
-
 # ch/alexis/chat.rpy:82
 translate russian alexis_desire_1_male_7403ec62:
     mike.say "Это... как-то многовато. В смысле, я предупреждаю! У других парней тоже есть глаза!"
@@ -492,33 +420,9 @@ translate russian alexis_desire_1_male_7403ec62:
 translate russian alexis_desire_1_male_14c626db:
     mike.say "Прикройся немного. Этот вид я предпочёл бы оставить себе."
 
-# ch/alexis/chat.rpy:92
-translate russian alexis_desire_1_male_508979d8:
-    alexis.say "Других парней? Мило. Я ношу что хочу, и пусть смотрят все."
-
-# ch/alexis/chat.rpy:94
-translate russian alexis_desire_1_male_b8e162ac:
-    alexis.say "Оставить себе? Мило. Я ношу что хочу, а ты можешь и поделиться видом."
-
-# ch/alexis/chat.rpy:96
-translate russian alexis_desire_1_male_626e7799:
-    alexis.say "Скромность? Мило. Я ношу что хочу, а ты будешь смотреть."
-
 # ch/alexis/chat.rpy:98
 translate russian alexis_desire_1_male_8cab3671:
     alexis.say "...Ты прав. Я переоденусь, прежде чем мы куда-нибудь пойдём, если хочешь."
-
-# ch/alexis/chat.rpy:101
-translate russian alexis_desire_1_male_cb807da2:
-    alexis.say "Брось. Пусть смотрят. Именно так девушка и получает столик в приличном ресторане."
-
-# ch/alexis/chat.rpy:103
-translate russian alexis_desire_1_male_31fa3db6:
-    alexis.say "Брось. Закрытый наряд ещё никому не добыл столик в приличном ресторане."
-
-# ch/alexis/chat.rpy:105
-translate russian alexis_desire_1_male_69bf199f:
-    alexis.say "Брось. Скромность ещё никому не добыла столик в приличном ресторане."
 
 # ch/alexis/chat.rpy:121
 translate russian alexis_desire_2_male_f68405a6:
@@ -528,22 +432,6 @@ translate russian alexis_desire_2_male_f68405a6:
 translate russian alexis_desire_2_male_31c9c6eb:
     mike.say "Принято. Ты и сама неплохо сохранилась, [alexis.callname]."
 
-# ch/alexis/chat.rpy:130
-translate russian alexis_desire_2_male_c3d923de:
-    alexis.say "Неплохо? Сойдёт. Надеюсь, малыш возьмёт от тебя внешность, а от меня вкус."
-
-# ch/alexis/chat.rpy:132
-translate russian alexis_desire_2_male_3fda62f6:
-    alexis.say "Так и есть. Надеюсь, малыш возьмёт от тебя внешность, а от меня вкус."
-
-# ch/alexis/chat.rpy:135
-translate russian alexis_desire_2_male_fa508a28:
-    alexis.say "Неплохо? Ладно, сойдёт, [hero.name]."
-
-# ch/alexis/chat.rpy:137
-translate russian alexis_desire_2_male_89271124:
-    alexis.say "Так и есть, [hero.name]. И не напрашивайся на комплименты."
-
 # ch/alexis/chat.rpy:141
 translate russian alexis_desire_2_male_19dbafac:
     mike.say "Стоп, так я был уродом? Или я теперь старый? Что из этого? Или и то и другое? И то и другое, да?"
@@ -552,22 +440,6 @@ translate russian alexis_desire_2_male_19dbafac:
 translate russian alexis_desire_2_male_6081d873:
     mike.say "Осторожнее, [alexis.callname]. Это был комплимент только наполовину."
 
-# ch/alexis/chat.rpy:150
-translate russian alexis_desire_2_male_8c359655:
-    alexis.say "Понимай как хочешь, [hero.name]. Что сказала, то сказала."
-
-# ch/alexis/chat.rpy:152
-translate russian alexis_desire_2_male_3d7ec050:
-    alexis.say "Нет! Я не это имела в виду. Прости."
-
-# ch/alexis/chat.rpy:155
-translate russian alexis_desire_2_male_64098bfe:
-    alexis.say "Наполовину? Если бы я считала тебя уродом, меня бы здесь не было."
-
-# ch/alexis/chat.rpy:157
-translate russian alexis_desire_2_male_61c6866d:
-    alexis.say "Расслабься. Если бы я считала тебя уродом, меня бы здесь не было."
-
 # ch/alexis/chat.rpy:171
 translate russian alexis_desire_3_male_0e9200d3:
     mike.say "[kylie.callname]? Да ну. [kylie.name] — это как демоверсия. А ты — полная игра!"
@@ -575,10 +447,6 @@ translate russian alexis_desire_3_male_0e9200d3:
 # ch/alexis/chat.rpy:174
 translate russian alexis_desire_3_male_bf592a04:
     mike.say "[kylie.name] досталась лёгкая жизнь. Тебе — внешность. Я знаю, что бы я выбрал, [alexis.callname]."
-
-# ch/alexis/chat.rpy:180
-translate russian alexis_desire_3_male_3dbbdf67:
-    alexis.say "Льстец. Продолжай, я слушаю."
 
 # ch/alexis/chat.rpy:184
 translate russian alexis_desire_3_male_89656440:
@@ -600,14 +468,6 @@ translate russian alexis_desire_4_male_a7c293db:
 translate russian alexis_desire_4_male_4b81b885:
     mike.say "Я рад, что ты позвонила, [alexis.callname]. Я в любом случае сказал бы «да»."
 
-# ch/alexis/chat.rpy:220
-translate russian alexis_desire_4_male_bc65ce8b:
-    alexis.say "И посмотри, куда нас привёл один телефонный звонок."
-
-# ch/alexis/chat.rpy:222
-translate russian alexis_desire_4_male_70a609dc:
-    alexis.say "Я тоже. Даже когда убеждала себя, что звоню только ради бесплатного ужина."
-
 # ch/alexis/chat.rpy:226
 translate russian alexis_desire_4_male_dcefce6d:
     mike.say "Не знаю. Школьная ты была как бы идеальной. Не то чтобы сейчас ты хуже! Ты просто... старше. Уф..."
@@ -615,26 +475,6 @@ translate russian alexis_desire_4_male_dcefce6d:
 # ch/alexis/chat.rpy:230
 translate russian alexis_desire_4_male_5496b2db:
     mike.say "Присяжные ещё совещаются. Спроси меня через месяц."
-
-# ch/alexis/chat.rpy:237
-translate russian alexis_desire_4_male_03f3da30:
-    alexis.say "Старше? Значит, придётся переплюнуть себя школьную, да? Вот увидишь."
-
-# ch/alexis/chat.rpy:239
-translate russian alexis_desire_4_male_0e4bf4ed:
-    alexis.say "Значит, у меня есть месяц, чтобы тебя переубедить. Вот увидишь."
-
-# ch/alexis/chat.rpy:241
-translate russian alexis_desire_4_male_41212af8:
-    alexis.say "Значит, придётся стать ещё лучше в реальности, да? Вот увидишь."
-
-# ch/alexis/chat.rpy:243
-translate russian alexis_desire_4_male_a880d7fb:
-    alexis.say "...Тогда скажи, что сделало бы всё лучше. Я это сделаю."
-
-# ch/alexis/chat.rpy:245
-translate russian alexis_desire_4_male_91d9c41b:
-    alexis.say "Ой. Ты же не всерьёз, [hero.name]. ...Или всерьёз?"
 
 # ch/alexis/chat.rpy:261
 translate russian alexis_desire_5_male_aefbb706:
@@ -644,18 +484,6 @@ translate russian alexis_desire_5_male_aefbb706:
 translate russian alexis_desire_5_male_37f646e6:
     mike.say "Никто тебя никуда не заберёт, [alexis.callname]."
 
-# ch/alexis/chat.rpy:269
-translate russian alexis_desire_5_male_214e5cee:
-    alexis.say "Хорошо. Теперь держимся мы вдвоём."
-
-# ch/alexis/chat.rpy:271
-translate russian alexis_desire_5_male_aee21e33:
-    alexis.say "Держи меня так крепко, как хочешь, господин. Я никуда не денусь."
-
-# ch/alexis/chat.rpy:273
-translate russian alexis_desire_5_male_f36177db:
-    alexis.say "Тогда не отпускай. Я серьёзно."
-
 # ch/alexis/chat.rpy:277
 translate russian alexis_desire_5_male_96acf41e:
     mike.say "Это мило! А ещё это куча ностальгии. Как тур воссоединения, только группа — это мы."
@@ -664,22 +492,6 @@ translate russian alexis_desire_5_male_96acf41e:
 translate russian alexis_desire_5_male_371818f3:
     mike.say "Давай не будем увлекаться. Это весело. Больше ничего и не нужно."
 
-# ch/alexis/chat.rpy:287
-translate russian alexis_desire_5_male_c3000b12:
-    alexis.say "Просто весело? Это я тогда позвонила, [hero.name]. Запомни это."
-
-# ch/alexis/chat.rpy:289
-translate russian alexis_desire_5_male_4efc5526:
-    alexis.say "Прошлое? Это я тогда позвонила, [hero.name]. Запомни это."
-
-# ch/alexis/chat.rpy:291
-translate russian alexis_desire_5_male_12888b56:
-    alexis.say "...А. Ладно. Перестану вспоминать старые времена."
-
-# ch/alexis/chat.rpy:293
-translate russian alexis_desire_5_male_4b1245e6:
-    alexis.say "Для меня это не так. Но ладно."
-
 # ch/alexis/chat.rpy:307
 translate russian alexis_love_0_male_86c64b33:
     mike.say "Станцуй ещё! Ради, э-э, исследования. Мне надо изучить движения. Вблизи. Лицом."
@@ -687,22 +499,6 @@ translate russian alexis_love_0_male_86c64b33:
 # ch/alexis/chat.rpy:310
 translate russian alexis_love_0_male_7dc41b4f:
     mike.say "Иди сюда и покажи ещё раз. Ближе."
-
-# ch/alexis/chat.rpy:317
-translate russian alexis_love_0_male_4a383788:
-    alexis.say "Это ты подходишь ко мне, [hero.name]. Так всё устроено."
-
-# ch/alexis/chat.rpy:319
-translate russian alexis_love_0_male_7992efe7:
-    alexis.say "Так близко, как ты захочешь."
-
-# ch/alexis/chat.rpy:322
-translate russian alexis_love_0_male_428ac5cd:
-    alexis.say "В школе ты со мной так не разговаривал. Мне нравится."
-
-# ch/alexis/chat.rpy:324
-translate russian alexis_love_0_male_662e312f:
-    alexis.say "А ты всё ещё краснеешь, знаешь? Как в школе."
 
 # ch/alexis/chat.rpy:328
 translate russian alexis_love_0_male_0965d1ee:
@@ -716,29 +512,9 @@ translate russian alexis_love_0_male_85038dac:
 translate russian alexis_love_0_male_cfb47909:
     mike.say "А в следующий раз ты будешь танцевать для меня, ровно так, как я скажу."
 
-# ch/alexis/chat.rpy:338
-translate russian alexis_love_0_male_2b09a554:
-    alexis.say "И это говорит парень, который на выпускном глаз с меня не сводил."
-
-# ch/alexis/chat.rpy:340
-translate russian alexis_love_0_male_37df983d:
-    alexis.say "...Ладно. Я перестану."
-
-# ch/alexis/chat.rpy:342
-translate russian alexis_love_0_male_2698ce5b:
-    alexis.say "Врун. Ты всё ещё смотришь."
-
 # ch/alexis/chat.rpy:345
 translate russian alexis_love_0_male_e496fc19:
     mike.say "Забудь о старых временах. Ещё раз, только теперь для меня, [alexis.callname]."
-
-# ch/alexis/chat.rpy:347
-translate russian alexis_love_0_male_26ea6bb0:
-    alexis.say "Раскомандовался, да?"
-
-# ch/alexis/chat.rpy:348
-translate russian alexis_love_0_male_4ba79f8d:
-    alexis.say "...Может, и станцую. Садись и не моргай."
 
 # ch/alexis/chat.rpy:353
 translate russian alexis_love_0_male_8b472a28:
@@ -752,18 +528,6 @@ translate russian alexis_love_1_male_15e59c61:
 translate russian alexis_love_1_male_c3deb05d:
     mike.say "Бретельки вниз, лифчик снять. Ложись и дай мне поработать."
 
-# ch/alexis/chat.rpy:384
-translate russian alexis_love_1_male_c025f4b5:
-    alexis.say "И поясницу тоже, пожалуйста. Теперь на неё приходится весь вес."
-
-# ch/alexis/chat.rpy:386
-translate russian alexis_love_1_male_1baada9c:
-    alexis.say "Спасибо, господин. Не торопись."
-
-# ch/alexis/chat.rpy:388
-translate russian alexis_love_1_male_0e0d0744:
-    alexis.say "М-м-м. Я скучала по твоим рукам."
-
 # ch/alexis/chat.rpy:392
 translate russian alexis_love_1_male_1de7caa3:
     mike.say "Я? Да я же что-нибудь сломаю. Тебе или себе, пятьдесят на пятьдесят."
@@ -772,18 +536,6 @@ translate russian alexis_love_1_male_1de7caa3:
 translate russian alexis_love_1_male_a952c442:
     mike.say "Не сегодня. Сходи к профессионалу, [alexis.callname]."
 
-# ch/alexis/chat.rpy:402
-translate russian alexis_love_1_male_38a507b8:
-    alexis.say "Ничего ты не сломаешь. Профессионал стоит денег, а ты бесплатный. Попробуй ещё раз, [hero.name]."
-
-# ch/alexis/chat.rpy:404
-translate russian alexis_love_1_male_d509674c:
-    alexis.say "Профессионал стоит денег. Ты бесплатный. Попробуй ещё раз, [hero.name]."
-
-# ch/alexis/chat.rpy:406
-translate russian alexis_love_1_male_f0e00a09:
-    alexis.say "Ого. Ладно. Вспомню об этом, когда тебе в следующий раз понадобится одолжение."
-
 # ch/alexis/chat.rpy:423
 translate russian alexis_love_2_male_0a9b744e:
     mike.say "Обниматься? Да! Я практически батарея. Батарея, которая очень этому рада."
@@ -791,14 +543,6 @@ translate russian alexis_love_2_male_0a9b744e:
 # ch/alexis/chat.rpy:426
 translate russian alexis_love_2_male_00a9e97a:
     mike.say "Иди сюда. Я тебя согрею."
-
-# ch/alexis/chat.rpy:432
-translate russian alexis_love_2_male_941822e4:
-    alexis.say "Осторожнее. Теперь ты греешь нас двоих."
-
-# ch/alexis/chat.rpy:434
-translate russian alexis_love_2_male_ca67973d:
-    alexis.say "М-м. Ты лучше любого свитера."
 
 # ch/alexis/chat.rpy:438
 translate russian alexis_love_2_male_dac901af:
@@ -812,22 +556,6 @@ translate russian alexis_love_2_male_ac72beff:
 translate russian alexis_love_2_male_6c1da7e3:
     alexis.say "Сосульки? Ладно. Тогда я забираю твой свитер, [hero.name]."
 
-# ch/alexis/chat.rpy:450
-translate russian alexis_love_2_male_a238b84f:
-    alexis.say "Твоё пространство? Я вторгаюсь куда захочу, [hero.name]."
-
-# ch/alexis/chat.rpy:452
-translate russian alexis_love_2_male_a77a1f66:
-    alexis.say "Не вторгаются? Я вторгаюсь куда захочу, [hero.name]."
-
-# ch/alexis/chat.rpy:454
-translate russian alexis_love_2_male_1173fffd:
-    alexis.say "...Ладно. Прости, что спросила."
-
-# ch/alexis/chat.rpy:456
-translate russian alexis_love_2_male_f03aef4d:
-    alexis.say "Очаровательно. Напомни, зачем я вообще вернулась?"
-
 # ch/alexis/chat.rpy:472
 translate russian alexis_love_3_male_25e3e2b8:
     mike.say "[bree.name] и [sasha.name]? Пф-ф. Я их почти не замечаю. Замечаю в меру. Ты бывала в нашей ванной после них?"
@@ -836,14 +564,6 @@ translate russian alexis_love_3_male_25e3e2b8:
 translate russian alexis_love_3_male_b45056bb:
     mike.say "Они мои соседки, [alexis.callname]. А здесь я с тобой."
 
-# ch/alexis/chat.rpy:482
-translate russian alexis_love_3_male_8c2d4304:
-    alexis.say "Хорошо. Пусть так и остаётся."
-
-# ch/alexis/chat.rpy:484
-translate russian alexis_love_3_male_ce4e4b3b:
-    alexis.say "Хороший ответ. Ты учишься."
-
 # ch/alexis/chat.rpy:488
 translate russian alexis_love_3_male_9f7dcfe8:
     mike.say "И не говори! Эти пижамки! Этот бассейн! Я за месяц врезался в две двери!"
@@ -851,18 +571,6 @@ translate russian alexis_love_3_male_9f7dcfe8:
 # ch/alexis/chat.rpy:491
 translate russian alexis_love_3_male_5029d68b:
     mike.say "Ещё какие. И они в этом бассейне через день."
-
-# ch/alexis/chat.rpy:498
-translate russian alexis_love_3_male_73f66a03:
-    alexis.say "Тогда иди и смотри на них. А я побуду здесь и найду, кто будет смотреть на меня."
-
-# ch/alexis/chat.rpy:500
-translate russian alexis_love_3_male_b8e3d0c2:
-    alexis.say "...О. Понятно."
-
-# ch/alexis/chat.rpy:502
-translate russian alexis_love_3_male_4d49c9d9:
-    alexis.say "Продолжай в том же духе и узнаешь, какой ревнивой я бываю."
 
 # ch/alexis/chat.rpy:506
 translate russian alexis_love_3_male_85ba8476:
@@ -888,26 +596,6 @@ translate russian alexis_love_4_male_f05064c9:
 translate russian alexis_love_4_male_f65fe031:
     mike.say "Никакой это не сон. Я здесь, и я остаюсь."
 
-# ch/alexis/chat.rpy:557
-translate russian alexis_love_4_male_4299905e:
-    alexis.say "Значит, не сон. Нас двое, и ещё один на подходе."
-
-# ch/alexis/chat.rpy:559
-translate russian alexis_love_4_male_01b61f2c:
-    alexis.say "Двое, и ещё один на подходе. Вот это сон."
-
-# ch/alexis/chat.rpy:562
-translate russian alexis_love_4_male_38345c30:
-    alexis.say "Тогда без щипков. Ты нужен мне целым каждую ночь."
-
-# ch/alexis/chat.rpy:564
-translate russian alexis_love_4_male_2eaa384e:
-    alexis.say "Тогда оставайся. Каждую ночь."
-
-# ch/alexis/chat.rpy:566
-translate russian alexis_love_4_male_a5622d59:
-    alexis.say "Я тоже не хочу. Ни на одну ночь."
-
 # ch/alexis/chat.rpy:570
 translate russian alexis_love_4_male_35dd1ee7:
     mike.say "Сон? Скорее тот, где приходишь в школу в одних трусах."
@@ -915,22 +603,6 @@ translate russian alexis_love_4_male_35dd1ee7:
 # ch/alexis/chat.rpy:573
 translate russian alexis_love_4_male_148dd0bb:
     mike.say "Сон? Давай не будем забегать вперёд."
-
-# ch/alexis/chat.rpy:579
-translate russian alexis_love_4_male_657331f4:
-    alexis.say "Забегать вперёд? А ты всё возвращаешься, [hero.name]. Интересно."
-
-# ch/alexis/chat.rpy:581
-translate russian alexis_love_4_male_f428db95:
-    alexis.say "Кошмар, в который ты всё возвращаешься. Интересно."
-
-# ch/alexis/chat.rpy:583
-translate russian alexis_love_4_male_6e61ca3f:
-    alexis.say "...Ты же не всерьёз. Или всерьёз?"
-
-# ch/alexis/chat.rpy:585
-translate russian alexis_love_4_male_e2117229:
-    alexis.say "Смешно. Очень смешно, [hero.name]."
 
 # ch/alexis/chat.rpy:591
 translate russian alexis_love_5_male_9e3d0aa2:
@@ -952,14 +624,6 @@ translate russian alexis_love_5_male_82fb1858:
 translate russian alexis_love_5_male_b6163852:
     mike.say "И я люблю каждую частичку тебя, которая ко мне вернулась."
 
-# ch/alexis/chat.rpy:616
-translate russian alexis_love_5_male_f09dd877:
-    alexis.say "Теперь ты знаешь, что случилось на самом деле, и всё равно ты здесь. Я не думала, что хоть кто-то останется."
-
-# ch/alexis/chat.rpy:618
-translate russian alexis_love_5_male_2a6bc9c6:
-    alexis.say "Не доводи меня до слёз, [hero.name]. Тушь у меня не водостойкая."
-
 # ch/alexis/chat.rpy:622
 translate russian alexis_love_5_male_e1798822:
     mike.say "Это мило, но ты тогда меня вроде как раздавила, и я до сих пор не отошёл, так что... вот."
@@ -967,22 +631,6 @@ translate russian alexis_love_5_male_e1798822:
 # ch/alexis/chat.rpy:625
 translate russian alexis_love_5_male_a0774164:
     mike.say "Красивая речь. Но я пока не покупаюсь."
-
-# ch/alexis/chat.rpy:632
-translate russian alexis_love_5_male_6346ea88:
-    alexis.say "Раздавила? Осторожнее, [hero.name]. Я тоже всё помню, и это я запомню."
-
-# ch/alexis/chat.rpy:634
-translate russian alexis_love_5_male_52e2152e:
-    alexis.say "Не покупаешься? Осторожнее, [hero.name]. Я всё помню, и это я запомню."
-
-# ch/alexis/chat.rpy:636
-translate russian alexis_love_5_male_4d127c34:
-    alexis.say "Пустая головка? Осторожнее, [hero.name]. Я всё помню, и это я запомню."
-
-# ch/alexis/chat.rpy:638
-translate russian alexis_love_5_male_660277dc:
-    alexis.say "...Может, ты и прав. Забудь, что я сказала."
 
 # ch/alexis/chat.rpy:646
 translate russian alexis_good_sweet_talk_male_4f2b52f4:
@@ -2424,10 +2072,6 @@ translate russian alexis_come_on_sex_pub_male_ask_13871266:
 translate russian alexis_come_on_sex_pub_male_cdf1519f:
     "[alexis.name] сидит у стойки с бокалом в руке и ногой выдвигает для меня соседний табурет."
 
-# ch/alexis/come_on.rpy:708
-translate russian alexis_come_on_sex_pub_male_225ab96b:
-    alexis.say "Я зашла только выпить, [hero.name]. Тебе повезло."
-
 # ch/alexis/come_on.rpy:716
 translate russian alexis_come_on_sex_pub_male_96debfd9:
     alexis.say "Ладно, [hero.name], сделаю вид, что я этого не слышала."
@@ -2844,14 +2488,6 @@ translate russian alexis_intro_condom_ee668a75:
 translate russian alexis_intro_condom_23795eba:
     "Я уже готов взять ровно то, что она предлагает."
 
-# ch/alexis/condom.rpy:69
-translate russian alexis_warn_condom_c5b28f35:
-    alexis.say "Надевай резинку, [hero.name]. Дважды просить не буду."
-
-# ch/alexis/condom.rpy:71
-translate russian alexis_warn_condom_895c452b:
-    alexis.say "Да. Только не без резинки."
-
 # ch/alexis/condom.rpy:83
 translate russian alexis_force_condom_eeec73c7:
     "Я хватаю презерватив и промахиваюсь, потом хватаю снова и попадаю, а заодно прихватываю и её палец."
@@ -2928,10 +2564,6 @@ translate russian alexis_date_intro_halloween_male_78024381:
 translate russian alexis_date_intro_halloween_male_418ea8cd:
     alexis.say "Я просто рада, что мы создадим их вместе."
 
-# ch/alexis/date.rpy:65
-translate russian alexis_date_intro_halloween_male_3bf3c41f:
-    alexis.say "Я думала нарядиться тыквой. Я и так уже наполовину тыква."
-
 # ch/alexis/date.rpy:72
 translate russian alexis_date_intro_christmas_male_9b448a6a:
     "Её восторг ударяет мне в голову, как сахар."
@@ -2963,10 +2595,6 @@ translate russian alexis_date_intro_birthday_male_a51eecb0:
 # ch/alexis/date.rpy:113
 translate russian alexis_date_intro_birthday_male_5f1e92a3:
     alexis.say "Хотя... ты рядом, и это уже лучший подарок."
-
-# ch/alexis/date.rpy:115
-translate russian alexis_date_intro_birthday_male_8f22716c:
-    alexis.say "Только игры поспокойнее, учти. Для Twister я сейчас не в форме."
 
 # ch/alexis/date.rpy:120
 translate russian alexis_date_intro_mc_birthday_male_ac82f48c:
@@ -3920,10 +3548,6 @@ translate russian alexis_event_02_a4fd5f4b:
 translate russian alexis_event_02_54189a0a:
     alexis.say "Я всё собиралась тебе позвонить после той истории с [lssb_dlc.case(kylie.name, 'ins')]."
 
-# ch/alexis/events.rpy:662
-translate russian alexis_event_02_b63cb375:
-    alexis.say "Мне бы не помешало выбраться куда-нибудь вечером. С кем-нибудь не из семьи."
-
 # ch/alexis/events.rpy:671
 translate russian alexis_event_02_c6ba7a33:
     "Где-то в мире разумный мужчина сейчас кладёт трубку. Только это не я."
@@ -3947,10 +3571,6 @@ translate russian alexis_event_02_ab4d075d:
 # ch/alexis/events.rpy:692
 translate russian alexis_event_02_f5d02102:
     mike.say "Сегодня как-то слишком внезапно. Может, в другой вечер?"
-
-# ch/alexis/events.rpy:694
-translate russian alexis_event_02_459310f7:
-    alexis.say "О-о-о, заставляешь меня ждать? Ладно. Назначай вечер."
 
 # ch/alexis/events.rpy:703
 translate russian alexis_event_02_8be7e863:
@@ -4031,10 +3651,6 @@ translate russian alexis_event_02_dinner_ee637bec:
 # ch/alexis/events.rpy:751
 translate russian alexis_event_02_dinner_f16f3db4:
     "Мы обмениваемся парой отрывистых фраз, и метрдотель своим высокомерием заставляет меня почувствовать себя полным идиотом, но зато всё начинает проясняться."
-
-# ch/alexis/events.rpy:752
-translate russian alexis_event_02_dinner_9d3b4f67:
-    "Оказывается, молодая леди, на чьё имя заказан столик, позвонила заранее и предупредила, что опаздывает."
 
 # ch/alexis/events.rpy:753
 translate russian alexis_event_02_dinner_2b45c369:
@@ -7840,10 +7456,6 @@ translate russian alexis_glory_hole_booth_39693ee1:
 translate russian alexis_glory_hole_booth_dea6cd80:
     "Я слышу всё это вслух, целиком, и забрать назад уже ничего нельзя."
 
-# ch/alexis/events.rpy:5938
-translate russian alexis_glory_hole_booth_5cd6c275:
-    alexis.say "Изящно, [hero.name]. Очень изящно."
-
 # ch/alexis/events.rpy:5939
 translate russian alexis_glory_hole_booth_1e09ffb4:
     "Но она ухмыляется, а щёки у неё порозовели."
@@ -8348,10 +7960,6 @@ translate russian alexis_event_ntr_04_6eb8f095:
 translate russian alexis_event_ntr_04_6fc6ee51:
     alexis.say "Ой, [hero.name]. Да ты ревнуешь!"
 
-# ch/alexis/events.rpy:6948
-translate russian alexis_event_ntr_04_8cf17e32:
-    alexis.say "Это даже мило. И даже жалко."
-
 # ch/alexis/events.rpy:6950
 translate russian alexis_event_ntr_04_b0fc4b57:
     "С «мило» я согласен. С «жалко» — нет. Рот, как обычно, срабатывает намного раньше мозга."
@@ -8363,14 +7971,6 @@ translate russian alexis_event_ntr_04_30fc98ec:
 # ch/alexis/events.rpy:6952
 translate russian alexis_event_ntr_04_e99b0757:
     mike.say "Как же тогда я поставил шпионскую камеру у него в кабинете, а?!"
-
-# ch/alexis/events.rpy:6955
-translate russian alexis_event_ntr_04_5d72023c:
-    alexis.say "О-о. Я слышу нотки ревности, [hero.name]?"
-
-# ch/alexis/events.rpy:6957
-translate russian alexis_event_ntr_04_7ced173c:
-    alexis.say "Это мило. Немного грустно, но мило."
 
 # ch/alexis/events.rpy:6959
 translate russian alexis_event_ntr_04_741fcc3b:
@@ -8732,14 +8332,6 @@ translate russian alexis_event_ntr_05_home_2e388c47:
 translate russian alexis_event_ntr_05_home_d19c0712:
     "[alexis.name] треплет меня по щеке, как нервного щенка."
 
-# ch/alexis/events.rpy:7509
-translate russian alexis_event_ntr_05_home_e57b0ac4:
-    alexis.say "Дыши, [hero.name]."
-
-# ch/alexis/events.rpy:7510
-translate russian alexis_event_ntr_05_home_e44ab6b4:
-    alexis.say "Эти ребята классные. Всё будет нормально."
-
 # ch/alexis/events.rpy:7513
 translate russian alexis_event_ntr_05_home_6af18de7:
     "Я закрываю за ней дверь."
@@ -8747,14 +8339,6 @@ translate russian alexis_event_ntr_05_home_6af18de7:
 # ch/alexis/events.rpy:7514
 translate russian alexis_event_ntr_05_home_3d939ca3:
     mike.say "Готов."
-
-# ch/alexis/events.rpy:7515
-translate russian alexis_event_ntr_05_home_979b8c89:
-    alexis.say "Посмотрите-ка на него, совсем спокойный."
-
-# ch/alexis/events.rpy:7516
-translate russian alexis_event_ntr_05_home_090b0265:
-    alexis.say "Мне это нравится, [hero.name]."
 
 # ch/alexis/events.rpy:7559
 translate russian alexis_event_ntr_05_home_24b422f9:
@@ -8943,18 +8527,6 @@ translate russian alexis_event_ntr_05_restaurant_590089af:
 # ch/alexis/events.rpy:7864
 translate russian alexis_event_ntr_05_restaurant_03ccf396:
     "[alexis.name] прослеживает мой взгляд, закатывает глаза и улыбается."
-
-# ch/alexis/events.rpy:7866
-translate russian alexis_event_ntr_05_restaurant_44bd2b41:
-    alexis.say "Она красивая. Я не слепая."
-
-# ch/alexis/events.rpy:7867
-translate russian alexis_event_ntr_05_restaurant_d4062f96:
-    alexis.say "И да, я видела, что ты тоже на неё смотрел."
-
-# ch/alexis/events.rpy:7869
-translate russian alexis_event_ntr_05_restaurant_b5232e0f:
-    alexis.say "А он всё равно клюнет."
 
 # ch/alexis/events.rpy:7880
 translate russian alexis_event_ntr_05_restaurant_36663911:
@@ -10444,10 +10016,6 @@ translate russian alexis_male_ending_47f5790f:
 translate russian alexis_male_ending_ef711d8b:
     alexis.say "Тренер и все те годы, когда [hero.name] верил, что я ему изменила, а я его не разубеждала."
 
-# ch/alexis/events.rpy:10075
-translate russian alexis_male_ending_ff95af5b:
-    alexis.say "Сказать ему правду было труднее всего в моей жизни. Но это не изменило того, какая я сейчас."
-
 # ch/alexis/events.rpy:10087
 translate russian alexis_male_ending_a5c4f32d:
     alexis.say "Он решил бы, что всё это время был прав насчёт меня и что я всё-таки изменщица."
@@ -10456,21 +10024,9 @@ translate russian alexis_male_ending_a5c4f32d:
 translate russian alexis_male_ending_839cfeba:
     alexis.say "К тому же от осознания, что я наставляю ему рога, он в постели ТАК заводился!"
 
-# ch/alexis/events.rpy:10100
-translate russian alexis_male_ending_d15e641d:
-    alexis.say "Иногда слишком быстро. Но с таким энтузиазмом не старался никто и никогда."
-
 # ch/alexis/events.rpy:10102
 translate russian alexis_male_ending_b21a5390:
     alexis.say "К тому же, точно зная, с кем я была, он брал меня в постели так, будто я его собственность!"
-
-# ch/alexis/events.rpy:10103
-translate russian alexis_male_ending_c1e2585b:
-    alexis.say "Он единственный, кому почти удаётся удовлетворить меня в одиночку."
-
-# ch/alexis/events.rpy:10116
-translate russian alexis_male_ending_eec10efc:
-    alexis.say "Главное, чтобы мой муж слышал все подробности, а он решает, что из этого мне можно повторить."
 
 # ch/alexis/events.rpy:10120
 translate russian alexis_male_ending_b686d2ef:
@@ -10479,26 +10035,6 @@ translate russian alexis_male_ending_b686d2ef:
 # ch/alexis/events.rpy:10122
 translate russian alexis_male_ending_2649dd7a:
     alexis.say "Он по-прежнему заказывает столик в том ресторане и по-прежнему ждёт, пока я не спеша развлекаюсь в туалете."
-
-# ch/alexis/events.rpy:10129
-translate russian alexis_male_ending_a70c81aa:
-    alexis.say "Так что хоть этим ему ни с кем делиться не приходится."
-
-# ch/alexis/events.rpy:10136
-translate russian alexis_male_ending_a603dfce:
-    alexis.say "Но он растит этого ребёнка как своего, и это было его собственное решение."
-
-# ch/alexis/events.rpy:10137
-translate russian alexis_male_ending_c09d5b61:
-    alexis.say "[hero.name] не делает ничего, чего не хочет, его никто не заставит."
-
-# ch/alexis/events.rpy:10146
-translate russian alexis_male_ending_1b9d8618:
-    alexis.say "Но [hero.name] говорит, что поймёт, когда придёт время, и я ему верю."
-
-# ch/alexis/events.rpy:10147
-translate russian alexis_male_ending_3b8aa3a7:
-    alexis.say "Обычно он не ошибается."
 
 # ch/alexis/events.rpy:10157
 translate russian alexis_male_ending_8d24fb1e:
@@ -10524,10 +10060,6 @@ translate russian alexis_male_ending_4f8b68af:
 translate russian alexis_male_ending_3f19c26d:
     alexis.say "А ещё он нашёл того тренера, вернулся и сказал, что мне больше никогда не придётся видеть это лицо."
 
-# ch/alexis/events.rpy:10201
-translate russian alexis_male_ending_f5e59b66:
-    alexis.say "В кино с таким разбираются не так. Но в ту ночь я спала, и только это для меня важно."
-
 # ch/alexis/events.rpy:10239
 translate russian alexis_male_ending_4eb17496:
     alexis.say "Тогда, в школе, нас развело то, чего я сама не выбирала."
@@ -10535,10 +10067,6 @@ translate russian alexis_male_ending_4eb17496:
 # ch/alexis/events.rpy:10240
 translate russian alexis_male_ending_b34db315:
     alexis.say "Это у меня отнял тренер, и я предпочла, чтобы [hero.name] годами меня ненавидел, лишь бы не говорить об этом вслух."
-
-# ch/alexis/events.rpy:10241
-translate russian alexis_male_ending_149d4f50:
-    alexis.say "Теперь он знает. Он мне поверил, а на такое я даже не надеялась."
 
 # ch/alexis/events.rpy:10242
 translate russian alexis_male_ending_fe182f62:
@@ -10551,14 +10079,6 @@ translate russian alexis_male_ending_21ab1281:
 # ch/alexis/events.rpy:10293
 translate russian alexis_male_ending_45084ba0:
     alexis.say "Я всегда говорила, что у меня есть то, чего хотят мужчины, и взамен они должны мне что-то предложить."
-
-# ch/alexis/events.rpy:10294
-translate russian alexis_male_ending_b53bd3c7:
-    alexis.say "Он получил всё, ошейник в придачу, и он единственный, кто вернул мне спокойный сон."
-
-# ch/alexis/events.rpy:10295
-translate russian alexis_male_ending_51c756df:
-    alexis.say "Лучшая сделка в моей жизни. Мелкий шрифт я больше не читаю."
 
 # ch/alexis/events.rpy:10322
 translate russian alexis_birthday_date_male_dc76b5b4:
@@ -11748,10 +11268,6 @@ translate russian alexis_fuck_date_intro_male_634557da:
 translate russian alexis_fuck_date_intro_male_be23ea8e:
     "А потом её киска — вот она, настоящая, у меня в спальне, и мой мозг зависает, как старый ноутбук."
 
-# ch/alexis/fuck.rpy:1148
-translate russian alexis_fuck_date_intro_male_6a23d516:
-    alexis.say "М-м... Я понятия НЕ имела, что ты такое прячешь, [hero.name]. Как же мне повезло."
-
 # ch/alexis/fuck.rpy:1208
 translate russian alexis_fuck_date_blowjob_72016e1c:
     mike.say "Ого! Ого. Ты что... это что... это правда происходит?"
@@ -11831,10 +11347,6 @@ translate russian alexis_fuck_date_cunnilingus_f0aa81ba:
 # ch/alexis/fuck.rpy:1411
 translate russian alexis_fuck_date_cunnilingus_a60b4392:
     "Секунду она смотрит на меня. Потом её лицо медленно расплывается в улыбке."
-
-# ch/alexis/fuck.rpy:1412
-translate russian alexis_fuck_date_cunnilingus_41ff6aa4:
-    alexis.say "Что ж. Раз ты так вежливо просишь."
 
 # ch/alexis/fuck.rpy:1417
 translate russian alexis_fuck_date_cunnilingus_308b2f5a:
@@ -12244,14 +11756,6 @@ translate russian alexis_give_valentine_male_e77e201d:
 translate russian alexis_give_valentine_male_6274ba8a:
     mike.say "Спасибо, [alexis.callname]. Не стоило."
 
-# ch/alexis/gift.rpy:98
-translate russian alexis_give_christmas_male_6badb718:
-    alexis.say "В следующем году на камине будут висеть три носка. Постарайся не отставать."
-
-# ch/alexis/gift.rpy:100
-translate russian alexis_give_christmas_male_acf16a58:
-    alexis.say "Не нервничай ты так. У меня для тебя кое-что есть."
-
 # ch/alexis/gift.rpy:108
 translate russian alexis_birthday_gift_male_1efaaf73:
     mike.say "С днём рождения! С днём рождения тебя! Я не буду петь целиком. Если только ты не хочешь?"
@@ -12267,10 +11771,6 @@ translate russian alexis_birthday_gift_male_f3aa658f:
 # ch/alexis/gift.rpy:119
 translate russian alexis_birthday_gift_male_0db632c7:
     mike.say "Удачная догадка."
-
-# ch/alexis/gift.rpy:132
-translate russian alexis_birthday_gift_male_161af1ee:
-    alexis.say "Кстати, малыш пинается. Кажется, тоже поздравляет меня с днём рождения."
 
 # ch/alexis/gift.rpy:189
 translate russian alexis_gift_slutty_dress_male_f9b7d316:
@@ -12672,14 +12172,6 @@ translate russian alexis_massage_intro_male_d04a3539:
 translate russian alexis_massage_refuse_male_f71adcac:
     alexis.say "Когда я захочу, чтобы ты меня трогал, [hero.name], я сама скажу, куда положить руки."
 
-# ch/alexis/reactions.rpy:524
-translate russian alexis_piercing_nose_reaction_male_7fcf2c54:
-    alexis.say "Следующий тоже можешь выбрать ты. Мне нравится носить то, что выбрал ты."
-
-# ch/alexis/reactions.rpy:532
-translate russian alexis_movie_disliked_reaction_male_e7b0f86c:
-    alexis.say "Следующий выбираю я. Без возражений, [hero.name]."
-
 # ch/alexis/reactions.rpy:559
 translate russian alexis_belly_kiss_male_f81ef638:
     "Я спешу к ней и спешу так рьяно, что сбиваю с дивана подушку."
@@ -12844,74 +12336,6 @@ translate russian alexis_belly_listen_male_21206cd6:
 translate russian alexis_belly_listen_male_e9c5416d:
     mike.say "Слышу, [alexis.callname]. Наш малыш шевелится."
 
-# ch/alexis/reactions.rpy:809
-translate russian alexis_life_fitness_male_3e39ef5a:
-    alexis.say "Хорошо. Для начала можешь носить мои покупки."
-
-# ch/alexis/reactions.rpy:811
-translate russian alexis_life_fitness_male_d28a6b04:
-    alexis.say "Или покажи свою форму на мне, [hero.name]. Я жаловаться не стану."
-
-# ch/alexis/reactions.rpy:822
-translate russian alexis_life_flush_male_8e8695cc:
-    alexis.say "Хотя нет, лучше отложи часть. Детские вещи стоят целое состояние."
-
-# ch/alexis/reactions.rpy:824
-translate russian alexis_life_flush_male_fdbbac18:
-    alexis.say "Или трать на что хочешь, господин. Я просто рада, что у тебя всё хорошо."
-
-# ch/alexis/reactions.rpy:826
-translate russian alexis_life_flush_male_f13b998d:
-    alexis.say "Почти шучу. Но ужин за твой счёт."
-
-# ch/alexis/reactions.rpy:837
-translate russian alexis_life_broke_male_7039d07d:
-    alexis.say "У нас скоро будет ребёнок, [hero.name]. Сидеть без денег больше нельзя."
-
-# ch/alexis/reactions.rpy:839
-translate russian alexis_life_broke_male_e132c9e4:
-    alexis.say "...Прости. Вышло не так. Справимся, что бы ты ни решил."
-
-# ch/alexis/reactions.rpy:841
-translate russian alexis_life_broke_male_d622aee6:
-    alexis.say "...Ладно. Сегодня ужин за мой счёт. Только попробуй кому-нибудь рассказать."
-
-# ch/alexis/reactions.rpy:852
-translate russian alexis_act_refuse_male_290599f9:
-    alexis.say "Не дуйся. Спроси в другой раз."
-
-# ch/alexis/reactions.rpy:868
-translate russian alexis_act_backout_male_8352e4ba:
-    alexis.say "Знаю, я на это соглашалась, [hero.name]. Не напоминай."
-
-# ch/alexis/reactions.rpy:869
-translate russian alexis_act_backout_male_0cb0ca24:
-    alexis.say "Знаешь, как я отталкиваю людей, пока они не успели сделать мне больно? В последнее время ты даёшь мне для этого поводы."
-
-# ch/alexis/reactions.rpy:871
-translate russian alexis_act_backout_male_7c51e824:
-    alexis.say "Я говорила, что сделаю. Это было тогда."
-
-# ch/alexis/reactions.rpy:872
-translate russian alexis_act_backout_male_2aef799d:
-    alexis.say "Мне больше не хочется, чтобы ты вот так лапал меня везде."
-
-# ch/alexis/reactions.rpy:874
-translate russian alexis_act_backout_male_2156d7cc:
-    alexis.say "Помню, я говорила, что тут командовать будешь ты."
-
-# ch/alexis/reactions.rpy:875
-translate russian alexis_act_backout_male_fb09e0af:
-    alexis.say "Не сегодня. Знай своё место, [hero.name]."
-
-# ch/alexis/reactions.rpy:877
-translate russian alexis_act_backout_male_0261b524:
-    alexis.say "Я говорила, что тут главной буду я. Мне не хочется, прости."
-
-# ch/alexis/reactions.rpy:878
-translate russian alexis_act_backout_male_ce72bc0e:
-    alexis.say "Сегодня решаешь ты. Только не это."
-
 # ch/alexis/talk.rpy:41
 translate russian alexis_talk_rape_ffe1e00c:
     "К следующей встрече с [lssb_dlc.case(alexis.name, 'ins')] я уже всё решил и ничего не приукрашиваю."
@@ -12972,10 +12396,6 @@ translate russian alexis_talk_love_male_420b6c2e:
 translate russian alexis_talk_love_male_b8921a3c:
     mike.say "Расскажи, что для тебя значит любовь, [alexis.callname]."
 
-# ch/alexis/talk.rpy:165
-translate russian alexis_talk_love_male_6601251e:
-    alexis.say "Ошейник просто сделал это официальным, господин. Я ни разу его не снимала."
-
 # ch/alexis/talk.rpy:187
 translate russian alexis_talk_sex_male_29d1f431:
     mike.say "Так, секс! Что ты о нём думаешь? В целом. Спрашиваю для друга. Друг — это я."
@@ -12983,10 +12403,6 @@ translate russian alexis_talk_sex_male_29d1f431:
 # ch/alexis/talk.rpy:191
 translate russian alexis_talk_sex_male_f8356ee7:
     mike.say "Расскажи, что для тебя секс, [alexis.callname]."
-
-# ch/alexis/talk.rpy:206
-translate russian alexis_talk_sex_male_f5102183:
-    alexis.say "Всё, что захочешь, когда захочешь, господин. Теперь уговор такой."
 
 # ch/alexis/talk.rpy:234
 translate russian alexis_talk_politics_male_44a34d87:
@@ -13052,10 +12468,6 @@ translate russian alexis_talk_people_male_71ee5984:
 translate russian alexis_talk_people_male_63968a02:
     mike.say "Как ты обращаешься с людьми, [alexis.callname]?"
 
-# ch/alexis/talk.rpy:490
-translate russian alexis_talk_people_male_60519e20:
-    alexis.say "Мой господин. Я до сих пор повторяю это про себя, когда никто не слышит."
-
 # ch/alexis/talk.rpy:515
 translate russian alexis_talk_computers_male_b0fff623:
     mike.say "Ты хорошо разбираешься в компьютерах? Во всяких интернет-штуках? Я умею чинить принтер, накричав на него."
@@ -13080,10 +12492,6 @@ translate russian alexis_talk_birthday_male_123e051d:
 translate russian alexis_talk_birthday_male_3a2dc7cc:
     mike.say "С днём рождения, [alexis.callname]. Сегодня весь день твой."
 
-# ch/alexis/talk.rpy:589
-translate russian alexis_talk_birthday_male_0475c00b:
-    alexis.say "Может, новую бирку на ошейник, господин. С твоим именем."
-
 # ch/alexis/talk.rpy:630
 translate russian alexis_talk_women_male_dc3edfec:
     mike.say "Можно спросить... а девушки тебя когда-нибудь, ну... того? Заводят? Девушки?"
@@ -13095,10 +12503,6 @@ translate russian alexis_talk_women_male_b88aaca0:
 # ch/alexis/talk.rpy:656
 translate russian alexis_talk_women_male_5543d737:
     alexis.say "А если какая-нибудь мне и приглянется, [hero.name], ты будешь держать моё пальто."
-
-# ch/alexis/talk.rpy:658
-translate russian alexis_talk_women_male_0e715e50:
-    alexis.say "Но если ты захочешь посмотреть на меня с ней, господин, я это сделаю. Тебе стоит только сказать."
 
 # ch/alexis/talk.rpy:660
 translate russian alexis_talk_women_male_2cc44ea1:
@@ -13152,18 +12556,6 @@ translate russian alexis_talk_work_male_1d6f29e6:
 translate russian alexis_talk_work_male_0d23405f:
     mike.say "[alexis.callname], ты сейчас вообще где-нибудь работаешь?"
 
-# ch/alexis/talk.rpy:746
-translate russian alexis_talk_work_male_bc875a16:
-    alexis.say "Я выращиваю человека, [hero.name]. Это работа на полный день без выходных."
-
-# ch/alexis/talk.rpy:748
-translate russian alexis_talk_work_male_25d86d94:
-    alexis.say "Моя работа — это ты, [hero.name]. Что бы ты ни захотел, я на смене."
-
-# ch/alexis/talk.rpy:751
-translate russian alexis_talk_work_male_e6926b57:
-    alexis.say "Работа? Умоляю. У меня есть планка. Работают девушки, которые не нашли мужчину, способного платить за их квартиру."
-
 # ch/alexis/talk.rpy:755
 translate russian alexis_talk_work_male_b47fb86a:
     mike.say "Я мог бы платить за твою квартиру! Не целиком. Частично. Коммуналку?"
@@ -13175,22 +12567,6 @@ translate russian alexis_talk_work_male_8f9605ac:
 # ch/alexis/talk.rpy:761
 translate russian alexis_talk_work_male_fab4ada2:
     mike.say "Знаешь, я мог бы платить за твою квартиру."
-
-# ch/alexis/talk.rpy:764
-translate russian alexis_talk_work_male_8d4d7cf7:
-    alexis.say "Вот такие разговоры девушки любят слушать. Продолжай."
-
-# ch/alexis/talk.rpy:768
-translate russian alexis_talk_work_male_8958ca2f:
-    alexis.say "На что, [hero.name]? На твой проездной? Приходи, когда твой банковский счёт сможет подтвердить твои слова."
-
-# ch/alexis/talk.rpy:774
-translate russian alexis_talk_work_male_95e37c75:
-    alexis.say "...Если ты этого хочешь, [hero.name], я начну искать. Только не заставляй меня носить сеточку для волос."
-
-# ch/alexis/talk.rpy:778
-translate russian alexis_talk_work_male_aaa39d06:
-    alexis.say "Прошу прощения? Отвали, [hero.name]. Я тебе не официантка, чтобы мной командовать."
 
 # ch/alexis/talk.rpy:786
 translate russian alexis_talk_dreams_male_16282203:
@@ -13208,22 +12584,6 @@ translate russian alexis_talk_dreams_male_415b39b6:
 translate russian alexis_talk_dreams_male_4c1dbf2e:
     alexis.say "О доме на холме с гардеробной размером с твою спальню."
 
-# ch/alexis/talk.rpy:797
-translate russian alexis_talk_dreams_male_45694fa6:
-    alexis.say "А ночью... ничего плохого. Больше нет. С тех пор как ты с ним разобрался."
-
-# ch/alexis/talk.rpy:801
-translate russian alexis_talk_dreams_male_657af3b1:
-    alexis.say "Ночью всё иначе. Коридоры. Раздевалки. Я просыпаюсь и проверяю, заперта ли дверь."
-
-# ch/alexis/talk.rpy:802
-translate russian alexis_talk_dreams_male_9d29d5cb:
-    alexis.say "Не смотри на меня так. Я в порядке."
-
-# ch/alexis/talk.rpy:806
-translate russian alexis_talk_dreams_male_4b55046d:
-    alexis.say "А ночью? Мужчины на коленях. Целая куча. Не ревнуй, [hero.name], ты обычно тоже в очереди."
-
 # ch/alexis/talk.rpy:814
 translate russian alexis_talk_games_male_1583c676:
     mike.say "Хочешь как-нибудь сыграть во что-нибудь? Не в странную игру. В нормальную. С правилами."
@@ -13236,53 +12596,17 @@ translate russian alexis_talk_games_male_e651a614:
 translate russian alexis_talk_games_male_646b74f7:
     mike.say "Ты вообще играешь во что-нибудь, [alexis.callname]?"
 
-# ch/alexis/talk.rpy:822
-translate russian alexis_talk_games_male_fc4b6967:
-    alexis.say "Только в те, где я выигрываю. В основном в «Монополию». В итоге всё всегда принадлежит мне, а ты сидишь в тюрьме."
-
-# ch/alexis/talk.rpy:826
-translate russian alexis_talk_games_male_023fb02c:
-    alexis.say "Действие. Само собой. Правду выбирают девушки, которым нечего показать."
-
-# ch/alexis/talk.rpy:828
-translate russian alexis_talk_games_male_f7563ecd:
-    alexis.say "Загадай мне действие прямо здесь, [hero.name]. У всех на глазах. Спорим, тебе слабо?"
-
-# ch/alexis/talk.rpy:830
-translate russian alexis_talk_games_male_e4724892:
-    alexis.say "Что-нибудь со зрителями. Мне нравится, когда на меня пялятся."
-
 # ch/alexis/talk.rpy:834
 translate russian alexis_talk_games_male_a6e7b924:
     mike.say "Можно я выиграю хоть раз? Всего один? Я дам тебе играть собачкой."
-
-# ch/alexis/talk.rpy:836
-translate russian alexis_talk_games_male_da37dc0d:
-    alexis.say "Ой. Нет."
 
 # ch/alexis/talk.rpy:839
 translate russian alexis_talk_games_male_43a183df:
     mike.say "В следующий раз ты мне проиграешь, и тебе это понравится."
 
-# ch/alexis/talk.rpy:841
-translate russian alexis_talk_games_male_6e394d9f:
-    alexis.say "...Это мы ещё посмотрим."
-
 # ch/alexis/talk.rpy:844
 translate russian alexis_talk_games_male_d6f13d7b:
     mike.say "Могла бы дать мне выиграть, хоть разок."
-
-# ch/alexis/talk.rpy:846
-translate russian alexis_talk_games_male_6a7066a7:
-    alexis.say "И где в этом веселье? Проигрыши закаляют характер, [hero.name]. Тебе не помешает."
-
-# ch/alexis/texts.rpy:75
-translate russian alexis_flirty_texts_da7e9796:
-    alexis_nvl "И это была не просьба, если что."
-
-# ch/alexis/texts.rpy:77
-translate russian alexis_flirty_texts_996cf0e3:
-    alexis_nvl "А ты скажи, что надеть МНЕ. Я подберу в тон."
 
 # ch/alexis/texts.rpy:130
 translate russian alexis_friendly_texts_male_3d28ff21:
@@ -13316,14 +12640,6 @@ translate russian alexis_friendly_texts_male_22b62713:
 translate russian alexis_friendly_texts_male_748559ae:
     mchero_nvl "Год брекетов. Ты и с ними милая."
 
-# ch/alexis/texts.rpy:178
-translate russian alexis_friendly_texts_male_18bfb6db:
-    alexis_nvl "Если малышу достанется твоя кожа, виноват будешь ты."
-
-# ch/alexis/texts.rpy:180
-translate russian alexis_friendly_texts_male_e6bd0282:
-    alexis_nvl "...Ладно, оставь. Только никому никогда не показывай."
-
 # ch/alexis/texts.rpy:189
 translate russian alexis_friendly_texts_male_191f8b67:
     mchero_nvl "Привет, [alexis.callname]! Ты была ТАК пьяна в тот вечер! Прямо легендарно пьяна!!"
@@ -13331,10 +12647,6 @@ translate russian alexis_friendly_texts_male_191f8b67:
 # ch/alexis/texts.rpy:191
 translate russian alexis_friendly_texts_male_b2776a74:
     mchero_nvl "В тот вечер ты была никакая, [alexis.callname]."
-
-# ch/alexis/texts.rpy:201
-translate russian alexis_friendly_texts_male_2701733a:
-    alexis_nvl "А значит, ты мне должен, [hero.name]. Я скажу, когда приду за долгом."
 
 # ch/alexis/texts.rpy:219
 translate russian alexis_flirty_texts_male_bb149718:
@@ -13368,10 +12680,6 @@ translate russian alexis_flirty_texts_male_b71b9612:
 translate russian alexis_flirty_texts_male_92d192e1:
     mchero_nvl "Мы тогда были теми ещё хулиганами. Скучаю по этому."
 
-# ch/alexis/texts.rpy:279
-translate russian alexis_flirty_texts_male_facc9861:
-    alexis_nvl "И на этот раз всё планирую я. Тебе нужно просто прийти."
-
 # ch/alexis/texts.rpy:293
 translate russian alexis_flirty_texts_male_e5ea5a11:
     mchero_nvl "Не могу перестать думать о тебе!! Я пытался, не вышло."
@@ -13388,10 +12696,6 @@ translate russian alexis_flirty_texts_male_22397201:
 translate russian alexis_flirty_texts_male_a5101035:
     mchero_nvl "На этой неделе мы увидимся."
 
-# ch/alexis/texts.rpy:310
-translate russian alexis_flirty_texts_male_dde8168d:
-    alexis_nvl "Не слишком ли ты в себе уверен? Не на этой неделе."
-
 # ch/alexis/texts.rpy:340
 translate russian alexis_dirty_texts_male_04b61229:
     mchero_nvl "Привет, [alexis.callname], какое на тебе бельё? Спрашиваю для себя."
@@ -13407,10 +12711,6 @@ translate russian alexis_dirty_texts_male_2e07c292:
 # ch/alexis/texts.rpy:352
 translate russian alexis_dirty_texts_male_3000951a:
     mchero_nvl "Хочу представить тебя в нём."
-
-# ch/alexis/texts.rpy:373
-translate russian alexis_dirty_texts_male_880544db:
-    alexis_nvl "Кружево для беременных, представь себе. Теперь такое делают, и оно неплохое."
 
 # ch/alexis/texts.rpy:381
 translate russian alexis_dirty_texts_male_28b2dc54:

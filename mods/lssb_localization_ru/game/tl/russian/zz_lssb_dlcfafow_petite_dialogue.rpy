@@ -1460,10 +1460,6 @@ translate russian petite_harem_event_03_44ae6c6d:
 translate russian petite_harem_event_03_c221102e:
     "Конечно, стоять перед ними на коленях и умолять не очень-то достойно."
 
-# dlc_fafow/ch/harems/petite/events.rpy:704
-translate russian petite_harem_event_03_f42bd630:
-    "Но сгоряча это лучший план, который я могу придумать!"
-
 # dlc_fafow/ch/harems/petite/events.rpy:708
 translate russian petite_harem_event_03_6bfa1a54:
     mike.say "Анна, Эмма, Кэт..."
@@ -2080,10 +2076,6 @@ translate russian petite_harem_event_04_dd52a910:
 translate russian petite_harem_event_04_74051dd5:
     "Солнце сияет вовсю, а мы забили машину полотенцами, тёмными очками и сумкой-холодильником, полной закусок."
 
-# dlc_fafow/ch/harems/petite/events.rpy:1017
-translate russian petite_harem_event_04_0eb2cbeb:
-    "Анна, Эмма и Кэт запрыгивают ко мне в машину, и я везу нас на пляж: тут совсем недалеко."
-
 # dlc_fafow/ch/harems/petite/events.rpy:1018
 translate russian petite_harem_event_04_e4ffa7e8:
     "Всю дорогу все болтают, смеются и придумывают, чем бы заняться на песке."
@@ -2363,10 +2355,6 @@ translate russian petite_harem_event_04_e26196c3:
 # dlc_fafow/ch/harems/petite/events.rpy:1134
 translate russian petite_harem_event_04_ee97e8ad:
     "Но я так долго ждал, когда увижу девушек в купальниках."
-
-# dlc_fafow/ch/harems/petite/events.rpy:1135
-translate russian petite_harem_event_04_367dbcfc:
-    "И у меня уходит буквально пара секунд, чтобы достать ключи и бросить их в багажник."
 
 # dlc_fafow/ch/harems/petite/events.rpy:1136
 translate russian petite_harem_event_04_659cd53e:
@@ -4480,10 +4468,6 @@ translate russian petite_harem_event_04_sex_intro_12205f23:
 translate russian petite_harem_event_04_sex_intro_a9e47045:
     "Но когда вас уже четверо, всё начинает усложняться."
 
-# dlc_fafow/ch/harems/petite/events.rpy:2155
-translate russian petite_harem_event_04_sex_intro_78f113f6:
-    "Особенно когда кисок больше, чем членов, два к одному!"
-
 # dlc_fafow/ch/harems/petite/events.rpy:2156
 translate russian petite_harem_event_04_sex_intro_c989758a:
     "Как обычно и бывает, все девушки разом бросаются к моему."
@@ -5276,10 +5260,6 @@ translate russian petite_harem_event_04_sex_fuck_73de5fab:
 translate russian petite_harem_event_04_sex_fuck_17ce01da:
     "Очень скоро она уже издаёт долгие, протяжные звуки, больше похожие на мычание коровы, чем на голос человека."
 
-# dlc_fafow/ch/harems/petite/events.rpy:2414
-translate russian petite_harem_event_04_sex_fuck_fd5dc365:
-    "Меня снова охватывает странное чувство: киски меняются, а я делаю ровно то же самое."
-
 # dlc_fafow/ch/harems/petite/events.rpy:2415
 translate russian petite_harem_event_04_sex_fuck_a61d075b:
     "Как будто я не сдвинулся ни на сантиметр, а девушки каким-то образом поменялись местами."
@@ -5615,10 +5595,6 @@ translate russian petite_harem_event_04_sex_fuck_ed0477db:
 # dlc_fafow/ch/harems/petite/events.rpy:2539
 translate russian petite_harem_event_04_sex_fuck_e8d019fe:
     "Но мучить меня слишком долго она, похоже, не хочет."
-
-# dlc_fafow/ch/harems/petite/events.rpy:2540
-translate russian petite_harem_event_04_sex_fuck_0b804e19:
-    "Она начинает давить сильнее, вжимая в себя мой член ещё настойчивее, чем прежде."
 
 # dlc_fafow/ch/harems/petite/events.rpy:2541
 translate russian petite_harem_event_04_sex_fuck_dac93333:
@@ -6572,10 +6548,6 @@ translate russian anna_emma_kat_propose_male_817a45c0_1:
 translate russian anna_emma_kat_propose_male_590f8ea7_2:
     "Анна с торжествующим видом кивает."
 
-# dlc_fafow/ch/harems/petite/events.rpy:2927
-translate russian anna_emma_kat_propose_male_905b59fc:
-    "А Эмма смущённо отводит взгляд."
-
 # dlc_fafow/ch/harems/petite/events.rpy:2928
 translate russian anna_emma_kat_propose_male_9f0769cb:
     emma.say "Если бы в этих отношениях нас было только двое или трое, [hero.name]."
@@ -6803,10 +6775,6 @@ translate russian anna_emma_kat_propose_male_817a45c0_2:
 # dlc_fafow/ch/harems/petite/events.rpy:3023
 translate russian anna_emma_kat_propose_male_79346c6d:
     "Эмма с торжествующим видом кивает."
-
-# dlc_fafow/ch/harems/petite/events.rpy:3024
-translate russian anna_emma_kat_propose_male_f9e03f9f:
-    "А Анна смущённо отводит взгляд."
 
 # dlc_fafow/ch/harems/petite/events.rpy:3026
 translate russian anna_emma_kat_propose_male_4359ac23:
@@ -8676,10 +8644,6 @@ translate russian emma_kat_propose_male_8201b810:
 translate russian emma_kat_propose_male_84430f54:
     emma.say "Но мы никак не можем согласиться."
 
-# dlc_fafow/ch/harems/petite/events.rpy:3849
-translate russian emma_kat_propose_male_8cac0f2f:
-    emma.say "Я ни за что не выйду за тебя!"
-
 # dlc_fafow/ch/harems/petite/events.rpy:3851
 translate russian emma_kat_propose_male_c3b85d7f:
     "Ощущение такое, будто мне дали пощёчину."
@@ -9804,10 +9768,6 @@ translate russian petite_poly_kat_01_27e1f148:
 translate russian petite_poly_kat_01_874f9a65:
     kat.say "Ладно. Значит, так."
 
-# dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:279
-translate russian petite_poly_kat_01_ba5c9144:
-    kat.say "Я не говорю «да». Я говорю, что хочу с ними познакомиться. Проверка состава. Мне надо знать, с кем я пойду в пати."
-
 # dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:283
 translate russian petite_poly_kat_01_d4b220bf:
     mike.say "Договорились. Ты знакомишься с ними, они с тобой, и никто никому не врёт."
@@ -9820,10 +9780,6 @@ translate russian petite_poly_kat_01_c1e6d2b3:
 translate russian petite_poly_kat_01_3ee391fb:
     mike.say "Кэт, все выше тебя."
 
-# dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:289
-translate russian petite_poly_kat_01_ecaa1d26:
-    kat.say "Грубо. Точно, но грубо."
-
 # dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:294
 translate russian petite_poly_kat_01_d61382a4:
     mike.say "Забудь. Я слишком многого прошу."
@@ -9832,17 +9788,9 @@ translate russian petite_poly_kat_01_d61382a4:
 translate russian petite_poly_kat_01_328f06bc:
     kat.say "Ага. Может быть."
 
-# dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:297
-translate russian petite_poly_kat_01_b0e251b9:
-    kat.say "Но спасибо за честность. Достижение разблокировано, наверное."
-
 # dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:306
 translate russian petite_poly_anna_01_3d02a37b:
     "Едва я заказываю выпивку в «Винчестере», как рядом возникает Кэт и мусолит газировку с таким видом, будто та задолжала ей денег."
-
-# dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:308
-translate russian petite_poly_anna_01_8fb45526:
-    kat.say "Проверка состава. Она здесь. Розовые волосы, на три часа."
 
 # dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:310
 translate russian petite_poly_anna_01_5986887c:
@@ -10092,10 +10040,6 @@ translate russian petite_poly_emma_01_b977f41b:
 translate russian petite_poly_emma_01_35866cbf:
     emma.say "Хорошо. Я бы... я бы хотела познакомиться с Анной. По-настоящему."
 
-# dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:468
-translate russian petite_poly_emma_01_f1452e5e:
-    kat.say "Сбор отряда. Скоро. Я организую."
-
 # dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:470
 translate russian petite_poly_emma_01_3fd83275:
     mike.say "Ты не лидер отряда."
@@ -10231,10 +10175,6 @@ translate russian petite_poly_all_846ff56f:
 # dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:561
 translate russian petite_poly_all_9095015a:
     "Кэт хватает меня за левую руку. Анна за правую. Эмма, помедлив секунду, берётся за мой рукав."
-
-# dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:563
-translate russian petite_poly_all_873ff615:
-    kat.say "Итак. Отряд укомплектован."
 
 # dlc_fafow/ch/harems/petite/petite_harem_poly.rpy:572
 translate russian petite_kiss_menu_a2bd2d9b:

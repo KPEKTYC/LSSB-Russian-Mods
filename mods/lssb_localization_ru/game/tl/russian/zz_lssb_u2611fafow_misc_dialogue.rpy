@@ -584,18 +584,6 @@ translate russian alexis_date_amusement_park_male_4d75796e:
 translate russian alexis_date_amusement_park_male_2eeda2a2:
     mike.say "Хотя бы один аттракцион, [alexis.callname]. Не понравится — уходим."
 
-# dlc_fafow/ch/alexis/date.rpy:58
-translate russian alexis_date_amusement_park_male_b4d80057:
-    alexis.say "И ничего, что крутится. Не хочу, чтобы меня стошнило на глазах у очереди детей."
-
-# dlc_fafow/ch/alexis/date.rpy:60
-translate russian alexis_date_amusement_park_male_9b99010c:
-    alexis.say "И платишь за всё ты, включая моё терпение."
-
-# dlc_fafow/ch/alexis/date.rpy:62
-translate russian alexis_date_amusement_park_male_ed296097:
-    alexis.say "И ты всё время держишь меня за руку. Это второе условие."
-
 # dlc_fafow/ch/alexis/date.rpy:68
 translate russian alexis_date_ferris_wheel_male_4d2bcd07:
     "План такой: сначала колесо обозрения, медленно и романтично, и наверху она в меня влюбляется. Мёртвые петли потом."
@@ -696,10 +684,6 @@ translate russian alexis_date_love_boat_male_73846460:
 translate russian alexis_date_love_boat_male_f4d3a9dc:
     "Я притягиваю её к себе, пока она не успела решить, стоит ли, и обнимаю."
 
-# dlc_fafow/ch/alexis/date.rpy:243
-translate russian alexis_date_love_boat_male_64010744:
-    alexis.say "Десять минут посидеть в темноте. Вот какие аттракционы мне теперь по душе."
-
 # dlc_fafow/ch/alexis/date.rpy:250
 translate russian alexis_date_hedge_maze_male_1bac986b:
     mike.say "Зелёный лабиринт! Это как аттракцион, только для мозгов! А я отлично прохожу лабиринты. В детстве прошёл кучу. На бумаге."
@@ -723,10 +707,6 @@ translate russian alexis_date_hedge_maze_male_4a438fd3:
 # dlc_fafow/ch/alexis/date.rpy:279
 translate russian alexis_date_hedge_maze_male_f65f7018:
     mike.say "Я не заблудился. Я выбрал живописный маршрут."
-
-# dlc_fafow/ch/alexis/date.rpy:289
-translate russian alexis_date_hedge_maze_male_a844aec6:
-    alexis.say "В следующий раз я сразу иду первой."
 
 # dlc_fafow/ch/alexis/date.rpy:291
 translate russian alexis_date_hedge_maze_male_bf7931db:
@@ -763,10 +743,6 @@ translate russian alexis_date_amusement_ice_cream_male_65057b91:
 # dlc_fafow/ch/alexis/date.rpy:324
 translate russian alexis_date_amusement_ice_cream_male_cfd33e28:
     mike.say "Я имел в виду мороженое."
-
-# dlc_fafow/ch/alexis/date.rpy:340
-translate russian alexis_date_amusement_ice_cream_male_ccd22de4:
-    alexis.say "Ребёнок требует мороженого с той самой минуты, как мы сюда пришли. Не спрашивай, откуда я знаю."
 
 # dlc_fafow/ch/alexis/date.rpy:346
 translate russian alexis_date_amusement_ice_cream_male_c9703186:
@@ -1163,10 +1139,6 @@ translate russian amy_come_on_sex_cemetery_male_go_e28dfa41:
 # dlc_fafow/ch/amy/come_on.rpy:1023
 translate russian amy_come_on_sex_cemetery_male_go_1a60836b:
     amy.say "Если тут кто-то похоронен, извини, но мне не жаль."
-
-# dlc_fafow/ch/amy/come_on.rpy:1032
-translate russian amy_come_on_sex_cemetery_male_go_4e6a3225:
-    amy.say "Быстрее. Пожалуйста."
 
 # dlc_fafow/ch/amy/come_on.rpy:1038
 translate russian amy_come_on_sex_cemetery_male_go_c9379ab1:
@@ -2148,10 +2120,6 @@ translate russian anna_date_ferris_wheel_male_f8bf1b83:
 translate russian anna_date_ferris_wheel_male_7555b23a:
     mike.say "Значит, высота."
 
-# dlc_fafow/ch/anna/date.rpy:95
-translate russian anna_date_ferris_wheel_male_3416f0c2:
-    anna.say "Или малыш. Наверное, это всё малыш."
-
 # dlc_fafow/ch/anna/date.rpy:102
 translate russian anna_date_ferris_wheel_male_a33e8d22:
     "Вот тебе и поцелуй на самом верху."
@@ -2228,14 +2196,6 @@ translate russian anna_date_love_boat_male_d6c4d09a:
 translate russian anna_date_love_boat_male_31b4ee89:
     mike.say "Вид у тебя скучающий, [anna.callname]."
 
-# dlc_fafow/ch/anna/date.rpy:233
-translate russian anna_date_love_boat_male_11501e1a:
-    anna.say "В следующий раз не ограничивайся поцелуями. Там ты мог сделать со мной всё, что захочешь."
-
-# dlc_fafow/ch/anna/date.rpy:235
-translate russian anna_date_love_boat_male_4d708e97:
-    anna.say "Хотя целоваться с тобой было лучше всего. Само собой."
-
 # dlc_fafow/ch/anna/date.rpy:242
 translate russian anna_date_hedge_maze_male_bfd0a1a9:
     mike.say "Лабиринт! Давай заблудимся! Вместе! В лабиринте!"
@@ -2279,10 +2239,6 @@ translate russian anna_date_amusement_ice_cream_male_818105ec:
 # dlc_fafow/ch/anna/date.rpy:314
 translate russian anna_date_amusement_ice_cream_male_5b322e30:
     mike.say "Помедленнее, [anna.callname], а то..."
-
-# dlc_fafow/ch/anna/date.rpy:321
-translate russian anna_date_amusement_ice_cream_male_92271d58:
-    anna.say "Оно того стоило. Малыш согласен."
 
 # dlc_fafow/ch/harems/band/band_sessions.rpy:3
 translate russian amy_asked_to_studio_5521c742:
@@ -3552,10 +3508,6 @@ translate russian petite_harem_event_03_adb96106:
 translate russian petite_harem_event_03_refused_5342be67:
     anna.say "Я хотела сказать «да»! У меня даже целая речь была заготовлена."
 
-# dlc_fafow/ch/harems/petite/events.rpy:1037
-translate russian petite_harem_event_03_refused_22c0bd6d:
-    anna.say "Но не могу, [hero.name]. Пока нет."
-
 # dlc_fafow/ch/harems/petite/events.rpy:1040
 translate russian petite_harem_event_03_refused_d04ddf6c:
     emma.say "Я п-подумала. Очень долго думала. Ответ всё равно «нет»."
@@ -3584,21 +3536,9 @@ translate russian petite_harem_event_03_refused_ca2c1b8d:
 translate russian petite_harem_event_03_refused_afdd6fe3:
     "Секунду все молчат, и я вижу, как это отражается на лицах всех троих."
 
-# dlc_fafow/ch/harems/petite/events.rpy:1061
-translate russian petite_harem_event_03_refused_cee0c848:
-    anna.say "Я не могу, [hero.name]. Прости."
-
 # dlc_fafow/ch/harems/petite/events.rpy:1062
 translate russian petite_harem_event_03_refused_ded3efaa:
     anna.say "Я хочу этого, хочу всего этого, но не могу, когда смотрят мои подруги."
-
-# dlc_fafow/ch/harems/petite/events.rpy:1064
-translate russian petite_harem_event_03_refused_91f8ac13:
-    anna.say "А теперь в центре всего этого ещё и ребёнок. Я не могу его делить."
-
-# dlc_fafow/ch/harems/petite/events.rpy:1066
-translate russian petite_harem_event_03_refused_925af9ad:
-    anna.say "Если ты прикажешь, я попробую. Но я не хочу, чтобы ты приказывал."
 
 # dlc_fafow/ch/harems/petite/events.rpy:1069
 translate russian petite_harem_event_03_refused_3bdae9c9:
@@ -3655,10 +3595,6 @@ translate russian petite_harem_event_03_refused_36698f71:
 # dlc_fafow/ch/harems/petite/events.rpy:1096
 translate russian petite_harem_event_03_refused_f2360289:
     mike.say "Никому из вас не нужно отвечать прямо сейчас. Я буду рядом."
-
-# dlc_fafow/ch/harems/petite/events.rpy:1098
-translate russian petite_harem_event_03_refused_56ada9ca:
-    anna.say "Ну да. Уж постарайся."
 
 # dlc_fafow/ch/harems/petite/events.rpy:1103
 translate russian petite_harem_event_03_refused_bbb38617:
@@ -4043,10 +3979,6 @@ translate russian kat_love_1_male_38a720d1:
 # dlc_fafow/ch/kat/chat.rpy:609
 translate russian kat_desire_0_female_3d8c603e:
     kat.say "После того, что случилось в зале игровых автоматов..."
-
-# dlc_fafow/ch/kat/come_on.rpy:57
-translate russian kat_come_on_sex_male_88038f3c:
-    kat.say "Я устала всё время играть в видеоигры, [hero.name]."
 
 # dlc_fafow/ch/kat/come_on.rpy:58
 translate russian kat_come_on_sex_male_4b270303:
@@ -4852,49 +4784,13 @@ translate russian kat_male_ending_c6a52540_1:
 translate russian kat_male_ending_ac52a3c2_1:
     kat.say "Сейчас глупо в этом признаваться, но вот настолько я была заносчивой и по уши влюблённой в себя."
 
-# dlc_fafow/ch/kat/events.rpy:3333
-translate russian kat_male_ending_f8ae171b:
-    kat.say "В итоге он не просто смирился. Он надел свиную маску и вышел со мной в эфир."
-
-# dlc_fafow/ch/kat/events.rpy:3334
-translate russian kat_male_ending_3ff9e113:
-    kat.say "Мистер Свин до сих пор мой самый востребованный гость. Нет, он не вернётся."
-
 # dlc_fafow/ch/kat/events.rpy:3336
 translate russian kat_male_ending_38a220ec:
     kat.say "Один раз мы из-за этого жутко поругались, когда я, не сказав ему, позвала к себе на стрим парня в свиной маске."
 
-# dlc_fafow/ch/kat/events.rpy:3337
-translate russian kat_male_ending_011c37cb:
-    kat.say "Я говорила, что ему нужен контроль. Он говорил, что дело в доверии. Мы оба были отчасти правы."
-
 # dlc_fafow/ch/kat/events.rpy:3339
 translate russian kat_male_ending_fa325eab:
     kat.say "Видео с тем парнем в свиной маске он тоже видел. Ему показал [jack.name], а он ни слова мне об этом не сказал."
-
-# dlc_fafow/ch/kat/events.rpy:3340
-translate russian kat_male_ending_e6677540:
-    kat.say "Я узнала об этом гораздо позже. До сих пор не понимаю, как он умудрялся и бровью не повести."
-
-# dlc_fafow/ch/kat/events.rpy:3365
-translate russian kat_male_ending_6b5d824d:
-    kat.say "Однажды я наорала на него, что не собираюсь согласовывать с ним всё, что делаю. Теперь я согласовываю с ним всё."
-
-# dlc_fafow/ch/kat/events.rpy:3366
-translate russian kat_male_ending_7c9c8959:
-    kat.say "Стрим заканчивается, когда [heroname] говорит, что он заканчивается. Чат думает, что у меня расписание."
-
-# dlc_fafow/ch/kat/events.rpy:3367
-translate russian kat_male_ending_674fe115:
-    kat.say "Потом я выхожу из сети, иду к нему и спрашиваю, что я заслужила сегодня. Сколько я получу, решает он."
-
-# dlc_fafow/ch/kat/events.rpy:3368
-translate russian kat_male_ending_5e1d57d0:
-    kat.say "Я по-прежнему лучший игрок в этом доме. Просто джойстик держит он."
-
-# dlc_fafow/ch/kat/events.rpy:3370
-translate russian kat_male_ending_0e57ea61:
-    kat.say "И да, чат, это ошейник. Нет, спрашивать, кто держит поводок, нельзя."
 
 # dlc_fafow/ch/kat/events.rpy:3387
 translate russian kat_kink_01_e47640a0:
@@ -4992,17 +4888,9 @@ translate russian kat_frustration_strong_male_bdc94e14:
 translate russian kat_frustration_strong_male_dd2458c7:
     "Её щёки розовеют, а взгляд никак не поднимается выше моих губ."
 
-# dlc_fafow/ch/kat/frustration_cues.rpy:25
-translate russian kat_frustration_strong_male_236da56e:
-    kat.say "Не... говори ничего. Я просто устала. Заткнись."
-
 # dlc_fafow/ch/kat/frustration_cues.rpy:33
 translate russian kat_frustration_desperate_male_7f157d9f:
     "Кэт хватает меня за руку и крепко сжимает, лицо у неё пунцовое."
-
-# dlc_fafow/ch/kat/frustration_cues.rpy:35
-translate russian kat_frustration_desperate_male_7a264663:
-    kat.say "Так, я беру тайм-аут. Мой мозг всю неделю лагает, и это твоя вина. Исправляй."
 
 # dlc_fafow/ch/kat/frustration_cues.rpy:39
 translate russian kat_frustration_desperate_male_db761e2b:
@@ -5024,10 +4912,6 @@ translate russian kat_frustration_mild_female_1c2836b7:
 translate russian kat_frustration_strong_female_4a5991c2:
     "Кэт медленно оглядывает меня, а потом делает вид, что просто оценивала мой наряд."
 
-# dlc_fafow/ch/kat/frustration_cues.rpy:60
-translate russian kat_frustration_strong_female_5378c942:
-    kat.say "Неплохо. В смысле... ты ничего. Пофиг."
-
 # dlc_fafow/ch/kat/frustration_cues.rpy:64
 translate russian kat_frustration_strong_female_995f8a96:
     "Она обнимает меня при встрече и не сразу отпускает, уткнувшись лицом мне в плечо."
@@ -5047,10 +4931,6 @@ translate russian kat_frustration_desperate_female_4059c575:
 # dlc_fafow/ch/kat/frustration_cues.rpy:80
 translate russian kat_frustration_desperate_female_87ed780a:
     "Она прижимается ко мне с дерзкой ухмылкой, и её трясёт."
-
-# dlc_fafow/ch/kat/frustration_cues.rpy:82
-translate russian kat_frustration_desperate_female_9016ed36:
-    kat.say "Выбирай комнату, [hero.name]. Любую. Вперёд."
 
 # dlc_fafow/ch/kat/fuck.rpy:58
 translate russian kat_hottub_sex_male_e8bd5c70:
@@ -5100,10 +4980,6 @@ translate russian kat_fuck_arcade_go_f815819a:
 translate russian kat_fuck_arcade_go_b03b7193:
     "Потом, в последний раз оглянувшись через плечо, я готовлюсь к делу."
 
-# dlc_fafow/ch/kat/fuck.rpy:2482
-translate russian kat_fuck_arcade_go_526ae114:
-    kat.say "Скорее, господин, пока тут кто-нибудь не зареспаунился..."
-
 # dlc_fafow/ch/kat/fuck.rpy:2483
 translate russian kat_fuck_arcade_go_7bd263b0:
     kat.say "Возьми меня прямо у автомата. Мне плевать, кто увидит."
@@ -5111,10 +4987,6 @@ translate russian kat_fuck_arcade_go_7bd263b0:
 # dlc_fafow/ch/kat/fuck.rpy:2485
 translate russian kat_fuck_arcade_go_04670fc0:
     kat.say "Давай, [hero.name], давай прямо сейчас..."
-
-# dlc_fafow/ch/kat/fuck.rpy:2486
-translate russian kat_fuck_arcade_go_bc7f4ddf:
-    kat.say "Скажи, что я твой грязный маленький рекорд."
 
 # dlc_fafow/ch/kat/fuck.rpy:2488
 translate russian kat_fuck_arcade_go_8b5cf83c:
@@ -5124,10 +4996,6 @@ translate russian kat_fuck_arcade_go_8b5cf83c:
 translate russian kat_fuck_arcade_go_e9bc0c8d:
     kat.say "Только с тобой, [hero.name]. Только с тобой, и ни с кем больше."
 
-# dlc_fafow/ch/kat/fuck.rpy:2491
-translate russian kat_fuck_arcade_go_d9f98496:
-    kat.say "Чего ждёшь, катсцену с ачивкой?"
-
 # dlc_fafow/ch/kat/fuck.rpy:2492
 translate russian kat_fuck_arcade_go_0c64d422:
     kat.say "Бросай уже монетку и жми «Старт»!"
@@ -5135,10 +5003,6 @@ translate russian kat_fuck_arcade_go_0c64d422:
 # dlc_fafow/ch/kat/fuck.rpy:2494
 translate russian kat_fuck_arcade_go_52eb447c:
     "Она склонилась над автоматом, и округлый живот низко и тяжело свисает."
-
-# dlc_fafow/ch/kat/fuck.rpy:2495
-translate russian kat_fuck_arcade_go_f6160e29:
-    kat.say "Осторожнее с животом, балбес... это секрет для двух игроков, а не для трёх."
 
 # dlc_fafow/ch/kat/fuck.rpy:2498
 translate russian kat_fuck_arcade_go_b01a0a0d:
@@ -6504,10 +6368,6 @@ translate russian kat_fuck_beach_go_38f59027:
 translate russian kat_fuck_beach_go_1541a8b2:
     kat.say "Здесь, под солнцем, с тобой... это идеально, знаешь?"
 
-# dlc_fafow/ch/kat/fuck.rpy:3396
-translate russian kat_fuck_beach_go_d13684ef:
-    kat.say "Живее, [hero.name]. Это тебе не игра с открытым миром, хватит исследовать."
-
 # dlc_fafow/ch/kat/fuck.rpy:3399
 translate russian kat_fuck_beach_go_db1ccc6e:
     "Когда она растягивается на песке, лунный свет очерчивает её округлившийся живот."
@@ -6515,10 +6375,6 @@ translate russian kat_fuck_beach_go_db1ccc6e:
 # dlc_fafow/ch/kat/fuck.rpy:3401
 translate russian kat_fuck_beach_go_6b33ff0c:
     "Когда она растягивается на песке, солнце очерчивает её округлившийся живот."
-
-# dlc_fafow/ch/kat/fuck.rpy:3402
-translate russian kat_fuck_beach_go_5020931b:
-    kat.say "Осторожнее с животиком, ладно? Третий игрок там ещё грузится."
 
 # dlc_fafow/ch/kat/fuck.rpy:3405
 translate russian kat_fuck_beach_go_a4498e9d:
@@ -6715,10 +6571,6 @@ translate russian kat_fuck_beach_go_08ef4250:
 # dlc_fafow/ch/kat/fuck.rpy:3476
 translate russian kat_fuck_beach_go_6126c090:
     "Она говорит это так громко, что слышно на ближайшем полотенце, а потом косится туда — проверить, услышал ли кто."
-
-# dlc_fafow/ch/kat/fuck.rpy:3477
-translate russian kat_fuck_beach_go_54fed305:
-    kat.say "Никто не слышал. Всё равно засчитано."
 
 # dlc_fafow/ch/kat/fuck.rpy:3478
 translate russian kat_fuck_beach_go_4a029597:
@@ -7128,134 +6980,6 @@ translate russian kat_fuck_beach_go_3063a1e1:
 translate russian kat_give_valentine_male_d3459c37:
     kat.say "С Днём святого Валентина, [hero.name]..."
 
-# dlc_fafow/ch/kat/office_arcade.rpy:40
-translate russian kat_office_arcade_6f4dcffe:
-    "Пять заседаний совета директоров, и все пять — провал."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:41
-translate russian kat_office_arcade_161c95d2:
-    "Дивиденды на нуле, а совет директоров уже разговаривает со мной медленно и по слогам."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:43
-translate russian kat_office_arcade_df482b1a:
-    "Так что я притащил в зал игровых автоматов целый столбик четвертаков и называю это стратегическим совещанием."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:45
-translate russian kat_office_arcade_93e9322e:
-    "Так что телефон выключен, карман полон четвертаков, а совет подождёт."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:47
-translate russian kat_office_arcade_94123b71:
-    "Так что я поступил, как поступил бы любой ответственный генеральный директор: спрятался в зале игровых автоматов."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:51
-translate russian kat_office_arcade_a64d6828:
-    kat.say "Классный костюмчик."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:52
-translate russian kat_office_arcade_f188e2e2:
-    kat.say "Потерялся?"
-
-# dlc_fafow/ch/kat/office_arcade.rpy:55
-translate russian kat_office_arcade_b2a382bf:
-    mike.say "Я? Нет! То есть да, но не, ну, в географическом смысле."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:57
-translate russian kat_office_arcade_9076f6b3:
-    mike.say "Пятый раз за месяц."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:59
-translate russian kat_office_arcade_6f109b27:
-    mike.say "Смотря кого спросить."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:61
-translate russian kat_office_arcade_9d9c0459:
-    kat.say "Круто. Кидай монетку, Костюмчик. Мне нужно кого-нибудь отделать."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:63
-translate russian kat_office_arcade_67fee511:
-    "Первый раунд длится сорок секунд."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:65
-translate russian kat_office_arcade_e90cb79b:
-    kat.say "Так, это было печально."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:66
-translate russian kat_office_arcade_d9927ac0:
-    kat.say "Ты же в курсе, что джойстик надо держать в руке, да?"
-
-# dlc_fafow/ch/kat/office_arcade.rpy:68
-translate russian kat_office_arcade_84b566e7:
-    "Второй раунд ещё короче."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:70
-translate russian kat_office_arcade_5b8634cf:
-    "К шестому она уже даже не смотрит на экран."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:72
-translate russian kat_office_arcade_a6e9d152:
-    kat.say "Я видела NPC, в которых боевого духа и то больше."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:74
-translate russian kat_office_arcade_8675fc1d:
-    "У меня остаётся последняя монетка, когда большой палец соскальзывает и происходит такое, чего я не повторил бы и за миллион долларов."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:77
-translate russian kat_office_arcade_e495efac:
-    "Голова её персонажа слетает в фонтане пикселей."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:79
-translate russian kat_office_arcade_abf3511b:
-    kat.say "Нет. Не может быть."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:81
-translate russian kat_office_arcade_7fff5ec9:
-    kat.say "Это чистая случайность, нубяра!"
-
-# dlc_fafow/ch/kat/office_arcade.rpy:86
-translate russian kat_office_arcade_52f70a00:
-    mike.say "Ха! Да! Непобедимый! Начиная с этой секунды!"
-
-# dlc_fafow/ch/kat/office_arcade.rpy:88
-translate russian kat_office_arcade_63a454db:
-    mike.say "Одно поражение. Привыкай."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:90
-translate russian kat_office_arcade_3c8b28b0:
-    mike.say "Победа есть победа. Ну и кто теперь нуб?"
-
-# dlc_fafow/ch/kat/office_arcade.rpy:92
-translate russian kat_office_arcade_3e3635b4:
-    kat.say "О, в следующий раз тебе конец."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:100
-translate russian kat_office_arcade_1f2a4932:
-    mike.say "Понятия не имею, что я сделал. Кажется, я потянул большой палец."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:102
-translate russian kat_office_arcade_0d47594f:
-    mike.say "Чистое везение. Ты играешь лучше меня, и сама это знаешь."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:104
-translate russian kat_office_arcade_b1c7fbbf:
-    mike.say "Чистая случайность. Даже не скажу, что я там нажал."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:106
-translate russian kat_office_arcade_fc85b62a:
-    kat.say "Хм."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:108
-translate russian kat_office_arcade_99b89568:
-    kat.say "Знаешь что... а ты и сам ничего."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:112
-translate russian kat_office_arcade_363df30d:
-    kat.say "Я [kat.name]."
-
-# dlc_fafow/ch/kat/office_arcade.rpy:114
-translate russian kat_office_arcade_ef6ef52e:
-    kat.say "Запомни, Костюмчик. Этому имени ты будешь проигрывать снова и снова."
-
 # dlc_fafow/ch/kat/reactions.rpy:194
 translate russian kat_offer_a_drink_male_c999662a:
     "[kat.name] вскидывает бровь."
@@ -7272,37 +6996,9 @@ translate russian kat_offer_a_drink_male_661dd26c:
 translate russian kat_offer_a_drink_male_9c26689b:
     mike.say "Эм... точно. Прости!"
 
-# dlc_fafow/ch/kat/reactions.rpy:1042
-translate russian kat_act_backout_male_b79beee8:
-    kat.say "Ого. Да, знаю, я на это соглашалась."
-
 # dlc_fafow/ch/kat/reactions.rpy:1043
 translate russian kat_act_backout_male_aa85dd7c:
     kat.say "Но мне кажется, у нас сейчас не тот момент, [hero.name]. Не после всего, что было в последнее время."
-
-# dlc_fafow/ch/kat/reactions.rpy:1045
-translate russian kat_act_backout_male_10e5b2a9:
-    kat.say "Я говорила, что сделаю это, знаю."
-
-# dlc_fafow/ch/kat/reactions.rpy:1046
-translate russian kat_act_backout_male_b4bfb8da:
-    kat.say "Просто у меня уже нет настроения. Не сегодня, ладно?"
-
-# dlc_fafow/ch/kat/reactions.rpy:1048
-translate russian kat_act_backout_male_b7b146d3:
-    kat.say "Я говорила, что мне нравится, когда ты ведёшь..."
-
-# dlc_fafow/ch/kat/reactions.rpy:1049
-translate russian kat_act_backout_male_55c4c44f:
-    kat.say "Но только не так и не сегодня. Командовать мной сегодня ты ещё не разблокировал."
-
-# dlc_fafow/ch/kat/reactions.rpy:1051
-translate russian kat_act_backout_male_f70be743:
-    kat.say "Я говорила, что тут сама возьму джойстик."
-
-# dlc_fafow/ch/kat/reactions.rpy:1052
-translate russian kat_act_backout_male_d4f1ea79:
-    kat.say "Но сегодня мне не хочется тащить команду, [hero.name]. Просто... не сегодня, ладно?"
 
 # dlc_fafow/ch/kat/talk.rpy:33
 translate russian kat_talk_love_male_644453e2:
@@ -7432,10 +7128,6 @@ translate russian kat_talk_work_male_6811857b:
 translate russian kat_talk_work_male_4a30f50d:
     kat.say "Плевать. Для меня это настоящая работа."
 
-# dlc_fafow/ch/kat/talk.rpy:1446
-translate russian kat_talk_work_male_241a85e4:
-    kat.say "Чат всё спрашивает, когда будет стрим с объявлением о ребёнке. Никогда, чат. Никогда."
-
 # dlc_fafow/ch/kat/talk.rpy:1449
 translate russian kat_talk_work_male_645344ea:
     kat.say "А если захочешь, чтобы я застримила что-нибудь особенное... просто скажи, [hero.name]."
@@ -7452,17 +7144,9 @@ translate russian kat_talk_dreams_male_20d1dae5:
 translate russian kat_talk_dreams_male_1a049f10:
     mike.say "О чём ты мечтаешь, [kat.callname]?"
 
-# dlc_fafow/ch/kat/talk.rpy:1465
-translate russian kat_talk_dreams_male_1a049f10_1:
-    mike.say "О чём ты мечтаешь, [kat.callname]?"
-
 # dlc_fafow/ch/kat/talk.rpy:1467
 translate russian kat_talk_dreams_male_25ad69f0:
     kat.say "О про-лиге. Командная футболка с моим ником на спине, и целый стадион его скандирует."
-
-# dlc_fafow/ch/kat/talk.rpy:1468
-translate russian kat_talk_dreams_male_214aac5b:
-    kat.say "А по ночам мне снятся в основном экраны загрузки, которые никак не загрузятся. Спасибо, мозг."
 
 # dlc_fafow/ch/kat/talk.rpy:1471
 translate russian kat_talk_dreams_male_be632c63:
@@ -7471,10 +7155,6 @@ translate russian kat_talk_dreams_male_be632c63:
 # dlc_fafow/ch/kat/talk.rpy:1475
 translate russian kat_talk_dreams_male_8769f68f:
     kat.say "А иногда снится такая дурацкая штука, где мы живём вместе и дерёмся за удобное кресло."
-
-# dlc_fafow/ch/kat/talk.rpy:1477
-translate russian kat_talk_dreams_male_c1656ade:
-    kat.say "Побеждаю я. Очевидно."
 
 # dlc_fafow/ch/kat/talk.rpy:1488
 translate russian kat_talk_games_male_8513af3f:
@@ -7531,10 +7211,6 @@ translate russian kat_talk_games_male_84735e20:
 # dlc_fafow/ch/kat/talk.rpy:1534
 translate russian kat_talk_games_male_071bed16:
     kat.say "Фу. Забудь. Пойду поиграю с теми, кто не отстой."
-
-# dlc_fafow/ch/kat/talk.rpy:1537
-translate russian kat_talk_games_male_3c5a9baf:
-    kat.say "Можешь быть первым игроком, [hero.name]. Ты всегда первый."
 
 # dlc_fafow/ch/kat/talk.rpy:1545
 translate russian kat_talk_work_female_d120b975:
@@ -7604,10 +7280,6 @@ translate russian kat_talk_work_female_3443d8f3:
 translate russian kat_talk_work_female_0728b6fc:
     kat.say "Хм. Ладно. Такого я не ожидала."
 
-# dlc_fafow/ch/kat/talk.rpy:1601
-translate russian kat_talk_dreams_female_c901324f:
-    bree.say "О чём ты мечтаешь, [kat.callname]? По-крупному, в смысле. По жизни."
-
 # dlc_fafow/ch/kat/talk.rpy:1603
 translate russian kat_talk_dreams_female_a9570bce:
     bree.say "Геймерская проверка снов, [kat.callname]. Тебе когда-нибудь снилось, что ты застряла в игре?"
@@ -7639,10 +7311,6 @@ translate russian kat_talk_games_female_46ca20dd:
 # dlc_fafow/ch/kat/talk.rpy:1625
 translate russian kat_talk_games_female_a6cafbc4:
     bree.say "Давай сыграем, [kat.callname]. Победитель выбирает, что снимет проигравший."
-
-# dlc_fafow/ch/kat/talk.rpy:1627
-translate russian kat_talk_games_female_66a98505:
-    kat.say "Ты? Против меня? О, будет весело. Мне."
 
 # dlc_fafow/ch/kat/talk.rpy:1632
 translate russian kat_talk_games_female_3f4a632c:
@@ -7983,10 +7651,6 @@ translate russian reona_come_on_sex_male_035f324a:
 # dlc_fafow/ch/reona/come_on.rpy:66
 translate russian reona_come_on_sex_male_fa2ce3c1:
     reona.say "Но и возвращать ничего не собираюсь."
-
-# dlc_fafow/ch/reona/come_on.rpy:68
-translate russian reona_come_on_sex_male_6ee3c005:
-    reona.say "О. Привет! Легко вошёл. Легко — это хорошо. Легко — это весело."
 
 # dlc_fafow/ch/reona/come_on.rpy:69
 translate russian reona_come_on_sex_male_54ea7abc:
@@ -8416,14 +8080,6 @@ translate russian reona_male_ending_8a6fb927:
 translate russian reona_male_ending_3847a66a:
     "Вдруг [jack.name] выберет именно этот момент, чтобы рассказать всем собравшимся о ночи, которую мы провели втроём."
 
-# dlc_fafow/ch/reona/events.rpy:9003
-translate russian reona_male_ending_6013eaf5:
-    reona.say "Знаешь, что самое классное, [hero.name]? Я всё ещё твоя сучка. Для этого священник нам не понадобился."
-
-# dlc_fafow/ch/reona/events.rpy:9004
-translate russian reona_male_ending_98cb25a6:
-    reona.say "Твоя, пользуйся каждый день, пока один из нас не откинется. Я даже не шучу."
-
 # dlc_fafow/ch/reona/events.rpy:9093
 translate russian reona_male_ending_2f6484ce:
     reona.say "[jack.name] подтвердит. Хотя нет, не спрашивай его, он до сих пор краснеет."
@@ -8436,14 +8092,6 @@ translate russian reona_male_ending_91a381a8:
 translate russian reona_male_ending_90be2b6f:
     reona.say "Он приходит домой и рассказывает мне про них всё, и это круче любого сериала."
 
-# dlc_fafow/ch/reona/events.rpy:9100
-translate russian reona_male_ending_7ab57365:
-    reona.say "Ладно, одного правильного — и ещё всех, кого мне захочется. Он ни разу не попросил для себя того же, и это самое милое и самое странное в нём."
-
-# dlc_fafow/ch/reona/events.rpy:9102
-translate russian reona_male_ending_dc4f6941:
-    reona.say "Ладно, одного правильного — и ещё того, кто подвернётся в пятницу. Мы оба развлекаемся и оба возвращаемся домой."
-
 # dlc_fafow/ch/reona/events.rpy:9104
 translate russian reona_male_ending_f15fa86f:
     reona.say "Только его и больше никого. Не думала, что я на такое способна, а это оказалось просто отпад."
@@ -8451,18 +8099,6 @@ translate russian reona_male_ending_f15fa86f:
 # dlc_fafow/ch/reona/events.rpy:9134
 translate russian reona_male_ending_cb69de12:
     reona.say "Однажды я заявила ему, что я ему не принадлежу, и рассмеялась прямо в лицо. Так вот..."
-
-# dlc_fafow/ch/reona/events.rpy:9135
-translate russian reona_male_ending_6ee35585:
-    reona.say "У входной двери на крючке висит ошейник. Когда [heroname] приходит домой, я приношу его в зубах и встаю на колени, чтобы он его застегнул."
-
-# dlc_fafow/ch/reona/events.rpy:9137
-translate russian reona_male_ending_2562e8d7:
-    reona.say "Днём жена, ночью его сучка. Лучшая оценка в моей жизни!"
-
-# dlc_fafow/ch/reona/events.rpy:9139
-translate russian reona_male_ending_d86709da:
-    reona.say "И да, дома я до сих пор ношу его ошейник. Он подходит ко всему."
 
 # dlc_fafow/ch/reona/events.rpy:9176
 translate russian reona_redemption_ending_12faa22a:
@@ -8484,37 +8120,9 @@ translate russian reona_redemption_ending_79d6c138:
 translate russian reona_redemption_ending_e23eecfb:
     "Ошейник по-прежнему на ней. Она многое оставила в прошлом, но его сохранила, и ей всё равно, кто его увидит."
 
-# dlc_fafow/ch/reona/events.rpy:9249
-translate russian reona_redemption_ending_e691a211:
-    reona.say "Ты не дал мне сбиться с пути, [hero.name]. Все те ночи умоляла именно я."
-
-# dlc_fafow/ch/reona/events.rpy:9250
-translate russian reona_redemption_ending_f703566f:
-    reona.say "Продолжай. Держи меня в узде, я твоя — навсегда."
-
-# dlc_fafow/ch/reona/events.rpy:9315
-translate russian reona_redemption_ending_38ac9bdb:
-    reona.say "Я сняла весь пирсинг, по одной штучке. Меня никто не просил. Он лежит в баночке в ванной, и иногда мне нравится на неё смотреть."
-
 # dlc_fafow/ch/reona/events.rpy:9317
 translate russian reona_redemption_ending_505562d8:
     reona.say "[jack.name] заслужил от меня извинений, а получил ночь втроём: он, я и [heroname]. Никто не идеален!"
-
-# dlc_fafow/ch/reona/events.rpy:9319
-translate russian reona_redemption_ending_65cab681:
-    reona.say "Это [heroname] спросил меня, что я такого сделала, из-за чего [jack.name] так страдал. Никто раньше меня об этом не спрашивал."
-
-# dlc_fafow/ch/reona/events.rpy:9326
-translate russian reona_redemption_ending_8a706335:
-    reona.say "И да, дома я до сих пор ношу ошейник. Я попросила, чтобы [heroname] держал меня в узде и не давал нарушить слово, и вот как он это делает."
-
-# dlc_fafow/ch/reona/events.rpy:9327
-translate russian reona_redemption_ending_5cb39646:
-    reona.say "Иногда по ночам он держит меня в узде очень-очень долго."
-
-# dlc_fafow/ch/reona/events.rpy:9329
-translate russian reona_redemption_ending_d8842f49:
-    reona.say "И да, ошейник я оставила. Одна дурная привычка мне позволена."
 
 # dlc_fafow/ch/reona/frustration_cues.rpy:8
 translate russian reona_frustration_mild_male_ca22dc21:
@@ -8592,38 +8200,6 @@ translate russian reona_offer_a_drink_male_5584b788:
 translate russian reona_offer_a_drink_male_4b78c404:
     reona.say "Никакого пива, пока малыш не родится."
 
-# dlc_fafow/ch/reona/reactions.rpy:856
-translate russian reona_act_backout_male_82b38ea2:
-    reona.say "Ладно, ладно... Знаю, я соглашалась, [hero.name]."
-
-# dlc_fafow/ch/reona/reactions.rpy:857
-translate russian reona_act_backout_male_8bdf70b6:
-    reona.say "Но у нас в последнее время что-то не ладится. Спроси меня как-нибудь в другой раз."
-
-# dlc_fafow/ch/reona/reactions.rpy:859
-translate russian reona_act_backout_male_54cf8034:
-    reona.say "Ага, я говорила, что буду."
-
-# dlc_fafow/ch/reona/reactions.rpy:860
-translate russian reona_act_backout_male_5ba38113:
-    reona.say "Просто настроения больше нет. В меню полно всего другого, давай лучше что-нибудь оттуда."
-
-# dlc_fafow/ch/reona/reactions.rpy:862
-translate russian reona_act_backout_male_45ed3560:
-    reona.say "Я говорила, что тут решать тебе."
-
-# dlc_fafow/ch/reona/reactions.rpy:863
-translate russian reona_act_backout_male_9b8406ee:
-    reona.say "Не сегодня. Сейчас ты мне не указ, [hero.name]."
-
-# dlc_fafow/ch/reona/reactions.rpy:865
-translate russian reona_act_backout_male_80341e0e:
-    reona.say "Знаю, я говорила, что буду главной."
-
-# dlc_fafow/ch/reona/reactions.rpy:866
-translate russian reona_act_backout_male_7f589902:
-    reona.say "Не-а. Что-то сегодня не хочется командовать."
-
 # dlc_fafow/ch/reona/talk.rpy:264
 translate russian reona_talk_politics_male_1e156cf6:
     mike.say "Интересуйся чем хочешь, [reona.callname]."
@@ -8688,17 +8264,9 @@ translate russian reona_talk_work_male_182fcc29:
 translate russian reona_talk_work_male_881cd6b4:
     reona.say "Уф, не начинай. У меня в пятницу экзамен, а на вечеринках я была чаще, чем на лекциях."
 
-# dlc_fafow/ch/reona/talk.rpy:733
-translate russian reona_talk_work_male_be63e7e6:
-    reona.say "Что, если подумать, тоже своего рода образование. В основном по анатомии."
-
 # dlc_fafow/ch/reona/talk.rpy:735
 translate russian reona_talk_work_male_ae8e7d9d:
     reona.say "Вообще-то лучше! На этой неделе я была на всех лекциях. Конспектировала. Цветными ручками!"
-
-# dlc_fafow/ch/reona/talk.rpy:736
-translate russian reona_talk_work_male_10b4efae:
-    reona.say "Половину времени я всё ещё ничего не понимаю, но теперь хотя бы точно знаю, где именно."
 
 # dlc_fafow/ch/reona/talk.rpy:739
 translate russian reona_talk_work_male_fcd4ec2b:
@@ -8728,33 +8296,13 @@ translate russian reona_talk_dreams_male_efc2dc85_1:
 translate russian reona_talk_dreams_male_f794a117:
     reona.say "Футбольная команда. Вся команда. И тренер. А потом к ним присоединяются чирлидерши."
 
-# dlc_fafow/ch/reona/talk.rpy:768
-translate russian reona_talk_dreams_male_4f221181:
-    reona.say "Просыпаюсь, и мне нужен холодный душ. Или горячий парень."
-
-# dlc_fafow/ch/reona/talk.rpy:771
-translate russian reona_talk_dreams_male_f2098301:
-    reona.say "Как обычно. Какой-нибудь парень, какая-нибудь девушка, иногда оба. Просыпаюсь с улыбкой."
-
-# dlc_fafow/ch/reona/talk.rpy:775
-translate russian reona_talk_dreams_male_ddfefd1e:
-    reona.say "В последнее время? Выпускная мантия. Я иду по сцене. И все, кто называл меня шлюхой всего кампуса, аплодируют."
-
 # dlc_fafow/ch/reona/talk.rpy:776
 translate russian reona_talk_dreams_male_53542fb4:
     reona.say "Странный сон для меня, да?"
 
-# dlc_fafow/ch/reona/talk.rpy:780
-translate russian reona_talk_dreams_male_1adfe42e:
-    reona.say "Свадьба. Маленькая, никого из кампуса. Только один парень, и он смотрит только на меня."
-
 # dlc_fafow/ch/reona/talk.rpy:781
 translate russian reona_talk_dreams_male_2c680031:
     reona.say "Кто бы мог подумать, а?"
-
-# dlc_fafow/ch/reona/talk.rpy:785
-translate russian reona_talk_dreams_male_3e1b2683:
-    reona.say "И в них всегда ты, [hero.name], и говоришь мне, чего хочешь. Мне даже думать не надо."
 
 # dlc_fafow/ch/reona/talk.rpy:792
 translate russian reona_talk_games_male_2399ce2d:
@@ -8775,19 +8323,4 @@ translate russian reona_talk_games_male_2591bedd:
 # dlc_fafow/ch/reona/talk.rpy:803
 translate russian reona_talk_games_male_1251035a:
     reona.say "А вот настолки — не особо. Компания Джека в них играет, и они до сих пор странно ко мне относятся из-за всей этой истории с квестом."
-
-# dlc_fafow/ch/reona/talk.rpy:809
-translate russian reona_talk_games_male_104dd813:
-    reona.say "Буду проигрывать нарочно. Каждую раздачу. Можешь позвать друзей, если хочешь."
-
-# dlc_fafow/ch/reona/talk.rpy:812
-translate russian reona_talk_games_male_345ba854:
-    reona.say "Только ты и я? ...Ладно. Но без друзей. С такими вечеринками я завязала."
-
-# dlc_fafow/ch/reona/talk.rpy:818
-translate russian reona_talk_games_male_19a7e50e:
-    reona.say "Алло? Живот видишь? Я пока на соках, [hero.name]. Придётся тебе пить за нас обоих."
-
-# dlc_fafow/ch/reona/talk.rpy:822
-translate russian reona_talk_games_male_9376a823:
-    reona.say "Ладно, каждый раз, когда кто-то говорит «типа», ты пьёшь. Через пять минут будешь в хлам. А я — труп."
+

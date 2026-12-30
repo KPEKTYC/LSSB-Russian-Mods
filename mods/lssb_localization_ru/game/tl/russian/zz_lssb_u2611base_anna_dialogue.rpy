@@ -1,28 +1,8 @@
 # Game update 26.11: base, anna. Native identifiers; translation only.
 
-# ch/anna/base.rpy:36
-translate russian anna_bye_e48cd01f:
-    anna.say "Если только ты не захочешь сам уложить свою куколку, [hero.name]."
-
-# ch/anna/base.rpy:42
-translate russian anna_bye_3d436b98:
-    anna.say "Скорее уж, ковылять. Эти ступеньки в аудитории меня когда-нибудь доконают."
-
-# ch/anna/base.rpy:44
-translate russian anna_bye_f2337c37:
-    anna.say "Напиши мне что-нибудь пошлое прямо на лекции. Слабо?"
-
-# ch/anna/base.rpy:48
-translate russian anna_bye_fe8ebf97:
-    anna.say "Голодная, как будто ем за двоих. Даже солёных огурцов хочется."
-
 # ch/anna/base.rpy:53
 translate russian anna_bye_b221e4b9:
     anna.say "Я в паб. Мне — апельсиновый сок, и это ТАК нечестно. Пока!"
-
-# ch/anna/base.rpy:61
-translate russian anna_bye_a5733dbc:
-    anna.say "Крошечные футболки с группами. Только попробуй засмеяться."
 
 # ch/anna/base.rpy:63
 translate russian anna_bye_8ac4104e:
@@ -31,10 +11,6 @@ translate russian anna_bye_8ac4104e:
 # ch/anna/base.rpy:69
 translate russian anna_bye_a597c56c:
     anna.say "Найди меня потом. Я буду той коротышкой, что танцует на колонках."
-
-# ch/anna/base.rpy:73
-translate russian anna_bye_289ead83:
-    anna.say "Йога для беременных. Да, правда. Хватит ухмыляться."
 
 # ch/anna/base.rpy:89
 translate russian anna_cheated_7656dcd0:
@@ -59,10 +35,6 @@ translate russian anna_cheated_dea058d5:
 # ch/anna/base.rpy:110
 translate russian anna_cheated_2da21af9:
     "Она не говорит ни слова. Просто смотрит в пол, будто это она в чём-то провинилась."
-
-# ch/anna/base.rpy:133
-translate russian anna_greet_4160efd8:
-    anna.say "Животик тоже передаёт привет."
 
 # ch/anna/base.rpy:135
 translate russian anna_greet_065a158f:
@@ -328,14 +300,6 @@ translate russian anna_ask_date_alone_male_ce8056b9:
 translate russian anna_ask_date_alone_male_0d4fd2c3:
     mike.say "Пойдём со мной куда-нибудь, [anna.callname]."
 
-# ch/anna/base.rpy:597
-translate russian anna_ask_date_alone_male_99bcde1c:
-    anna.say "Куда поведёшь, господин. Надену что-нибудь красивое."
-
-# ch/anna/base.rpy:599
-translate russian anna_ask_date_alone_male_8e5cbc22:
-    anna.say "Куда-нибудь, где громко, пожалуйста. И с картошкой фри."
-
 # ch/anna/base.rpy:605
 translate russian anna_ask_date_kleio_2c863965:
     mike.say "Хочешь собраться с [lssb_dlc.case(kleio.name, 'ins')]? Повеселиться? Ну, в том самом смысле? Ты понимаешь, о чём я."
@@ -380,14 +344,6 @@ translate russian anna_desire_0_male_c1efa97e:
 translate russian anna_desire_0_male_19c369c8:
     mike.say "Прихоть. Лучшая за долгое время."
 
-# ch/anna/chat.rpy:25
-translate russian anna_desire_0_male_f5350381:
-    anna.say "Прихоть? Тогда начни относиться к этому серьёзно, [hero.name]. Я не тащу на себе лентяев."
-
-# ch/anna/chat.rpy:27
-translate russian anna_desire_0_male_f2d8f9ec:
-    anna.say "Хм. Ну, что бы это ни было, я рада, что так вышло."
-
 # ch/anna/chat.rpy:32
 translate russian anna_desire_0_male_77bdd02a:
     mike.say "Мы с тобой сыграем такую сладкую музыку! Настоящую. На инструментах. Не в том смысле."
@@ -395,10 +351,6 @@ translate russian anna_desire_0_male_77bdd02a:
 # ch/anna/chat.rpy:35
 translate russian anna_desire_0_male_2ffbe73d:
     mike.say "Мы с тобой будем делать отличную музыку, [anna.callname]."
-
-# ch/anna/chat.rpy:41
-translate russian anna_desire_0_male_abb993b9:
-    anna.say "Я, ты, группа и мини-группи на подходе. Нам понадобится фургон побольше."
 
 # ch/anna/chat.rpy:43
 translate russian anna_desire_0_male_231cbb0d:
@@ -412,14 +364,6 @@ translate russian anna_desire_0_male_d5815d14:
 translate russian anna_desire_0_male_71e75f44:
     mike.say "Держись меня. Мы дойдём до самой вершины, [anna.callname]."
 
-# ch/anna/chat.rpy:54
-translate russian anna_desire_0_male_df788191:
-    anna.say "А я пойду за тобой до самой вершины, господин. В первом ряду или за установкой — куда поставишь."
-
-# ch/anna/chat.rpy:56
-translate russian anna_desire_0_male_67aba5c5:
-    anna.say "Легенды рока! Так, мне срочно нужен сценический псевдоним покруче. Прям вчера."
-
 # ch/anna/chat.rpy:63
 translate russian anna_desire_0_male_69eba6e4:
     mike.say "Дерьмово! В хорошем смысле! Панково-дерьмово. Это комплимент? Почти уверен, что комплимент."
@@ -428,17 +372,9 @@ translate russian anna_desire_0_male_69eba6e4:
 translate russian anna_desire_0_male_99592a2c:
     mike.say "Довольно коряво, [anna.callname]."
 
-# ch/anna/chat.rpy:69
-translate russian anna_desire_0_male_71b6efa5:
-    anna.say "Ого. Напомни мне вычеркнуть тебя из списка гостей."
-
 # ch/anna/chat.rpy:71
 translate russian anna_desire_0_male_6b9c64a4:
     anna.say "А. Ладно. Мы... мы поработаем над этим."
-
-# ch/anna/chat.rpy:73
-translate russian anna_desire_0_male_9292edda:
-    anna.say "Ай. Мог бы и соврать чуть-чуть, [hero.name]."
 
 # ch/anna/chat.rpy:78
 translate russian anna_desire_0_male_22fb0bf3:
@@ -448,10 +384,6 @@ translate russian anna_desire_0_male_22fb0bf3:
 translate russian anna_desire_0_male_693d1c44:
     mike.say "Не моё. Я по попсе."
 
-# ch/anna/chat.rpy:86
-translate russian anna_desire_0_male_8b6409e0:
-    anna.say "Ладно. Я составлю тебе плейлист, и ты прослушаешь его целиком."
-
 # ch/anna/chat.rpy:90
 translate russian anna_desire_0_male_388344ae:
     mike.say "Вы были офигенные! Особенно ты! Я стоял почти у самой сцены. Ну, почти у почти самой. Мне тебя было видно."
@@ -459,10 +391,6 @@ translate russian anna_desire_0_male_388344ae:
 # ch/anna/chat.rpy:93
 translate russian anna_desire_0_male_5c8d135e:
     mike.say "Ты была великолепна на сцене, [anna.callname]. Я не мог смотреть ни на кого другого."
-
-# ch/anna/chat.rpy:99
-translate russian anna_desire_0_male_f3509ca0:
-    anna.say "Я боялась, что буду глупо выглядеть на сцене с животиком. Спасибо."
 
 # ch/anna/chat.rpy:101
 translate russian anna_desire_0_male_4028274c:
@@ -476,17 +404,9 @@ translate russian anna_desire_0_male_8b23f415:
 translate russian anna_desire_0_male_1f533672:
     mike.say "Сыро. Порепетируй как следует — и будешь великолепна."
 
-# ch/anna/chat.rpy:111
-translate russian anna_desire_0_male_0b84e9ca:
-    anna.say "И это говорит тот, кто ни разу в жизни не держал в руках барабанную палочку."
-
 # ch/anna/chat.rpy:113
 translate russian anna_desire_0_male_5aa3ffb4:
     anna.say "Ты прав. Я буду репетировать каждый день, пока ты не станешь нами гордиться."
-
-# ch/anna/chat.rpy:115
-translate russian anna_desire_0_male_f15bfbaf:
-    anna.say "Жёстко! ...Но справедливо. Приходи на репетицию и скажи, что звучит не так."
 
 # ch/anna/chat.rpy:125
 translate russian anna_desire_1_male_47b8fe21:
@@ -500,10 +420,6 @@ translate russian anna_desire_1_male_85f9562e:
 translate russian anna_desire_1_male_086870fb:
     anna.say "Она просто такая. Но приятно, что хоть раз кто-то на моей стороне."
 
-# ch/anna/chat.rpy:134
-translate russian anna_desire_1_male_fc4aaa50:
-    anna.say "Спасибо, [hero.name]. Никто никогда не говорит этого вслух."
-
 # ch/anna/chat.rpy:138
 translate russian anna_desire_1_male_5ec90145:
     mike.say "Вот чёрт, она такая горячая! Пугающе горячая! Не горячее тебя! По-другому горячая!"
@@ -511,14 +427,6 @@ translate russian anna_desire_1_male_5ec90145:
 # ch/anna/chat.rpy:140
 translate russian anna_desire_1_male_a7740182:
     mike.say "Она горячая. Но не в моём вкусе."
-
-# ch/anna/chat.rpy:145
-translate russian anna_desire_1_male_bef05291:
-    anna.say "Не в твоём вкусе, да? Твои глаза, похоже, не в курсе."
-
-# ch/anna/chat.rpy:147
-translate russian anna_desire_1_male_2b175d45:
-    anna.say "Тогда иди пускай на неё слюни. Я буду у бара."
 
 # ch/anna/chat.rpy:149
 translate russian anna_desire_1_male_8e7408c7:
@@ -552,22 +460,6 @@ translate russian anna_desire_1_male_55160d0e:
 translate russian anna_desire_1_male_697913c4:
     mike.say "Не особо. Я лучше поговорю с тобой, [anna.callname]."
 
-# ch/anna/chat.rpy:177
-translate russian anna_desire_1_male_b135f20a:
-    anna.say "Вот и хорошо, потому что теперь тебе от меня не отделаться. От меня и животика."
-
-# ch/anna/chat.rpy:180
-translate russian anna_desire_1_male_387cddb5:
-    anna.say "Ты лучше поговоришь со мной? Повтори, господин. Медленно."
-
-# ch/anna/chat.rpy:182
-translate russian anna_desire_1_male_aa5b7876:
-    anna.say "Я нравлюсь тебе больше? Повтори, господин. Медленно."
-
-# ch/anna/chat.rpy:184
-translate russian anna_desire_1_male_dfd76d6b:
-    anna.say "О-о-ой. Ладно, этот разговор за тобой."
-
 # ch/anna/chat.rpy:191
 translate russian anna_desire_1_male_b7b4da22:
     mike.say "Качаться! Однозначно! У меня целая программа. Пока в основном разминка."
@@ -575,10 +467,6 @@ translate russian anna_desire_1_male_b7b4da22:
 # ch/anna/chat.rpy:193
 translate russian anna_desire_1_male_1630feff:
     mike.say "Качаюсь. Держу себя в форме."
-
-# ch/anna/chat.rpy:197
-translate russian anna_desire_1_male_69d95bfd:
-    anna.say "Фу, качок. Тебе повезло, что ты милый."
 
 # ch/anna/chat.rpy:201
 translate russian anna_desire_1_male_b67f3cf0:
@@ -615,10 +503,6 @@ translate russian anna_desire_1_male_90932e40:
 # ch/anna/chat.rpy:225
 translate russian anna_desire_1_male_2d1f0399:
     mike.say "Телевизор. Ничего не делать у меня получается отлично."
-
-# ch/anna/chat.rpy:229
-translate russian anna_desire_1_male_f597f204:
-    anna.say "Аналогично. Мы с диваном теперь лучшие друзья."
 
 # ch/anna/chat.rpy:231
 translate russian anna_desire_1_male_cdc105b9:
@@ -672,14 +556,6 @@ translate russian anna_desire_2_male_c6329414:
 translate russian anna_desire_2_male_d12d9869:
     mike.say "Не особо. Я лучше побуду с тобой, [anna.callname]."
 
-# ch/anna/chat.rpy:282
-translate russian anna_desire_2_male_c803f879:
-    anna.say "Ты лучше побудешь со своей куколкой? Правильный ответ, господин."
-
-# ch/anna/chat.rpy:284
-translate russian anna_desire_2_male_71dee11e:
-    anna.say "Я тоже, если честно. Только ей не говори."
-
 # ch/anna/chat.rpy:291
 translate russian anna_desire_2_male_d93f0b13:
     mike.say "Да! Новый альбом! Обожаю альбомы! Он на виниле? Я хорошо управляюсь с винилом. Видел, как это делается."
@@ -687,10 +563,6 @@ translate russian anna_desire_2_male_d93f0b13:
 # ch/anna/chat.rpy:293
 translate russian anna_desire_2_male_ddb273ef:
     mike.say "Ставь. Твой музыкальный вкус меня ещё ни разу не подводил, [anna.callname]."
-
-# ch/anna/chat.rpy:297
-translate russian anna_desire_2_male_c55bfbb8:
-    anna.say "Бери наушники. Малыш пинается каждый раз, когда вступают барабаны."
 
 # ch/anna/chat.rpy:299
 translate russian anna_desire_2_male_bf597b1c:
@@ -704,17 +576,9 @@ translate russian anna_desire_2_male_adda46e1:
 translate russian anna_desire_2_male_9dfc3e25:
     mike.say "Не сейчас."
 
-# ch/anna/chat.rpy:309
-translate russian anna_desire_2_male_6f95251b:
-    anna.say "Твоя потеря. Второй раз предлагать не буду."
-
 # ch/anna/chat.rpy:311
 translate russian anna_desire_2_male_a0eac193:
     anna.say "Тогда, может, в другой раз."
-
-# ch/anna/chat.rpy:313
-translate russian anna_desire_2_male_3ee082f5:
-    anna.say "Ого. Грубо, [hero.name]."
 
 # ch/anna/chat.rpy:317
 translate russian anna_desire_2_male_6a1eee58:
@@ -723,10 +587,6 @@ translate russian anna_desire_2_male_6a1eee58:
 # ch/anna/chat.rpy:319
 translate russian anna_desire_2_male_5131bbb9:
     mike.say "Потом, [anna.callname]. Прибереги его для меня."
-
-# ch/anna/chat.rpy:323
-translate russian anna_desire_2_male_0cb51408:
-    anna.say "Ловлю на слове. Весь альбом, от начала до конца."
 
 # ch/anna/chat.rpy:333
 translate russian anna_desire_3_male_86102756:
@@ -744,17 +604,9 @@ translate russian anna_desire_3_male_088564c1:
 translate russian anna_desire_3_male_93086e0a:
     anna.say "Тогда я буду играть потише, когда ты рядом."
 
-# ch/anna/chat.rpy:343
-translate russian anna_desire_3_male_566697e4:
-    anna.say "Просто у тебя слабые уши, [hero.name]. Я их закалю."
-
 # ch/anna/chat.rpy:347
 translate russian anna_desire_3_male_a1a8c0b9:
     mike.say "Метал? Полная хрень! Огромная куча... тебе ведь он нравится, да."
-
-# ch/anna/chat.rpy:351
-translate russian anna_desire_3_male_fe8aea3e:
-    anna.say "Ясно. А я думала, тебе нравится смотреть, как я играю."
 
 # ch/anna/chat.rpy:355
 translate russian anna_desire_3_male_1a6cbede:
@@ -792,10 +644,6 @@ translate russian anna_desire_3_male_803c36f0:
 translate russian anna_desire_3_male_2b6108bd:
     mike.say "Нет. Сейчас никого."
 
-# ch/anna/chat.rpy:386
-translate russian anna_desire_3_male_05f440e7:
-    anna.say "Значит, местные девушки слепые. Мне же лучше."
-
 # ch/anna/chat.rpy:390
 translate russian anna_desire_3_male_5558723c:
     mike.say "О да, полно. Целая куча. Приходят и уходят. В основном уходят."
@@ -832,10 +680,6 @@ translate russian anna_desire_3_male_4e70442a:
 translate russian anna_desire_3_male_a56bf3f9:
     mike.say "Для тебя я свободен, [anna.callname]. Выбирай вечер."
 
-# ch/anna/chat.rpy:420
-translate russian anna_desire_3_male_d8ff5e3d:
-    anna.say "Тогда найди время сегодня вечером. Я свободна."
-
 # ch/anna/chat.rpy:429
 translate russian anna_desire_4_male_553aa882:
     mike.say "Ого, личное! Э-э... много? Нормально? Давай остановимся на «нормально»."
@@ -868,18 +712,6 @@ translate russian anna_desire_4_male_852f0a14:
 translate russian anna_desire_4_male_5d78f790:
     mike.say "Десятки. Ну... пусть будут десятки."
 
-# ch/anna/chat.rpy:449
-translate russian anna_desire_4_male_d51e742d:
-    anna.say "Тринадцать, да? Мило. Я сама посчитаю."
-
-# ch/anna/chat.rpy:451
-translate russian anna_desire_4_male_c60ca6f4:
-    anna.say "«Пусть будут десятки»? Мило. У тебя сил не хватит."
-
-# ch/anna/chat.rpy:453
-translate russian anna_desire_4_male_6a198f5c:
-    anna.say "Десятки после меня? Мило. У тебя сил не хватит."
-
 # ch/anna/chat.rpy:455
 translate russian anna_desire_4_male_a4f7cb2d:
     anna.say "Что ж... надеюсь, меня ты запомнишь."
@@ -903,10 +735,6 @@ translate russian anna_desire_4_male_0f86bf2e:
 # ch/anna/chat.rpy:468
 translate russian anna_desire_4_male_7c41969e:
     mike.say "Ты первая, [anna.callname]. Потом расскажу я."
-
-# ch/anna/chat.rpy:472
-translate russian anna_desire_4_male_e70b02a8:
-    anna.say "Сейчас? Только один. И посмотри, что он со мной сделал."
 
 # ch/anna/chat.rpy:474
 translate russian anna_desire_4_male_89099f04:
@@ -936,21 +764,9 @@ translate russian anna_desire_4_male_fcd94d21:
 translate russian anna_desire_4_male_dd633708:
     mike.say "Не волнуйся, я знаю достаточно, чтобы ты кричала..."
 
-# ch/anna/chat.rpy:492
-translate russian anna_desire_4_male_476106fc:
-    anna.say "Пауки, господин? Я всё равно буду для тебя кричать. Обещаю."
-
-# ch/anna/chat.rpy:494
-translate russian anna_desire_4_male_c2ae8a66:
-    anna.say "Тогда докажи, господин. Я буду громкой, обещаю."
-
 # ch/anna/chat.rpy:497
 translate russian anna_desire_4_male_100d6c33:
     anna.say "Пауки. Я тебе это до конца жизни припоминать буду."
-
-# ch/anna/chat.rpy:499
-translate russian anna_desire_4_male_84c3b987:
-    anna.say "Смелое заявление. Ловлю на слове."
 
 # ch/anna/chat.rpy:510
 translate russian anna_desire_5_male_52c58b62:
@@ -971,18 +787,6 @@ translate russian anna_desire_5_male_d9f12308:
 # ch/anna/chat.rpy:522
 translate russian anna_desire_5_male_a60541df:
     mike.say "Ты, [anna.callname]. Моя любимая игрушка."
-
-# ch/anna/chat.rpy:527
-translate russian anna_desire_5_male_28c672c8:
-    anna.say "Игрушки не огрызаются, [hero.name]. А я огрызаюсь."
-
-# ch/anna/chat.rpy:529
-translate russian anna_desire_5_male_159541b5:
-    anna.say "Куклы не огрызаются, [hero.name]. А я огрызаюсь."
-
-# ch/anna/chat.rpy:531
-translate russian anna_desire_5_male_8f3191cf:
-    anna.say "Это я. Твоя маленькая куколка, господин. Заведи меня и играй."
 
 # ch/anna/chat.rpy:533
 translate russian anna_desire_5_male_da977172:
@@ -1012,14 +816,6 @@ translate russian anna_desire_5_male_8c3dc302:
 translate russian anna_desire_5_male_1a832c47:
     mike.say "Всё, что держит твою маленькую попку в узде, [anna.callname]."
 
-# ch/anna/chat.rpy:562
-translate russian anna_desire_5_male_82e396e8:
-    anna.say "Меня пока ещё ничто не удержало в узде. Удачи."
-
-# ch/anna/chat.rpy:564
-translate russian anna_desire_5_male_fb9c6c94:
-    anna.say "Ошейник, кажется, неплохо справляется, господин."
-
 # ch/anna/chat.rpy:566
 translate russian anna_desire_5_male_b7ef59fe:
     anna.say "Обычно хватает твоей руки на моей попке."
@@ -1044,14 +840,6 @@ translate russian anna_love_0_male_5ab5d981:
 translate russian anna_love_0_male_b58b7e80:
     mike.say "Это горячо. Не буду притворяться, что нет."
 
-# ch/anna/chat.rpy:594
-translate russian anna_love_0_male_f1c2e3fa:
-    anna.say "Ну конечно. Место, пёсик."
-
-# ch/anna/chat.rpy:596
-translate russian anna_love_0_male_82b28196:
-    anna.say "Типично. Все парни так говорят."
-
 # ch/anna/chat.rpy:600
 translate russian anna_love_0_male_4a87e83f:
     mike.say "Любовь есть любовь! Как на наклейке для бампера! У меня есть такая наклейка. А машины нет."
@@ -1059,10 +847,6 @@ translate russian anna_love_0_male_4a87e83f:
 # ch/anna/chat.rpy:602
 translate russian anna_love_0_male_0eb77204:
     mike.say "Любовь есть любовь. Она всегда найдёт дорогу."
-
-# ch/anna/chat.rpy:606
-translate russian anna_love_0_male_1a3f2d5d:
-    anna.say "Посмотри на нас. Я живое доказательство."
 
 # ch/anna/chat.rpy:608
 translate russian anna_love_0_male_bacbe579:
@@ -1084,10 +868,6 @@ translate russian anna_love_0_male_1e7c02b9:
 translate russian anna_love_0_male_668c715b:
     mike.say "Но прямо сейчас ты думаешь обо мне."
 
-# ch/anna/chat.rpy:631
-translate russian anna_love_0_male_bd7017ce:
-    anna.say "Я принадлежу только тебе, господин. А басистка пусть смотрит сколько угодно."
-
 # ch/anna/chat.rpy:640
 translate russian anna_love_1_male_454eab78:
     mike.say "Пирсинг? Не особо мой... выглядит так, будто это больно! Это больно? Не говори мне."
@@ -1104,21 +884,9 @@ translate russian anna_love_1_male_d7d78e3c:
 translate russian anna_love_1_male_fa7e7277:
     mike.say "Разве это не, ну, осквернение храма? Так моя бабушка говорит. Я не моя бабушка."
 
-# ch/anna/chat.rpy:654
-translate russian anna_love_1_male_02deae80:
-    anna.say "Моё тело — моё творение. Руки прочь, пока я не разрешу."
-
 # ch/anna/chat.rpy:656
 translate russian anna_love_1_male_14193c8d:
     anna.say "Ой. Ты бы... ты бы хотел, чтобы я их сняла?"
-
-# ch/anna/chat.rpy:659
-translate russian anna_love_1_male_1b9b8559:
-    anna.say "Ладно, бабуля. Успокойся."
-
-# ch/anna/chat.rpy:661
-translate russian anna_love_1_male_2f8c6484:
-    anna.say "Ладно, проповедник. Успокойся."
 
 # ch/anna/chat.rpy:665
 translate russian anna_love_1_male_01c6f8ef:
@@ -1127,10 +895,6 @@ translate russian anna_love_1_male_01c6f8ef:
 # ch/anna/chat.rpy:667
 translate russian anna_love_1_male_c23a3f5e:
     mike.say "На тебе он смотрится горячо, [anna.callname]."
-
-# ch/anna/chat.rpy:671
-translate russian anna_love_1_male_5a7d6538:
-    anna.say "Тогда ты выбираешь, где будет следующий, господин."
 
 # ch/anna/chat.rpy:673
 translate russian anna_love_1_male_912231db:
@@ -1143,10 +907,6 @@ translate russian anna_love_1_male_16a88f97:
 # ch/anna/chat.rpy:679
 translate russian anna_love_1_male_5573415d:
     mike.say "Чем больше, тем лучше."
-
-# ch/anna/chat.rpy:684
-translate russian anna_love_1_male_e7100b0a:
-    anna.say "Осторожнее. Я могу воспринять это как вызов."
 
 # ch/anna/chat.rpy:693
 translate russian anna_love_2_male_2acdcb37:
@@ -1164,18 +924,6 @@ translate russian anna_love_2_male_0b806308:
 translate russian anna_love_2_male_0b226e44:
     mike.say "Похоже на большую... шлюху? Это теперь плохое слово? Это ведь плохое слово, да?"
 
-# ch/anna/chat.rpy:707
-translate russian anna_love_2_male_326faff9:
-    anna.say "Приятно узнать, что ты на самом деле думаешь."
-
-# ch/anna/chat.rpy:709
-translate russian anna_love_2_male_0b41cf3d:
-    anna.say "Тогда я тоже шлюшка, господин. Просто теперь шлюшка одного мужчины."
-
-# ch/anna/chat.rpy:711
-translate russian anna_love_2_male_47f41bd5:
-    anna.say "Тогда я буду твоей шлюшкой. Только твоей."
-
 # ch/anna/chat.rpy:713
 translate russian anna_love_2_male_112dee04:
     anna.say "Жёстко. Напомни мне никогда не рассказывать тебе про мой первый курс."
@@ -1187,14 +935,6 @@ translate russian anna_love_2_male_13182f51:
 # ch/anna/chat.rpy:719
 translate russian anna_love_2_male_bb24a05c:
     mike.say "Она просто ещё не была с тем самым мужчиной."
-
-# ch/anna/chat.rpy:724
-translate russian anna_love_2_male_798e7e36:
-    anna.say "Статистически? Тебе повезло, я тебе всё равно верю."
-
-# ch/anna/chat.rpy:726
-translate russian anna_love_2_male_e3d8b19a:
-    anna.say "Громкие слова. Тебе повезло, я в них верю."
 
 # ch/anna/chat.rpy:735
 translate russian anna_love_3_male_6589a2e6:
@@ -1215,10 +955,6 @@ translate russian anna_love_3_male_e0ffd15d:
 # ch/anna/chat.rpy:748
 translate russian anna_love_3_male_efa01936:
     mike.say "Я тоже! Стоп, про меня или про тебя? Про обоих. В основном про меня. Немного про тебя."
-
-# ch/anna/chat.rpy:752
-translate russian anna_love_3_male_d5c0dfa0:
-    anna.say "Достаточно умная, чтобы понять, когда пора уйти, [hero.name]."
 
 # ch/anna/chat.rpy:755
 translate russian anna_love_3_male_5ab10a43:
@@ -1288,10 +1024,6 @@ translate russian anna_love_4_male_13356a91:
 translate russian anna_love_4_male_03b9bc27:
     mike.say "Как только ты будешь к этому готова."
 
-# ch/anna/chat.rpy:813
-translate russian anna_love_4_male_b522fff0:
-    anna.say "Я была готова ещё несколько недель назад. Догоняй."
-
 # ch/anna/chat.rpy:815
 translate russian anna_love_4_male_3d62b0fd:
     anna.say "Я готова. Я очень-очень готова, если что."
@@ -1312,10 +1044,6 @@ translate russian anna_love_5_male_d9e0a2f9:
 translate russian anna_love_5_male_9acb79e0:
     anna.say "Неси чипсы. Я буду там самой счастливой."
 
-# ch/anna/chat.rpy:835
-translate russian anna_love_5_male_58725c37:
-    anna.say "Отлично. Не опаздывай."
-
 # ch/anna/chat.rpy:837
 translate russian anna_love_5_male_59b0159e:
     anna.say "Сделало бы. Ещё как сделало бы."
@@ -1323,10 +1051,6 @@ translate russian anna_love_5_male_59b0159e:
 # ch/anna/chat.rpy:841
 translate russian anna_love_5_male_7e5c12d7:
     mike.say "Я бы посмотрел, свободен ли я."
-
-# ch/anna/chat.rpy:845
-translate russian anna_love_5_male_b46698a8:
-    anna.say "Можешь не проверять. Предложение только что истекло."
 
 # ch/anna/chat.rpy:847
 translate russian anna_love_5_male_b440b635:
@@ -1359,10 +1083,6 @@ translate russian anna_love_5_male_cd806c85:
 # ch/anna/chat.rpy:869
 translate russian anna_love_5_male_f37d4a5b:
     mike.say "Выпьем, конечно. А потом — лучшая ночь в твоей жизни."
-
-# ch/anna/chat.rpy:874
-translate russian anna_love_5_male_200a781a:
-    anna.say "С тобой каждая ночь такая, господин."
 
 # ch/anna/chat.rpy:876
 translate russian anna_love_5_male_882ec61e:
@@ -1680,10 +1400,6 @@ translate russian anna_come_on_sex_male_7ac53c32:
 translate russian anna_come_on_sex_male_c9f977ad:
     "Она подпрыгивает точно в такт песне, которую слышит только она, и улыбается мне сверху, как чирлидерша."
 
-# ch/anna/come_on.rpy:118
-translate russian anna_come_on_sex_male_c0b697a9:
-    anna.say "Ладно, может, я немного выпендривалась. Но твоё лицо того стоило."
-
 # ch/anna/come_on.rpy:120
 translate russian anna_come_on_sex_male_f82bddbd:
     "Она вскрикивает и теряет над собой власть, сжимая меня всем телом по всей длине. Я едва не кончаю вместе с ней."
@@ -1968,10 +1684,6 @@ translate russian anna_intro_condom_0cd3c72c:
 translate russian anna_intro_condom_629216da:
     "Я не заставляю её ждать."
 
-# ch/anna/condom.rpy:87
-translate russian anna_warn_condom_6111ea2f:
-    anna.say "Нет резинки — нет любви. Я не шучу."
-
 # ch/anna/condom.rpy:89
 translate russian anna_warn_condom_f95cd6c2:
     anna.say "Я хочу от тебя детей. Когда-нибудь. Просто... не случайно."
@@ -2020,14 +1732,6 @@ translate russian anna_date_intro_valentine_male_db1aad45:
 translate russian anna_date_intro_valentine_male_4b5ce097:
     mike.say "Иди сюда, валентинка."
 
-# ch/anna/date.rpy:18
-translate russian anna_date_intro_valentine_male_d0c1e954:
-    anna.say "Только осторожно. Я везу ценный груз."
-
-# ch/anna/date.rpy:20
-translate russian anna_date_intro_valentine_male_c37e5aa2:
-    anna.say "Веди, господин. Сегодня я вся твоя."
-
 # ch/anna/date.rpy:27
 translate russian anna_date_intro_halloween_male_ecc5972a:
     mike.say "Ого! Ты прямо сладость! Целый большой батончик! А не эти мелкие!"
@@ -2035,10 +1739,6 @@ translate russian anna_date_intro_halloween_male_ecc5972a:
 # ch/anna/date.rpy:29
 translate russian anna_date_intro_halloween_male_e92e292d:
     mike.say "Сладость. Определённо сладость, [anna.callname]."
-
-# ch/anna/date.rpy:40
-translate russian anna_date_intro_halloween_male_fb69417b:
-    anna.say "Только не пугай меня сегодня слишком сильно, ладно? Кое-кто тут внутри очень пугливый."
 
 # ch/anna/date.rpy:48
 translate russian anna_date_intro_christmas_male_a892f002:
@@ -2056,14 +1756,6 @@ translate russian anna_date_intro_christmas_male_bc730469:
 translate russian anna_date_intro_christmas_male_30afc2c4:
     mike.say "Будешь сегодня хорошо себя вести — может, получишь пораньше."
 
-# ch/anna/date.rpy:59
-translate russian anna_date_intro_christmas_male_333ee57d:
-    anna.say "Для тебя я всегда хорошая, господин. Ты же знаешь."
-
-# ch/anna/date.rpy:61
-translate russian anna_date_intro_christmas_male_6dd949a7:
-    anna.say "Я уже знаю, чего хочу. Тебя, под ёлкой, с бантиком."
-
 # ch/anna/date.rpy:66
 translate russian anna_date_intro_birthday_male_d39accc0:
     mike.say "С днём рождения, [anna.callname]! Ты такая горячая! Горячее свечек!"
@@ -2080,10 +1772,6 @@ translate russian anna_date_intro_birthday_male_d6094f67:
 translate russian anna_date_intro_birthday_male_098b940a:
     mike.say "Так и хочется тебя распаковать."
 
-# ch/anna/date.rpy:79
-translate russian anna_date_intro_birthday_male_c479b817:
-    anna.say "Горячая? Да я размером с гастрольный автобус."
-
 # ch/anna/date.rpy:86
 translate russian anna_date_intro_mc_birthday_male_634fb890:
     mike.say "Ты помнишь про мой день рождения! Никто не помнит про мой день рождения! Мама помнит!"
@@ -2095,10 +1783,6 @@ translate russian anna_date_intro_mc_birthday_male_73c8645f:
 # ch/anna/date.rpy:89
 translate russian anna_date_intro_mc_birthday_male_09c3fa4a:
     mike.say "Впечатляет."
-
-# ch/anna/date.rpy:97
-translate russian anna_date_intro_mc_birthday_male_dbbb1990:
-    anna.say "Малыш тоже поздравляет тебя с днём рождения. Ну, он пнулся, и я это засчитываю."
 
 # ch/anna/date.rpy:106
 translate russian anna_date_eat_a_burger_f17463f3:
@@ -2131,10 +1815,6 @@ translate russian anna_date_play_darts_82b87f54:
 # ch/anna/date.rpy:141
 translate russian anna_date_play_darts_b7a9d09e:
     "Она играет лучше меня. Я так ей и говорю, и она сияет."
-
-# ch/anna/date.rpy:145
-translate russian anna_date_play_darts_b54d57de:
-    anna.say "Проигравший угощает следующим кругом. Это ты, если что."
 
 # ch/anna/date.rpy:147
 translate russian anna_date_play_darts_4fa8af52:
@@ -2211,10 +1891,6 @@ translate russian anna_date_play_arcade_win_male_c3c9e369:
 # ch/anna/date.rpy:261
 translate russian anna_date_play_arcade_win_male_1242ae11:
     "Я набираю столько очков, что её результат остаётся далеко позади, а она смотрит на это с открытым ртом."
-
-# ch/anna/date.rpy:276
-translate russian anna_date_play_arcade_win_male_5a3d159b:
-    anna.say "Реванш, прямо сейчас. Я не уйду, пока тебя не обыграю."
 
 # ch/anna/date.rpy:278
 translate russian anna_date_play_arcade_win_male_9860a5e6:
@@ -2716,14 +2392,6 @@ translate russian anna_halloween_sex_6f56808b:
 translate russian anna_hottub_f953c65b:
     "[anna.name] сидит на краю, опустив ноги в воду, и дуется на самую сильную струю, будто та стащила у неё обед."
 
-# ch/anna/date.rpy:1175
-translate russian anna_hottub_16813556:
-    anna.say "Для фасолинки слишком горячо, оказывается. Я проверила. Дважды. Надеялась, что ответ изменится."
-
-# ch/anna/date.rpy:1176
-translate russian anna_hottub_99da7cf2:
-    anna.say "Так что ты залезай, а я положу на тебя ноги. Такой уговор."
-
 # ch/anna/date.rpy:1178
 translate russian anna_hottub_b1356019:
     "Её ноги приземляются мне на плечи. Теперь я подставка для ног, и это отличная работа. Устроился бы снова."
@@ -3079,10 +2747,6 @@ translate russian anna_event_01_c3deb8b2:
 # ch/anna/events.rpy:815
 translate russian anna_event_01_3254b30f:
     "Шикарная девушка спит у меня на диване. Когда буду рассказывать эту историю, опущу то место, где она храпит."
-
-# ch/anna/events.rpy:817
-translate russian anna_event_01_9cc4a73f:
-    "Она такая красивая, такая беззаботная, пока спит."
 
 # ch/anna/events.rpy:824
 translate russian anna_event_01_8aa34db0:
@@ -4424,14 +4088,6 @@ translate russian anna_male_ending_9403e263:
 translate russian anna_male_ending_4cca49ef:
     anna.say "А можно теперь сказать другую клятву? Ту, которой нет у священника?"
 
-# ch/anna/events.rpy:3025
-translate russian anna_male_ending_9724950c:
-    anna.say "Я твоя, [hero.name]. Твоя навсегда, и командуй мной сколько хочешь, пока я тебе нужна."
-
-# ch/anna/events.rpy:3026
-translate russian anna_male_ending_2dd489dc:
-    anna.say "И ты единственный, кто хоть раз заботился обо мне, когда всё заканчивалось. Так что... вот моя клятва, наверное!"
-
 # ch/anna/events.rpy:3029
 translate russian anna_male_ending_1d59ff50:
     mike.say "Пожалуйста! То есть спасибо! То есть... я тоже!"
@@ -4452,21 +4108,9 @@ translate russian anna_male_ending_023398a4:
 translate russian anna_male_ending_fdbd114b:
     anna.say "Если бы я не сказала «нет» своей бывшей прямо у алтаря, когда на меня пялилась половина зала!"
 
-# ch/anna/events.rpy:3077
-translate russian anna_male_ending_ddf8e1be:
-    anna.say "Теперь я знаю, каково это — идти не к тому алтарю, так что в этом мне можно верить."
-
 # ch/anna/events.rpy:3079
 translate russian anna_male_ending_764c06f8:
     anna.say "Если бы он не заступился за меня перед моей бывшей прямо посреди паба, а она ведь на целую голову выше его!"
-
-# ch/anna/events.rpy:3080
-translate russian anna_male_ending_394b3f7d:
-    anna.say "Никто никогда раньше такого для меня не делал. Вообще никто."
-
-# ch/anna/events.rpy:3103
-translate russian anna_male_ending_82519c77:
-    anna.say "Вот что, наверное, значит победить в «Битве групп»!"
 
 # ch/anna/events.rpy:3106
 translate russian anna_male_ending_37719cda:
@@ -4483,14 +4127,6 @@ translate russian anna_male_ending_ec71ccfb:
 # ch/anna/events.rpy:3138
 translate russian anna_male_ending_75f7f458:
     anna.say "Ой! Ой, погодите, ещё кое-что!"
-
-# ch/anna/events.rpy:3139
-translate russian anna_male_ending_1affcbdd:
-    anna.say "Да, это настоящий ошейник, и да, к нему есть поводок. Я сама попросила!"
-
-# ch/anna/events.rpy:3140
-translate russian anna_male_ending_c494cb76:
-    anna.say "Он как раз держит его в руке, так что моё время вышло. Пока!"
 
 # ch/anna/events.rpy:3166
 translate russian anna_sub_event_01_c3cbf823:
@@ -5440,10 +5076,6 @@ translate russian anna_frustration_strong_male_d8703bef:
 translate russian anna_frustration_desperate_male_0b856303:
     "Анна хватает меня за рубашку и тянет вниз, к себе. Глаза у неё огромные и блестят."
 
-# ch/anna/frustration_cues.rpy:45
-translate russian anna_frustration_desperate_male_e2e16530:
-    anna.say "Так, буду честной, потому что держать себя в руках я больше не могу. Мне нужно, чтобы меня трахнули. Прямо сегодня. Прямо сейчас."
-
 # ch/anna/frustration_cues.rpy:49
 translate russian anna_frustration_desperate_male_e9ec2aa4:
     "Она ёрзает на месте, сжав бёдра, и чуть ли не вибрирует."
@@ -6064,10 +5696,6 @@ translate russian anna_give_male_fb466ef7:
 translate russian anna_give_male_97819a66:
     mike.say "Спасибо, [anna.callname]."
 
-# ch/anna/gift.rpy:52
-translate russian anna_give_male_e2cb6c16:
-    anna.say "Я съела одно по дороге. Ладно, два. Малыш заставил."
-
 # ch/anna/gift.rpy:60
 translate russian anna_give_valentine_male_51b09b97:
     anna.say "С Днём святого Валентина, [hero.name]..."
@@ -6099,14 +5727,6 @@ translate russian anna_birthday_gift_male_e587981e:
 # ch/anna/gift.rpy:98
 translate russian anna_birthday_gift_male_d6094f67:
     mike.say "С днём рождения, [anna.callname]."
-
-# ch/anna/gift.rpy:103
-translate russian anna_birthday_gift_male_58462b2f:
-    anna.say "А в этом году мне положено два торта. Я же ем за двоих, помнишь?"
-
-# ch/anna/gift.rpy:105
-translate russian anna_birthday_gift_male_e1e71cce:
-    anna.say "Ты лучший, [hero.name]. Серьёзно."
 
 # ch/anna/gift.rpy:109
 translate russian anna_birthday_gift_male_2bc5509b:
@@ -6271,18 +5891,6 @@ translate russian anna_gift_collar_male_03e3379c:
 # ch/anna/gift.rpy:293
 translate russian anna_gift_butt_plug_male_4be465d6:
     anna.say "Можно я вставлю её прямо сейчас, господин? Пожалуйста?"
-
-# ch/anna/gift.rpy:295
-translate russian anna_gift_butt_plug_male_a21a874d:
-    anna.say "Скажи, когда захочешь, чтобы я её носила. И я буду."
-
-# ch/anna/gift.rpy:297
-translate russian anna_gift_butt_plug_male_6b42beae:
-    anna.say "Я надену её на наше следующее свидание. Ты даже не узнаешь. Ну ладно, узнаешь."
-
-# ch/anna/gift.rpy:310
-translate russian anna_gift_swimsuit_male_a334b349:
-    anna.say "Придётся подождать, пока малыш не родится. Но потом держись."
 
 # ch/anna/gift.rpy:312
 translate russian anna_gift_swimsuit_male_d9170649:
@@ -6560,10 +6168,6 @@ translate russian anna_ice_cream_reaction_male_5d7e424c:
 translate russian anna_ice_cream_reaction_male_c693686e:
     "Она прекрасно знает, что со мной делает."
 
-# ch/anna/reactions.rpy:31
-translate russian anna_ice_cream_reaction_male_c822dd96:
-    anna.say "Можно мне ещё шарик? Малыш велел."
-
 # ch/anna/reactions.rpy:39
 translate russian anna_study_with_intro_male_3d532854:
     mike.say "Ого! Книги! Столько книг! Что происходит?"
@@ -6624,10 +6228,6 @@ translate russian anna_study_with_success_male_4c3dc389:
 translate russian anna_study_with_success_male_49558285:
     "Такую оплату я готов принимать когда угодно."
 
-# ch/anna/reactions.rpy:136
-translate russian anna_study_with_success_male_ec527770:
-    anna.say "В то же время через неделю? Ты мой талисман."
-
 # ch/anna/reactions.rpy:149
 translate russian anna_study_with_failure_male_9001ad0e:
     mike.say "Подожди! Я могу лучше! Я разогревался! Это была разминка!"
@@ -6668,10 +6268,6 @@ translate russian anna_offer_a_drink_male_0fd70401:
 translate russian anna_offer_a_drink_male_96082cf8:
     mike.say "Я к бару, [anna.callname]. Что будешь?"
 
-# ch/anna/reactions.rpy:240
-translate russian anna_offer_a_drink_male_4e6e9585:
-    anna.say "О-о, второй заход. Хочешь меня напоить? Потому что у тебя получается."
-
 # ch/anna/reactions.rpy:263
 translate russian anna_slap_ass_intro_male_271867bf:
     "Пока мы идём, я то и дело поглядываю на её попку. Каждый подскок. Я их считаю."
@@ -6699,14 +6295,6 @@ translate russian anna_slap_ass_happy_male_46256176:
 # ch/anna/reactions.rpy:290
 translate russian anna_slap_ass_happy_male_6948282b:
     "Её выдаёт улыбка, которую она пытается сдержать. Я ей подмигиваю."
-
-# ch/anna/reactions.rpy:296
-translate russian anna_slap_ass_happy_male_f291eed0:
-    anna.say "Сделай так ещё, господин. Сильнее."
-
-# ch/anna/reactions.rpy:298
-translate russian anna_slap_ass_happy_male_426d6848:
-    anna.say "...Можешь сделать так ещё. Если хочешь."
 
 # ch/anna/reactions.rpy:310
 translate russian anna_slap_ass_angry_male_4417b20f:
@@ -6780,18 +6368,6 @@ translate russian anna_breakup_male_7c380dfe:
 translate russian anna_breakup_male_c84ae630:
     mike.say "Если ты этого хочешь, [anna.callname], я не откажусь."
 
-# ch/anna/reactions.rpy:393
-translate russian anna_breakup_male_2c0acf4e:
-    anna.say "Ты бросаешь меня, когда я ношу твоего ребёнка? Ну ничего себе."
-
-# ch/anna/reactions.rpy:394
-translate russian anna_breakup_male_65a02d32:
-    anna.say "Не волнуйся. Хотя бы один родитель у этого ребёнка никуда не денется."
-
-# ch/anna/reactions.rpy:396
-translate russian anna_breakup_male_46b02955:
-    anna.say "Я носила твой ошейник ради тебя. Я бы сделала всё, что ты попросишь."
-
 # ch/anna/reactions.rpy:401
 translate russian anna_go_steady_intro_male_73eacfa3:
     mike.say "Слушай, эм, [anna.callname]... нам ведь весело, да? Очень весело?"
@@ -6824,14 +6400,6 @@ translate russian anna_go_steady_yes_male_170caf35:
 translate russian anna_go_steady_yes_male_6dbcee83:
     "И целую так, будто всё официально уже не первую неделю."
 
-# ch/anna/reactions.rpy:432
-translate russian anna_go_steady_yes_male_d8616f8b:
-    anna.say "Наконец-то. Малыш уже начал задавать вопросы."
-
-# ch/anna/reactions.rpy:434
-translate russian anna_go_steady_yes_male_a19f6e34:
-    anna.say "Официально твоя. Мне нравится, как это звучит."
-
 # ch/anna/reactions.rpy:442
 translate russian anna_go_steady_no_male_5ecee2cd:
     anna.say "Знаю, знаю, малыш. Мне просто нужно ещё немного времени, чтобы разобраться в себе."
@@ -6852,17 +6420,9 @@ translate russian anna_pet_intro_male_93b2358b:
 translate russian anna_pet_intro_male_dc21836f:
     "Посмотрим, как она это воспримет."
 
-# ch/anna/reactions.rpy:463
-translate russian anna_pet_happy_male_ef5e80b1:
-    anna.say "Хороших куколок гладят по голове. Мне нравится это правило, господин."
-
 # ch/anna/reactions.rpy:465
 translate russian anna_pet_happy_male_64f89eff:
     anna.say "Я бы позволила тебе делать так весь день."
-
-# ch/anna/reactions.rpy:473
-translate russian anna_pet_annoyed_male_47b07f10:
-    anna.say "Попробуй ещё раз, и останешься без руки."
 
 # ch/anna/reactions.rpy:478
 translate russian anna_massage_intro_male_3c4944f8:
@@ -6887,18 +6447,6 @@ translate russian anna_massage_accept_male_69afd6e7:
 # ch/anna/reactions.rpy:502
 translate russian anna_massage_accept_male_872279a0:
     anna.say "Начни с плеч. А там посмотрим, где ты окажешься."
-
-# ch/anna/reactions.rpy:511
-translate russian anna_massage_refuse_male_8b137557:
-    anna.say "Прости. Спроси меня завтра, ладно?"
-
-# ch/anna/reactions.rpy:519
-translate russian anna_piercing_nipples_reaction_male_d06334f0:
-    anna.say "Твоя куколка теперь вся украшена для тебя, господин."
-
-# ch/anna/reactions.rpy:533
-translate russian anna_piercing_clit_reaction_male_2b0dcd27:
-    anna.say "Каждый шаг напоминает мне, кто меня на это уговорил."
 
 # ch/anna/reactions.rpy:551
 translate russian anna_movie_disliked_reaction_male_ac0a9cf8:
@@ -6988,10 +6536,6 @@ translate russian anna_belly_listen_male_f37ce5d1:
 translate russian anna_belly_listen_male_70e93021:
     mike.say "Я здесь. Что такое?"
 
-# ch/anna/reactions.rpy:744
-translate russian anna_act_backout_male_c9be2905:
-    anna.say "Я знаю, что обещала тебе это, [hero.name]."
-
 # ch/anna/reactions.rpy:745
 translate russian anna_act_backout_male_7982d14a:
     anna.say "Но в последнее время между нами всё как-то странно. Может, подождём, пока это пройдёт?"
@@ -7000,25 +6544,9 @@ translate russian anna_act_backout_male_7982d14a:
 translate russian anna_act_backout_male_4b529a59:
     anna.say "Знаю, я соглашалась! Даже раза два!"
 
-# ch/anna/reactions.rpy:748
-translate russian anna_act_backout_male_b63c2e5e:
-    anna.say "Просто сегодня я СЛИШКОМ не в духе для этого. Выбери что-нибудь другое, и я вся твоя."
-
 # ch/anna/reactions.rpy:750
 translate russian anna_act_backout_male_4d7a0d1f:
     anna.say "О-о. [hero.name] сегодня такой властный."
-
-# ch/anna/reactions.rpy:751
-translate russian anna_act_backout_male_5ac74e3d:
-    anna.say "Знаю, я говорила, что можно, но не сейчас, ладно? У меня что, настроение поменяться не может?"
-
-# ch/anna/reactions.rpy:753
-translate russian anna_act_backout_male_37704f6b:
-    anna.say "Знаю, я обещала, что в этом буду сверху."
-
-# ch/anna/reactions.rpy:754
-translate russian anna_act_backout_male_2a70618d:
-    anna.say "Не хочется мне сегодня всем заправлять, [hero.name]. Выберешь что-нибудь другое?"
 
 # ch/anna/talk.rpy:3
 translate russian anna_talk_love_male_50cfeeae:
@@ -7027,14 +6555,6 @@ translate russian anna_talk_love_male_50cfeeae:
 # ch/anna/talk.rpy:5
 translate russian anna_talk_love_male_7bff8381:
     mike.say "Расскажи, что ты думаешь о любви, [anna.callname]."
-
-# ch/anna/talk.rpy:29
-translate russian anna_talk_love_male_b62bb571:
-    anna.say "Но я знаю, чей ошейник ношу, господин. Это уже решено."
-
-# ch/anna/talk.rpy:36
-translate russian anna_talk_love_male_751c9d1c:
-    anna.say "Твоя куколка смотрит только на тебя, господин. В этом как бы весь смысл."
 
 # ch/anna/talk.rpy:38
 translate russian anna_talk_love_male_8bda8a9d:
@@ -7047,14 +6567,6 @@ translate russian anna_talk_sex_male_4a9ef90e:
 # ch/anna/talk.rpy:48
 translate russian anna_talk_sex_male_7a6d5bc4:
     mike.say "Ты не стесняешься говорить о сексе, [anna.callname]. Рассказывай."
-
-# ch/anna/talk.rpy:79
-translate russian anna_talk_sex_male_87f455e2:
-    anna.say "Но ты это и так знал, господин. Ты знаешь все способы, которые мне нравятся."
-
-# ch/anna/talk.rpy:81
-translate russian anna_talk_sex_male_ff5b6ea2:
-    anna.say "Хотя это неважно. Ты можешь брать меня так, как тебе захочется."
 
 # ch/anna/talk.rpy:91
 translate russian anna_talk_politics_male_83809e93:
@@ -7075,10 +6587,6 @@ translate russian anna_talk_food_male_2b0f7648:
 # ch/anna/talk.rpy:113
 translate russian anna_talk_food_male_96819a49:
     mike.say "Я ещё не решил, что у нас сегодня на ужин. Выбирай ты, [anna.callname]."
-
-# ch/anna/talk.rpy:125
-translate russian anna_talk_food_male_a240acab:
-    anna.say "Сводишь меня сегодня на рамен? С тебя угощение, с меня хлюпанье."
 
 # ch/anna/talk.rpy:132
 translate russian anna_talk_travels_male_7d30c407:
@@ -7160,10 +6668,6 @@ translate russian anna_talk_sports_male_9fd219d8:
 translate russian anna_talk_sports_male_8894b5fc:
     mike.say "Спорт как-то проходит мимо меня. А ты, [anna.callname]?"
 
-# ch/anna/talk.rpy:236
-translate russian anna_talk_sports_male_772f3b59:
-    anna.say "Единственный спорт, который я готова смотреть, — это ты, весь потный, в моей постели."
-
 # ch/anna/talk.rpy:243
 translate russian anna_talk_fashion_male_9989ddc1:
     mike.say "Ты ведь не особо следишь за модой, да? И это хорошо! Мода переоценена! Ты отлично выглядишь! Не модно! Отлично!"
@@ -7172,10 +6676,6 @@ translate russian anna_talk_fashion_male_9989ddc1:
 translate russian anna_talk_fashion_male_76ee76c3:
     mike.say "Ты не гонишься за последней модой, [anna.callname]."
 
-# ch/anna/talk.rpy:256
-translate russian anna_talk_fashion_male_7d0458a2:
-    anna.say "Кроме этого ошейника. Оказалось, я послушная овечка, но только для одного парня."
-
 # ch/anna/talk.rpy:263
 translate russian anna_talk_books_male_279acea1:
     mike.say "Ты читаешь? Ну, книги? Никогда не видел тебя с книгой. Не в смысле, что ты не умеешь читать!"
@@ -7183,10 +6683,6 @@ translate russian anna_talk_books_male_279acea1:
 # ch/anna/talk.rpy:265
 translate russian anna_talk_books_male_e60b9b82:
     mike.say "Я ни разу не видел тебя с книгой, [anna.callname]."
-
-# ch/anna/talk.rpy:277
-translate russian anna_talk_books_male_fc32b413:
-    anna.say "Почитаю тебе немного в постели. Ты уснёшь, но это мило."
 
 # ch/anna/talk.rpy:284
 translate russian anna_talk_people_male_4253b158:
@@ -7208,10 +6704,6 @@ translate russian anna_talk_computers_male_fc18a052:
 translate russian anna_talk_computers_male_df2b7ce6:
     mike.say "Взял себе новый ноутбук. Ты разбираешься в компьютерах, [anna.callname]?"
 
-# ch/anna/talk.rpy:321
-translate russian anna_talk_computers_male_c6d45e5e:
-    anna.say "Заставлю малыша их чинить. Нынешние дети в этом с рождения разбираются."
-
 # ch/anna/talk.rpy:323
 translate russian anna_talk_computers_male_8196f4ef:
     anna.say "Можешь починить мой. Расплачусь поцелуями."
@@ -7227,10 +6719,6 @@ translate russian anna_talk_music_male_2fc073f5:
 # ch/anna/talk.rpy:344
 translate russian anna_talk_music_male_91cd7607:
     mike.say "One and a half direction! Не смейся! У них цепляющие песни! Ты тоже их напеваешь, признайся!"
-
-# ch/anna/talk.rpy:350
-translate russian anna_talk_music_male_bddc3d97:
-    anna.say "Ты на испытательном сроке, [hero.name]."
 
 # ch/anna/talk.rpy:352
 translate russian anna_talk_music_male_0dcca6ba:
@@ -7275,10 +6763,6 @@ translate russian anna_talk_birthday_male_af34150b:
 # ch/anna/talk.rpy:408
 translate russian anna_talk_birthday_male_d6094f67:
     mike.say "С днём рождения, [anna.callname]."
-
-# ch/anna/talk.rpy:414
-translate russian anna_talk_birthday_male_3efb396b:
-    anna.say "Хотя лучший подарок уже здесь, внутри."
 
 # ch/anna/talk.rpy:416
 translate russian anna_talk_birthday_male_d3df2e0e:
@@ -7432,22 +6916,6 @@ translate russian anna_talk_work_male_fc1b4093:
 translate russian anna_talk_work_male_44f5bf4b:
     mike.say "Как дела в колледже, [anna.callname]?"
 
-# ch/anna/talk.rpy:688
-translate russian anna_talk_work_male_7ebe9b4c:
-    anna.say "Уф, даже не начинай. Мне сдавать эссе, а я написала на нём только своё имя. И всё. Вот и всё эссе."
-
-# ch/anna/talk.rpy:690
-translate russian anna_talk_work_male_72af9be0:
-    anna.say "Всё равно группа — моя настоящая работа. Репетиции, концерты, таскать усилители вверх по лестнице в два часа ночи... Я это чертовски люблю."
-
-# ch/anna/talk.rpy:692
-translate russian anna_talk_work_male_afce585e:
-    anna.say "Ну, [sasha.name] больше не даёт мне таскать усилители. Говорит, мне и без них есть что носить."
-
-# ch/anna/talk.rpy:694
-translate russian anna_talk_work_male_bfd0debe:
-    anna.say "А когда мы прославимся, ты поедешь с нами на гастроли. Роуди, группи, кем захочешь, [hero.name]."
-
 # ch/anna/talk.rpy:701
 translate russian anna_talk_dreams_male_66f79678:
     mike.say "Так, мечты. Они у тебя есть? Большие? Странные? Мне однажды снилась гигантская сиська. Забудь, что я сказал."
@@ -7464,33 +6932,13 @@ translate russian anna_talk_dreams_male_45f6095d:
 translate russian anna_talk_dreams_male_7a7f2780:
     anna.say "О-о-о, о снах или о мечтах всей жизни? Потому что у меня и тех и других о-о-очень много."
 
-# ch/anna/talk.rpy:714
-translate russian anna_talk_dreams_male_d29292cd:
-    anna.say "Стадионы. Тысячи людей орут наши песни вместе с нами. [sasha.name] плачет на сцене и делает вид, что не плачет."
-
-# ch/anna/talk.rpy:716
-translate russian anna_talk_dreams_male_e8c45f1b:
-    anna.say "И малыш в крошечных наушниках за кулисами, машет мамочке."
-
-# ch/anna/talk.rpy:718
-translate russian anna_talk_dreams_male_6aea125c:
-    anna.say "И ты в первом ряду, поёшь громче всех. Фальшиво."
-
 # ch/anna/talk.rpy:722
 translate russian anna_talk_dreams_male_b7dfa94b:
     anna.say "Мне как-то снилось, будто я в фильме ужасов, и монстр меня поймал, а потом... стал очень дружелюбным."
 
-# ch/anna/talk.rpy:724
-translate russian anna_talk_dreams_male_7d6f1679:
-    anna.say "Ну, прям очень дружелюбным. Сзади. Я проснулась даже немного разочарованной, что всё закончилось."
-
 # ch/anna/talk.rpy:728
 translate russian anna_talk_dreams_male_fcce5fbd:
     mike.say "Мечты — это мило. Планы лучше, [anna.callname]."
-
-# ch/anna/talk.rpy:730
-translate russian anna_talk_dreams_male_cb1640a7:
-    anna.say "Ладно, мистер Планы. Тогда спланируй мне стадион."
 
 # ch/anna/talk.rpy:734
 translate russian anna_talk_dreams_male_980d767b:
@@ -7516,77 +6964,29 @@ translate russian anna_talk_games_male_b1bd197e:
 translate russian anna_talk_games_male_7d7a0307:
     anna.say "Правда! Нет, действие. Нет, правда. Спроси меня о чём-нибудь грязном, [hero.name]."
 
-# ch/anna/talk.rpy:755
-translate russian anna_talk_games_male_348237b0:
-    anna.say "Или просто скажи, что мне делать. Это всё равно мой любимый способ играть."
-
-# ch/anna/talk.rpy:758
-translate russian anna_talk_games_male_dbe64a85:
-    anna.say "Ладно, я первая. Правда: я ни разу не проигрывала в покер на раздевание. В основном потому, что раздеваюсь нарочно."
-
 # ch/anna/talk.rpy:762
 translate russian anna_talk_games_male_6d8f2590:
     mike.say "Покер на раздевание! Как-нибудь! С правилами! Я знаю правила. Там есть какие-то правила."
-
-# ch/anna/talk.rpy:764
-translate russian anna_talk_games_male_8b8f80a1:
-    anna.say "Ой, ты прелесть. Я тебя научу. Через десять минут будешь голым."
 
 # ch/anna/talk.rpy:768
 translate russian anna_talk_games_male_58c84617:
     mike.say "Покер на раздевание. Ты и я, как-нибудь вечером. Скоро."
 
-# ch/anna/talk.rpy:770
-translate russian anna_talk_games_male_d367bc9a:
-    anna.say "Да, пожалуйста. И я буду проигрывать нарочно, так что не зазнавайся."
-
 # ch/anna/talk.rpy:773
 translate russian anna_talk_games_male_d1254592:
     mike.say "Нам стоит как-нибудь сыграть в покер на раздевание."
-
-# ch/anna/talk.rpy:775
-translate russian anna_talk_games_male_bfded8ef:
-    anna.say "Договорились. Захвати закуски. Когда я проигрываю всю одежду, у меня разыгрывается аппетит."
 
 # ch/anna/texts.rpy:11
 translate russian anna_friendly_texts_02f0c663:
     anna_nvl "Малыш пинается, как барабанщик. Весь в меня!"
 
-# ch/anna/texts.rpy:13
-translate russian anna_friendly_texts_24e239de:
-    anna_nvl "Твоя куколка сидит у телефона и ждёт."
-
 # ch/anna/texts.rpy:15
 translate russian anna_friendly_texts_3b05d35d:
     anna_nvl "Заглянешь попозже? Я буду в твоей толстовке."
 
-# ch/anna/texts.rpy:25
-translate russian anna_friendly_texts_c2ce2120:
-    anna_nvl "Сегодня, у тебя. Не заставляй меня тебя искать."
-
-# ch/anna/texts.rpy:27
-translate russian anna_friendly_texts_072fb836:
-    anna_nvl "Когда освободишься. Я всё брошу."
-
-# ch/anna/texts.rpy:40
-translate russian anna_flirty_texts_fc48ccb2:
-    anna_nvl "Или просто скажи, что мне делать. Это у меня всё равно получается лучше."
-
-# ch/anna/texts.rpy:46
-translate russian anna_flirty_texts_6923216e:
-    anna_nvl "Они всё растут. Малыш очень щедрый."
-
-# ch/anna/texts.rpy:63
-translate russian anna_dirty_texts_b5616a3c:
-    anna_nvl "Пробка уже во мне. Просто чтобы ты знал."
-
 # ch/anna/texts.rpy:65
 translate russian anna_dirty_texts_6986f2c1:
     anna_nvl "Или могу походить с пробкой, которую ты мне подарил, пока ты не придёшь."
-
-# ch/anna/texts.rpy:75
-translate russian anna_dirty_texts_ed73b876:
-    anna_nvl "Иди сюда и вставай на колени."
 
 # ch/anna/texts.rpy:85
 translate russian anna_friendly_texts_male_cff6b66c:
@@ -7596,14 +6996,6 @@ translate russian anna_friendly_texts_male_cff6b66c:
 translate russian anna_friendly_texts_male_0ff2d8c6:
     mchero_nvl "Скажи, что ты слышала новый альбом Metallikea, [anna.callname]."
 
-# ch/anna/texts.rpy:97
-translate russian anna_friendly_texts_male_e90f1c11:
-    anna_nvl "Я каждый вечер включаю его животику. Этот малыш родится уже с хедбенгом."
-
-# ch/anna/texts.rpy:99
-translate russian anna_friendly_texts_male_02d043cf:
-    anna_nvl "Приходи, послушаем ещё раз, на полную громкость."
-
 # ch/anna/texts.rpy:108
 translate russian anna_friendly_texts_male_c3775018:
     mchero_nvl "Привет, [anna.callname]! Пиво? Я угощаю! Даже два куплю!"
@@ -7611,10 +7003,6 @@ translate russian anna_friendly_texts_male_c3775018:
 # ch/anna/texts.rpy:110
 translate russian anna_friendly_texts_male_c473acc0:
     mchero_nvl "Пиво сегодня вечером, [anna.callname]. Я угощаю."
-
-# ch/anna/texts.rpy:120
-translate russian anna_friendly_texts_male_48c33f26:
-    anna_nvl "Мне всё равно нельзя. Мне сок и карточки для зубрёжки."
 
 # ch/anna/texts.rpy:122
 translate russian anna_friendly_texts_male_a5c94b3c:
@@ -7636,14 +7024,6 @@ translate russian anna_friendly_texts_male_76593e5a:
 translate russian anna_friendly_texts_male_0162f80f:
     mchero_nvl "Какой у тебя размер сверху? Иначе мне придётся гадать."
 
-# ch/anna/texts.rpy:148
-translate russian anna_friendly_texts_male_0f0f6142:
-    anna_nvl "Ладно, сейчас большая. Бери на размер больше, а может, и на два."
-
-# ch/anna/texts.rpy:150
-translate russian anna_friendly_texts_male_0e29283c:
-    anna_nvl "Возьми мне средний и хватит задавать дурацкие вопросы."
-
 # ch/anna/texts.rpy:152
 translate russian anna_friendly_texts_male_e33a4d6a:
     anna_nvl "Тот, в котором тебе больше нравится меня видеть, [hero.name]."
@@ -7664,14 +7044,6 @@ translate russian anna_flirty_texts_male_6fb7e67d:
 translate russian anna_flirty_texts_male_1b7ebe24:
     mchero_nvl "Наверняка что-то сексуальное."
 
-# ch/anna/texts.rpy:194
-translate russian anna_flirty_texts_male_864136ca:
-    anna_nvl "Твоя рубашка. Только она налезает на живот."
-
-# ch/anna/texts.rpy:196
-translate russian anna_flirty_texts_male_d287b53e:
-    anna_nvl "Твой ошейник и больше ничего, господин."
-
 # ch/anna/texts.rpy:198
 translate russian anna_flirty_texts_male_2591856c:
     anna_nvl "То, что ты захочешь на мне видеть."
@@ -7691,14 +7063,6 @@ translate russian anna_flirty_texts_male_af0ca5c7:
 # ch/anna/texts.rpy:219
 translate russian anna_flirty_texts_male_8359db94:
     mchero_nvl "Меня не в чем винить. Отличная задница."
-
-# ch/anna/texts.rpy:231
-translate russian anna_flirty_texts_male_883330bc:
-    anna_nvl "Она и так твоя, господин. Приходи и забирай."
-
-# ch/anna/texts.rpy:233
-translate russian anna_flirty_texts_male_f00960ab:
-    anna_nvl "Смотри сколько хочешь. Трогать — по записи."
 
 # ch/anna/texts.rpy:242
 translate russian anna_flirty_texts_male_f9371e33:
@@ -7748,14 +7112,6 @@ translate russian anna_dirty_texts_male_a7de6973:
 translate russian anna_dirty_texts_male_e5d35c11:
     mchero_nvl "Хочу засунуть в неё член."
 
-# ch/anna/texts.rpy:315
-translate russian anna_dirty_texts_male_27ba3855:
-    anna_nvl "Это единственная часть меня, которую малыш ещё не захватил. Приходи и пользуйся."
-
-# ch/anna/texts.rpy:317
-translate russian anna_dirty_texts_male_d189c900:
-    anna_nvl "Приходи и пользуйся, когда захочешь, господин. Она твоя."
-
 # ch/anna/texts.rpy:328
 translate russian anna_dirty_texts_male_8bb58f7c:
     mchero_nvl "[anna.callname], я ТАК тебя сейчас хочу!!"
@@ -7771,10 +7127,6 @@ translate russian anna_dirty_texts_male_f8fc7e5e:
 # ch/anna/texts.rpy:340
 translate russian anna_dirty_texts_male_d3877e5f:
     mchero_nvl "У меня стоит от одной мысли о тебе."
-
-# ch/anna/texts.rpy:353
-translate russian anna_dirty_texts_male_aea65ab8:
-    anna_nvl "Тогда иди сюда. Долго ждать не буду."
 
 # ch/anna/texts.rpy:355
 translate russian anna_dirty_texts_male_0399c4b6:
@@ -7795,11 +7147,4 @@ translate russian anna_dirty_texts_male_cc83c358:
 # ch/anna/texts.rpy:378
 translate russian anna_dirty_texts_male_21ed9d11:
     mchero_nvl "А я представлю, что там мои руки."
-
-# ch/anna/texts.rpy:391
-translate russian anna_dirty_texts_male_afcb051e:
-    anna_nvl "Они сейчас так ноют и такие большие. Иди сюда и будь нежным."
-
-# ch/anna/texts.rpy:393
-translate russian anna_dirty_texts_male_ec71d912:
-    anna_nvl "Сжимаю их так, как это делаешь ты, господин. Сильно."
+

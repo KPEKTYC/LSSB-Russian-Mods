@@ -252,10 +252,6 @@ translate russian kylie_propose_female_9c209a7b:
 translate russian kylie_propose_female_c0ffe29d:
     "Почему-то в отношениях меня всегда бросает из одной крайности в другую."
 
-# dlc_breemc/ch/kylie/base.rpy:135
-translate russian kylie_propose_female_440c734e:
-    "То я влюбляюсь в человека так, что больше никто не нужен, и выгляжу слишком навязчивой и пылкой."
-
 # dlc_breemc/ch/kylie/base.rpy:136
 translate russian kylie_propose_female_2060c41a:
     "То изо всех сил стараюсь держаться непринуждённо, и тогда мне не верят, что я всерьёз!"
@@ -2692,10 +2688,6 @@ translate russian kylie_halloween_sex_female_e9311016:
 translate russian kylie_halloween_sex_female_0917cb51:
     "Ну, я-то знаю, что Саша сегодня просто вела себя по-дружески."
 
-# dlc_breemc/ch/kylie/date.rpy:581
-translate russian kylie_halloween_sex_female_f5bf5480:
-    "Кайли, наверное, так остро реагирует, потому что выпила пару стаканчиков."
-
 # dlc_breemc/ch/kylie/date.rpy:582
 translate russian kylie_halloween_sex_female_aa50d22b:
     "И если дать ей поверить, что она утёрла Саше нос, она, скорее всего, успокоится."
@@ -3436,14 +3428,6 @@ translate russian kylie_female_event_02_3782ae1b:
 translate russian kylie_female_event_02_812a8196:
     kylie.say "Я знаю лучше всех!"
 
-# dlc_breemc/ch/kylie/events.rpy:379
-translate russian kylie_female_event_02_a717482d:
-    "Я так и стою, уставившись на эту жуткую девицу и не зная, что делать дальше."
-
-# dlc_breemc/ch/kylie/events.rpy:380
-translate russian kylie_female_event_02_52658e1b:
-    "Но в то же время понимаю, что сделать что-то нужно, потому что от неё у меня нехорошее предчувствие."
-
 # dlc_breemc/ch/kylie/events.rpy:381
 translate russian kylie_female_event_02_2f07b28f:
     "Будто то, что она делает, неправильно, и если её не остановить, станет только хуже."
@@ -3459,10 +3443,6 @@ translate russian kylie_female_event_02_17072243:
 # dlc_breemc/ch/kylie/events.rpy:386
 translate russian kylie_female_event_02_926441f9:
     "К тому же он парень, а она, пожалуй, миленькая, если вам нравится фигура «груша»."
-
-# dlc_breemc/ch/kylie/events.rpy:387
-translate russian kylie_female_event_02_99407476:
-    "Но меня этим не проведёшь, и если он не хочет с ней разобраться, то разберусь я!"
 
 # dlc_breemc/ch/kylie/events.rpy:390
 translate russian kylie_female_event_02_f8f0a5d5:
@@ -4111,10 +4091,6 @@ translate russian kylie_female_event_03_b1c19d61:
 # dlc_breemc/ch/kylie/events.rpy:643
 translate russian kylie_female_event_03_80e43aeb:
     "Внезапно маска Кайли будто соскальзывает, и улыбка исчезает."
-
-# dlc_breemc/ch/kylie/events.rpy:644
-translate russian kylie_female_event_03_6d0b9161:
-    "На её месте ядовитая усмешка, а в глазах безумный огонь."
 
 # dlc_breemc/ch/kylie/events.rpy:645
 translate russian kylie_female_event_03_24fb873d:
@@ -5232,10 +5208,6 @@ translate russian kylie_female_event_04_d7487bdd:
 translate russian kylie_female_event_04_ed6e5899:
     "Но даже тогда приходится бороться с желанием придвинуть к ней что-нибудь из мебели."
 
-# dlc_breemc/ch/kylie/events.rpy:1073
-translate russian kylie_female_event_04_fe9ebf5d:
-    "Ладно, эта девица, похоже, совсем чокнутая, и она меня всерьёз пугает."
-
 # dlc_breemc/ch/kylie/events.rpy:1074
 translate russian kylie_female_event_04_ab54208f:
     "Но должна же быть причина, по которой она стала такой, верно?"
@@ -5315,10 +5287,6 @@ translate russian kylie_female_event_04_e7f7b1b2:
 # dlc_breemc/ch/kylie/events.rpy:1098
 translate russian kylie_female_event_04_6fea3f42:
     "Долгое, тягучее мгновение [mike.name] и я просто смотрим друг на друга."
-
-# dlc_breemc/ch/kylie/events.rpy:1099
-translate russian kylie_female_event_04_180568f1:
-    "Похоже, никто из нас не знает, что делать и что сказать."
 
 # dlc_breemc/ch/kylie/events.rpy:1100
 translate russian kylie_female_event_04_450d9b35:
@@ -5735,10 +5703,6 @@ translate russian kylie_female_event_05_4db63b52:
 # dlc_breemc/ch/kylie/events.rpy:1271
 translate russian kylie_female_event_05_46b9c02a:
     "Пока она это говорит, я вижу, что её пальцы всё ещё царапают зеркало."
-
-# dlc_breemc/ch/kylie/events.rpy:1272
-translate russian kylie_female_event_05_57c815f8:
-    "Но теперь они почти скрючиваются в когти, будто она готовится ударить."
 
 # dlc_breemc/ch/kylie/events.rpy:1273
 translate russian kylie_female_event_05_5ebff3c1:

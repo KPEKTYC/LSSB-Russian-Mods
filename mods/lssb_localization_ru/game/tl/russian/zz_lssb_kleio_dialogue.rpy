@@ -60,18 +60,6 @@ translate russian kleio_cheated_558d73a0:
 translate russian kleio_cheated_77dabf91:
     "Замечаю сердитый взгляд Клео: она видит, как я [lssb_kleio.action_text(action)] другую..."
 
-# ch/kleio/base.rpy:88
-translate russian kleio_greet_fccbbf01:
-    kleio.say "Привет, [lssb_kleio.hero_name()]. Мы с пузиком уже гадали, куда ты запропастился."
-
-# ch/kleio/base.rpy:90
-translate russian kleio_greet_726829cb:
-    kleio.say "Осторожнее, [lssb_kleio.hero_name()]. Я теперь перевожу ценный груз."
-
-# ch/kleio/base.rpy:91
-translate russian kleio_greet_eb33ac71:
-    kleio.say "Так что без шалостей. Ну, хотя бы без лишних."
-
 # ch/kleio/base.rpy:95
 translate russian kleio_greet_90ff9fc3:
     kleio.say "Ты пришёл, [lssb_kleio.hero_name()]. Я тебя ждала."
@@ -83,10 +71,6 @@ translate russian kleio_greet_3fe57fb5:
 # ch/kleio/base.rpy:98
 translate russian kleio_greet_7e6a28c0:
     kleio.say "Что бы тебе сегодня ни понадобилось, я твоя."
-
-# ch/kleio/base.rpy:100
-translate russian kleio_greet_fea3c79d:
-    kleio.say "Только скажи, [lssb_kleio.hero_name()]."
 
 # ch/kleio/base.rpy:104
 translate russian kleio_greet_ed679c60:
@@ -112,10 +96,6 @@ translate russian kleio_greet_9bf7ccbe:
 translate russian kleio_greet_a535b4f9:
     kleio.say "Только не зазнавайся, но я правда рада, что ты пришёл."
 
-# ch/kleio/base.rpy:116
-translate russian kleio_greet_98b67b14:
-    kleio.say "Скучала по тебе. Всё, сказала, [lssb_kleio.hero_name()]. Доволен?"
-
 # ch/kleio/base.rpy:120
 translate russian kleio_greet_b81f458d:
     kleio.say "О, кто явился. Привет, [lssb_kleio.hero_name()]."
@@ -127,10 +107,6 @@ translate russian kleio_greet_903b2d82:
 # ch/kleio/base.rpy:124
 translate russian kleio_greet_c3bf8244:
     kleio.say "Постарайся не так бурно радоваться встрече со мной, [lssb_kleio.hero_name()]."
-
-# ch/kleio/base.rpy:127
-translate russian kleio_greet_a9a5e8be:
-    kleio.say "С добрым утром, [lssb_kleio.hero_name()]. Кофе сам себя не выпьет."
 
 # ch/kleio/base.rpy:129
 translate russian kleio_greet_c2224aad:
@@ -692,10 +668,6 @@ translate russian kleio_ask_date_male_c0c3e439_1:
 translate russian kleio_ask_date_amy_kleio_1ce904ad:
     mike.say "Как насчёт ещё одной безумной ночи с тобой и Эми?"
 
-# ch/kleio/base.rpy:387
-translate russian kleio_ask_date_amy_kleio_9b87dd0e:
-    kleio.say "Эми, я и бар? Кто-то утром пожалеет. И это буду не я."
-
 # ch/kleio/base.rpy:404
 translate russian kleio_ask_date_band_fivesome_126b2f1f:
     mike.say "Не хочешь снова собрать всю группу в студии и повторить выступление?"
@@ -724,17 +696,9 @@ translate russian kleio_desire_0_male_e9fe4f39:
 translate russian kleio_desire_0_male_9522fd9d:
     mike.say "А нужен повод? Я просто хотел тебя увидеть, Клео."
 
-# ch/kleio/chat.rpy:12
-translate russian kleio_desire_0_male_1242f517:
-    kleio.say "Фу. Сопли. Но, пожалуй, разрешаю."
-
 # ch/kleio/chat.rpy:15
 translate russian kleio_desire_0_male_beeaab60:
     mike.say "Знаешь что? Забудь."
-
-# ch/kleio/chat.rpy:16
-translate russian kleio_desire_0_male_78880149:
-    kleio.say "Ого, какой душка. Дверь там, [lssb_kleio.hero_name()]."
 
 # ch/kleio/chat.rpy:23
 translate russian kleio_desire_1_male_fb080074:
@@ -748,17 +712,9 @@ translate russian kleio_desire_1_male_80dedd5c:
 translate russian kleio_desire_1_male_db404006:
     mike.say "Я и не говорил, что мне что-то полагается, Клео. Когда заслужу, ты сама скажешь."
 
-# ch/kleio/chat.rpy:29
-translate russian kleio_desire_1_male_5dc542e8:
-    kleio.say "Хех. Умный ответ. Продолжай в том же духе, может, и добьёшься чего-нибудь."
-
 # ch/kleio/chat.rpy:32
 translate russian kleio_desire_1_male_d48b591e:
     mike.say "Хватит меня испытывать, Клео. Веди себя нормально."
-
-# ch/kleio/chat.rpy:33
-translate russian kleio_desire_1_male_b8bd3519:
-    kleio.say "...Ладно. Только командовать не надо, [lssb_kleio.hero_name()]."
 
 # ch/kleio/chat.rpy:40
 translate russian kleio_desire_2_male_765a928a:
@@ -771,10 +727,6 @@ translate russian kleio_desire_2_male_25fb79d0:
 # ch/kleio/chat.rpy:45
 translate russian kleio_desire_2_male_43c0121f:
     mike.say "Поздно останавливаться, Клео."
-
-# ch/kleio/chat.rpy:46
-translate russian kleio_desire_2_male_58ec15ad:
-    kleio.say "Господи, ты невыносим. ...Но всё равно продолжай."
 
 # ch/kleio/chat.rpy:49
 translate russian kleio_desire_2_male_6ce8ef73:
@@ -792,17 +744,9 @@ translate russian kleio_desire_3_male_cce6a5f7:
 translate russian kleio_desire_3_male_a2431ec8:
     mike.say "Только скажи когда, Клео, и я достану билеты."
 
-# ch/kleio/chat.rpy:63
-translate russian kleio_desire_3_male_285003d4:
-    kleio.say "Вот теперь ты говоришь на моём языке, [lssb_kleio.hero_name()]."
-
 # ch/kleio/chat.rpy:66
 translate russian kleio_desire_3_male_5094707c:
     mike.say "Disrupted? Это, по-твоему, отличная группа?"
-
-# ch/kleio/chat.rpy:68
-translate russian kleio_desire_3_male_051b6e28:
-    kleio.say "Громкие слова от того, кто ни одной песни со второй стороны сингла не назовёт. Садись, [lssb_kleio.hero_name()], буду просвещать."
 
 # ch/kleio/chat.rpy:75
 translate russian kleio_desire_4_male_fed3ed31:
@@ -812,17 +756,9 @@ translate russian kleio_desire_4_male_fed3ed31:
 translate russian kleio_desire_4_male_15ad91eb:
     mike.say "Тебе не надо нервничать, Клео. Со мной — не надо."
 
-# ch/kleio/chat.rpy:79
-translate russian kleio_desire_4_male_ecc20af4:
-    kleio.say "...Да. Да, знаю. Заткнись, пока я не передумала."
-
 # ch/kleio/chat.rpy:82
 translate russian kleio_desire_4_male_18c1d813:
     mike.say "Ты? Нервничаешь? Не поверю, пока не увижу."
-
-# ch/kleio/chat.rpy:83
-translate russian kleio_desire_4_male_3e5f54d2:
-    kleio.say "Тогда забудь, что я сказала. Козёл."
 
 # ch/kleio/chat.rpy:86
 translate russian kleio_desire_4_male_0d9a69d5:
@@ -836,17 +772,9 @@ translate russian kleio_desire_5_male_d42d7e06:
 translate russian kleio_desire_5_male_1f84a71c:
     kleio.say "Соскучилась по тому, как ты меня трахаешь."
 
-# ch/kleio/chat.rpy:97
-translate russian kleio_desire_5_male_7c4f4372:
-    kleio.say "Мне всё равно, куда ты меня поведёшь. Доверяю твоему выбору, [lssb_kleio.hero_name()]."
-
 # ch/kleio/chat.rpy:100
 translate russian kleio_desire_5_male_8b7507b8:
     mike.say "Знаю одно место. Пойдём со мной."
-
-# ch/kleio/chat.rpy:101
-translate russian kleio_desire_5_male_d28be4c7:
-    kleio.say "Командир нашёлся. ...Хотя мне нравится. Веди."
 
 # ch/kleio/chat.rpy:104
 translate russian kleio_desire_5_male_17316e25:
@@ -864,17 +792,9 @@ translate russian kleio_love_0_male_3ea9ef59:
 translate russian kleio_love_0_male_f3ced904:
     mike.say "Вообще-то увлёкся старыми панк-пластинками. Думал, ты одобришь."
 
-# ch/kleio/chat.rpy:118
-translate russian kleio_love_0_male_ae236dbf:
-    kleio.say "Хм. Может, ты ещё не безнадёжен, [lssb_kleio.hero_name()]."
-
 # ch/kleio/chat.rpy:121
 translate russian kleio_love_0_male_38f9550e:
     mike.say "Тебе бы не понравилось."
-
-# ch/kleio/chat.rpy:122
-translate russian kleio_love_0_male_203166b1:
-    kleio.say "А ты попробуй. ...Или не пробуй. Как хочешь, [lssb_kleio.hero_name()]."
 
 # ch/kleio/chat.rpy:129
 translate russian kleio_love_1_male_969ee3a0:
@@ -892,10 +812,6 @@ translate russian kleio_love_1_male_f25cd01b:
 translate russian kleio_love_1_male_ff5db230:
     mike.say "Осторожнее, Клео. Кто-нибудь решит, что я тебе правда нравлюсь."
 
-# ch/kleio/chat.rpy:139
-translate russian kleio_love_1_male_d72d3918:
-    kleio.say "Фу. Забудь. Момент испорчен."
-
 # ch/kleio/chat.rpy:148
 translate russian kleio_love_2_male_62c059b4:
     kleio.say "Блядь, как скучно."
@@ -904,17 +820,9 @@ translate russian kleio_love_2_male_62c059b4:
 translate russian kleio_love_2_male_7387f169:
     mike.say "Тогда пойдём отсюда. В гараж, в магазин пластинок — куда хочешь. Выбирай, Клео."
 
-# ch/kleio/chat.rpy:152
-translate russian kleio_love_2_male_c670338c:
-    kleio.say "Вот, уже лучше мыслишь. Хватай куртку, [lssb_kleio.hero_name()]."
-
 # ch/kleio/chat.rpy:155
 translate russian kleio_love_2_male_e733b3b2:
     mike.say "Это тебе скучно. Вот и решай, что будем делать."
-
-# ch/kleio/chat.rpy:157
-translate russian kleio_love_2_male_25f30099:
-    kleio.say "Наконец-то кто-то знает своё место. Вставай. Поедем кататься, за рулём я."
 
 # ch/kleio/chat.rpy:164
 translate russian kleio_love_3_male_6c8139d0:
@@ -924,25 +832,13 @@ translate russian kleio_love_3_male_6c8139d0:
 translate russian kleio_love_3_male_ad6f6705:
     kleio.say "Знаю, я для тебя слишком хороша, но, может, сделаю исключение."
 
-# ch/kleio/chat.rpy:167
-translate russian kleio_love_3_male_8a970132:
-    kleio.say "А та басистка, что вчера была у нас на разогреве? Знала своё дело. Такие пальцы надо запретить законом."
-
 # ch/kleio/chat.rpy:170
 translate russian kleio_love_3_male_d8c9d82c:
     mike.say "Хорошо играла. У тебя намётанный глаз, Клео."
 
-# ch/kleio/chat.rpy:171
-translate russian kleio_love_3_male_2f145e0e:
-    kleio.say "У меня на многое намётанный глаз, [lssb_kleio.hero_name()]. На музыкантов в том числе."
-
 # ch/kleio/chat.rpy:174
 translate russian kleio_love_3_male_44dddcd6:
     mike.say "Похоже, она зацепила тебя не только музыкой, Клео."
-
-# ch/kleio/chat.rpy:176
-translate russian kleio_love_3_male_ac15630a:
-    kleio.say "Может, и так. Я би, [lssb_kleio.hero_name()], это не государственная тайна. Девушка так играет? Конечно, я замечу."
 
 # ch/kleio/chat.rpy:179
 translate russian kleio_love_3_male_9332bb6d:
@@ -951,10 +847,6 @@ translate russian kleio_love_3_male_9332bb6d:
 # ch/kleio/chat.rpy:183
 translate russian kleio_love_3_male_2400e8f1:
     mike.say "Как скажешь, Клео."
-
-# ch/kleio/chat.rpy:184
-translate russian kleio_love_3_male_abc23aa2:
-    kleio.say "Вау. Захватывающе. Рада, что поговорили, [lssb_kleio.hero_name()]."
 
 # ch/kleio/chat.rpy:191
 translate russian kleio_love_4_male_265676d2:
@@ -976,10 +868,6 @@ translate russian kleio_love_4_male_ad313e03:
 translate russian kleio_love_4_male_9c008599:
     kleio.say "Кажется, я в тебя влюбляюсь..."
 
-# ch/kleio/chat.rpy:206
-translate russian kleio_love_4_male_8be941e7:
-    kleio.say "Только не устраивай из этого неловкость, [lssb_kleio.hero_name()]."
-
 # ch/kleio/chat.rpy:212
 translate russian kleio_love_5_male_7c377d18:
     kleio.say "Да-да, я влюблена. И что?"
@@ -988,17 +876,9 @@ translate russian kleio_love_5_male_7c377d18:
 translate russian kleio_love_5_male_3934a6c4:
     kleio.say "Пожалуйста, трахни меня, как только останемся одни..."
 
-# ch/kleio/chat.rpy:216
-translate russian kleio_love_5_male_3b0210e0:
-    kleio.say "Я согласна на всё, что ты хочешь со мной сделать. Только скажи, [lssb_kleio.hero_name()]."
-
 # ch/kleio/chat.rpy:219
 translate russian kleio_love_5_male_7cb1a3d6:
     mike.say "Я тоже тебя люблю, Клео. Даже с твоим сквернословием."
-
-# ch/kleio/chat.rpy:221
-translate russian kleio_love_5_male_4946d8a7:
-    kleio.say "Сентиментальный дурачок. ...Но за это я тебя и люблю."
 
 # ch/kleio/chat.rpy:224
 translate russian kleio_love_5_male_5b28e1f4:
@@ -1047,14 +927,6 @@ translate russian kleio_good_sweet_talk_male_f83f8b08:
 # ch/kleio/chat.rpy:248
 translate russian kleio_good_sweet_talk_male_b0383f15:
     kleio.say "Спасибо за комплимент!"
-
-# ch/kleio/chat.rpy:251
-translate russian kleio_good_sweet_talk_male_c5e2c193:
-    kleio.say "За такие слова я почти на всё соглашусь, [lssb_kleio.hero_name()]."
-
-# ch/kleio/chat.rpy:254
-translate russian kleio_good_sweet_talk_male_4eed31d4:
-    kleio.say "Осторожнее, [lssb_kleio.hero_name()]. Так я к тебе ещё и привыкну."
 
 # ch/kleio/chat.rpy:260
 translate russian kleio_bad_sweet_talk_male_9d04b76d:
@@ -1164,14 +1036,6 @@ translate russian kleio_intro_condom_7928cd35:
 translate russian kleio_intro_condom_be733326:
     "Клео округляет глаза и ахает от приятной неожиданности."
 
-# ch/kleio/condom.rpy:40
-translate russian kleio_warn_condom_d23a3685:
-    kleio.say "Погоди... Сначала наденешь презерватив, [lssb_kleio.hero_name()]?"
-
-# ch/kleio/condom.rpy:41
-translate russian kleio_warn_condom_7e217181:
-    kleio.say "Я серьёзно. Не могу так рисковать, даже с тобой."
-
 # ch/kleio/condom.rpy:45
 translate russian kleio_warn_condom_72c83ce1:
     kleio.say "Сначала что-нибудь на него надень, прежде чем подносить к рабочему входу!"
@@ -1235,14 +1099,6 @@ translate russian kleio_pregnant_condom_4d22da19:
 # ch/kleio/condom.rpy:77
 translate russian kleio_pill_condom_b138b2ea:
     kleio.say "Хватит тянуть! Никакого риска, я на таблетках!"
-
-# ch/kleio/condom.rpy:82
-translate russian kleio_no_condom_17606054:
-    kleio.say "Мне дважды повторять не надо, [lssb_kleio.hero_name()]."
-
-# ch/kleio/condom.rpy:83
-translate russian kleio_no_condom_b99cb336:
-    kleio.say "Входи прямо так. Хочу чувствовать тебя целиком, без всяких преград."
 
 # ch/kleio/condom.rpy:86
 translate russian kleio_no_condom_5ec8e3da:
@@ -1335,10 +1191,6 @@ translate russian kleio_date_intro_valentine_male_6a731561:
 # ch/kleio/date.rpy:7
 translate russian kleio_date_intro_valentine_male_b61c940d:
     mike.say "Ни с кем другим я не хотел бы провести этот день, Клео."
-
-# ch/kleio/date.rpy:8
-translate russian kleio_date_intro_valentine_male_e2f99181:
-    kleio.say "Осторожнее. Так я тебе ещё и поверю."
 
 # ch/kleio/date.rpy:10
 translate russian kleio_date_intro_valentine_male_defe354d:
@@ -1475,10 +1327,6 @@ translate russian kleio_date_intro_christmas_male_ac508bd9:
 # ch/kleio/date.rpy:72
 translate russian kleio_date_intro_birthday_male_828fd3f2:
     mike.say "С днём рождения, Клео!"
-
-# ch/kleio/date.rpy:73
-translate russian kleio_date_intro_birthday_male_a395e16b:
-    kleio.say "На год старше и уже размером с дом."
 
 # ch/kleio/date.rpy:74
 translate russian kleio_date_intro_birthday_male_08bf1191:
@@ -6124,10 +5972,6 @@ translate russian kleio_event_05c_c6c919d9:
 translate russian kleio_event_06_54a787ff:
     "Невозможно побыть рядом с Клео и не заметить, насколько яростно она отстаивает своё мнение."
 
-# ch/kleio/events.rpy:1953
-translate russian kleio_event_06_70c07154:
-    "По любому вопросу, большому или маленькому, у неё есть позиция. И если ты не с ней — значит, против неё!"
-
 # ch/kleio/events.rpy:1954
 translate russian kleio_event_06_df92a298:
     "Мне нравится считать себя довольно прогрессивным, современным парнем, понимаете?"
@@ -9640,10 +9484,6 @@ translate russian kleio_male_ending_5c1ad1d2:
 translate russian kleio_male_ending_a75c7dea:
     kleio.say "По крайней мере, я знаю, чего хочу: [lssb_kleio.hero_name()]."
 
-# ch/kleio/events.rpy:3149
-translate russian kleio_male_ending_ad26eb1c:
-    kleio.say "Не знаю, что принесёт завтра и где мы будем через десять лет."
-
 # ch/kleio/events.rpy:3150
 translate russian kleio_male_ending_181a0b91:
     kleio.say "По мне, надо хватать жизнь обеими руками и крепче держаться на виражах."
@@ -9924,10 +9764,6 @@ translate russian kleio_birthday_date_male_19b13d94:
 translate russian kleio_birthday_date_male_43de96de:
     "Клео закатывает глаза."
 
-# ch/kleio/events.rpy:3255
-translate russian kleio_birthday_date_male_768f1a23:
-    "Но потом всё же слегка кивает."
-
 # ch/kleio/events.rpy:3256
 translate russian kleio_birthday_date_male_9c8177ea:
     kleio.say "А, какого чёрта..."
@@ -10139,10 +9975,6 @@ translate russian kleio_birthday_date_male_012a1dc5:
 # ch/kleio/events.rpy:3332
 translate russian kleio_birthday_date_male_92d85df9:
     "Женщина" "Вон мои сокровища."
-
-# ch/kleio/events.rpy:3333
-translate russian kleio_birthday_date_male_385ed111:
-    "Женщина" "А ваши где?"
 
 # ch/kleio/events.rpy:3334
 translate russian kleio_birthday_date_male_b5a9b15a:
@@ -10407,10 +10239,6 @@ translate russian kleio_birthday_date_male_802ae2cb:
 # ch/kleio/events.rpy:3430
 translate russian kleio_birthday_date_male_fe520a4f:
     "Оставшись один, я применяю только что полученные знания."
-
-# ch/kleio/events.rpy:3431
-translate russian kleio_birthday_date_male_0da0a8f4:
-    "И вполне уверен, что благодаря им выбрал один из лучших картов."
 
 # ch/kleio/events.rpy:3433
 translate russian kleio_birthday_date_male_1a6cfae4_1:
@@ -14348,10 +14176,6 @@ translate russian kleio_sub_event_1_d828dab1:
 translate russian kleio_sub_event_1_b9b9f8d3:
     kleio.say "Как ты должен вести, если я тебя всё время отвлекаю?"
 
-# ch/kleio/events.rpy:4869
-translate russian kleio_sub_event_1_9520af5e:
-    "Я пожимаю плечами, пытаясь взглянуть на случившееся её глазами."
-
 # ch/kleio/events.rpy:4870
 translate russian kleio_sub_event_1_fe72fcdd:
     "Она действительно меня отвлекала."
@@ -14543,10 +14367,6 @@ translate russian kleio_sub_event_1_a301a029:
 # ch/kleio/events.rpy:4928
 translate russian kleio_sub_event_1_0355cb05:
     "Её отчаянная просьба вызывает у меня смех."
-
-# ch/kleio/events.rpy:4929
-translate russian kleio_sub_event_1_d2e716d7:
-    "Приятно знать, как сильно она этого хочет."
 
 # ch/kleio/events.rpy:4930
 translate russian kleio_sub_event_1_9af9713a:
@@ -14800,10 +14620,6 @@ translate russian kleio_sub_event_1_7bc76520:
 translate russian kleio_sub_event_1_4439585c:
     "Клео смотрит в зеркало и замечает полоски спермы на лице."
 
-# ch/kleio/events.rpy:5035
-translate russian kleio_sub_event_1_ca6d8280:
-    "Снова поворачивается к полицейской, краснея от смущения."
-
 # ch/kleio/events.rpy:5036
 translate russian kleio_sub_event_1_31e053ea:
     "Но всё же находит что ответить."
@@ -14940,10 +14756,6 @@ translate russian kleio_hottub_sex_male_e81e76ab:
 translate russian kleio_hottub_sex_male_592a14c8:
     "Она кладёт ладонь на отставленное бедро и медленно поворачивается вполоборота, нарочно показывая себя со всех сторон. Клео ничего не делает случайно."
 
-# ch/kleio/fuck.rpy:108
-translate russian kleio_hottub_sex_male_abe9c5fd:
-    kleio.say "Давай, насмотрись. Знаю, ты репетировал этот взгляд с того момента, как я согласилась."
-
 # ch/kleio/fuck.rpy:110
 translate russian kleio_hottub_sex_male_c3de752b:
     mike.say "Ничего я не репетировал..."
@@ -15072,10 +14884,6 @@ translate russian kleio_hottub_sex_male_36d00a1c:
 translate russian kleio_hottub_sex_male_32d9a69b:
     "Она говорит это грязно, как и всё остальное. Но на лишнее мгновение ловит мой взгляд, и в нём мелькает что-то гораздо нежнее похоти."
 
-# ch/kleio/fuck.rpy:155
-translate russian kleio_hottub_sex_male_8461adbf:
-    kleio.say "...и хватит так на меня смотреть. Мне и признаться, что я хочу секса, уже нелегко, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:157
 translate russian kleio_hottub_sex_male_948078cb:
     "За усмешкой теперь чувствуется тепло женщины, которая ещё месяцы назад перестала притворяться, будто всё это только ради оргазма."
@@ -15091,10 +14899,6 @@ translate russian kleio_hottub_sex_male_e586a108:
 # ch/kleio/fuck.rpy:161
 translate russian kleio_hottub_sex_male_17590d9d:
     "Я чувствую, как её рука забирается мне в плавки и сжимает член."
-
-# ch/kleio/fuck.rpy:162
-translate russian kleio_hottub_sex_male_44dd1392:
-    kleio.say "О, ну здравствуй. Кто-то всё это время был очень внимателен."
 
 # ch/kleio/fuck.rpy:163
 translate russian kleio_hottub_sex_male_8bc0bf5e:
@@ -15124,10 +14928,6 @@ translate russian kleio_hottub_sex_male_a88f5f49:
 translate russian kleio_hottub_sex_male_baca8ab6:
     "Потом просовываю руку между её бёдер под бурлящей водой: там уже горячо и скользко, и джакузи тут ни при чём."
 
-# ch/kleio/fuck.rpy:171
-translate russian kleio_hottub_sex_male_0362c7b2:
-    kleio.say "М-м. Осторожнее. Продолжишь — я кончу, пока ты даже не начал. И что тогда будет с твоим самолюбием?"
-
 # ch/kleio/fuck.rpy:172
 translate russian kleio_hottub_sex_male_cb42d4ac:
     "Я не останавливаюсь. Ввожу два пальца и медленно рисую круги большим, пока её бёдра не начинают следовать за рукой, а острый язычок не умолкает."
@@ -15136,17 +14936,9 @@ translate russian kleio_hottub_sex_male_cb42d4ac:
 translate russian kleio_hottub_sex_male_3ef29674:
     "Она перехватывает моё запястье — не чтобы остановить, а чтобы прижать крепче, полностью отдавая мне власть без прежнего сопротивления."
 
-# ch/kleio/fuck.rpy:175
-translate russian kleio_hottub_sex_male_097734eb:
-    kleio.say "Сегодня — всё, что захочешь, [lssb_kleio.hero_name()]. Ни с чем не буду спорить."
-
 # ch/kleio/fuck.rpy:177
 translate russian kleio_hottub_sex_male_1ccce5ce:
     "На миг она забывает командовать и позволяет мне задавать темп, двигаясь навстречу руке, а не направляя её."
-
-# ch/kleio/fuck.rpy:178
-translate russian kleio_hottub_sex_male_f597bdbc:
-    kleio.say "Ладно. Ладно, ты доказал своё. Теперь сделай что-нибудь, пока я с ума не сошла."
 
 # ch/kleio/fuck.rpy:180
 translate russian kleio_hottub_sex_male_ea8c9286:
@@ -15167,10 +14959,6 @@ translate russian kleio_hottub_sex_male_ead447b9:
 # ch/kleio/fuck.rpy:187
 translate russian kleio_hottub_sex_male_ef2cb151:
     "Она заводит руку назад и сама направляет меня, проводя головкой по своей мокрой киске. Теперь, получив желаемое, уже никуда не торопится."
-
-# ch/kleio/fuck.rpy:190
-translate russian kleio_hottub_sex_male_75543870:
-    kleio.say "А теперь будь хорошим мальчиком и дай мне его, [lssb_kleio.hero_name()]. Сначала медленно, потом совсем не медленно."
 
 # ch/kleio/fuck.rpy:191
 translate russian kleio_hottub_sex_male_c89faa6b:
@@ -15228,10 +15016,6 @@ translate russian kleio_hottub_sex_male_1cd5402a:
 translate russian kleio_hottub_sex_male_eca6d99a:
     "И вскоре мои бёдра уже шлёпают о её тело."
 
-# ch/kleio/fuck.rpy:208
-translate russian kleio_hottub_sex_male_d9898301:
-    kleio.say "Да, вот так. Именно так. Только не вздумай теперь стесняться."
-
 # ch/kleio/fuck.rpy:209
 translate russian kleio_hottub_sex_male_7dbb34d9:
     "Она заводит мокрую руку назад, хватает меня за волосы и тянет вперёд, пока моя грудь не прижимается к её спине."
@@ -15248,14 +15032,6 @@ translate russian kleio_hottub_sex_male_a2a311b8:
 translate russian kleio_hottub_sex_male_3861a69e:
     "Её острый язык не унимается, но каждое оскорбление теперь обёрнуто стоном: пошлость ради самой пошлости."
 
-# ch/kleio/fuck.rpy:214
-translate russian kleio_hottub_sex_male_58415968:
-    kleio.say "Знала, что ты на это способен. Знала. Сильнее, давай, пусть вода ходуном ходит."
-
-# ch/kleio/fuck.rpy:216
-translate russian kleio_hottub_sex_male_25af37bc:
-    kleio.say "Вот так, [lssb_kleio.hero_name()]... затрахай меня прямо здесь, по-настоящему."
-
 # ch/kleio/fuck.rpy:218
 translate russian kleio_hottub_sex_male_c15c7430:
     "Я обхватываю её влажную грудь, сжимаю её ладонью и тру большим пальцем твёрдый сосок, пока она не начинает ругаться сквозь зубы."
@@ -15264,14 +15040,6 @@ translate russian kleio_hottub_sex_male_c15c7430:
 translate russian kleio_hottub_sex_male_c22f28a7:
     "Потом без единого слова она обмякает и становится податливой, полностью отдаваясь мне и позволяя двигать её телом как угодно."
 
-# ch/kleio/fuck.rpy:222
-translate russian kleio_hottub_sex_male_a8ec9937:
-    kleio.say "Используй меня как хочешь, господин. Я здесь для этого. Только этого я и хочу."
-
-# ch/kleio/fuck.rpy:224
-translate russian kleio_hottub_sex_male_dbfa7d27:
-    kleio.say "Бери меня как хочешь. Я серьёзно, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:225
 translate russian kleio_hottub_sex_male_57b31b09:
     "Раньше эта девушка доводила меня колкостями до крика, а теперь тает в моих руках и благодарит за это."
@@ -15279,10 +15047,6 @@ translate russian kleio_hottub_sex_male_57b31b09:
 # ch/kleio/fuck.rpy:227
 translate russian kleio_hottub_sex_male_e83b028c:
     "В привычной броне появляется трещина: на несколько толчков она перестаёт командовать и просто отдаётся мне."
-
-# ch/kleio/fuck.rpy:228
-translate russian kleio_hottub_sex_male_78d28c19:
-    kleio.say "Ненавижу, что ты так хорош в этом. Не останавливайся. Только не останавливайся."
 
 # ch/kleio/fuck.rpy:230
 translate russian kleio_hottub_sex_male_889e183f:
@@ -15296,17 +15060,9 @@ translate russian kleio_hottub_sex_male_bfd7b1f9:
 translate russian kleio_hottub_sex_male_f43dadd2:
     "На долю секунды сарказм сходит с её лица, обнажая то, в чём при свете дня она ни за что не признается."
 
-# ch/kleio/fuck.rpy:236
-translate russian kleio_hottub_sex_male_dac14d37:
-    kleio.say "У меня кончились шутки, [lssb_kleio.hero_name()]. Просто... останься. Останься здесь со мной."
-
 # ch/kleio/fuck.rpy:238
 translate russian kleio_hottub_sex_male_d12f0136:
     "Она поворачивает голову и жадно, неловко целует меня через плечо, словно забыв, что собиралась держать дистанцию."
-
-# ch/kleio/fuck.rpy:239
-translate russian kleio_hottub_sex_male_b3de5620:
-    kleio.say "Ты опасный тип. И я всё равно снова тебя к себе подпускаю."
 
 # ch/kleio/fuck.rpy:241
 translate russian kleio_hottub_sex_male_68177cd9:
@@ -15315,10 +15071,6 @@ translate russian kleio_hottub_sex_male_68177cd9:
 # ch/kleio/fuck.rpy:244
 translate russian kleio_hottub_sex_male_f476674c:
     "Округлый живот возвышается над водой. Я кладу раскрытую ладонь на его нижнюю часть и чувствую, как всё её тело сжимается вокруг меня."
-
-# ch/kleio/fuck.rpy:245
-translate russian kleio_hottub_sex_male_120250c5:
-    kleio.say "Осторожно, [lssb_kleio.hero_name()]. Здесь ценный груз. Но это не значит, что нужно сбавлять темп."
 
 # ch/kleio/fuck.rpy:247
 translate russian kleio_hottub_sex_male_53f5107a:
@@ -15356,21 +15108,9 @@ translate russian kleio_hottub_sex_male_346c0682:
 translate russian kleio_hottub_sex_male_7e9a03d7:
     "Я изливаюсь как можно глубже, ощущая тепло её округлого живота, и больше нет ни одной причины сдерживаться."
 
-# ch/kleio/fuck.rpy:263
-translate russian kleio_hottub_sex_male_e69da991:
-    kleio.say "М-м... теперь уже поздновато стесняться, [lssb_kleio.hero_name()]. Дай мне всё."
-
 # ch/kleio/fuck.rpy:265
 translate russian kleio_hottub_sex_male_f1bb0eb5:
     "Я чувствую, как изливаюсь в Клео как можно глубже, а она принимает каждую каплю, словно ради этого и затевался весь вечер."
-
-# ch/kleio/fuck.rpy:267
-translate russian kleio_hottub_sex_male_405b22c5:
-    kleio.say "Всё до капли, господин. Именно куда ты хочешь. Спасибо."
-
-# ch/kleio/fuck.rpy:269
-translate russian kleio_hottub_sex_male_ac2b0592:
-    kleio.say "Всё до капли, [lssb_kleio.hero_name()]. Именно куда ты хочешь."
 
 # ch/kleio/fuck.rpy:273
 translate russian kleio_hottub_sex_male_ecbabd89:
@@ -15383,10 +15123,6 @@ translate russian kleio_hottub_sex_male_0b795160:
 # ch/kleio/fuck.rpy:276
 translate russian kleio_hottub_sex_male_0cc1f233:
     "Я чувствую, как изливаюсь в Клео как можно глубже, а она принимает меня с непристойным довольным стоном."
-
-# ch/kleio/fuck.rpy:277
-translate russian kleio_hottub_sex_male_c017464f:
-    kleio.say "О да, блядь. Вот оно. Именно за этим я и пришла."
 
 # ch/kleio/fuck.rpy:279
 translate russian kleio_hottub_sex_male_471e8acf:
@@ -15424,10 +15160,6 @@ translate russian kleio_hottub_sex_male_7108023e:
 translate russian kleio_hottub_sex_male_daddf12d:
     "Она остаётся на месте, подняв попку, и без единой жалобы позволяет мне кончить на неё, лишь тихо и довольно мурлыча."
 
-# ch/kleio/fuck.rpy:296
-translate russian kleio_hottub_sex_male_e0998dcf:
-    kleio.say "Куда хочешь, [lssb_kleio.hero_name()]. На меня — тоже отлично."
-
 # ch/kleio/fuck.rpy:298
 translate russian kleio_hottub_sex_male_f2c3c490:
     "Она поворачивается посмотреть, как я покрываю её спермой, непристойно ухмыляется, проводит двумя пальцами по бедру и засовывает их в рот."
@@ -15448,17 +15180,9 @@ translate russian kleio_hottub_sex_male_307e336f:
 translate russian kleio_hottub_sex_male_86e87bcf:
     "Она находит мою руку под водой и оборачивает её вокруг себя, словно одеяло, оставаясь так, пока я не говорю, что она молодец."
 
-# ch/kleio/fuck.rpy:306
-translate russian kleio_hottub_sex_male_c7934683:
-    kleio.say "Было хорошо, господин?"
-
 # ch/kleio/fuck.rpy:307
 translate russian kleio_hottub_sex_male_a915151d:
     mike.say "Было идеально, Клео."
-
-# ch/kleio/fuck.rpy:309
-translate russian kleio_hottub_sex_male_53922739:
-    kleio.say "Скажи, что было хорошо, [lssb_kleio.hero_name()]."
 
 # ch/kleio/fuck.rpy:310
 translate russian kleio_hottub_sex_male_a915151d_1:
@@ -15471,10 +15195,6 @@ translate russian kleio_hottub_sex_male_6681d31a:
 # ch/kleio/fuck.rpy:313
 translate russian kleio_hottub_sex_male_506c85ce:
     "Некоторое время она молчит, просто кладёт голову мне на плечо и позволяет обнимать себя, полностью опустив защиту."
-
-# ch/kleio/fuck.rpy:314
-translate russian kleio_hottub_sex_male_7268d63e:
-    kleio.say "...это было приятно. Только не делай момент неловким, соглашаясь со мной."
 
 # ch/kleio/fuck.rpy:316
 translate russian kleio_hottub_sex_male_464cfd1d:
@@ -15872,10 +15592,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_0447591f:
 translate russian kleio_fuck_date_reverse_cowgirl_8f696ef6:
     "Её длинная спина выгибается: татуировки, пот и сплошная дерзость. Каждая мышца уже напрягается перед работой."
 
-# ch/kleio/fuck.rpy:530
-translate russian kleio_fuck_date_reverse_cowgirl_8a1e61fc:
-    kleio.say "Просто лежи красивый, [lssb_kleio.hero_name()]. И постарайся за мной поспеть."
-
 # ch/kleio/fuck.rpy:534
 translate russian kleio_fuck_date_reverse_cowgirl_ff694fdb:
     "Но даже сидя ко мне спиной и продолжая сыпать привычными непристойностями, на миг она замирает и ждёт."
@@ -15883,14 +15599,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_ff694fdb:
 # ch/kleio/fuck.rpy:535
 translate russian kleio_fuck_date_reverse_cowgirl_96552035:
     "Будто ей нужно убедиться, что я этого хочу. Будто она командует лишь потому, что я позволяю."
-
-# ch/kleio/fuck.rpy:537
-translate russian kleio_fuck_date_reverse_cowgirl_6277877c:
-    kleio.say "...если только ты не хочешь сам за руль, господин. Тебе решать, по-твоему и будет."
-
-# ch/kleio/fuck.rpy:539
-translate russian kleio_fuck_date_reverse_cowgirl_e6433d01:
-    kleio.say "...если только ты не хочешь сам решать. Сделаю как пожелаешь, только скажи."
 
 # ch/kleio/fuck.rpy:541
 translate russian kleio_fuck_date_reverse_cowgirl_11651118:
@@ -15903,10 +15611,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_7346b0c4:
 # ch/kleio/fuck.rpy:545
 translate russian kleio_fuck_date_reverse_cowgirl_8e9d286f:
     "Она откидывается на меня, и моя рука сама находит тёплую округлость живота. На этот раз она принимает ласку, а не отмахивается."
-
-# ch/kleio/fuck.rpy:546
-translate russian kleio_fuck_date_reverse_cowgirl_2660be69:
-    kleio.say "Да-да. Очень собой гордишься. А теперь хватит меня гладить, пускай его в дело."
 
 # ch/kleio/fuck.rpy:547
 translate russian kleio_fuck_date_reverse_cowgirl_950ae95d:
@@ -15936,10 +15640,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_5d8b6e64:
 translate russian kleio_fuck_date_reverse_cowgirl_056c2d76:
     "Мне остаётся лишь впиться пальцами ей в бёдра и выдерживать натиск. При каждом резком движении вниз мышцы её спины туго напрягаются."
 
-# ch/kleio/fuck.rpy:572
-translate russian kleio_fuck_date_reverse_cowgirl_6ee88a42:
-    kleio.say "Грязно, да? Чувствуешь? Я тебя использую и тащусь от этого."
-
 # ch/kleio/fuck.rpy:576
 translate russian kleio_fuck_date_reverse_cowgirl_62025d27:
     "Она находит мою руку за спиной, проводит ею вверх по влажным от пота рёбрам и прижимает к небольшой груди. Твёрдый сосок упирается мне в ладонь."
@@ -15952,10 +15652,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_81cca3fc:
 translate russian kleio_fuck_date_reverse_cowgirl_651a3310:
     "Потом без всякой просьбы замедляется. Отпускает руль, бёдра становятся мягкими и послушными: она дарит мне власть над темпом, словно давно мечтала об этом."
 
-# ch/kleio/fuck.rpy:587
-translate russian kleio_fuck_date_reverse_cowgirl_3c5c21cc:
-    kleio.say "Бери, [lssb_kleio.hero_name()]. Как угодно жёстко. Я здесь, чтобы меня использовали."
-
 # ch/kleio/fuck.rpy:590
 translate russian kleio_fuck_date_reverse_cowgirl_c38bac03:
     "Я сжимаю её бёдра и толкаюсь снизу, сам задавая темп. Она теряет голову и с каждым движением стонет благодарности."
@@ -15963,10 +15659,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_c38bac03:
 # ch/kleio/fuck.rpy:595
 translate russian kleio_fuck_date_reverse_cowgirl_beea3f1f:
     "На миг ритм дикой кошки сбивается, и она позволяет мне задавать темп, принимая мои движения вместо того, чтобы командовать."
-
-# ch/kleio/fuck.rpy:596
-translate russian kleio_fuck_date_reverse_cowgirl_57249578:
-    kleio.say "Блядь. Ладно. Ладно, этот раунд твой. Только продолжай."
 
 # ch/kleio/fuck.rpy:601
 translate russian kleio_fuck_date_reverse_cowgirl_734e2b6a:
@@ -15984,10 +15676,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_4bcc302a:
 translate russian kleio_fuck_date_reverse_cowgirl_e9c93419:
     "Потом тише, так тихо, что я едва различаю за шлепками тел, у неё вырывается что-то честное, совсем не о самом сексе."
 
-# ch/kleio/fuck.rpy:613
-translate russian kleio_fuck_date_reverse_cowgirl_97806278:
-    kleio.say "Боже, ненавижу, как сильно мне это нужно. Как сильно мне нужен ты. Никому не говори, что я это сказала."
-
 # ch/kleio/fuck.rpy:614
 translate russian kleio_fuck_date_reverse_cowgirl_0a9f1a34:
     "При свете дня она скорее умрёт, чем повторит. Поэтому я запоминаю и берегу эти слова, продолжая трахать её, словно это самое важное признание в моей жизни."
@@ -15996,10 +15684,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_0a9f1a34:
 translate russian kleio_fuck_date_reverse_cowgirl_87e5f766:
     "Она смеётся низко и надломленно — так смеётся девушка, снова вернувшаяся к тому, с чем клялась покончить."
 
-# ch/kleio/fuck.rpy:620
-translate russian kleio_fuck_date_reverse_cowgirl_ffa6e880:
-    kleio.say "Ты дурная привычка, знаешь? Худшая из всех моих."
-
 # ch/kleio/fuck.rpy:625
 translate russian kleio_fuck_date_reverse_cowgirl_2c7b6710:
     "Глаза у неё уже полуприкрыты, взгляд отрешён. Для неё это просто удовольствие и ничего больше — именно так ей нравится."
@@ -16007,10 +15691,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_2c7b6710:
 # ch/kleio/fuck.rpy:631
 translate russian kleio_fuck_date_reverse_cowgirl_6ec2e504:
     "Округлый живот меняет её движения: они медленнее, тяжелее, больше вращений, чем ударов. Я кладу ладонь внизу живота и чувствую её дрожь."
-
-# ch/kleio/fuck.rpy:632
-translate russian kleio_fuck_date_reverse_cowgirl_b6230cd6:
-    kleio.say "Осторожно, [lssb_kleio.hero_name()]. Ценный груз. Но это не значит, что нужно сбавлять темп."
 
 # ch/kleio/fuck.rpy:636
 translate russian kleio_fuck_date_reverse_cowgirl_c9fd2728:
@@ -16072,10 +15752,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_e3043d15:
 translate russian kleio_fuck_date_reverse_cowgirl_fc303ebd:
     "Растяжение заставляет её ругаться при каждом движении вниз. Поток непристойностей не иссякает, хоть слова и начинают обрываться."
 
-# ch/kleio/fuck.rpy:691
-translate russian kleio_fuck_date_reverse_cowgirl_5f0c5180:
-    kleio.say "Боже, ты ещё неделю будешь чувствовать на мне следы этого. В этом ведь и смысл?"
-
 # ch/kleio/fuck.rpy:695
 translate russian kleio_fuck_date_reverse_cowgirl_0a8fb97b:
     "Я сжимаю её бёдра и толкаюсь навстречу каждому удару. Звуки, которые она издаёт, уже совсем не похожи на слова."
@@ -16092,25 +15768,13 @@ translate russian kleio_fuck_date_reverse_cowgirl_fdb56cc7:
 translate russian kleio_fuck_date_reverse_cowgirl_ff182253:
     "Вдруг она расслабляется и отдаётся мне, позволяя пользоваться её попкой как угодно и благодаря надломленным, срывающимся голосом."
 
-# ch/kleio/fuck.rpy:707
-translate russian kleio_fuck_date_reverse_cowgirl_dd8de7e8:
-    kleio.say "Твоя, [lssb_kleio.hero_name()]. Вся, каждая дырочка, всё что хочешь. Только не останавливайся."
-
 # ch/kleio/fuck.rpy:714
 translate russian kleio_fuck_date_reverse_cowgirl_c67f42ea:
     "Даже принимая так глубоко, она не сдаётся окончательно: подаётся навстречу, словно всё ещё главная, до конца жадная и дерзкая."
 
-# ch/kleio/fuck.rpy:715
-translate russian kleio_fuck_date_reverse_cowgirl_d3af2b3d:
-    kleio.say "Сильнее. Я не для того выпрашивала это, чтобы ты церемонился."
-
 # ch/kleio/fuck.rpy:720
 translate russian kleio_fuck_date_reverse_cowgirl_77069cbb:
     "На секунду вся её броня исчезает. Остаётся только она, желающая меня и впускающая за все свои запертые двери."
-
-# ch/kleio/fuck.rpy:721
-translate russian kleio_fuck_date_reverse_cowgirl_a14b5ce7:
-    kleio.say "Только тебе это можно, [lssb_kleio.hero_name()]. Только тебе. Не заставляй повторять."
 
 # ch/kleio/fuck.rpy:725
 translate russian kleio_fuck_date_reverse_cowgirl_eed8d864:
@@ -16132,10 +15796,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_7f42a5a4:
 translate russian kleio_fuck_date_reverse_cowgirl_af2f5c12:
     "Она снова направляет мою руку на округлый живот и прижимает своей."
 
-# ch/kleio/fuck.rpy:743
-translate russian kleio_fuck_date_reverse_cowgirl_158f9f8d:
-    kleio.say "Ребёнок будет ещё тот сорванец, знаешь. Весь в нас обоих."
-
 # ch/kleio/fuck.rpy:745
 translate russian kleio_fuck_date_reverse_cowgirl_32443cec:
     "Она всё ещё лежит на мне, но уже шарит в поисках сигарет на тумбочке: не дай бог Клео хоть минуту просто побудет собой."
@@ -16152,14 +15812,6 @@ translate russian kleio_fuck_date_reverse_cowgirl_4c242cd9:
 translate russian kleio_fuck_date_reverse_cowgirl_c8078ba5:
     "Она откидывает голову к моей шее и ждёт, словно не уверена, можно ли расслабиться без моего разрешения."
 
-# ch/kleio/fuck.rpy:751
-translate russian kleio_fuck_date_reverse_cowgirl_ef2fc1a7:
-    kleio.say "Было хорошо, господин? Скажи, что хорошо."
-
-# ch/kleio/fuck.rpy:753
-translate russian kleio_fuck_date_reverse_cowgirl_6a784a11:
-    kleio.say "Было хорошо? Скажи, что я молодец."
-
 # ch/kleio/fuck.rpy:754
 translate russian kleio_fuck_date_reverse_cowgirl_ddb45c8a:
     mike.say "Ты была идеальна, Клео."
@@ -16168,29 +15820,13 @@ translate russian kleio_fuck_date_reverse_cowgirl_ddb45c8a:
 translate russian kleio_fuck_date_reverse_cowgirl_1b2ea459:
     "Она разом выдыхает и тает, прижимаясь ко мне, наконец замирая."
 
-# ch/kleio/fuck.rpy:757
-translate russian kleio_fuck_date_reverse_cowgirl_5108b943:
-    kleio.say "М-м. Повторишь как-нибудь — может, даже запомню твоё имя."
-
 # ch/kleio/fuck.rpy:758
 translate russian kleio_fuck_date_reverse_cowgirl_7169b91a:
     "Врёт. Она чуть поворачивает голову, прячет лицо у меня на плече и долго не двигается."
 
-# ch/kleio/fuck.rpy:759
-translate russian kleio_fuck_date_reverse_cowgirl_a46292cc:
-    kleio.say "...я рада, что это ты. Всё. А теперь забудь, что я сказала."
-
-# ch/kleio/fuck.rpy:761
-translate russian kleio_fuck_date_reverse_cowgirl_5108b943_1:
-    kleio.say "М-м. Повторишь как-нибудь — может, даже запомню твоё имя."
-
 # ch/kleio/fuck.rpy:762
 translate russian kleio_fuck_date_reverse_cowgirl_d38a4c91:
     "Она улыбается. Думает, с этого ракурса я не вижу, но я вижу. Это самое искреннее, что она показала за весь вечер."
-
-# ch/kleio/fuck.rpy:764
-translate russian kleio_fuck_date_reverse_cowgirl_5108b943_2:
-    kleio.say "М-м. Повторишь как-нибудь — может, даже запомню твоё имя."
 
 # ch/kleio/fuck.rpy:765
 translate russian kleio_fuck_date_reverse_cowgirl_dcc33a71:
@@ -16216,17 +15852,9 @@ translate russian kleio_fuck_date_cunni_2a53bb22:
 translate russian kleio_fuck_date_cunni_1fc06c00:
     "Одной рукой продолжает касаться половых губ, другой подзывает меня."
 
-# ch/kleio/fuck.rpy:780
-translate russian kleio_fuck_date_cunni_c515f0f5:
-    kleio.say "Давай, [lssb_kleio.hero_name()]. Вылижи мою киску, а? Весь вечер думаю об этом твоём дерзком ротике."
-
 # ch/kleio/fuck.rpy:784
 translate russian kleio_fuck_date_cunni_ec1491ce:
     "Приказ звучит мягче, чем она хотела, скорее просьбой. Она спохватывается и опускает глаза, будто позволила себе лишнее."
-
-# ch/kleio/fuck.rpy:786
-translate russian kleio_fuck_date_cunni_a099e86b:
-    kleio.say "...если хочешь, господин. Только если хочешь. Я приму всё, что ты захочешь мне дать."
 
 # ch/kleio/fuck.rpy:788
 translate russian kleio_fuck_date_cunni_e80ae97d:
@@ -16239,10 +15867,6 @@ translate russian kleio_fuck_date_cunni_b9a17fd2:
 # ch/kleio/fuck.rpy:792
 translate russian kleio_fuck_date_cunni_5f36d743:
     "Потом она притихает и двумя пальцами цепляет мою рубашку, притягивая вниз. На секунду её желание остаётся совсем без защиты."
-
-# ch/kleio/fuck.rpy:793
-translate russian kleio_fuck_date_cunni_d4a01ead:
-    kleio.say "...мне нравится, когда это ты. Всё. Больше ничего из меня не вытянешь. А теперь поторопись."
 
 # ch/kleio/fuck.rpy:795
 translate russian kleio_fuck_date_cunni_424687b5:
@@ -16324,17 +15948,9 @@ translate russian kleio_fuck_date_cunni_37ecc097:
 translate russian kleio_fuck_date_cunni_f2a45ed2:
     "Она кладёт ладонь мне на затылок, но не давит и не направляет, лишь слегка держит, будто даже сейчас спрашивает разрешения ухватиться."
 
-# ch/kleio/fuck.rpy:823
-translate russian kleio_fuck_date_cunni_025539a7:
-    kleio.say "Боже, как же мне с тобой хорошо. Слишком хорошо. Я не заслуживаю... м-м... не останавливайся, пожалуйста."
-
 # ch/kleio/fuck.rpy:825
 translate russian kleio_fuck_date_cunni_6820d84f:
     "Она вцепляется мне в волосы, словно собираясь командовать, но забывает об этом и позволяет мне задавать темп, двигаясь навстречу моему рту."
-
-# ch/kleio/fuck.rpy:826
-translate russian kleio_fuck_date_cunni_b799c696:
-    kleio.say "Ладно. Ладно, ты победил, самодовольный засранец. Только... ах... вот там. Продолжай там."
 
 # ch/kleio/fuck.rpy:828
 translate russian kleio_fuck_date_cunni_36dd362a:
@@ -16467,14 +16083,6 @@ translate russian kleio_fuck_date_cunni_dc0c2e52:
 # ch/kleio/fuck.rpy:875
 translate russian kleio_fuck_date_cunni_99d758bb:
     "И вдруг сверху доносится что-то честное — тихое, надломленное, совсем не похожее на слова девушки, которая считает любовь обманом."
-
-# ch/kleio/fuck.rpy:876
-translate russian kleio_fuck_date_cunni_b657923c:
-    kleio.say "Ненавижу, как сильно... м-м... как глубоко я тебя впускаю. Никому не говори. Не смей."
-
-# ch/kleio/fuck.rpy:878
-translate russian kleio_fuck_date_cunni_c0a53cb5:
-    kleio.say "Ты опасный тип, знаешь? А я всё... ох... всё снова тебя подпускаю. Худшее моё решение... м-м-м."
 
 # ch/kleio/fuck.rpy:879
 translate russian kleio_fuck_date_cunni_ee710531:
@@ -16744,10 +16352,6 @@ translate russian kleio_fuck_date_cunni_decd321b_1:
 translate russian kleio_fuck_date_cunni_cd9bff36_1:
     "Пока Клео опускается на палец, чувствую, как сопротивление её тела тает."
 
-# ch/kleio/fuck.rpy:962
-translate russian kleio_fuck_date_cunni_fb620d42_1:
-    "Мышцы дрожат и протестуют, но уступают, когда она ощущает удовольствие."
-
 # ch/kleio/fuck.rpy:964
 translate russian kleio_fuck_date_cunni_79719900_1:
     "Вскоре от ласк с обеих сторон её спина выгибается дугой."
@@ -16876,17 +16480,9 @@ translate russian kleio_fuck_date_cunni_18c44f20:
 translate russian kleio_fuck_date_cunni_38926b9d:
     "Она всё ещё дрожит и тяжело дышит. Тянет меня лечь рядом, прижимается к боку и ждёт похвалы."
 
-# ch/kleio/fuck.rpy:1003
-translate russian kleio_fuck_date_cunni_6ee3d17d:
-    kleio.say "Всё было хорошо, господин? Скажи, что хорошо."
-
 # ch/kleio/fuck.rpy:1004
 translate russian kleio_fuck_date_cunni_a915151d:
     mike.say "Было идеально, Клео."
-
-# ch/kleio/fuck.rpy:1006
-translate russian kleio_fuck_date_cunni_0d9641a1:
-    kleio.say "Скажи, что было хорошо, [lssb_kleio.hero_name()]. Мне нужно это услышать."
 
 # ch/kleio/fuck.rpy:1007
 translate russian kleio_fuck_date_cunni_a915151d_1:
@@ -16900,10 +16496,6 @@ translate russian kleio_fuck_date_cunni_52136699:
 translate russian kleio_fuck_date_cunni_66a29899:
     "Она проводит тыльной стороной ладони по губам и избегает моего взгляда. В её сарказме теперь далеко не прежняя острота."
 
-# ch/kleio/fuck.rpy:1011
-translate russian kleio_fuck_date_cunni_554d1cf4:
-    kleio.say "...было больше чем хорошо, и ты это знаешь. Не заставляй произносить остальное вслух."
-
 # ch/kleio/fuck.rpy:1013
 translate russian kleio_fuck_date_cunni_befa0e53:
     "Она закидывает лодыжку мне на плечо, не спеша отпускать, и лениво улыбается так, как стала бы отрицать перед каждым, кто этого не видел."
@@ -16915,10 +16507,6 @@ translate russian kleio_fuck_date_cunni_1f99e343:
 # ch/kleio/fuck.rpy:1019
 translate russian kleio_fuck_date_cunni_40267641:
     "Она тянет мою ладонь на свой живот и накрывает своей, пока переводит дух."
-
-# ch/kleio/fuck.rpy:1020
-translate russian kleio_fuck_date_cunni_0144968a:
-    kleio.say "У ребёнка будет твоё упрямство и мой язык. Да поможет нам обоим бог."
 
 # ch/kleio/fuck.rpy:1027
 translate russian kleio_fuck_date_bj_1f25d419:
@@ -16972,17 +16560,9 @@ translate russian kleio_fuck_date_bj_b5e5d775:
 translate russian kleio_fuck_date_bj_14f6ffab:
     "Она говорит, прижав щёку к моему бедру и глядя снизу вверх. Вся прежняя дерзость сменилась терпением и жаждой угодить."
 
-# ch/kleio/fuck.rpy:1050
-translate russian kleio_fuck_date_bj_82e478f8:
-    kleio.say "Пожалуйста, господин. Позволь. Я весь вечер об этом думала."
-
 # ch/kleio/fuck.rpy:1052
 translate russian kleio_fuck_date_bj_0a3235cc:
     "Сегодня за непристойностями скрывается уязвимость: циничная девушка на миг теряет защиту, желает меня и одновременно ненавидит силу этого желания."
-
-# ch/kleio/fuck.rpy:1053
-translate russian kleio_fuck_date_bj_0f4f7848:
-    kleio.say "...хватит так смотреть, [lssb_kleio.hero_name()]. Мне и признаться, что я этого хочу, уже нелегко."
 
 # ch/kleio/fuck.rpy:1055
 translate russian kleio_fuck_date_bj_bfd0c134:
@@ -17024,10 +16604,6 @@ translate russian kleio_fuck_date_bj_e79d85c7:
 translate russian kleio_fuck_date_bj_e69b3371:
     "Она угадывает мои мысли и довольно, непристойно мычит с членом во рту, словно считывая всю картинку с моего лица."
 
-# ch/kleio/fuck.rpy:1076
-translate russian kleio_fuck_date_bj_42fa5fa9:
-    kleio.say "Ага. Представляешь. Под столом, вокруг люди, а я ни на секунду не останавливаюсь. Грязный мальчишка."
-
 # ch/kleio/fuck.rpy:1077
 translate russian kleio_fuck_date_bj_86823594:
     "Она ласкает меня во влажном медленном ритме, одной рукой перебирая яйца, другой придерживая бедро, чтобы я оставался открыт её рту."
@@ -17048,10 +16624,6 @@ translate russian kleio_fuck_date_bj_cfd71eef:
 translate russian kleio_fuck_date_bj_6e7b3cbe:
     "Вместо этого ведёт языком снизу, от основания до головки, совершенно не торопясь и наблюдая за моим лицом."
 
-# ch/kleio/fuck.rpy:1086
-translate russian kleio_fuck_date_bj_679b404b:
-    kleio.say "Вот что самое приятное, [lssb_kleio.hero_name()]. Смотреть, как ты держишься, пока я не спеша тобой занимаюсь."
-
 # ch/kleio/fuck.rpy:1089
 translate russian kleio_fuck_date_bj_35774c24:
     "Она обводит головку языком, потом широко облизывает меня, словно заказанный десерт, удерживая мой взгляд, чтобы я не пропустил ни секунды."
@@ -17060,14 +16632,6 @@ translate russian kleio_fuck_date_bj_35774c24:
 translate russian kleio_fuck_date_bj_5977fdf3:
     "Вдруг вся бравада исчезает. Она поднимает взгляд с открытым ртом и замирает, будто ждёт разрешения продолжить."
 
-# ch/kleio/fuck.rpy:1093
-translate russian kleio_fuck_date_bj_e9bae251:
-    kleio.say "Скажи, как хочешь, господин. Быстро, медленно, до самого конца. Буду поклоняться ему как прикажешь."
-
-# ch/kleio/fuck.rpy:1095
-translate russian kleio_fuck_date_bj_3b78043a:
-    kleio.say "Скажи, как хочешь, [lssb_kleio.hero_name()]. Быстро, медленно, глубоко. Как хочешь, так и получишь."
-
 # ch/kleio/fuck.rpy:1096
 translate russian kleio_fuck_date_bj_03a159d6:
     "Девушка, которая раньше доводила меня колкостями до крика, теперь стоит между моих ног на коленях и ждёт указаний."
@@ -17075,10 +16639,6 @@ translate russian kleio_fuck_date_bj_03a159d6:
 # ch/kleio/fuck.rpy:1098
 translate russian kleio_fuck_date_bj_6170c4ab:
     "В привычной браваде появляется трещина: она перестаёт командовать и просто смотрит снизу вверх, желая услышать, что всё делает правильно."
-
-# ch/kleio/fuck.rpy:1099
-translate russian kleio_fuck_date_bj_0fbba7e7:
-    kleio.say "Да? Тебе нравится? ...хорошо. Хочу, чтобы нравилось. Только не смей никому это пересказывать."
 
 # ch/kleio/fuck.rpy:1101
 translate russian kleio_fuck_date_bj_4da976fb:
@@ -17116,10 +16676,6 @@ translate russian kleio_fuck_date_bj_1d55fe69:
 translate russian kleio_fuck_date_bj_da1d4473:
     "Потом гораздо тише, так непривычно, что я едва не пропускаю, из-за непристойностей выглядывает искренность."
 
-# ch/kleio/fuck.rpy:1119
-translate russian kleio_fuck_date_bj_29dafbe8:
-    kleio.say "...я больше не делаю это для кого попало, [lssb_kleio.hero_name()]. Просто чтобы ты знал. А теперь забудь и заткнись."
-
 # ch/kleio/fuck.rpy:1120
 translate russian kleio_fuck_date_bj_54859f5e:
     "При свете дня она скорее подавится, чем повторит, поэтому я берегу эти слова, пока она снова подводит меня к краю."
@@ -17148,25 +16704,13 @@ translate russian kleio_fuck_date_bj_a725615a:
 translate russian kleio_fuck_date_bj_abe0d501:
     "Она мучительно медленно ведёт широким языком по вене снизу. Когда я пытаюсь податься вперёд, обеими руками прижимает мои бёдра."
 
-# ch/kleio/fuck.rpy:1136
-translate russian kleio_fuck_date_bj_5f6422aa:
-    kleio.say "Лежи спокойно, [lssb_kleio.hero_name()]. Получишь, когда я решу, что заслужил. Таков уговор."
-
 # ch/kleio/fuck.rpy:1140
 translate russian kleio_fuck_date_bj_3d783668:
     "Но даже доводя меня до изнеможения, она следит за лицом, ловит малейший знак моих желаний и готова прервать игру по первому слову."
 
-# ch/kleio/fuck.rpy:1142
-translate russian kleio_fuck_date_bj_7e7ffa8d:
-    kleio.say "...если только ты не устал ждать, господин. Скажи — доведу тебя прямо сейчас, как захочешь."
-
 # ch/kleio/fuck.rpy:1144
 translate russian kleio_fuck_date_bj_5626b480:
     "На миг дразнящая игра даёт сбой: она перестаёт притворяться и просто хочет сделать мне хорошо. Это вырывается прежде, чем она успевает снова укрыться бронёй."
-
-# ch/kleio/fuck.rpy:1145
-translate russian kleio_fuck_date_bj_fdb5cbe0:
-    kleio.say "Скажи, что уже близко. Пожалуйста. Хочу, чтобы именно я тебя довела."
 
 # ch/kleio/fuck.rpy:1147
 translate russian kleio_fuck_date_bj_74d71e85:
@@ -17220,10 +16764,6 @@ translate russian kleio_fuck_date_bj_91c73db9:
 translate russian kleio_fuck_date_bj_5a1409f6:
     "От неё уже не спрятаться: она лишила меня последней крупицы самообладания, прекрасно это знает и наслаждается каждой секундой."
 
-# ch/kleio/fuck.rpy:1171
-translate russian kleio_fuck_date_bj_2ff5f618:
-    kleio.say "Давай, [lssb_kleio.hero_name()]. Я с тобой. Дай мне. Хочу всё."
-
 # ch/kleio/fuck.rpy:1175
 translate russian kleio_fuck_date_bj_4f03e64a:
     "Она в последний раз опускается до основания, и сдерживаться мне уже нечем."
@@ -17259,18 +16799,6 @@ translate russian kleio_fuck_date_bj_d21a6d2f:
 # ch/kleio/fuck.rpy:1193
 translate russian kleio_fuck_date_bj_aa57a701:
     "Потом медленно проводит двумя пальцами по щеке и по одному обсасывает их, не отрывая от меня взгляда."
-
-# ch/kleio/fuck.rpy:1195
-translate russian kleio_fuck_date_bj_62a94175:
-    kleio.say "Спасибо, господин. Каждую каплю. Ничему не дам пропасть."
-
-# ch/kleio/fuck.rpy:1197
-translate russian kleio_fuck_date_bj_d0286783:
-    kleio.say "Спасибо, [lssb_kleio.hero_name()]. Говорила же, это моё. Всё."
-
-# ch/kleio/fuck.rpy:1201
-translate russian kleio_fuck_date_bj_36d353ef:
-    kleio.say "Посмотри, что ты со мной сделал. ...и хватит так улыбаться, самодовольный засранец. Мне нравится, и ты это знаешь."
 
 # ch/kleio/fuck.rpy:1203
 translate russian kleio_fuck_date_bj_54ff3f72:
@@ -17308,10 +16836,6 @@ translate russian kleio_fuck_date_bj_421b3e91:
 translate russian kleio_fuck_date_bj_77ae7870:
     "Её запыхавшееся выражение постепенно сменяется возбуждением, выдавая удовольствие от грязных слов."
 
-# ch/kleio/fuck.rpy:1227
-translate russian kleio_fuck_date_bj_1c792ed4:
-    kleio.say "...ни капли, господин. Обещаю. Всё моё."
-
 # ch/kleio/fuck.rpy:1231
 translate russian kleio_fuck_date_bj_9ab163d6:
     mike.say "Глотай, Клео. Всё."
@@ -17320,10 +16844,6 @@ translate russian kleio_fuck_date_bj_9ab163d6:
 translate russian kleio_fuck_date_bj_2d3f0d18:
     "Она без колебаний глотает, потом открывает рот, показывая, что ничего не осталось, и гордо облизывается."
 
-# ch/kleio/fuck.rpy:1234
-translate russian kleio_fuck_date_bj_6a2a3847:
-    kleio.say "М-м-м. Всё. Видишь? Говорила, что добру пропадать не дам, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:1236
 translate russian kleio_fuck_date_bj_c99ef6f1:
     mike.say "Это твоё, Клео. Бери."
@@ -17331,10 +16851,6 @@ translate russian kleio_fuck_date_bj_c99ef6f1:
 # ch/kleio/fuck.rpy:1238
 translate russian kleio_fuck_date_bj_75f9bc84:
     "Она глотает и на секунду прижимается лбом к моему бедру, сбросив всю броню и показывая ту себя, которую больше никто не видит."
-
-# ch/kleio/fuck.rpy:1239
-translate russian kleio_fuck_date_bj_08b330de:
-    kleio.say "...ага. Моё. Только не делай это неловким, [lssb_kleio.hero_name()]. Серьёзно. Не надо."
 
 # ch/kleio/fuck.rpy:1241
 translate russian kleio_fuck_date_bj_258d70c7:
@@ -17355,10 +16871,6 @@ translate russian kleio_fuck_date_bj_fce22329:
 # ch/kleio/fuck.rpy:1255
 translate russian kleio_fuck_date_bj_8ec5e051:
     "Она выпускает головку, напоследок медленно проведя языком, и смотрит на меня одновременно непристойно и с восхищением."
-
-# ch/kleio/fuck.rpy:1256
-translate russian kleio_fuck_date_bj_31629a85:
-    kleio.say "А, вот как. Жадный. С жадностью я вполне умею работать."
 
 # ch/kleio/fuck.rpy:1257
 translate russian kleio_fuck_date_bj_c58ee9f8:
@@ -17440,21 +16952,9 @@ translate russian kleio_fuck_date_cowgirl_947f485c:
 translate russian kleio_fuck_date_cowgirl_efd1f684:
     "Неон из окна красит её в красные и синие тона, на ключицах уже выступает пот, а кривая усмешка нацелена прямо на меня."
 
-# ch/kleio/fuck.rpy:1314
-translate russian kleio_fuck_date_cowgirl_63b4449d:
-    kleio.say "Постарайся сохранить лицо, [lssb_kleio.hero_name()]. Не хочется сломать тебя на первом круге."
-
 # ch/kleio/fuck.rpy:1318
 translate russian kleio_fuck_date_cowgirl_39525eaf:
     "Но она зависает, напряжённая и дрожащая, не опускаясь. Ждёт, словно не вправе начинать без моего разрешения."
-
-# ch/kleio/fuck.rpy:1320
-translate russian kleio_fuck_date_cowgirl_fd7b332f:
-    kleio.say "...если только ты сам не хочешь задать темп, господин. Скажи — буду двигаться как прикажешь."
-
-# ch/kleio/fuck.rpy:1322
-translate russian kleio_fuck_date_cowgirl_039a62e5:
-    kleio.say "...если только сам не хочешь решать. Твой ход."
 
 # ch/kleio/fuck.rpy:1324
 translate russian kleio_fuck_date_cowgirl_0b9eab4c:
@@ -17468,17 +16968,9 @@ translate russian kleio_fuck_date_cowgirl_bf86e28e:
 translate russian kleio_fuck_date_cowgirl_bac45b07:
     "Она опускается ниже и позволяет моей руке остаться там, где та легла. В этот раз не отмахивается."
 
-# ch/kleio/fuck.rpy:1329
-translate russian kleio_fuck_date_cowgirl_3b9a6355:
-    kleio.say "Да-да, здоровяк, смотри, что натворил. А теперь хватит гладить меня, пускай его в дело."
-
 # ch/kleio/fuck.rpy:1331
 translate russian kleio_fuck_date_cowgirl_86187531:
     "На секунду она замолкает и смотрит на меня так, словно больше не может убедить себя перестать меня хотеть."
-
-# ch/kleio/fuck.rpy:1332
-translate russian kleio_fuck_date_cowgirl_9e45492c:
-    kleio.say "Не придавай этому значения, [lssb_kleio.hero_name()]. Я просто... ага. Заткнись. Иди сюда."
 
 # ch/kleio/fuck.rpy:1334
 translate russian kleio_fuck_date_cowgirl_dccd7d04:
@@ -17744,10 +17236,6 @@ translate russian kleio_fuck_date_cowgirl_f7ad434a:
 translate russian kleio_fuck_date_cowgirl_ff57bc4e:
     "Потом без единого моего слова она смягчается и становится податливой, замедляется, отдавая мне темп, словно давно об этом мечтала."
 
-# ch/kleio/fuck.rpy:1437
-translate russian kleio_fuck_date_cowgirl_dab11978:
-    kleio.say "Бери как угодно жёстко, [lssb_kleio.hero_name()]. Я здесь, чтобы меня использовали."
-
 # ch/kleio/fuck.rpy:1440
 translate russian kleio_fuck_date_cowgirl_473d5659:
     "Я упираюсь пятками и толкаюсь снизу, сам задавая ритм. Она теряет голову и стонет благодарности при каждом движении."
@@ -17764,17 +17252,9 @@ translate russian kleio_fuck_date_cowgirl_a9c7eb47:
 translate russian kleio_fuck_date_cowgirl_a09cc8c7:
     "Потом тише, почти теряясь за шумом, у неё вырывается что-то честное, совсем не о самом сексе."
 
-# ch/kleio/fuck.rpy:1452
-translate russian kleio_fuck_date_cowgirl_1a52414b:
-    kleio.say "Боже, ненавижу, как сильно мне это нужно. Как сильно мне нужен ты. Никому не рассказывай, что я сказала."
-
 # ch/kleio/fuck.rpy:1455
 translate russian kleio_fuck_date_cowgirl_2edf6f58:
     "Она смеётся низко и надломленно, как девушка, которая снова и снова возвращается к тому, с чем клялась покончить."
-
-# ch/kleio/fuck.rpy:1456
-translate russian kleio_fuck_date_cowgirl_1fb41fbb:
-    kleio.say "Ты дурная привычка, [lssb_kleio.hero_name()]. Худшая из всех моих."
 
 # ch/kleio/fuck.rpy:1459
 translate russian kleio_fuck_date_cowgirl_f4b6662b:
@@ -18016,14 +17496,6 @@ translate russian kleio_fuck_date_cowgirl_eaa63acf:
 translate russian kleio_fuck_date_cowgirl_d4129fad:
     kleio.say "Пожалуйста... кончи в меня?"
 
-# ch/kleio/fuck.rpy:1565
-translate russian kleio_fuck_date_cowgirl_f5bbb4b9:
-    kleio.say "Наполни меня, [lssb_kleio.hero_name()]. Сделай мне ребёнка, если хочешь... я в любом случае твоя."
-
-# ch/kleio/fuck.rpy:1567
-translate russian kleio_fuck_date_cowgirl_d188090d:
-    kleio.say "Я серьёзно, [lssb_kleio.hero_name()]. Без шуток и игр. Хочу всё."
-
 # ch/kleio/fuck.rpy:1568
 translate russian kleio_fuck_date_cowgirl_412ff346:
     "Клео говорит с отчаянной мольбой, и то же чувство написано у неё на лице."
@@ -18060,14 +17532,6 @@ translate russian kleio_fuck_date_cowgirl_ad5cc1e3:
 translate russian kleio_fuck_date_cowgirl_6615aa73:
     "Она лежит на мне неподвижно, дожидаясь слова, прежде чем позволить себе расслабиться."
 
-# ch/kleio/fuck.rpy:1583
-translate russian kleio_fuck_date_cowgirl_7b986183:
-    kleio.say "Я была хорошей, господин? Скажи, что хорошей."
-
-# ch/kleio/fuck.rpy:1585
-translate russian kleio_fuck_date_cowgirl_70519b9c:
-    kleio.say "Скажи, что я молодец, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:1586
 translate russian kleio_fuck_date_cowgirl_6feeddfd:
     mike.say "Ты была идеальна, Клео."
@@ -18079,10 +17543,6 @@ translate russian kleio_fuck_date_cowgirl_38861bfe:
 # ch/kleio/fuck.rpy:1590
 translate russian kleio_fuck_date_cowgirl_a70d64bc:
     "Но слезать не спешит. Вскоре прячет лицо у меня на шее, скрывая улыбку, которую скорее умрёт, чем покажет."
-
-# ch/kleio/fuck.rpy:1592
-translate russian kleio_fuck_date_cowgirl_7a5113a3:
-    kleio.say "Ладно. Ладно, это стоило усилий."
 
 # ch/kleio/fuck.rpy:1593
 translate russian kleio_fuck_date_cowgirl_13f9e8e1:
@@ -18096,10 +17556,6 @@ translate russian kleio_fuck_date_cowgirl_22f39403:
 translate russian kleio_fuck_date_cowgirl_55675789:
     "Она кладёт мою ладонь себе на живот и накрывает своей."
 
-# ch/kleio/fuck.rpy:1599
-translate russian kleio_fuck_date_cowgirl_7e838b88:
-    kleio.say "Ребёнок будет ещё тот сорванец. Весь в нас обоих. И это тоже никому не пересказывай."
-
 # ch/kleio/fuck.rpy:1607
 translate russian kleio_fuck_date_cowgirl2_fe5128c3:
     "Клео уже сидит на мне верхом и водит горячей мокрой киской вдоль члена, не впуская внутрь. Ухмылка говорит: она точно знает, что делает."
@@ -18107,10 +17563,6 @@ translate russian kleio_fuck_date_cowgirl2_fe5128c3:
 # ch/kleio/fuck.rpy:1609
 translate russian kleio_fuck_date_cowgirl2_e8ef9117:
     "Она снова вращает бёдрами, дразня и проводя по мне, пока я почти не схожу с ума. Её смех — сплошная непристойность."
-
-# ch/kleio/fuck.rpy:1611
-translate russian kleio_fuck_date_cowgirl2_a21ea8a5:
-    kleio.say "Попроси немного. Давай, [lssb_kleio.hero_name()]. Хочу услышать."
 
 # ch/kleio/fuck.rpy:1615
 translate russian kleio_fuck_date_cowgirl2_a32f6dc5:
@@ -18139,10 +17591,6 @@ translate russian kleio_fuck_date_cowgirl2_c27dc500:
 # ch/kleio/fuck.rpy:1628
 translate russian kleio_fuck_date_cowgirl2_3f235cad:
     "Ухмылка на миг смягчается до того, в чём она никогда не признается. Взгляд теплеет, открывается — и тут же снова опускается броня."
-
-# ch/kleio/fuck.rpy:1629
-translate russian kleio_fuck_date_cowgirl2_d8a6ea2d:
-    kleio.say "Не смотри так. Знаешь, я ненавижу это. ...но всё-таки не переставай."
 
 # ch/kleio/fuck.rpy:1631
 translate russian kleio_fuck_date_cowgirl2_fdbfcee5:
@@ -18472,10 +17920,6 @@ translate russian kleio_fuck_date_cowgirl2_60646db7:
 translate russian kleio_fuck_date_cowgirl2_4a7be277:
     "Потом сопротивление разом покидает её. Она перестаёт управлять и становится мягкой, податливой, позволяя мне насаживать её в любом темпе."
 
-# ch/kleio/fuck.rpy:1750
-translate russian kleio_fuck_date_cowgirl2_d916107f:
-    kleio.say "Как захочешь, [lssb_kleio.hero_name()]. Используй меня до конца. Для этого я и нужна."
-
 # ch/kleio/fuck.rpy:1753
 translate russian kleio_fuck_date_cowgirl2_203f11ab:
     "Я крепко держу её бёдра и вколачиваюсь снизу, перехватывая управление. С каждым толчком она всхлипывает благодарности."
@@ -18496,25 +17940,13 @@ translate russian kleio_fuck_date_cowgirl2_f90973d1:
 translate russian kleio_fuck_date_cowgirl2_18a65d69:
     "Потом так тихо, что я едва слышу за стонами, правда, которую она держит на цепи, вырывается из ошейника."
 
-# ch/kleio/fuck.rpy:1765
-translate russian kleio_fuck_date_cowgirl2_3c86eb32:
-    kleio.say "Ненавижу, как сильно тебя хочу. Всё, сказала. А теперь забудь, что слышал."
-
 # ch/kleio/fuck.rpy:1768
 translate russian kleio_fuck_date_cowgirl2_776c05a4:
     "Она смеётся рвано и надломленно, словно снова вернулась к привычке, от которой клялась избавиться."
 
-# ch/kleio/fuck.rpy:1769
-translate russian kleio_fuck_date_cowgirl2_ae93927a:
-    kleio.say "Ты меня в могилу сведёшь, [lssb_kleio.hero_name()]. Наверное, оно того стоит."
-
 # ch/kleio/fuck.rpy:1772
 translate russian kleio_fuck_date_cowgirl2_22ff621d:
     "Вес живота замедляет её движения до глубоких тяжёлых вращений. Я кладу ладонь на нижний изгиб и чувствую, как она сжимается вокруг меня."
-
-# ch/kleio/fuck.rpy:1773
-translate russian kleio_fuck_date_cowgirl2_7b792868:
-    kleio.say "Так ощущения другие, да? Только не вздумай из-за этого сбавлять темп."
 
 # ch/kleio/fuck.rpy:1774
 translate russian kleio_fuck_date_cowgirl2_f5c7c010:
@@ -18708,14 +18140,6 @@ translate russian kleio_fuck_date_cowgirl2_315ae233:
 translate russian kleio_fuck_date_cowgirl2_6561ca30:
     "Без разрешения она не шевелится, просто лежит, дожидаясь похвалы, прежде чем позволить себе отдых."
 
-# ch/kleio/fuck.rpy:1874
-translate russian kleio_fuck_date_cowgirl2_f9215c84:
-    kleio.say "Я была хорошей, господин?"
-
-# ch/kleio/fuck.rpy:1876
-translate russian kleio_fuck_date_cowgirl2_3e1d6d40:
-    kleio.say "Я была хорошей, [lssb_kleio.hero_name()]? Скажи, что да."
-
 # ch/kleio/fuck.rpy:1877
 translate russian kleio_fuck_date_cowgirl2_6feeddfd:
     mike.say "Ты была идеальна, Клео."
@@ -18728,10 +18152,6 @@ translate russian kleio_fuck_date_cowgirl2_3f4b2c9e:
 translate russian kleio_fuck_date_cowgirl2_1b3d23b5:
     "Но слезать не спешит. Находит мою руку среди переплетённых потных тел и просто держит её."
 
-# ch/kleio/fuck.rpy:1883
-translate russian kleio_fuck_date_cowgirl2_ceb707cc:
-    kleio.say "Ладно. Ладно, хорошо. Это было здорово."
-
 # ch/kleio/fuck.rpy:1884
 translate russian kleio_fuck_date_cowgirl2_b62c013a:
     "Она улыбается куда-то вверх, расслабленная и беззаботная, какой не бывает больше ни с кем."
@@ -18743,10 +18163,6 @@ translate russian kleio_fuck_date_cowgirl2_5236a84f:
 # ch/kleio/fuck.rpy:1889
 translate russian kleio_fuck_date_cowgirl2_209c2f30:
     "Она кладёт ладонь на округлый живот, и впервые у неё не находится ни одной колкости."
-
-# ch/kleio/fuck.rpy:1890
-translate russian kleio_fuck_date_cowgirl2_2b9273e7:
-    kleio.say "Ага. Да, ладно. Хорошая была идея. Только не цитируй."
 
 # ch/kleio/fuck.rpy:1895
 translate russian kleio_fuck_date_doggy2_12a4bac7:
@@ -18848,21 +18264,9 @@ translate russian kleio_fuck_date_doggy2_a12ebd9a:
 translate russian kleio_fuck_date_doggy2_2b68b525:
     "Ошейник плотно охватывает горло и ловит свет при каждом движении головы. Я подцепляю его двумя пальцами, напоминая, кому она принадлежит."
 
-# ch/kleio/fuck.rpy:1925
-translate russian kleio_fuck_date_doggy2_3ec1e605:
-    kleio.say "Как захочешь, господин. Для этого я и здесь."
-
-# ch/kleio/fuck.rpy:1927
-translate russian kleio_fuck_date_doggy2_89b47b5c:
-    kleio.say "Как захочешь. Для этого я и здесь, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:1929
 translate russian kleio_fuck_date_doggy2_8b5775a4:
     "Она держит лоб опущенным, бёдра поднятыми — точно так, как знает, что мне нравится, и без приказа не двигается ни на сантиметр."
-
-# ch/kleio/fuck.rpy:1930
-translate russian kleio_fuck_date_doggy2_f5f494e3:
-    kleio.say "Буду хорошей, [lssb_kleio.hero_name()]. Клянусь. Просто... используй меня уже."
 
 # ch/kleio/fuck.rpy:1932
 translate russian kleio_fuck_date_doggy2_5d204dfe:
@@ -18876,10 +18280,6 @@ translate russian kleio_fuck_date_doggy2_b6acc5e9:
 translate russian kleio_fuck_date_doggy2_2fd88fc4:
     "Она оглядывается, и на миг дерзкий рот умолкает. На меня смотрит что-то уязвимое и ничем не защищённое."
 
-# ch/kleio/fuck.rpy:1938
-translate russian kleio_fuck_date_doggy2_636148ed:
-    kleio.say "С тобой всё иначе. Дважды не повторю, так что не привыкай."
-
 # ch/kleio/fuck.rpy:1940
 translate russian kleio_fuck_date_doggy2_e1fdb273:
     "Она ухмыляется через плечо, но теперь с теплом, которого раньше не было: как женщина, снова впускающая в дверь того же опасного типа."
@@ -18887,10 +18287,6 @@ translate russian kleio_fuck_date_doggy2_e1fdb273:
 # ch/kleio/fuck.rpy:1943
 translate russian kleio_fuck_date_doggy2_3a3817a3:
     "Когда она стоит на четвереньках, тяжёлый округлый живот опускается вниз. Я медленно глажу его изгиб, прежде чем обхватить бёдра."
-
-# ch/kleio/fuck.rpy:1944
-translate russian kleio_fuck_date_doggy2_fdf04c17:
-    kleio.say "С ребёнком всё нормально, [lssb_kleio.hero_name()]. Хватит обращаться со мной как со стеклянной, затрахай меня."
 
 # ch/kleio/fuck.rpy:1947
 translate russian kleio_fuck_date_doggy2_7bccf484:
@@ -19136,14 +18532,6 @@ translate russian kleio_fuck_date_doggy2_4dbf6fc1:
 translate russian kleio_fuck_date_doggy2_2624a9d2:
     "От прежней дерзости не осталось ни следа. Она моя, я двигаю её как хочу, а она принимает всё, словно лишь для этого и создана."
 
-# ch/kleio/fuck.rpy:2033
-translate russian kleio_fuck_date_doggy2_ef082b86:
-    kleio.say "Спасибо, господин... спасибо, не останавливайся, пожалуйста, никогда не останавливайся..."
-
-# ch/kleio/fuck.rpy:2035
-translate russian kleio_fuck_date_doggy2_6b639ff8:
-    kleio.say "Спасибо... боже, спасибо, [lssb_kleio.hero_name()], не останавливайся..."
-
 # ch/kleio/fuck.rpy:2036
 translate russian kleio_fuck_date_doggy2_5a28e9a9:
     mike.say "Ты была такой хорошей девочкой. Теперь кончай, когда я прикажу, Клео."
@@ -19160,33 +18548,17 @@ translate russian kleio_fuck_date_doggy2_739f0a29:
 translate russian kleio_fuck_date_doggy2_0fbbcdda:
     "Она подаётся назад с каждым толчком, отвоёвывая немного власти, до конца дерзкая."
 
-# ch/kleio/fuck.rpy:2045
-translate russian kleio_fuck_date_doggy2_df95afde:
-    kleio.say "Сильнее, [lssb_kleio.hero_name()]. Я не для нежностей сюда забралась."
-
 # ch/kleio/fuck.rpy:2048
 translate russian kleio_fuck_date_doggy2_befd51d9:
     "Она чуть поворачивает лицо ко мне, и на одну незащищённую секунду в глазах нет ничего непристойного — лишь то, что пугает нас обоих."
-
-# ch/kleio/fuck.rpy:2049
-translate russian kleio_fuck_date_doggy2_bcf0b213:
-    kleio.say "Останься. Что бы это ни было, [lssb_kleio.hero_name()]... просто будь в этом со мной."
 
 # ch/kleio/fuck.rpy:2052
 translate russian kleio_fuck_date_doggy2_4d2316ab:
     "Она вслепую заводит руку назад, хватает моё запястье и крепко прижимает мою ладонь к своему бедру."
 
-# ch/kleio/fuck.rpy:2053
-translate russian kleio_fuck_date_doggy2_1d242130:
-    kleio.say "Ты опасный тип. Совсем опасный. А я снова и снова тебя подпускаю."
-
 # ch/kleio/fuck.rpy:2056
 translate russian kleio_fuck_date_doggy2_d0cb06f0:
     "Тяжело покачивающийся живот меняет угол, делает проникновение глубже. Я немного замедляюсь и чувствую, как всё её тело сжимается вокруг меня."
-
-# ch/kleio/fuck.rpy:2057
-translate russian kleio_fuck_date_doggy2_8f56db51:
-    kleio.say "Так ведь иначе ощущается? Только не вздумай из-за этого щадить меня."
 
 # ch/kleio/fuck.rpy:2058
 translate russian kleio_fuck_date_doggy2_d5e8ad88:
@@ -19372,14 +18744,6 @@ translate russian kleio_fuck_date_doggy2_ffa59d5f:
 translate russian kleio_fuck_date_doggy2_4f49aac9:
     "Она без просьбы сворачивается у моего бока и тихо ждёт похвалы, прежде чем позволить себе отдохнуть."
 
-# ch/kleio/fuck.rpy:2147
-translate russian kleio_fuck_date_doggy2_f9215c84:
-    kleio.say "Я была хорошей, господин?"
-
-# ch/kleio/fuck.rpy:2149
-translate russian kleio_fuck_date_doggy2_3dde1c4a:
-    kleio.say "Скажи, что я была хорошей, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:2150
 translate russian kleio_fuck_date_doggy2_6feeddfd:
     mike.say "Ты была идеальна, Клео."
@@ -19392,10 +18756,6 @@ translate russian kleio_fuck_date_doggy2_7c254ca9:
 translate russian kleio_fuck_date_doggy2_c1befa59:
     "Но не отодвигается. Вскоре находит мою руку в спутанных простынях и просто держит её."
 
-# ch/kleio/fuck.rpy:2156
-translate russian kleio_fuck_date_doggy2_845a692d:
-    kleio.say "Ладно. Ладно, ради этого стоило хоть раз тебя послушать."
-
 # ch/kleio/fuck.rpy:2157
 translate russian kleio_fuck_date_doggy2_32000167:
     "Она улыбается потолку, расслабленная и беззаботная, какой больше никому на свете не позволила бы себя увидеть."
@@ -19407,10 +18767,6 @@ translate russian kleio_fuck_date_doggy2_c1a4c5a7:
 # ch/kleio/fuck.rpy:2162
 translate russian kleio_fuck_date_doggy2_eaa0d22a:
     "Она лежит, переводит дух и смотрит в потолок. Впервые ни одной колкости наготове."
-
-# ch/kleio/fuck.rpy:2163
-translate russian kleio_fuck_date_doggy2_6bf154d7:
-    kleio.say "Ага. Да, ладно. Хорошая была идея. Только не цитируй."
 
 # ch/kleio/fuck.rpy:2171
 translate russian kleio_fuck_date_doggy_a747ee1f:
@@ -19448,14 +18804,6 @@ translate russian kleio_fuck_date_doggy_477174b2:
 translate russian kleio_fuck_date_doggy_045458e0:
     "Ошейник плотно охватывает горло и ловит тусклый свет, когда она поднимает голову. Я подцепляю его двумя пальцами, подтягивая её обратно на колени."
 
-# ch/kleio/fuck.rpy:2183
-translate russian kleio_fuck_date_doggy_4f59e792:
-    kleio.say "Всё, что хочешь, господин. Как хочешь. Для этого я и нужна."
-
-# ch/kleio/fuck.rpy:2185
-translate russian kleio_fuck_date_doggy_bfbd30a5:
-    kleio.say "Всё, что хочешь. Как хочешь. Для этого я и нужна."
-
 # ch/kleio/fuck.rpy:2186
 translate russian kleio_fuck_date_doggy_0b29a99f:
     mike.say "Хорошая девочка. А теперь не двигайся, дай на тебя посмотреть."
@@ -19468,10 +18816,6 @@ translate russian kleio_fuck_date_doggy_09afae49:
 translate russian kleio_fuck_date_doggy_5121193b:
     "Держит лоб прижатым к матрасу, бёдра поднятыми — точно так, как знает, что мне нравится, и без приказа не двигается ни на сантиметр."
 
-# ch/kleio/fuck.rpy:2190
-translate russian kleio_fuck_date_doggy_2bd300e9:
-    kleio.say "Буду хорошей. Клянусь, буду, только... используй меня уже."
-
 # ch/kleio/fuck.rpy:2192
 translate russian kleio_fuck_date_doggy_19d4df71:
     "Она выгибает спину и поднимает ко мне попку, непристойно покачиваясь. Этот жест опровергает все её циничные слова о том, что секс ничего не значит."
@@ -19479,10 +18823,6 @@ translate russian kleio_fuck_date_doggy_19d4df71:
 # ch/kleio/fuck.rpy:2195
 translate russian kleio_fuck_date_doggy_acf1a268:
     "Она оглядывается через плечо, и на секунду дерзкий рот умолкает. Вместо него на меня смотрит что-то уязвимое и ничем не защищённое."
-
-# ch/kleio/fuck.rpy:2196
-translate russian kleio_fuck_date_doggy_7a973d90:
-    kleio.say "С тобой всё иначе. Дважды не повторю, так что не привыкай."
 
 # ch/kleio/fuck.rpy:2198
 translate russian kleio_fuck_date_doggy_2ed9bee7:
@@ -19496,10 +18836,6 @@ translate russian kleio_fuck_date_doggy_0fde9ca2:
 translate russian kleio_fuck_date_doggy_3a3817a3:
     "Когда она стоит на четвереньках, тяжёлый округлый живот опускается вниз. Я медленно глажу его изгиб, прежде чем обхватить бёдра."
 
-# ch/kleio/fuck.rpy:2204
-translate russian kleio_fuck_date_doggy_f5bfdbeb:
-    kleio.say "Всё нормально, [lssb_kleio.hero_name()]. С ребёнком всё нормально. Хватит обращаться со мной как со стеклянной, затрахай меня."
-
 # ch/kleio/fuck.rpy:2205
 translate russian kleio_fuck_date_doggy_d9998acf:
     "Я веду ладонью от затылка вдоль потной спины. Она дрожит под рукой, уже мокрая и открытая мне."
@@ -19511,10 +18847,6 @@ translate russian kleio_fuck_date_doggy_88ef7309:
 # ch/kleio/fuck.rpy:2207
 translate russian kleio_fuck_date_doggy_0bcbe397:
     "Поэтому медленно вожу членом вдоль щёлки, взад-вперёд, каждый раз задевая клитор и ни разу не давая ей того, чего она добивается."
-
-# ch/kleio/fuck.rpy:2208
-translate russian kleio_fuck_date_doggy_c9e70432:
-    kleio.say "Да ты издеваешься. Серьёзно? Дразнить решил? Именно СЕЙЧАС научился терпению?"
 
 # ch/kleio/fuck.rpy:2209
 translate russian kleio_fuck_date_doggy_8880125a:
@@ -19544,14 +18876,6 @@ translate russian kleio_fuck_date_doggy_2192510f:
 translate russian kleio_fuck_date_doggy_56d9198b:
     "Прежняя Клео три движения назад перевернула бы меня и взяла желаемое. Нынешняя замирает с дрожащими бёдрами и позволяет мне задавать весь темп."
 
-# ch/kleio/fuck.rpy:2220
-translate russian kleio_fuck_date_doggy_31ad4dd2:
-    kleio.say "Пожалуйста. Ясно? Всё, сказала. Пожалуйста, [lssb_kleio.hero_name()]. Мне нужно, и гордость больше не мешает признаться."
-
-# ch/kleio/fuck.rpy:2222
-translate russian kleio_fuck_date_doggy_71e04d83:
-    kleio.say "Пожалуйста. Ясно? Всё, сказала это слово. Пожалуйста, [lssb_kleio.hero_name()]. Хватит заставлять ждать."
-
 # ch/kleio/fuck.rpy:2224
 translate russian kleio_fuck_date_doggy_369a0163:
     "Даже сейчас в ней нет уступчивости, только голод. Она насаживается на мою руку, бросая вызов поспевать за ней."
@@ -19580,10 +18904,6 @@ translate russian kleio_fuck_date_doggy_94b38281:
 translate russian kleio_fuck_date_doggy_6ff987f9:
     "Она без единого возражения позволяет двигать себя, мягкая и податливая: сопротивление кончилось где-то на втором пальце."
 
-# ch/kleio/fuck.rpy:2232
-translate russian kleio_fuck_date_doggy_f73a11a8:
-    kleio.say "Не привыкай. А теперь хватит тянуть, дай то, ради чего я встала на колени."
-
 # ch/kleio/fuck.rpy:2233
 translate russian kleio_fuck_date_doggy_c4c2e030:
     "Обхватываю член и ещё раз провожу по её мокрой киске, лишь чтобы услышать вырванный из горла надломленный звук. Потом дразнить окончательно прекращаю."
@@ -19595,10 +18915,6 @@ translate russian kleio_fuck_date_doggy_c06d4154:
 # ch/kleio/fuck.rpy:2243
 translate russian kleio_fuck_date_doggy_4a297c14:
     "Она такая мокрая, что я первым толчком вхожу до конца. Из неё вырывается смесь рычания и всхлипа, прежде чем она успевает превратить её в колкость."
-
-# ch/kleio/fuck.rpy:2244
-translate russian kleio_fuck_date_doggy_0f0c28cb:
-    kleio.say "Ох, блядь. Блядь. Вот так, весь, целиком."
 
 # ch/kleio/fuck.rpy:2246
 translate russian kleio_fuck_date_doggy_144d55e2:
@@ -19612,10 +18928,6 @@ translate russian kleio_fuck_date_doggy_de6df3fa:
 translate russian kleio_fuck_date_doggy_7a13cf19:
     "Хватаю прядь волос и тяну, лишь чтобы выгнуть её шею назад. Она протяжно стонет и подаётся попкой навстречу каждому толчку."
 
-# ch/kleio/fuck.rpy:2249
-translate russian kleio_fuck_date_doggy_0ae9bd40:
-    kleio.say "Сильнее. Грубее. Я не стеклянная и нежности не просила."
-
 # ch/kleio/fuck.rpy:2251
 translate russian kleio_fuck_date_doggy_419b5a1b:
     "Пот стекает по пояснице. Я ускоряюсь, и шлепки бёдер о её ягодицы заполняют комнату."
@@ -19627,10 +18939,6 @@ translate russian kleio_fuck_date_doggy_29de017e:
 # ch/kleio/fuck.rpy:2255
 translate russian kleio_fuck_date_doggy_b1ebd00a:
     "От прежней дерзости не осталось ни следа. Она моя, я двигаю её как хочу, а она принимает всё, словно лишь для этого и создана."
-
-# ch/kleio/fuck.rpy:2257
-translate russian kleio_fuck_date_doggy_ef082b86:
-    kleio.say "Спасибо, господин... спасибо, не останавливайся, пожалуйста, никогда не останавливайся..."
 
 # ch/kleio/fuck.rpy:2259
 translate russian kleio_fuck_date_doggy_c1118863:
@@ -19652,25 +18960,13 @@ translate russian kleio_fuck_date_doggy_4a01e980:
 translate russian kleio_fuck_date_doggy_1138d660:
     "Она чуть поворачивает лицо ко мне, и на одну незащищённую секунду в глазах нет ничего непристойного — лишь то, что пугает нас обоих."
 
-# ch/kleio/fuck.rpy:2269
-translate russian kleio_fuck_date_doggy_bcf0b213:
-    kleio.say "Останься. Что бы это ни было, [lssb_kleio.hero_name()]... просто будь в этом со мной."
-
 # ch/kleio/fuck.rpy:2272
 translate russian kleio_fuck_date_doggy_fabf30e4:
     "Она вслепую заводит руку назад, хватает моё запястье и крепко прижимает ладонь к своему бедру, словно боится, что я отпущу."
 
-# ch/kleio/fuck.rpy:2273
-translate russian kleio_fuck_date_doggy_1d242130:
-    kleio.say "Ты опасный тип. Совсем опасный. А я снова и снова тебя подпускаю."
-
 # ch/kleio/fuck.rpy:2276
 translate russian kleio_fuck_date_doggy_d0cb06f0:
     "Тяжело покачивающийся живот меняет угол, делает проникновение глубже. Я немного замедляюсь и чувствую, как всё её тело сжимается вокруг меня."
-
-# ch/kleio/fuck.rpy:2277
-translate russian kleio_fuck_date_doggy_115a2898:
-    kleio.say "Так иначе ощущается, да? Но это не значит, что можно нежничать."
 
 # ch/kleio/fuck.rpy:2279
 translate russian kleio_fuck_date_doggy_fba14ae5:
@@ -19812,14 +19108,6 @@ translate russian kleio_fuck_date_doggy_5fcca234:
 translate russian kleio_fuck_date_doggy_57cd8a4f:
     kleio.say "Не смей вытаскивать. Я хочу, [lssb_kleio.hero_name()]. Всё, в меня, прямо сейчас."
 
-# ch/kleio/fuck.rpy:2351
-translate russian kleio_fuck_date_doggy_877e4eb0:
-    kleio.say "Оплодотвори меня. Сделай мне ребёнка, если хочешь. Я в любом случае твоя, ты ведь знаешь."
-
-# ch/kleio/fuck.rpy:2353
-translate russian kleio_fuck_date_doggy_37c5323d:
-    kleio.say "На этот раз без игр. Без шуток. Я серьёзно говорю каждое слово. Хочу тебя целиком."
-
 # ch/kleio/fuck.rpy:2354
 translate russian kleio_fuck_date_doggy_9105a600:
     "Девушка, которая клялась, что любовь — обман, а секс ничего не значит, просит сделать ей ребёнка. От этого я теряю последние крупицы контроля."
@@ -19904,10 +19192,6 @@ translate russian kleio_fuck_date_doggy_2d40cd37:
 translate russian kleio_fuck_date_doggy_28ea7c42:
     "На полмгновения игра в унижение исчезает. Остаётся только она, доверяющая мне всё, и этот вид почти лишает меня контроля."
 
-# ch/kleio/fuck.rpy:2392
-translate russian kleio_fuck_date_doggy_e04bcc25:
-    kleio.say "Только тебе я достаюсь такой. Только тебе. А теперь закончи начатое."
-
 # ch/kleio/fuck.rpy:2395
 translate russian kleio_fuck_date_doggy_c027cea6_1:
     kleio.say "Не сдерживайся, забери меня с собой!"
@@ -19964,14 +19248,6 @@ translate russian kleio_fuck_date_doggy_6d6c8faa:
 translate russian kleio_fuck_date_doggy_4f49aac9:
     "Она без просьбы сворачивается у моего бока и тихо ждёт похвалы, прежде чем позволить себе отдохнуть."
 
-# ch/kleio/fuck.rpy:2423
-translate russian kleio_fuck_date_doggy_f9215c84:
-    kleio.say "Я была хорошей, господин?"
-
-# ch/kleio/fuck.rpy:2425
-translate russian kleio_fuck_date_doggy_3dde1c4a:
-    kleio.say "Скажи, что я была хорошей, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:2426
 translate russian kleio_fuck_date_doggy_6feeddfd:
     mike.say "Ты была идеальна, Клео."
@@ -19983,10 +19259,6 @@ translate russian kleio_fuck_date_doggy_37f02c3c:
 # ch/kleio/fuck.rpy:2430
 translate russian kleio_fuck_date_doggy_c1befa59:
     "Но не отодвигается. Вскоре находит мою руку в спутанных простынях и просто держит её."
-
-# ch/kleio/fuck.rpy:2432
-translate russian kleio_fuck_date_doggy_fcc39a48:
-    kleio.say "Ладно. Ладно, ради этого стоило нарушить домашнее правило."
 
 # ch/kleio/fuck.rpy:2433
 translate russian kleio_fuck_date_doggy_239d0488:
@@ -20000,10 +19272,6 @@ translate russian kleio_fuck_date_doggy_c1a4c5a7:
 translate russian kleio_fuck_date_doggy_726a526a:
     "Она остаётся лежать как упала, слишком вымотанная, чтобы придумать хоть одну колкость."
 
-# ch/kleio/fuck.rpy:2439
-translate russian kleio_fuck_date_doggy_6bf154d7:
-    kleio.say "Ага. Да, ладно. Хорошая была идея. Только не цитируй."
-
 # ch/kleio/fuck.rpy:2445
 translate russian kleio_fuck_date_missionary_146906c1:
     "Я укладываю Клео на спину, всем весом прижимая к кровати."
@@ -20016,18 +19284,6 @@ translate russian kleio_fuck_date_missionary_3ac14575:
 translate russian kleio_fuck_date_missionary_c8bdc137:
     "Она смотрит снизу вверх с кривой вызывающей ухмылкой, словно требуя доказать, на что я способен."
 
-# ch/kleio/fuck.rpy:2449
-translate russian kleio_fuck_date_missionary_e1a2a337:
-    kleio.say "Так вот твой великий план, [lssb_kleio.hero_name()]?"
-
-# ch/kleio/fuck.rpy:2450
-translate russian kleio_fuck_date_missionary_616d7265:
-    kleio.say "Уложить на спину и поднять колени к ушам?"
-
-# ch/kleio/fuck.rpy:2451
-translate russian kleio_fuck_date_missionary_65c0ac55:
-    kleio.say "Мило. А теперь хватит позировать, покажи дело."
-
 # ch/kleio/fuck.rpy:2452
 translate russian kleio_fuck_date_missionary_a7b2a24c:
     "Даже прижатая к кровати, Клео болтает так, будто держит меня на поводке."
@@ -20039,14 +19295,6 @@ translate russian kleio_fuck_date_missionary_87440e96:
 # ch/kleio/fuck.rpy:2455
 translate russian kleio_fuck_date_missionary_fe1cd1d8:
     "Но даже прижатая и огрызающаяся, она замирает под моими руками и ждёт. Будто комментарии — лишь шум, а руль она уже отдала мне."
-
-# ch/kleio/fuck.rpy:2457
-translate russian kleio_fuck_date_missionary_d0aaa076:
-    kleio.say "...что угодно, господин. Скажи — сделаю."
-
-# ch/kleio/fuck.rpy:2459
-translate russian kleio_fuck_date_missionary_a245bf90:
-    kleio.say "...что угодно. Просто скажи — сделаю, [lssb_kleio.hero_name()]."
 
 # ch/kleio/fuck.rpy:2461
 translate russian kleio_fuck_date_missionary_a988f636:
@@ -20063,10 +19311,6 @@ translate russian kleio_fuck_date_missionary_6bcdcce0:
 # ch/kleio/fuck.rpy:2468
 translate russian kleio_fuck_date_missionary_25283906:
     "Когда я устраиваюсь над ней, округлый живот оказывается между нами. Рука сама находит его, и она позволяет ей остаться."
-
-# ch/kleio/fuck.rpy:2469
-translate russian kleio_fuck_date_missionary_d3404a78:
-    kleio.say "Осторожно, [lssb_kleio.hero_name()]. Ценный груз. Но это не значит, что нужно сбавлять темп."
 
 # ch/kleio/fuck.rpy:2479
 translate russian kleio_fuck_date_missionary_4b6af83a:
@@ -20096,10 +19340,6 @@ translate russian kleio_fuck_date_missionary_996010dd:
 translate russian kleio_fuck_date_missionary_e9de5b27:
     kleio.say "Блядь, да... вот там!"
 
-# ch/kleio/fuck.rpy:2487
-translate russian kleio_fuck_date_missionary_48262037:
-    kleio.say "Сильнее. Я не для того пришла, чтобы со мной нянчились."
-
 # ch/kleio/fuck.rpy:2489
 translate russian kleio_fuck_date_missionary_37da3c95:
     "Клео упирается пятками мне в поясницу и тянет глубже."
@@ -20108,10 +19348,6 @@ translate russian kleio_fuck_date_missionary_37da3c95:
 translate russian kleio_fuck_date_missionary_76a6d058:
     "Ногти проходят по рёбрам, и жжение простреливает весь позвоночник."
 
-# ch/kleio/fuck.rpy:2492
-translate russian kleio_fuck_date_missionary_6f2240fe:
-    kleio.say "Вот так, [lssb_kleio.hero_name()]... затрахай меня по-настоящему."
-
 # ch/kleio/fuck.rpy:2497
 translate russian kleio_fuck_date_missionary_f3a3fb5c:
     "Дерзость уходит из голоса, уступая чему-то более низкому и обнажённому."
@@ -20119,14 +19355,6 @@ translate russian kleio_fuck_date_missionary_f3a3fb5c:
 # ch/kleio/fuck.rpy:2498
 translate russian kleio_fuck_date_missionary_c7c71423:
     "Я кладу ладонь у основания её горла, не сжимая, лишь обозначая власть, и она протяжно стонет."
-
-# ch/kleio/fuck.rpy:2500
-translate russian kleio_fuck_date_missionary_be26442c:
-    kleio.say "Используй меня, господин. Я твоя, делай что хочешь."
-
-# ch/kleio/fuck.rpy:2502
-translate russian kleio_fuck_date_missionary_c5431c1c:
-    kleio.say "Используй меня. Пожалуйста... скажи, что делать, и я сделаю."
 
 # ch/kleio/fuck.rpy:2503
 translate russian kleio_fuck_date_missionary_74ed8bf2:
@@ -20144,21 +19372,9 @@ translate russian kleio_fuck_date_missionary_1e304c8c:
 translate russian kleio_fuck_date_missionary_77a666e2:
     "Больше не выкрикивает приказы, лишь принимает заданный мной темп и благодарит всем телом."
 
-# ch/kleio/fuck.rpy:2509
-translate russian kleio_fuck_date_missionary_0a55421d:
-    kleio.say "Не спрашивай... просто делай это со мной."
-
 # ch/kleio/fuck.rpy:2512
 translate russian kleio_fuck_date_missionary_2e5be099:
     "В привычной броне трещина: на миг она забывает, что должна быть главной."
-
-# ch/kleio/fuck.rpy:2513
-translate russian kleio_fuck_date_missionary_3c5d38f2:
-    kleio.say "Блядь, ненавижу, что ты так хорош в этом."
-
-# ch/kleio/fuck.rpy:2514
-translate russian kleio_fuck_date_missionary_8a07b647:
-    kleio.say "Не смей останавливаться."
 
 # ch/kleio/fuck.rpy:2517
 translate russian kleio_fuck_date_missionary_26efef26:
@@ -20168,14 +19384,6 @@ translate russian kleio_fuck_date_missionary_26efef26:
 translate russian kleio_fuck_date_missionary_aeef22cc:
     "Вцепляется в мои волосы и притягивает ухом к губам."
 
-# ch/kleio/fuck.rpy:2519
-translate russian kleio_fuck_date_missionary_51adf438:
-    kleio.say "Секс есть секс, [lssb_kleio.hero_name()]. Так что постарайся для меня."
-
-# ch/kleio/fuck.rpy:2520
-translate russian kleio_fuck_date_missionary_9dc2e2ec:
-    kleio.say "Трахай меня так, будто хочешь что-то доказать."
-
 # ch/kleio/fuck.rpy:2523
 translate russian kleio_fuck_date_missionary_5e94f51c:
     "На полсекунды сарказм исчезает с её лица."
@@ -20184,25 +19392,9 @@ translate russian kleio_fuck_date_missionary_5e94f51c:
 translate russian kleio_fuck_date_missionary_2c8d9ccd:
     "Под ним то, в чём она не признается при свете дня: нежность, страх и желание."
 
-# ch/kleio/fuck.rpy:2525
-translate russian kleio_fuck_date_missionary_57e70e83:
-    kleio.say "У меня кончились шутки, [lssb_kleio.hero_name()]."
-
-# ch/kleio/fuck.rpy:2526
-translate russian kleio_fuck_date_missionary_8ed22194:
-    kleio.say "Просто... останься во мне. Останься."
-
 # ch/kleio/fuck.rpy:2529
 translate russian kleio_fuck_date_missionary_b68edbf6:
     "Она притягивает меня, пока наши лбы не соприкасаются, и впервые обходится без колкостей."
-
-# ch/kleio/fuck.rpy:2530
-translate russian kleio_fuck_date_missionary_c011d9d1:
-    kleio.say "Ты опасный тип, знаешь?"
-
-# ch/kleio/fuck.rpy:2531
-translate russian kleio_fuck_date_missionary_7e028532:
-    kleio.say "А я всё равно снова и снова тебя подпускаю."
 
 # ch/kleio/fuck.rpy:2534
 translate russian kleio_fuck_date_missionary_8d96d011:
@@ -20211,10 +19403,6 @@ translate russian kleio_fuck_date_missionary_8d96d011:
 # ch/kleio/fuck.rpy:2535
 translate russian kleio_fuck_date_missionary_ef0c73f6:
     "Ни обязательств, ни смысла: двое удачно используют друг друга, именно как ей нравится."
-
-# ch/kleio/fuck.rpy:2536
-translate russian kleio_fuck_date_missionary_617620da:
-    kleio.say "Не размякай. Это просто хороший трах, вот и всё."
 
 # ch/kleio/fuck.rpy:2539
 translate russian kleio_fuck_date_missionary_403da34d:
@@ -20404,14 +19592,6 @@ translate russian kleio_fuck_date_missionary_d1419d7f:
 translate russian kleio_fuck_date_missionary_c1c0a110:
     kleio.say "Кончи в меня... пожалуйста?"
 
-# ch/kleio/fuck.rpy:2635
-translate russian kleio_fuck_date_missionary_0ac613ab:
-    kleio.say "Оплодотвори меня, [lssb_kleio.hero_name()]. Сделай мне ребёнка, если хочешь. Я в любом случае твоя."
-
-# ch/kleio/fuck.rpy:2637
-translate russian kleio_fuck_date_missionary_19ee720e:
-    kleio.say "Без игр, без шуток. Я серьёзно. Хочу тебя целиком."
-
 # ch/kleio/fuck.rpy:2638
 translate russian kleio_fuck_date_missionary_a042ed67:
     "Девушка, которая клялась, что любовь — обман, просит сделать ей ребёнка, и от этого я теряю контроль."
@@ -20459,14 +19639,6 @@ translate russian kleio_fuck_date_missionary_eaaab372:
 # ch/kleio/fuck.rpy:2658
 translate russian kleio_fuck_date_missionary_dc3c2806:
     "Последняя дерзость сгорает, оставляя её открытой и молящей подо мной."
-
-# ch/kleio/fuck.rpy:2660
-translate russian kleio_fuck_date_missionary_0db0c833:
-    kleio.say "Куда хочешь, господин... мне всё равно, только не останавливайся."
-
-# ch/kleio/fuck.rpy:2662
-translate russian kleio_fuck_date_missionary_1f893e1a:
-    kleio.say "Куда хочешь... мне уже всё равно, только не останавливайся."
 
 # ch/kleio/fuck.rpy:2665
 translate russian kleio_fuck_date_missionary_79ba9a50:
@@ -20532,14 +19704,6 @@ translate russian kleio_fuck_date_missionary_e51fb0b6:
 translate russian kleio_fuck_date_missionary_765679f6:
     "Она продолжает обвивать меня руками и ногами, удерживая на месте и ожидая похвалы, прежде чем окончательно расслабиться."
 
-# ch/kleio/fuck.rpy:2703
-translate russian kleio_fuck_date_missionary_7f7de847:
-    kleio.say "Я была хорошей, господин? Скажи, что хорошей."
-
-# ch/kleio/fuck.rpy:2705
-translate russian kleio_fuck_date_missionary_3dde1c4a:
-    kleio.say "Скажи, что я была хорошей, [lssb_kleio.hero_name()]."
-
 # ch/kleio/fuck.rpy:2706
 translate russian kleio_fuck_date_missionary_6feeddfd:
     mike.say "Ты была идеальна, Клео."
@@ -20552,17 +19716,9 @@ translate russian kleio_fuck_date_missionary_1e429458:
 translate russian kleio_fuck_date_missionary_ce73fc2a:
     "Но рук не размыкает. Вскоре прячет лицо у меня на шее и остаётся так, скрывая его выражение."
 
-# ch/kleio/fuck.rpy:2712
-translate russian kleio_fuck_date_missionary_4f810813:
-    kleio.say "Ладно. Ага. Ради этого стоило остаться в постели."
-
 # ch/kleio/fuck.rpy:2713
 translate russian kleio_fuck_date_missionary_15ea8a73:
     "Она улыбается мне, расслабленная и открытая, какой больше ни одной живой душе не позволила бы себя увидеть."
-
-# ch/kleio/fuck.rpy:2715
-translate russian kleio_fuck_date_missionary_34dfce87:
-    kleio.say "Ну вот. Убили час, [lssb_kleio.hero_name()]."
 
 # ch/kleio/fuck.rpy:2716
 translate russian kleio_fuck_date_missionary_9a022cb5:
@@ -20571,10 +19727,6 @@ translate russian kleio_fuck_date_missionary_9a022cb5:
 # ch/kleio/fuck.rpy:2718
 translate russian kleio_fuck_date_missionary_8bcdfd06:
     "Кладёт мою ладонь на живот и прижимает своей, совсем не спеша отпускать меня."
-
-# ch/kleio/fuck.rpy:2719
-translate russian kleio_fuck_date_missionary_505e1bbf:
-    kleio.say "Ребёнок будет ещё тот сорванец. Весь в нас обоих. Только не цитируй."
 
 # ch/kleio/fuck.rpy:2727
 translate russian kleio_garage_fuck_25b4e6b4:
@@ -21204,10 +20356,6 @@ translate russian kleio_garage_fuck_be2c4b3a:
 translate russian kleio_garage_fuck_c25d9695_2:
     kleio.say "Кончи в меня!"
 
-# ch/kleio/fuck.rpy:2954
-translate russian kleio_garage_fuck_eefa9c89:
-    kleio.say "Прямо здесь, на капоте, [lssb_kleio.hero_name()]... Оплодотвори меня как следует."
-
 # ch/kleio/fuck.rpy:2955
 translate russian kleio_garage_fuck_18f443ee:
     "Не знаю, то ли дело в том, что Клео меня удерживает."
@@ -21668,10 +20816,6 @@ translate russian kleio_studio_bj_f0f3697c:
 translate russian kleio_studio_bj_1ff3b06e:
     "Она ждёт, приоткрыв рот и свободно сложив руки на коленях. Даже сейчас, даже здесь она не шевельнётся, пока я не кивну."
 
-# ch/kleio/fuck.rpy:3126
-translate russian kleio_studio_bj_6f8e756b:
-    kleio.say "Только прикажи, господин. Я всё сделаю быстро и тихо. Никто, кроме нас, не узнает."
-
 # ch/kleio/fuck.rpy:3128
 translate russian kleio_studio_bj_169ab573:
     "За бравадой мелькает сомнение: она тоже бросает взгляд на дверь, затем снова на меня, ожидая, решусь ли я сказать «да»."
@@ -21756,10 +20900,6 @@ translate russian kleio_studio_bj_c9ac4feb:
 translate russian kleio_studio_bj_412d8e6b:
     "Из-под куртки высунулся ошейник. Она даже не пытается его спрятать и продолжает, открыто выставляя напоказ этот знак принадлежности."
 
-# ch/kleio/fuck.rpy:3162
-translate russian kleio_studio_bj_1c0a865a:
-    kleio.say "Твоя. Прямо посреди комнаты, куда может войти кто угодно. В этом ведь весь смысл?"
-
 # ch/kleio/fuck.rpy:3166
 translate russian kleio_studio_bj_ca3211c6:
     "Её голова движется вверх и вниз, а член проникает всё глубже."
@@ -21779,14 +20919,6 @@ translate russian kleio_studio_bj_1e9cae4c:
 # ch/kleio/fuck.rpy:3171
 translate russian kleio_studio_bj_2d7a53fa:
     "Она чуть отстраняется и смотрит на меня влажными глазами, со слюной на подбородке. Ждёт указания, готовая исполнить любое моё желание прямо здесь, у усилителя."
-
-# ch/kleio/fuck.rpy:3173
-translate russian kleio_studio_bj_4b049b46:
-    kleio.say "Скажи как, господин. Быстро, глубоко — как угодно, лишь бы ты успел до их прихода."
-
-# ch/kleio/fuck.rpy:3175
-translate russian kleio_studio_bj_497abafc:
-    kleio.say "Скажи, как ты хочешь, [lssb_kleio.hero_name()]. Как пожелаешь, так и будет."
 
 # ch/kleio/fuck.rpy:3177
 translate russian kleio_studio_bj_2e323a2b:
@@ -21856,10 +20988,6 @@ translate russian kleio_studio_bj_86843edc:
 translate russian kleio_studio_bj_18491b71:
     "Она ещё раз глубоко берёт меня в горло, не отводя глаз, словно бросая вызов: осмелюсь ли я издать звук, который нас выдаст?"
 
-# ch/kleio/fuck.rpy:3239
-translate russian kleio_studio_bj_3e158ccc:
-    kleio.say "Когда будешь готов, [lssb_kleio.hero_name()]. Я позабочусь о тебе. Только постарайся потише."
-
 # ch/kleio/fuck.rpy:3244
 translate russian kleio_studio_bj_deaedf6e:
     "Почувствовав, что я уже не сдерживаюсь, Клео отводит голову."
@@ -21883,14 +21011,6 @@ translate russian kleio_studio_bj_3436509f:
 # ch/kleio/fuck.rpy:3254
 translate russian kleio_studio_bj_7234ac7e:
     "Она проводит большим пальцем по испачканной щеке и обсасывает его, всё время улыбаясь мне снизу вверх. Совсем не спешит, хотя время идёт."
-
-# ch/kleio/fuck.rpy:3257
-translate russian kleio_studio_bj_ded5ed91:
-    kleio.say "Спасибо, господин. Только лучше вытри меня до их возвращения. А можешь и не вытирать. Тебе решать."
-
-# ch/kleio/fuck.rpy:3259
-translate russian kleio_studio_bj_aa2ffecc:
-    kleio.say "Спасибо, [lssb_kleio.hero_name()]. Всё моё, до последней капли. А теперь помоги привести себя в порядок, пока нас не застукали."
 
 # ch/kleio/fuck.rpy:3264
 translate russian kleio_studio_bj_7a1e5438:
@@ -21923,14 +21043,6 @@ translate russian kleio_studio_bj_71957f2e:
 # ch/kleio/fuck.rpy:3279
 translate russian kleio_studio_bj_db791738:
     "Раскрасневшееся лицо Клео озаряется откровенно похотливым восторгом: на фоне этого риска грязные слова попадают точно в цель."
-
-# ch/kleio/fuck.rpy:3280
-translate russian kleio_studio_bj_351cd8d8:
-    kleio.say "...Ни капли. Клянусь. Никто ничего не узнает, только ты и я."
-
-# ch/kleio/fuck.rpy:3282
-translate russian kleio_studio_bj_570c1e39:
-    kleio.say "Всё, [lssb_kleio.hero_name()]. Видишь? Тихо и чисто. Я могу быть хорошей даже здесь."
 
 # ch/kleio/fuck.rpy:3286
 translate russian kleio_studio_bj_c87065b5:
@@ -22016,17 +21128,9 @@ translate russian kleio_give_male_e22fe570:
 translate russian kleio_give_male_a257e5e8:
     "Она протягивает мне коробку, явно из кондитерской."
 
-# ch/kleio/gift.rpy:38
-translate russian kleio_give_male_d21e7e13:
-    kleio.say "Не раздувай из этого событие, [lssb_kleio.hero_name()]. Увидела, подумала о тебе — вот и всё."
-
 # ch/kleio/gift.rpy:39
 translate russian kleio_give_male_95a69742:
     kleio.say "...Но это из хорошего места. Из того, которое тебе нравится."
-
-# ch/kleio/gift.rpy:41
-translate russian kleio_give_male_a7531911:
-    kleio.say "И сразу предупреждаю: не сама пекла. Я чиню двигатели, а не пирожные."
 
 # ch/kleio/gift.rpy:42
 translate russian kleio_give_male_005603f1:
@@ -22040,21 +21144,9 @@ translate russian kleio_give_valentine_male_70b52623:
 translate russian kleio_give_valentine_male_b67cd4d8:
     "Вместо того чтобы бросить коробку, она вкладывает её мне в руки. Другая её ладонь лежит на округлившемся животе."
 
-# ch/kleio/gift.rpy:53
-translate russian kleio_give_valentine_male_fb5525a5:
-    kleio.say "Ничего не выдумывай. Просто в этом году мне не захотелось притворяться, будто мне плевать."
-
 # ch/kleio/gift.rpy:56
 translate russian kleio_give_valentine_male_10cefa19:
     "На этот раз Клео протягивает коробку, а не швыряет. И не прячется за ухмылкой."
-
-# ch/kleio/gift.rpy:57
-translate russian kleio_give_valentine_male_e28602ea:
-    kleio.say "Да. Прожжённая циничка купила тебе конфеты. Можешь смеяться."
-
-# ch/kleio/gift.rpy:59
-translate russian kleio_give_valentine_male_3d8c77ec:
-    kleio.say "И убери эту самодовольную рожу, [lssb_kleio.hero_name()]. Я серьёзно."
 
 # ch/kleio/gift.rpy:62
 translate russian kleio_give_valentine_male_f3d4e336:
@@ -23156,10 +22248,6 @@ translate russian kleio_massage_intro_male_52d496a2:
 translate russian kleio_massage_accept_male_0fe8aa44:
     kleio.say "Боже, да, [lssb_kleio.hero_name()]..."
 
-# ch/kleio/reactions.rpy:218
-translate russian kleio_massage_accept_male_f913c600:
-    kleio.say "Спина отваливается: весь день твоего ребёнка таскаю."
-
 # ch/kleio/reactions.rpy:219
 translate russian kleio_massage_accept_male_54376095:
     kleio.say "Разминай, пока я не передумала!"
@@ -23948,17 +23036,9 @@ translate russian kleio_talk_sex_male_8634463b:
 translate russian kleio_talk_sex_male_abfbfcfc:
     "Клео фыркает, явно не впечатлённая внезапной попыткой застолбить территорию."
 
-# ch/kleio/talk.rpy:115
-translate russian kleio_talk_sex_male_22d834eb:
-    kleio.say "Мило. Но я бисексуальна, [lssb_kleio.hero_name()], а не запуталась. И не собираюсь урезать себя, чтобы тебе было удобно."
-
 # ch/kleio/talk.rpy:116
 translate russian kleio_talk_sex_male_54cf3bbd:
     "Впрочем, ради мира она оставляет эту тему."
-
-# ch/kleio/talk.rpy:117
-translate russian kleio_talk_sex_male_09f7f3ad:
-    kleio.say "Расслабься. Я ведь здесь, да? Большинство людей и этого от меня не добивается."
 
 # ch/kleio/talk.rpy:124
 translate russian kleio_talk_politics_male_4576511f:
@@ -24292,14 +23372,6 @@ translate russian kleio_talk_fashion_male_1f50aa03:
 translate russian kleio_talk_fashion_male_1e37bfd3:
     "Клео даже не изображает сопротивление. Лишь склоняет голову, и настороженная усмешка смягчается."
 
-# ch/kleio/talk.rpy:270
-translate russian kleio_talk_fashion_male_1098028e:
-    kleio.say "Да? Тогда выбери что-нибудь хорошее, [lssb_kleio.hero_name()]."
-
-# ch/kleio/talk.rpy:271
-translate russian kleio_talk_fashion_male_4a161230:
-    kleio.say "Скажешь надеть — надену. Всё просто."
-
 # ch/kleio/talk.rpy:272
 translate russian kleio_talk_fashion_male_dbcb4730:
     "Девушка, которая клянётся, что никому не подчиняется, стоит и ждёт моего решения. Надо запомнить."
@@ -24307,14 +23379,6 @@ translate russian kleio_talk_fashion_male_dbcb4730:
 # ch/kleio/talk.rpy:275
 translate russian kleio_talk_fashion_male_a180dd4c:
     "Застигнутая врасплох, Клео моргает. Колкости, к которой я приготовился, не следует."
-
-# ch/kleio/talk.rpy:277
-translate russian kleio_talk_fashion_male_0038f2f8:
-    kleio.say "...Хм. Смело, [lssb_kleio.hero_name()]."
-
-# ch/kleio/talk.rpy:278
-translate russian kleio_talk_fashion_male_3b1cae98:
-    kleio.say "Вот что: удиви меня, и, может, я правда это надену. Но не обещаю, что сначала не изорву."
 
 # ch/kleio/talk.rpy:279
 translate russian kleio_talk_fashion_male_21c2c173:
@@ -24972,14 +24036,6 @@ translate russian kleio_friendly_texts_d2fa2264:
 translate russian kleio_friendly_texts_8089ba93:
     kleio_nvl "Эй. Думаешь обо мне, [lssb_kleio.hero_name()]?"
 
-# ch/kleio/texts.rpy:17
-translate russian kleio_friendly_texts_3d5441b9:
-    kleio_nvl "Не отвечай. Я и так знаю."
-
-# ch/kleio/texts.rpy:18
-translate russian kleio_friendly_texts_eb500f34:
-    kleio_nvl "...Я тоже о тебе думаю. Вот, сказала, доволен?"
-
 # ch/kleio/texts.rpy:20
 translate russian kleio_friendly_texts_2fe8ae5e:
     kleio_nvl "Эй, сердцеед, думаешь обо мне?"
@@ -24991,18 +24047,6 @@ translate russian kleio_friendly_texts_ced1e666:
 # ch/kleio/texts.rpy:22
 translate russian kleio_friendly_texts_ed12cb13:
     kleio_nvl "Не потому, что сама думаю о тебе или вроде того..."
-
-# ch/kleio/texts.rpy:32
-translate russian kleio_flirty_texts_f9dcfdf4:
-    kleio_nvl "Эй, [lssb_kleio.hero_name()], у меня заканчивается место для новых тату."
-
-# ch/kleio/texts.rpy:33
-translate russian kleio_flirty_texts_333e416f:
-    kleio_nvl "Этот живот, которым ты меня наградил, всё растягивает холст, да?"
-
-# ch/kleio/texts.rpy:34
-translate russian kleio_flirty_texts_c941bb42:
-    kleio_nvl "Видимо, придётся тебе терпеть меня, пока снова не станет плоским."
 
 # ch/kleio/texts.rpy:36
 translate russian kleio_flirty_texts_27643e9b:
@@ -25043,10 +24087,6 @@ translate russian kleio_flirty_texts_85f23ddc:
 # ch/kleio/texts.rpy:56
 translate russian kleio_dirty_texts_8e30f6c2:
     kleio_nvl "[lssb_kleio.hero_name()]... Весь день изнываю, и это из-за тебя."
-
-# ch/kleio/texts.rpy:57
-translate russian kleio_dirty_texts_a0ef552f:
-    kleio_nvl "Приходи и делай со мной что хочешь. Возражать не буду."
 
 # ch/kleio/texts.rpy:58
 translate russian kleio_dirty_texts_89fabfdc:
@@ -25255,14 +24295,6 @@ translate russian kleio_dirty_texts_male_af54f924:
 # ch/kleio/texts.rpy:214
 translate russian kleio_dirty_texts_male_eb4d3b43:
     mchero_nvl "Всё никак не решу, кто кого!"
-
-# ch/kleio/texts.rpy:216
-translate russian kleio_dirty_texts_male_cc071af1:
-    kleio_nvl "Тогда поиграй на мне, [lssb_kleio.hero_name()]."
-
-# ch/kleio/texts.rpy:217
-translate russian kleio_dirty_texts_male_0a307332:
-    kleio_nvl "Скажи, как меня хочешь, и я всю ночь буду настроена на тебя."
 
 # ch/kleio/texts.rpy:220
 translate russian kleio_dirty_texts_male_9468c527:

@@ -3620,10 +3620,6 @@ translate russian dwayne_corpse_reminder_e04adb0a:
 translate russian dwayne_corpse_reminder_3388adba:
     "Наверное, меня гложет то, что я всё ещё не избавился от тела Дуэйна."
 
-# ch/cherie/events.rpy:1777
-translate russian dwayne_corpse_reminder_bf8c702b:
-    "Нужно заняться этим, когда будет время."
-
 # ch/cherie/events.rpy:1783
 translate russian dump_dwayne_corpse_mansion_60fae0b9:
     "Стоит взглянуть на тело Дуэйна, как меня поражает, насколько он был огромен."
@@ -3788,21 +3784,9 @@ translate russian dump_dwayne_corpse_beach_a0c53800:
 translate russian dump_dwayne_corpse_beach_11ab79d0:
     "Но затолкать его в багажник и уехать оказалось ещё тяжелее."
 
-# ch/cherie/events.rpy:1833
-translate russian dump_dwayne_corpse_beach_5b10b34f:
-    "Никогда ещё дорога до прибрежных скал не казалась такой долгой."
-
 # ch/cherie/events.rpy:1834
 translate russian dump_dwayne_corpse_beach_00ee2522:
     "И мне едва удавалось удержаться от превышения скорости."
-
-# ch/cherie/events.rpy:1835
-translate russian dump_dwayne_corpse_beach_d8d4cf31:
-    "К счастью, я добрался без происшествий."
-
-# ch/cherie/events.rpy:1836
-translate russian dump_dwayne_corpse_beach_ead99a17:
-    "Теперь предстоит снова вытащить его из машины."
 
 # ch/cherie/events.rpy:1838
 translate russian dump_dwayne_corpse_beach_6fbcd208:
@@ -3824,10 +3808,6 @@ translate russian dump_dwayne_corpse_beach_b7ce0ef1:
 translate russian dump_dwayne_corpse_beach_2eaf2e26:
     "Прямо-таки огромная туша мяса."
 
-# ch/cherie/events.rpy:1843
-translate russian dump_dwayne_corpse_beach_cb7e872f:
-    "Когда я снова хватаю его за лодыжки и тащу к обрыву, мне приходит в голову, что это даже хорошо."
-
 # ch/cherie/events.rpy:1844
 translate russian dump_dwayne_corpse_beach_b58fe979:
     "Ведь какая-нибудь голодная акула может учуять его и приплыть за трупом."
@@ -3836,89 +3816,9 @@ translate russian dump_dwayne_corpse_beach_b58fe979:
 translate russian dump_dwayne_corpse_beach_0666d6de:
     "Я бы очень успокоился, зная, что он надёжно спрятан в брюхе такой зубастой твари!"
 
-# ch/cherie/events.rpy:1846
-translate russian dump_dwayne_corpse_beach_24d0d3c6:
-    "К тому времени, как я добираюсь до края, я весь в поту, тяжело дышу и совершенно выбился из сил."
-
-# ch/cherie/events.rpy:1847
-translate russian dump_dwayne_corpse_beach_01332a37:
-    "Приходится немного постоять и перевести дух."
-
-# ch/cherie/events.rpy:1848
-translate russian dump_dwayne_corpse_beach_35bebf55:
-    "Мне ещё понадобятся силы, чтобы сбросить его в море."
-
-# ch/cherie/events.rpy:1849
-translate russian dump_dwayne_corpse_beach_95a96826:
-    "Только не хватало, чтобы тело за что-нибудь зацепилось на полпути вниз."
-
-# ch/cherie/events.rpy:1850
-translate russian dump_dwayne_corpse_beach_58cafb31:
-    "Или, ещё хуже, самому полететь следом!"
-
-# ch/cherie/events.rpy:1851
-translate russian dump_dwayne_corpse_beach_c77f6ce5:
-    "Я мельком заглядываю за край, и у меня кружится голова."
-
-# ch/cherie/events.rpy:1852
-translate russian dump_dwayne_corpse_beach_67bf7c06:
-    "Но ничего, я справлюсь."
-
-# ch/cherie/events.rpy:1853
-translate russian dump_dwayne_corpse_beach_862d3a87:
-    "Мне ведь не нужно спускаться туда самому, достаточно сбросить его вниз."
-
-# ch/cherie/events.rpy:1854
-translate russian dump_dwayne_corpse_beach_8ca1d39d:
-    "Заставив себя посмотреть ещё раз, я замечаю, что сейчас самый разгар прилива."
-
-# ch/cherie/events.rpy:1855
-translate russian dump_dwayne_corpse_beach_6c1196da:
-    "Волны хлещут по подножию скал, и глубина там, наверное, несколько метров."
-
-# ch/cherie/events.rpy:1856
-translate russian dump_dwayne_corpse_beach_20690805:
-    "Если повезёт, его подхватит подводное течение."
-
-# ch/cherie/events.rpy:1857
-translate russian dump_dwayne_corpse_beach_ad944ad8:
-    "И утащит далеко в море ещё до того, как он снова всплывёт."
-
-# ch/cherie/events.rpy:1858
-translate russian dump_dwayne_corpse_beach_387af624:
-    "Решив, что поднять его я не смогу даже на секунду, я ставлю ногу на тело Дуэйна."
-
-# ch/cherie/events.rpy:1860
-translate russian dump_dwayne_corpse_beach_51e3b7ac:
-    "А затем сильным толчком спихиваю его с обрыва."
-
-# ch/cherie/events.rpy:1861
-translate russian dump_dwayne_corpse_beach_057b7f58:
-    "На мгновение меня тянет вперёд, и я отчаянно машу руками."
-
-# ch/cherie/events.rpy:1862
-translate russian dump_dwayne_corpse_beach_43a610bd:
-    "Затем я отшатываюсь назад, подальше от края."
-
-# ch/cherie/events.rpy:1863
-translate russian dump_dwayne_corpse_beach_a2e3c7b1:
-    "Не медля больше ни секунды, я тут же разворачиваюсь."
-
-# ch/cherie/events.rpy:1864
-translate russian dump_dwayne_corpse_beach_3a18e8b6:
-    "И бегу к машине, ни разу не оглянувшись."
-
-# ch/cherie/events.rpy:1865
-translate russian dump_dwayne_corpse_beach_4a360941:
-    "Добежав до машины, я уезжаю прочь."
-
 # ch/cherie/events.rpy:1866
 translate russian dump_dwayne_corpse_beach_190483e4:
     "Всё это время надеясь, что сделал достаточно, чтобы скрыть тело."
-
-# ch/cherie/events.rpy:1867
-translate russian dump_dwayne_corpse_beach_dc30a26b:
-    "И что завтра утром Дуэйн не окажется в чьих-нибудь рыболовных сетях!"
 
 # ch/cherie/events.rpy:1874
 translate russian dump_dwayne_corpse_forest_4075993d:
@@ -4240,18 +4140,6 @@ translate russian dump_aletta_gun_beach_c38b587b:
 translate russian dump_aletta_gun_beach_b019a2bc:
     "Но и это не помогло, и в итоге я просто устал."
 
-# ch/cherie/events.rpy:1996
-translate russian dump_aletta_gun_beach_947ef78e:
-    "Я уже подумывал, не лучше ли прогуляться и проветрить голову."
-
-# ch/cherie/events.rpy:1997
-translate russian dump_aletta_gun_beach_e9f2c8dd:
-    "Для этого отлично подходят скалы у моря..."
-
-# ch/cherie/events.rpy:1998
-translate russian dump_aletta_gun_beach_6c980bb4:
-    "И тут меня осенило: можно бросить пистолет в море!"
-
 # ch/cherie/events.rpy:1999
 translate russian dump_aletta_gun_beach_29fa51c9:
     "Вода унесёт его навсегда."
@@ -4264,45 +4152,13 @@ translate russian dump_aletta_gun_beach_0fa4bd02:
 translate russian dump_aletta_gun_beach_19ae76b7:
     "Спрятав пистолет в карман, я поспешил к машине."
 
-# ch/cherie/events.rpy:2002
-translate russian dump_aletta_gun_beach_d6277607:
-    "И поехал прямо к побережью, надеясь, что за мной никто не следит."
-
-# ch/cherie/events.rpy:2003
-translate russian dump_aletta_gun_beach_1e3fb898:
-    "Припарковавшись, я направился к скалам так быстро, как только мог."
-
-# ch/cherie/events.rpy:2005
-translate russian dump_aletta_gun_beach_96aa90e1:
-    "И вот я уже у края, добравшись сюда в рекордные сроки."
-
-# ch/cherie/events.rpy:2006
-translate russian dump_aletta_gun_beach_2c3a6879:
-    "Но от высоты у меня тут же начинает кружиться голова."
-
 # ch/cherie/events.rpy:2007
 translate russian dump_aletta_gun_beach_d2b39f12:
     "Я закрываю глаза и пытаюсь выровнять дыхание."
 
-# ch/cherie/events.rpy:2008
-translate russian dump_aletta_gun_beach_0dbf5513:
-    "В конце концов, не обязательно же держать пистолет прямо над обрывом."
-
-# ch/cherie/events.rpy:2009
-translate russian dump_aletta_gun_beach_108b0560:
-    "Так он ещё зацепится по пути за ветку или выступ скалы."
-
-# ch/cherie/events.rpy:2010
-translate russian dump_aletta_gun_beach_18b00dbb:
-    "Нет, лучше размахнуться и швырнуть его как можно дальше."
-
 # ch/cherie/events.rpy:2013
 translate russian dump_aletta_gun_beach_e81efaa7:
     "Погодите..."
-
-# ch/cherie/events.rpy:2014
-translate russian dump_aletta_gun_beach_1ae6fd8d:
-    "Разве я уже не спрятал где-то здесь тело Дуэйна?"
 
 # ch/cherie/events.rpy:2015
 translate russian dump_aletta_gun_beach_c109c013:
@@ -4312,17 +4168,9 @@ translate russian dump_aletta_gun_beach_c109c013:
 translate russian dump_aletta_gun_beach_c684cb33:
     "Но его ведь всё равно не найдут, правда?"
 
-# ch/cherie/events.rpy:2020
-translate russian dump_aletta_gun_beach_3dff486e:
-    "Да, в таком огромном море пистолет ни за что не найдут."
-
 # ch/cherie/events.rpy:2023
 translate russian dump_aletta_gun_beach_b592dee5:
     "Так я и поступаю."
-
-# ch/cherie/events.rpy:2024
-translate russian dump_aletta_gun_beach_67ae56a7:
-    "И лишь когда пистолет вылетает из руки, я вспоминаю кое-что важное."
 
 # ch/cherie/events.rpy:2025
 translate russian dump_aletta_gun_beach_73abf094:
@@ -4356,10 +4204,6 @@ translate russian dump_aletta_gun_beach_7eabbd68:
 translate russian dump_aletta_gun_beach_c0453a01:
     "Но дело уже сделано."
 
-# ch/cherie/events.rpy:2033
-translate russian dump_aletta_gun_beach_64b853ac:
-    "Я бросил его в море."
-
 # ch/cherie/events.rpy:2034
 translate russian dump_aletta_gun_beach_55181b71:
     "И на этом всё."
@@ -4367,10 +4211,6 @@ translate russian dump_aletta_gun_beach_55181b71:
 # ch/cherie/events.rpy:2035
 translate russian dump_aletta_gun_beach_ed30cceb:
     "Либо он утонет, либо прилив унесёт его так далеко в море, что его никогда не найдут."
-
-# ch/cherie/events.rpy:2036
-translate russian dump_aletta_gun_beach_a4555d57:
-    "Остаётся только развернуться и вернуться к машине."
 
 # ch/cherie/events.rpy:2043
 translate russian dump_aletta_gun_forest_27bfab86:

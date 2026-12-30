@@ -878,7 +878,7 @@ translate russian amy_fuck_date_standing_9638e62e:
 
 # dlc_fafow/ch/amy/fuck.rpy:1103
 translate russian amy_fuck_date_sleep_4498d9e0:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # dlc_fafow/ch/amy/fuck.rpy:1104
 translate russian amy_fuck_date_sleep_7b9f6be3:
@@ -894,7 +894,7 @@ translate russian amy_fuck_date_sleep_32318b76:
 
 # dlc_fafow/ch/amy/fuck.rpy:1112
 translate russian amy_fuck_date_sleep_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # dlc_fafow/ch/amy/fuck.rpy:1625
 translate russian amy_fuck_date_footjob_c68cc434:
@@ -6498,7 +6498,7 @@ translate russian kat_fuck_date_intro_male_f1d8a63c:
 
 # dlc_fafow/ch/kat/fuck.rpy:697
 translate russian kat_fuck_date_sleep_4498d9e0:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # dlc_fafow/ch/kat/fuck.rpy:698
 translate russian kat_fuck_date_sleep_7b9f6be3:
@@ -6514,7 +6514,7 @@ translate russian kat_fuck_date_sleep_32318b76:
 
 # dlc_fafow/ch/kat/fuck.rpy:706
 translate russian kat_fuck_date_sleep_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # dlc_fafow/ch/kat/fuck.rpy:808
 translate russian kat_fuck_date_blowjob_c68cc434:
@@ -6774,10 +6774,6 @@ translate russian kat_offer_a_drink_male_3ed1bd45:
 
 # dlc_fafow/ch/kat/reactions.rpy:186
 translate russian kat_offer_a_drink_male_30e74fc5:
-    mike.say "Эм..."
-
-# dlc_fafow/ch/kat/reactions.rpy:278
-translate russian kat_slap_ass_intro_female_30e74fc5:
     mike.say "Эм..."
 
 # dlc_fafow/ch/kat/reactions.rpy:304
@@ -8614,7 +8610,7 @@ translate russian reona_fuck_date_intro_male_e84ffc6f:
 
 # dlc_fafow/ch/reona/fuck.rpy:819
 translate russian reona_fuck_date_sleep_4498d9e0:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # dlc_fafow/ch/reona/fuck.rpy:820
 translate russian reona_fuck_date_sleep_7b9f6be3:
@@ -8630,7 +8626,7 @@ translate russian reona_fuck_date_sleep_32318b76:
 
 # dlc_fafow/ch/reona/fuck.rpy:830
 translate russian reona_fuck_date_sleep_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # dlc_fafow/ch/reona/fuck.rpy:871
 translate russian reona_fuck_date_cunnilingus_9d1eb880:

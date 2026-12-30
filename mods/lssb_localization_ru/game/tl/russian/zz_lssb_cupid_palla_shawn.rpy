@@ -630,9 +630,6 @@ translate russian cupid_palla_shawn_event_01_c7ddf521:
 translate russian cupid_palla_shawn_event_01_e844565e:
     palla.say "Ага, ага, ага..."
 
-translate russian cupid_palla_shawn_event_01_76a8058e:
-    palla.say "Для этого ему сначала надо характером обзавестись."
-
 translate russian cupid_palla_shawn_event_01_f2bfb474:
     palla.say "А даже если обзаведётся, я и с этим разберусь."
 
@@ -888,9 +885,6 @@ translate russian cupid_palla_shawn_event_02_ee9fb52c:
 translate russian cupid_palla_shawn_event_02_7ecf48da:
     "Конечно, когда он поднимает на меня взгляд, то выглядит весьма взволнованным."
 
-translate russian cupid_palla_shawn_event_02_d30e3646:
-    "Но следов насилия или чего-то, что можно назвать катастрофой, не видно."
-
 translate russian cupid_palla_shawn_event_02_dcd03f0c:
     mike.say "Так, Шон..."
 
@@ -1008,9 +1002,6 @@ translate russian cupid_palla_shawn_event_02_ae94b5dc:
 translate russian cupid_palla_shawn_event_02_b8805695:
     palla.say "ШОН!"
 
-translate russian cupid_palla_shawn_event_02_2ab7c6b0:
-    palla.say "Какого вообще хрена?!"
-
 translate russian cupid_palla_shawn_event_02_2727b18f:
     "Я замираю, почти коснувшись кисти и одной из миниатюр."
 
@@ -1103,9 +1094,6 @@ translate russian cupid_palla_shawn_event_02_f572c5a4:
 
 translate russian cupid_palla_shawn_event_02_36a39f35:
     mike.say "Нет, Бри и Саша собирают из спичек масштабную модель «Титаника»."
-
-translate russian cupid_palla_shawn_event_02_73d2f1ee:
-    mike.say "Так что места для всего этого не найдётся."
 
 translate russian cupid_palla_shawn_event_02_9310d8f3:
     mike.say "Я вообще-то думал сходить к Эми."
@@ -1200,9 +1188,6 @@ translate russian cupid_palla_shawn_event_02_627e93f9:
 translate russian cupid_palla_shawn_event_02_0b4dd5f7:
     shawn.say "Я... то есть да, всё верно."
 
-translate russian cupid_palla_shawn_event_02_59f7d8c9:
-    "Разглядывая миниатюры, Палла, кажется, и правда заинтересовалась."
-
 translate russian cupid_palla_shawn_event_02_32190553:
     "Не в последнюю очередь потому, что Шон весьма неплохо их красит."
 
@@ -1211,9 +1196,6 @@ translate russian cupid_palla_shawn_event_02_ad578665:
 
 translate russian cupid_palla_shawn_event_02_1a77c375:
     "Может, стоит предложить Шону подробнее рассказать об одном из них?"
-
-translate russian cupid_palla_shawn_event_02_efa3d0fb:
-    "В варваре я сразу узнаю Коналла."
 
 translate russian cupid_palla_shawn_event_02_e80e59ac:
     "Одного из персонажей нашего старого друга Арчи."
@@ -1227,14 +1209,8 @@ translate russian cupid_palla_shawn_event_02_fb54eabe:
 translate russian cupid_palla_shawn_event_02_2d94c32a:
     mike.say "О, Шон..."
 
-translate russian cupid_palla_shawn_event_02_4687bc8c:
-    mike.say "Расскажи Палле про Коналла-варвара."
-
 translate russian cupid_palla_shawn_event_02_b198c6cb:
     mike.say "Ты же помнишь все истории о его подвигах?"
-
-translate russian cupid_palla_shawn_event_02_5f7d29f0:
-    "При одном упоминании Коналла лицо Шона сияет."
 
 translate russian cupid_palla_shawn_event_02_7101d33e:
     shawn.say "О да! Он был ТАК крут!"
@@ -1251,17 +1227,8 @@ translate russian cupid_palla_shawn_event_02_9f347dd3:
 translate russian cupid_palla_shawn_event_02_d44f1715:
     palla.say "Мы вроде про Колина говорили?"
 
-translate russian cupid_palla_shawn_event_02_0c75e241:
-    shawn.say "Коналла!"
-
-translate russian cupid_palla_shawn_event_02_edc758bc:
-    palla.say "Да какая разница! Разве твоего друга не Коналл звали?"
-
 translate russian cupid_palla_shawn_event_02_f459c6e4:
     shawn.say "Нет, его звали Арчи..."
-
-translate russian cupid_palla_shawn_event_02_ba9d2b80:
-    shawn.say "А Коналл — его персонаж в игре!"
 
 translate russian cupid_palla_shawn_event_02_66af420f:
     "Палла поднимает руку, прерывая Шона."
@@ -1283,9 +1250,6 @@ translate russian cupid_palla_shawn_event_02_598a17bc:
 
 translate russian cupid_palla_shawn_event_02_cf8375e0:
     "Но мне кажется, это могло свести на нет весь прогресс между ней и Шоном."
-
-translate russian cupid_palla_shawn_event_02_0ae38e50:
-    "Варвар напоминает мне Коналла, персонажа нашего старого друга Арчи."
 
 translate russian cupid_palla_shawn_event_02_2bfa5d75:
     "А вот эльфийка совершенно незнакомая, такой фигурки я ещё не видел."
@@ -1346,9 +1310,6 @@ translate russian cupid_palla_shawn_event_02_20718674:
 
 translate russian cupid_palla_shawn_event_02_d310b957:
     palla.say "Ну, по цветам я точно могу кое-что подсказать."
-
-translate russian cupid_palla_shawn_event_02_4f669f64:
-    palla.say "Но менять ей наряды, наверное, нельзя?"
 
 translate russian cupid_palla_shawn_event_02_fbf3398d:
     shawn.say "Нет, зато можно сделать разные её версии в разной одежде."
@@ -1733,9 +1694,6 @@ translate russian cupid_palla_shawn_ending_68521a35:
 
 translate russian cupid_palla_shawn_ending_f04770b0:
     "Он совершенно не готов и ничего не может сделать."
-
-translate russian cupid_palla_shawn_ending_58f77db1:
-    "Я невольно улыбаюсь при виде ошарашенного лица Шона."
 
 translate russian cupid_palla_shawn_ending_df5971ef:
     "А щелчки камер обещают сохранить этот момент для потомков."

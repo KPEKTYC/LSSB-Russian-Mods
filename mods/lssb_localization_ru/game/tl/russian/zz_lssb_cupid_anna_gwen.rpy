@@ -999,9 +999,6 @@ translate russian cupid_anna_gwen_event_02_5b871cfc:
 translate russian cupid_anna_gwen_event_02_fab1de95:
     sasha.say "Чего ты такой зануда?"
 
-translate russian cupid_anna_gwen_event_02_7b8a76bf:
-    kleio.say "Я знаю, что тебе нужно: пиво, и побольше!"
-
 translate russian cupid_anna_gwen_event_02_7a52da57:
     anna.say "Эй, ты... бармен! Алкоголь нам, быстро!"
 
@@ -1244,9 +1241,6 @@ translate russian cupid_anna_gwen_event_02_7d8df3b3:
 
 translate russian cupid_anna_gwen_event_02_07e81df4:
     "Вместе с моими планами помирить Анну и Гвен."
-
-translate russian cupid_anna_gwen_event_02_cc020ce2:
-    "Так, Саша и Клео уже готовы пену изо рта пускать."
 
 translate russian cupid_anna_gwen_event_02_5f619848:
     "Надо сделать что-нибудь, чтобы держать их подальше от Анны и Гвен."

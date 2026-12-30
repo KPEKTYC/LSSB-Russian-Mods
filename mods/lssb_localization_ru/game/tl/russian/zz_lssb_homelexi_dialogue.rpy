@@ -1072,10 +1072,6 @@ translate russian ask_sasha_about_lexi_6eb07044:
 translate russian ask_sasha_about_lexi_42430013:
     "Саша снова кивает, и на её лице появляется понимающая улыбка."
 
-# ch/harems/home/events/home_harem_lexi.rpy:597
-translate russian ask_sasha_about_lexi_5dc21779:
-    sasha.say "И эта твоя дружба..."
-
 # ch/harems/home/events/home_harem_lexi.rpy:599
 translate russian ask_sasha_about_lexi_fcb5bdf0:
     sasha.say "Случайно не с девушкой?"
@@ -3040,10 +3036,6 @@ translate russian bree_lexi_threesome_lexifuck_f28039e0:
 translate russian bree_lexi_threesome_lexifuck_600bc3c1:
     lexi.say "Ах ты шалун!"
 
-# ch/harems/home/events/home_harem_lexi.rpy:1388
-translate russian bree_lexi_threesome_lexifuck_b1eba2fe:
-    lexi.say "Но как же приятно!"
-
 # ch/harems/home/events/home_harem_lexi.rpy:1389
 translate russian bree_lexi_threesome_lexifuck_9f159b98_1:
     lexi.say "Давай ещё, чёрт возьми!"
@@ -3143,10 +3135,6 @@ translate russian bree_lexi_threesome_lexifuck_dee039a6_1:
 # ch/harems/home/events/home_harem_lexi.rpy:1416
 translate russian bree_lexi_threesome_lexifuck_46131db2_1:
     bree.say "Теперь твоему рту найдётся занятие!"
-
-# ch/harems/home/events/home_harem_lexi.rpy:1417
-translate russian bree_lexi_threesome_lexifuck_9389a4e1_1:
-    "[lssb_homelexi.bree_name()] оказывается под моим изумлённым взглядом: я не ожидал от неё такой смелости."
 
 # ch/harems/home/events/home_harem_lexi.rpy:1418
 translate russian bree_lexi_threesome_lexifuck_1542d5aa_1:
@@ -3752,10 +3740,6 @@ translate russian lexi_sasha_threesome_intro_f4c4691f:
 translate russian lexi_sasha_threesome_intro_a65b2832:
     "Я веду членом по её половым губам, и слова Саши словно что-то зажигают во мне."
 
-# ch/harems/home/events/home_harem_lexi.rpy:1657
-translate russian lexi_sasha_threesome_intro_4fded984:
-    "Мне и так прекрасно, но знать, что ей тоже нравится, — это делает ощущения ещё сильнее!"
-
 # ch/harems/home/events/home_harem_lexi.rpy:1658
 translate russian lexi_sasha_threesome_intro_c3c80282:
     "Хватает пары таких движений."
@@ -4023,10 +4007,6 @@ translate russian lexi_sasha_threesome_intro_f4c4691f_1:
 # ch/harems/home/events/home_harem_lexi.rpy:1747
 translate russian lexi_sasha_threesome_intro_a65b2832_1:
     "Я веду членом по её половым губам, и слова Саши словно что-то зажигают во мне."
-
-# ch/harems/home/events/home_harem_lexi.rpy:1748
-translate russian lexi_sasha_threesome_intro_4fded984_1:
-    "Мне и так прекрасно, но знать, что ей тоже нравится, — это делает ощущения ещё сильнее!"
 
 # ch/harems/home/events/home_harem_lexi.rpy:1749
 translate russian lexi_sasha_threesome_intro_c3c80282_1:
@@ -4803,10 +4783,6 @@ translate russian bree_lexi_pregnant_showdown_4301518a:
 # ch/harems/home/events/home_harem_lexi.rpy:2094
 translate russian bree_lexi_pregnant_showdown_d9cc89a8:
     bree.say "С чего бы ему?"
-
-# ch/harems/home/events/home_harem_lexi.rpy:2095
-translate russian bree_lexi_pregnant_showdown_1d2ad792:
-    bree.say "Сомневаюсь, что ты сама знаешь, чей это ребёнок."
 
 # ch/harems/home/events/home_harem_lexi.rpy:2096
 translate russian bree_lexi_pregnant_showdown_717979c5:

@@ -567,9 +567,6 @@ translate russian reona_jack_01a_8b3e000a:
 translate russian reona_jack_01a_024b2bdc:
     mike.say "Реона раньше особо с таким не сталкивалась."
 
-translate russian reona_jack_01a_26a11ce7:
-    mike.say "Так что вряд ли захочет создавать персонажа и всё такое."
-
 translate russian reona_jack_01a_f52cd014:
     "Но, подойдя к столу, я вижу, что Реона уже села."
 
@@ -740,9 +737,6 @@ translate russian reona_jack_01a_3c453263:
 
 translate russian reona_jack_01a_bf526972:
     reona.say "Но работать в кафе там ведь не обязательно?"
-
-translate russian reona_jack_01a_a6ed6ff6:
-    reona.say "А то было бы довольно глупо, правда?"
 
 translate russian reona_jack_01a_375a634e:
     mike.say "Конечно нет, Реона..."
@@ -1748,9 +1742,6 @@ translate russian reona_jack_03a_448391a7:
 
 translate russian reona_jack_03a_6b2ed111:
     jack.say "«Господа, — говорит он, — должен признаться: мою дочь не совсем похитили...»"
-
-translate russian reona_jack_03a_554c1f64:
-    jack.say "«Один из разбойников похитил её сердце. Он обольстил её, и она сбежала к нему!»"
 
 translate russian reona_jack_03a_5492ea17:
     "Теперь я начинаю понимать, к чему ведёт эта история."

@@ -8128,10 +8128,6 @@ translate russian anna_male_ending_1dba6bf0:
 translate russian anna_male_ending_c4bc3f97:
     anna.say "Я почти чувствую его..."
 
-# ch/anna/events.rpy:2190
-translate russian anna_male_ending_228ca07e:
-    anna.say "Когда он делает то, что он обычно делает со своим..."
-
 # ch/anna/events.rpy:2191
 translate russian anna_male_ending_9cff0e0b:
     anna.say "Со мной..."
@@ -13130,7 +13126,7 @@ translate russian anna_sleep_date_fuck_af070ee2:
 
 # ch/anna/fuck.rpy:693
 translate russian anna_sleep_date_fuck_4498d9e0:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # ch/anna/fuck.rpy:694
 translate russian anna_sleep_date_fuck_7b9f6be3:
@@ -13154,7 +13150,7 @@ translate russian anna_sleep_date_fuck_32318b76:
 
 # ch/anna/fuck.rpy:703
 translate russian anna_sleep_date_fuck_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # ch/anna/fuck.rpy:705
 translate russian anna_sleep_date_fuck_028d8a2d:
@@ -14827,10 +14823,6 @@ translate russian anna_fuck_date_doggy_781e91da:
 # ch/anna/fuck.rpy:1360
 translate russian anna_fuck_date_doggy_193e17fb:
     "Видеть её обнажённое тело, охваченное страстью таким образом, было бы достаточно, чтобы я потерял контроль, даже не прикоснувшись к ней."
-
-# ch/anna/fuck.rpy:1361
-translate russian anna_fuck_date_doggy_c831e2c9:
-    "Несмотря на то, что ей нужно, чтобы ею руководили, Анна, кажется, обладает достаточным аппетитом для всего, что я могу ей дать."
 
 # ch/anna/fuck.rpy:1362
 translate russian anna_fuck_date_doggy_9c3485ec:

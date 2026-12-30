@@ -128,6 +128,9 @@ init 1005 python:
         'sugar': ('сладкий', 'сладкая'), 'superstar': 'суперзвезда', 'sweetheart': ('любимый', 'любимая'),
         'teach': 'учитель', 'twink': 'твинк', 'wallet': 'кошелёк', 'young man': 'молодой человек',
         'cupcake': 'кексик', 'step-sis': 'сводная сестрёнка',
+        # data/common_hero_nickname.yml: any girl may use these.
+        'mistress': 'госпожа', 'sweetie': ('милый', 'милая'), 'handsome': 'красавчик', 'bro': 'братан',
+        'stud': 'жеребец', 'husband': 'муженёк',
     }
 
     def _lssb_nickname(value):

@@ -9964,10 +9964,6 @@ translate russian lexi_event_07a_ae211c8f:
 translate russian lexi_event_07a_51f55d97:
     "Меньше всего мне хочется самому свалиться за борт, когда буду его сталкивать."
 
-# ch/lexi/events.rpy:2390
-translate russian lexi_event_07a_ccd677a1:
-    "Или, ещё хуже, упасть в воду, оставив тело в арендованной мной лодке, где его кто-нибудь найдёт!"
-
 # ch/lexi/events.rpy:2391
 translate russian lexi_event_07a_fffd84d8:
     "Я на мгновение замираю, раздумывая, не сказать ли напоследок пару слов."
@@ -10699,10 +10695,6 @@ translate russian lexi_male_ending_835ce570:
 # ch/lexi/events.rpy:2623
 translate russian lexi_male_ending_81a70b3a:
     "Священник" "Дорогие собравшиеся..."
-
-# ch/lexi/events.rpy:2624
-translate russian lexi_male_ending_1df36a1d:
-    "Священник" "Мы собрались здесь сегодня, чтобы стать свидетелями союза этих двух людей..."
 
 # ch/lexi/events.rpy:2625
 translate russian lexi_male_ending_53aaae83:
@@ -16640,10 +16632,6 @@ translate russian date_lexi_meet_master_3_b65be0ee:
 translate russian date_lexi_meet_master_3_9ba8ecfb:
     "Конечно, наверное, это было бы неправильно."
 
-# ch/lexi/events.rpy:4795
-translate russian date_lexi_meet_master_3_aab8d1ad:
-    "Но забавно было бы увидеть, как он хоть раз получает по заслугам!"
-
 # ch/lexi/events.rpy:4796
 translate russian date_lexi_meet_master_3_9adcc1d2:
     mike.say "Может, у него выходной?"
@@ -17699,10 +17687,6 @@ translate russian lexi_sasha_samantha_nightclub_df35e9d6:
 # ch/lexi/events.rpy:5215
 translate russian lexi_sasha_samantha_nightclub_529944bb:
     samantha.say "Сразу перейдём к тому, что между нами всё кончено."
-
-# ch/lexi/events.rpy:5216
-translate russian lexi_sasha_samantha_nightclub_0acc0b23:
-    samantha.say "И я больше не обязана видеть твою физиономию!"
 
 # ch/lexi/events.rpy:5218
 translate russian lexi_sasha_samantha_nightclub_936b5cd8:
@@ -23076,10 +23060,6 @@ translate russian lexi_fuck_alley_0a4be073:
 translate russian lexi_fuck_alley_a6ebe5d7:
     "Она так спокойно принимает переулок как место для быстрого секса и почти не смотрит под ноги, что я задумываюсь."
 
-# ch/lexi/fuck.rpy:98
-translate russian lexi_fuck_alley_ad24e68d:
-    "Бывала ли Лекси здесь раньше? Если да, то сколько раз и при каких обстоятельствах?"
-
 # ch/lexi/fuck.rpy:99
 translate russian lexi_fuck_alley_2c1671af:
     "Приводила сюда клиентов? Или занималась с Дэнни на этом самом месте тем, чем сейчас займёмся мы?"
@@ -24992,10 +24972,6 @@ translate russian lexi_fuck_date_blowjob_a35f3936:
 translate russian lexi_fuck_date_blowjob_8a28db5f:
     "Она хихикает, наклоняется и, высунув язык, проводит им вверх по стволу."
 
-# ch/lexi/fuck.rpy:1016
-translate russian lexi_fuck_date_blowjob_4901e5b8:
-    "Невероятно, как быстро она меня лижет, снова и снова проходясь по стволу, будто я фруктовый лёд, который вот-вот растает."
-
 # ch/lexi/fuck.rpy:1017
 translate russian lexi_fuck_date_blowjob_29c304dd:
     "С каждым движением языка она рычит и шумно вздыхает, словно дикое животное, жаждущее ещё!"
@@ -26856,10 +26832,6 @@ translate russian lexi_fuck_date_cowgirl_0edb3451_1:
 translate russian lexi_fuck_date_cowgirl_7e1d51b7:
     "Крепко держа Лекси за бёдра, я начинаю направлять её вниз."
 
-# ch/lexi/fuck.rpy:1862
-translate russian lexi_fuck_date_cowgirl_e627332b:
-    "Но она никогда не была девушкой, которую можно просто вести за ручку."
-
 # ch/lexi/fuck.rpy:1863
 translate russian lexi_fuck_date_cowgirl_1e7a45f7:
     "И мгновение спустя удивляет меня, опускаясь всем своим весом."
@@ -28520,10 +28492,6 @@ translate russian lexi_fuck_date_standing_b92080c7:
 translate russian lexi_fuck_date_standing_e4587b04:
     "Мои бёдра шлёпают по ягодицам Лекси."
 
-# ch/lexi/fuck.rpy:2674
-translate russian lexi_fuck_date_standing_d1fa940a:
-    "А её груди безумно подпрыгивают!"
-
 # ch/lexi/fuck.rpy:2675
 translate russian lexi_fuck_date_standing_871ee0fd:
     "Кажется, она теряет способность говорить."
@@ -28779,10 +28747,6 @@ translate russian lexi_fuck_date_standing_b92080c7_1:
 # ch/lexi/fuck.rpy:2759
 translate russian lexi_fuck_date_standing_e4587b04_1:
     "Мои бёдра шлёпают по ягодицам Лекси."
-
-# ch/lexi/fuck.rpy:2760
-translate russian lexi_fuck_date_standing_d1fa940a_1:
-    "А её груди безумно подпрыгивают!"
 
 # ch/lexi/fuck.rpy:2761
 translate russian lexi_fuck_date_standing_871ee0fd_1:
@@ -29380,10 +29344,6 @@ translate russian lexi_fuck_date_doggy_3b641f09_1:
 translate russian lexi_fuck_date_doggy_159ecc40:
     lexi.say "Там сзади что-то приятно твёрдое!"
 
-# ch/lexi/fuck.rpy:2977
-translate russian lexi_fuck_date_doggy_c7d2cbc8:
-    lexi.say "Может, вставишь и проверишь, какой мягкой я от тебя становлюсь?"
-
 # ch/lexi/fuck.rpy:2978
 translate russian lexi_fuck_date_doggy_05c24c52:
     lexi.say "Я прямо таю от желания почувствовать его внутри!"
@@ -29495,10 +29455,6 @@ translate russian lexi_fuck_date_doggy_b9784b8b:
 # ch/lexi/fuck.rpy:3019
 translate russian lexi_fuck_date_doggy_9c44882b:
     "Все усилия, которые я вкладываю в секс, Лекси впитывает, словно губка."
-
-# ch/lexi/fuck.rpy:3020
-translate russian lexi_fuck_date_doggy_91435942:
-    "Я уже чувствую усталость в мышцах и грохот сердца в груди."
 
 # ch/lexi/fuck.rpy:3021
 translate russian lexi_fuck_date_doggy_6997919c:

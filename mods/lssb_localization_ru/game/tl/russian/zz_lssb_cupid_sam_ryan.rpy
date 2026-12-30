@@ -297,9 +297,6 @@ translate russian cupid_sam_ryan_event_01_1650911c:
 translate russian cupid_sam_ryan_event_01_3217bc36:
     "Я подозреваю, что Райан прячет от Сэм какое-то компрометирующее сообщение."
 
-translate russian cupid_sam_ryan_event_01_e643976a:
-    "Но она так радуется фотографиям, что у меня не хватает духу заговорить об этом."
-
 translate russian cupid_sam_ryan_event_01_1ccab2e1:
     mike.say "Хм..."
 
@@ -542,9 +539,6 @@ translate russian cupid_sam_ryan_event_01_eb197d13:
 
 translate russian cupid_sam_ryan_event_02_b2a57931:
     sasha.say "Напомни, зачем мы всё это делаем, [hero.name]..."
-
-translate russian cupid_sam_ryan_event_02_369789ba:
-    sasha.say "Разве ты не говорил, что они оба придурки?"
 
 translate russian cupid_sam_ryan_event_02_16aa31fc:
     "Я отрываюсь от возни с грилем."
@@ -1979,9 +1973,6 @@ translate russian cupid_sam_ryan_ending_fd4531c9:
 
 translate russian cupid_sam_ryan_ending_94539cca:
     bree.say "[hero.name] поступил как хороший друг."
-
-translate russian cupid_sam_ryan_ending_a90cb7c2:
-    bree.say "А это уже само по себе награда, правда?"
 
 translate russian cupid_sam_ryan_ending_1556f14f:
     "Я пожимаю плечами и иду обратно в дом."

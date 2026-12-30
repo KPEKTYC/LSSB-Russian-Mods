@@ -2412,10 +2412,6 @@ translate russian jealous_threesome_sex_4f0b7b27:
 translate russian jealous_threesome_sex_859a7170:
     "Для большинства парней это исполнение мечты."
 
-# ch/harems_full/jealous/events.rpy:1041
-translate russian jealous_threesome_sex_b0996220:
-    "Шанс добавить остроты с двумя девушками и получить совершенно новый опыт."
-
 # ch/harems_full/jealous/events.rpy:1045
 translate russian jealous_threesome_sex_b922d5d0:
     "И всё же первой я тянусь к Саше."
@@ -3491,10 +3487,6 @@ translate russian audrey_sasha_male_ending_7b2ac21f:
 # ch/harems_full/jealous/events.rpy:1501
 translate russian audrey_sasha_male_ending_921ec2c9:
     "Улыбка у меня, должно быть, до ушей."
-
-# ch/harems_full/jealous/events.rpy:1502
-translate russian audrey_sasha_male_ending_08b08e8a:
-    "Потому что, добравшись до алтаря, Одри и Саша уже хихикают надо мной."
 
 # ch/harems_full/jealous/events.rpy:1503
 translate russian audrey_sasha_male_ending_9e11c0b9:

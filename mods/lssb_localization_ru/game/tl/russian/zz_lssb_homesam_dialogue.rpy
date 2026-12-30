@@ -2508,10 +2508,6 @@ translate russian sexual_tension_sam_lexi_7e219390:
 translate russian sexual_tension_sam_lexi_f0d3c5d0:
     "Когда мы в прошлый раз жили под одной крышей, она уже была занята."
 
-# ch/harems/home/events/home_harem_samantha.rpy:1359
-translate russian sexual_tension_sam_lexi_08e96756:
-    "Теперь всё иначе, и, может, у нас есть шанс стать больше чем друзьями."
-
 # ch/harems/home/events/home_harem_samantha.rpy:1360
 translate russian sexual_tension_sam_lexi_773a683b:
     "Хотя мне нельзя забывать, что сейчас ей нелегко."
@@ -3051,10 +3047,6 @@ translate russian lesbian_sex_sam_lexi_742257da:
 # ch/harems/home/events/home_harem_samantha.rpy:1539
 translate russian lesbian_sex_sam_lexi_6be69279:
     "Сэм и Лекси устроились идеально."
-
-# ch/harems/home/events/home_harem_samantha.rpy:1540
-translate russian lesbian_sex_sam_lexi_3a7cd1e0:
-    "С каждым движением их киски соприкасаются."
 
 # ch/harems/home/events/home_harem_samantha.rpy:1541
 translate russian lesbian_sex_sam_lexi_8564b1bb:
@@ -4143,10 +4135,6 @@ translate russian sexual_tension_sam_minami_04b2cb58:
 # ch/harems/home/events/home_harem_samantha.rpy:1889
 translate russian sexual_tension_sam_minami_6e529730:
     minami.say "Уже представляю..."
-
-# ch/harems/home/events/home_harem_samantha.rpy:1890
-translate russian sexual_tension_sam_minami_33adc6d1:
-    minami.say "Из тебя легко получится сказочная принцесса."
 
 # ch/harems/home/events/home_harem_samantha.rpy:1892
 translate russian sexual_tension_sam_minami_dac79224:

@@ -436,10 +436,6 @@ translate russian bree_sasha_request_22c7c7c5:
 translate russian bree_sasha_request_95bf5e81:
     sasha.say "Он о том, что мы трахаемся втроём!"
 
-# ch/harems/home/events/home_harem_minami.rpy:491
-translate russian bree_sasha_request_b2f36485:
-    sasha.say "Но почему-то ссыт сказать прямо, да, [lssb_common.hero_name()]?"
-
 # ch/harems/home/events/home_harem_minami.rpy:493
 translate russian bree_sasha_request_846232b2:
     "[lssb_homeminami.bree_name()] снова смотрит на меня с недоумением."
@@ -2691,10 +2687,6 @@ translate russian minami_crash_threesome_50a06626:
 # ch/harems/home/events/home_harem_minami.rpy:1333
 translate russian minami_crash_threesome_18c03a1c:
     "В моей комнате [lssb_homeminami.bree_name()] прижимает палец к губам, показывая, чтобы я молчал."
-
-# ch/harems/home/events/home_harem_minami.rpy:1334
-translate russian minami_crash_threesome_1c3da4f1:
-    "Потом они быстро снимают с меня одежду, и через несколько мгновений я уже раздет."
 
 # ch/harems/home/events/home_harem_minami.rpy:1335
 translate russian minami_crash_threesome_ceff5eb9:
@@ -5356,10 +5348,6 @@ translate russian bree_minami_sandwich_10c07c5f:
 translate russian bree_minami_sandwich_4db9b5b7:
     "Сантиметр за сантиметром фаллоимитатор входит в её дырочки."
 
-# ch/harems/home/events/home_harem_minami.rpy:2380
-translate russian bree_minami_sandwich_c697142e:
-    "Её попка и киска жадно поглощают его всё глубже."
-
 # ch/harems/home/events/home_harem_minami.rpy:2381
 translate russian bree_minami_sandwich_088bd985:
     "И эффект, который он на неё оказывает, виден невооружённым глазом."
@@ -5423,10 +5411,6 @@ translate russian bree_minami_sandwich_10c07c5f_1:
 # ch/harems/home/events/home_harem_minami.rpy:2403
 translate russian bree_minami_sandwich_4db9b5b7_1:
     "Сантиметр за сантиметром фаллоимитатор входит в её дырочки."
-
-# ch/harems/home/events/home_harem_minami.rpy:2404
-translate russian bree_minami_sandwich_c697142e_1:
-    "Её попка и киска жадно поглощают его всё глубже."
 
 # ch/harems/home/events/home_harem_minami.rpy:2405
 translate russian bree_minami_sandwich_088bd985_1:
@@ -5492,17 +5476,9 @@ translate russian bree_minami_sandwich_2f6cc091:
 translate russian bree_minami_sandwich_f25cce97:
     "Сантиметр за сантиметром фаллоимитатор входит в них."
 
-# ch/harems/home/events/home_harem_minami.rpy:2428
-translate russian bree_minami_sandwich_17eaa74e:
-    "Их киски жадно поглощают его всё глубже."
-
 # ch/harems/home/events/home_harem_minami.rpy:2429
 translate russian bree_minami_sandwich_a150a186:
     "И эффект, который он на них оказывает, виден невооружённым глазом."
-
-# ch/harems/home/events/home_harem_minami.rpy:2430
-translate russian bree_minami_sandwich_a877a106:
-    "[lssb_homeminami.bree_name()] и Минами извиваются, сжимая и разжимая киски."
 
 # ch/harems/home/events/home_harem_minami.rpy:2431
 translate russian bree_minami_sandwich_f9a3c990_2:
@@ -7188,10 +7164,6 @@ translate russian minami_sasha_sandwich_5c3c4d9e_1:
 translate russian minami_sasha_sandwich_384ad520_1:
     "Минами стонет, пока я пытаюсь забраться в неё как можно глубже."
 
-# ch/harems/home/events/home_harem_minami.rpy:3105
-translate russian minami_sasha_sandwich_694cc879:
-    "Звук приглушён: Саша продолжает её целовать."
-
 # ch/harems/home/events/home_harem_minami.rpy:3106
 translate russian minami_sasha_sandwich_dc394ddb_3:
     "И теперь меня уже ничто не остановит!"
@@ -7356,17 +7328,9 @@ translate russian minami_sasha_sandwich_415dff31:
 translate russian minami_sasha_sandwich_f25cce97:
     "Сантиметр за сантиметром фаллоимитатор входит в них."
 
-# ch/harems/home/events/home_harem_minami.rpy:3162
-translate russian minami_sasha_sandwich_17eaa74e:
-    "Их киски жадно поглощают его всё глубже."
-
 # ch/harems/home/events/home_harem_minami.rpy:3163
 translate russian minami_sasha_sandwich_a150a186:
     "И эффект, который он на них оказывает, виден невооружённым глазом."
-
-# ch/harems/home/events/home_harem_minami.rpy:3165
-translate russian minami_sasha_sandwich_e646ea59:
-    "Киски Саши и Минами извиваются и подрагивают."
 
 # ch/harems/home/events/home_harem_minami.rpy:3166
 translate russian minami_sasha_sandwich_f9a3c990:
@@ -7627,10 +7591,6 @@ translate russian minami_sasha_sandwich_ce3b2599_2:
 # ch/harems/home/events/home_harem_minami.rpy:3266
 translate russian minami_sasha_sandwich_dc394ddb_7:
     "И теперь меня уже ничто не остановит!"
-
-# ch/harems/home/events/home_harem_minami.rpy:3270
-translate russian minami_sasha_sandwich_f872abd7:
-    "Девушки ласкают друг друга так, как я и представить не мог."
 
 # ch/harems/home/events/home_harem_minami.rpy:3272
 translate russian minami_sasha_sandwich_e4e251a0:

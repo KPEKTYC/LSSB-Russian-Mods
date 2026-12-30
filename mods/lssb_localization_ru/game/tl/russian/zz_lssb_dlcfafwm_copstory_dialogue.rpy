@@ -80,10 +80,6 @@ translate russian copstory_harem_event_01_2db445c1:
 translate russian copstory_harem_event_01_c574150a:
     "И да, бывают напряжённые моменты: то засорится туалет, то что-нибудь закончится."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:153
-translate russian copstory_harem_event_01_3e481d7c:
-    "Но всё это быстро улаживается, и до настоящего кризиса дело не доходит."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:157
 translate russian copstory_harem_event_01_9d4c2761:
     "Ладно, я бы предпочёл, чтобы Киара не подставляла меня так раз за разом."
@@ -456,10 +452,6 @@ translate russian copstory_harem_event_01_f7d63664:
 translate russian copstory_harem_event_01_80f4a118:
     mike.say "Знаешь, Камила, ты здесь совсем не к месту."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:298
-translate russian copstory_harem_event_01_2ae7ac06:
-    "Камила хмурится."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:300
 translate russian copstory_harem_event_01_f59850db:
     camila.say "Ещё бы, я же, чёрт возьми, коп!"
@@ -555,10 +547,6 @@ translate russian copstory_harem_event_01_c15c899c:
 # dlc_fafwm/ch/harems/copstory/event.rpy:333
 translate russian copstory_harem_event_01_ab207c3b:
     "Она кивает, разворачивается на каблуках и молча идёт к двери подсобки."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:334
-translate russian copstory_harem_event_01_db29505e:
-    "А потом выходит, оставив меня одного, и я с облегчением выдыхаю."
 
 # dlc_fafwm/ch/harems/copstory/event.rpy:335
 translate russian copstory_harem_event_01_dbbb1877:
@@ -1347,10 +1335,6 @@ translate russian copstory_harem_event_02_dc04219a:
 # dlc_fafwm/ch/harems/copstory/event.rpy:614
 translate russian copstory_harem_event_02_28aac5ea:
     kiara_nvl "Что ж, поторопись."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:615
-translate russian copstory_harem_event_02_09f76e63:
-    kiara_nvl "Мне бы не хотелось заказывать тебя киллеру всякий раз, когда мне нужно тебя найти!"
 
 # dlc_fafwm/ch/harems/copstory/event.rpy:616
 translate russian copstory_harem_event_02_f30a7710:
@@ -2256,10 +2240,6 @@ translate russian copstory_harem_event_03_16b26b04:
 translate russian copstory_harem_event_03_5ba39d10:
     "Но теперь я завёлся и твёрдо намерен стоять на своём."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:1022
-translate russian copstory_harem_event_03_6991fafd:
-    mike.say "Пусть ты крутой коп, а ты королева преступного мира."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:1023
 translate russian copstory_harem_event_03_0b4d2254:
     mike.say "Но когда дело касается наших отношений, главный босс здесь я!"
@@ -2668,10 +2648,6 @@ translate russian copstory_harem_event_04_ba67732a:
 translate russian copstory_harem_event_04_33c10069:
     mike.say "Да, очень впечатляет, Камила."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:1203
-translate russian copstory_harem_event_04_4dbd70ef:
-    mike.say "Ни за что бы не догадался, что это ты."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:1205
 translate russian copstory_harem_event_04_63db15b1:
     kiara.say "Хм..."
@@ -3000,10 +2976,6 @@ translate russian copstory_harem_event_04_0308c39c:
 translate russian copstory_harem_event_04_a40e900a:
     mike.say "Может, стоило обсудить всё это до того, как мы сюда пришли?"
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:1348
-translate russian copstory_harem_event_04_7ec70973:
-    mike.say "Ну, там, в лимузине или ещё где?"
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:1349
 translate russian copstory_harem_event_04_a930c84a:
     "Мои попытки встать между Камилой и Киарой, похоже, ни к чему не приводят."
@@ -3027,10 +2999,6 @@ translate russian copstory_harem_event_04_849ecdd4:
 # dlc_fafwm/ch/harems/copstory/event.rpy:1355
 translate russian copstory_harem_event_04_e321bd31:
     kiara.say "[hero.name], поищи что-нибудь с полезными сведениями."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:1360
-translate russian copstory_harem_event_04_63b082ae:
-    camila.say "С охраной я сама разберусь."
 
 # dlc_fafwm/ch/harems/copstory/event.rpy:1361
 translate russian copstory_harem_event_04_515cc62f:
@@ -4168,10 +4136,6 @@ translate russian copstory_limo_threesome_sex_4c6f7049_1:
 translate russian copstory_limo_threesome_sex_f9591c56_1:
     "Камила держится изо всех сил, пока я вколачиваюсь в неё."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:1894
-translate russian copstory_limo_threesome_sex_e80facd8_1:
-    "Жилистые мышцы её тела напряжены, руки и ноги словно стальные."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:1896
 translate russian copstory_limo_threesome_sex_395ac40a_1:
     "Тем временем Киара водит руками по телу второй девушки."
@@ -5172,10 +5136,6 @@ translate russian camila_kiara_male_ending_4a7e8994:
 translate russian camila_kiara_male_ending_74bb6c08:
     camila.say "Ну типа, стану ли я из тех копов, что на пенсии уезжают на побережье и покупают лодку."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:2341
-translate russian camila_kiara_male_ending_9212cc20:
-    camila.say "Или буду истекать кровью где-нибудь на улице, пока напарник пытается запихнуть мне кишки обратно."
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:2342
 translate russian camila_kiara_male_ending_ea47e3d7:
     camila.say "И буду такая орать: «Мне же до пенсии один день оставался, чёрт возьми!»"
@@ -5252,10 +5212,6 @@ translate russian camila_kiara_male_ending_6f69d3ca:
 translate russian camila_kiara_male_ending_1a5e1af8:
     camila.say "Тут не поспоришь."
 
-# dlc_fafwm/ch/harems/copstory/event.rpy:2363
-translate russian camila_kiara_male_ending_5058ed72:
-    camila.say "Меня до сих пор прёт, как вспомню его рожу, когда он думал, что ты прикажешь его убрать!"
-
 # dlc_fafwm/ch/harems/copstory/event.rpy:2364
 translate russian camila_kiara_male_ending_219c4aae:
     kiara.say "А ты знаешь, что однажды я и правда об этом подумывала?"
@@ -5275,10 +5231,6 @@ translate russian camila_kiara_male_ending_aceb176b:
 # dlc_fafwm/ch/harems/copstory/event.rpy:2368
 translate russian camila_kiara_male_ending_abeb670f:
     camila.say "А я примерно столько же думала, не повязать ли его."
-
-# dlc_fafwm/ch/harems/copstory/event.rpy:2369
-translate russian camila_kiara_male_ending_59c31846:
-    kiara.say "Он умеет так действовать на девушек, не правда ли?"
 
 # dlc_fafwm/ch/harems/copstory/event.rpy:2370
 translate russian camila_kiara_male_ending_24b5483f:

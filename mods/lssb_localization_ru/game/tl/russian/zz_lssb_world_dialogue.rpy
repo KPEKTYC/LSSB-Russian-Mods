@@ -148,10 +148,6 @@ translate russian meeting_aletta_01_male_08594e0b:
 translate russian meeting_aletta_01_male_5360d327:
     "Резко разворачивается и без лишних слов выходит из моего кабинета."
 
-# bg/ceo/ceo.rpy:217
-translate russian meeting_aletta_01_male_bc6353cf:
-    "По-моему, это как раз тот случай, когда нужно твёрдо стоять на своём."
-
 # bg/ceo/ceo.rpy:219
 translate russian meeting_aletta_01_male_18a23874:
     mike.say "Мы не будем платить больше, Алетта..."
@@ -660,10 +656,6 @@ translate russian result_meeting_aletta_02_male_24057172:
 translate russian result_meeting_aletta_02_male_f799abb1:
     aletta.say "Только письмо: «Всё устраивает, давайте начинать»."
 
-# bg/ceo/ceo.rpy:453
-translate russian result_meeting_aletta_02_male_001f7f54:
-    aletta.say "Не стоило мне на тебя давить."
-
 # bg/ceo/ceo.rpy:454
 translate russian result_meeting_aletta_02_male_40dce03c:
     aletta.say "Слишком уж хотелось победить."
@@ -671,10 +663,6 @@ translate russian result_meeting_aletta_02_male_40dce03c:
 # bg/ceo/ceo.rpy:456
 translate russian result_meeting_aletta_02_male_eff26d00:
     mike.say "В итоге мы потеряли девяносто одну тысячу и всё равно лишились клиента."
-
-# bg/ceo/ceo.rpy:458
-translate russian result_meeting_aletta_02_male_32093c02:
-    "Артур не произносит ни слова о протоколе."
 
 # bg/ceo/ceo.rpy:459
 translate russian result_meeting_aletta_02_male_b8058c8e:
@@ -820,10 +808,6 @@ translate russian meeting_aletta_03_male_c2d42342:
 translate russian meeting_aletta_03_male_9976d2db:
     mike.say "Энтони, найдите деньги в бюджете на агентства, а не в фонде зарплаты."
 
-# bg/ceo/ceo.rpy:539
-translate russian meeting_aletta_03_male_55379bbd:
-    "Энтони явно недоволен, и это слышно по его тону."
-
 # bg/ceo/ceo.rpy:541
 translate russian meeting_aletta_03_male_4677dfaf:
     "Энтони" "Это перенос расходов в другую статью, а не экономия."
@@ -915,10 +899,6 @@ translate russian result_meeting_aletta_03_male_4bace998:
 # bg/ceo/ceo.rpy:596
 translate russian result_meeting_aletta_03_male_6ff6bf62:
     "Лимит держится ровно семь дней."
-
-# bg/ceo/ceo.rpy:597
-translate russian result_meeting_aletta_03_male_a5cde854:
-    "Алетта выглядит огорчённой."
 
 # bg/ceo/ceo.rpy:599
 translate russian result_meeting_aletta_03_male_9b233319:
@@ -1140,10 +1120,6 @@ translate russian result_meeting_aletta_04_male_11928f4e:
 translate russian result_meeting_aletta_04_male_f0c2c564:
     aletta.say "Оно работает. Громкое, страшное, но хотя бы работает."
 
-# bg/ceo/ceo.rpy:722
-translate russian result_meeting_aletta_04_male_f5023fc9:
-    "Энтони эстетические качества нового приобретения, похоже, волнуют гораздо меньше."
-
 # bg/ceo/ceo.rpy:725
 translate russian result_meeting_aletta_04_male_716077e1:
     "Энтони" "Производительность выросла на тридцать один процент по сравнению с одним четвёртым участком."
@@ -1255,10 +1231,6 @@ translate russian meeting_aletta_05_male_cf4f277a:
 # bg/ceo/ceo.rpy:787
 translate russian meeting_aletta_05_male_31f04cd8:
     aletta.say "Ты всего тринадцать месяцев в руководстве. Не учи меня, что сейчас решает!"
-
-# bg/ceo/ceo.rpy:790
-translate russian meeting_aletta_05_male_809aab4b:
-    "Уильям" "Ты управляешь этим отделом дольше, чем мы оба здесь работаем. И потеряла троих за две недели."
 
 # bg/ceo/ceo.rpy:792
 translate russian meeting_aletta_05_male_3dbe626e:
@@ -1543,10 +1515,6 @@ translate russian meeting_aletta_06_male_8b7ea186:
 # bg/ceo/ceo.rpy:950
 translate russian meeting_aletta_06_male_1c02c21f:
     "Уильям" "Понимаю, сэр. И уважаю вашу выдержку."
-
-# bg/ceo/ceo.rpy:953
-translate russian meeting_aletta_06_male_95151152:
-    "По тому, как Уильям это произносит, я понимаю: на этом разговор не закончится."
 
 # bg/ceo/ceo.rpy:954
 translate russian meeting_aletta_06_male_cc55331f:
@@ -2796,10 +2764,6 @@ translate russian result_meeting_cassidy_cherie_01_male_a7058a4c:
 translate russian result_meeting_cassidy_cherie_01_male_7a1ed52e:
     cherie.say "Попечители рассказали об этом газете. Не со зла, а от растерянности, что на бумаге выглядит куда хуже."
 
-# bg/ceo/ceo.rpy:1716
-translate russian result_meeting_cassidy_cherie_01_male_30b29caf:
-    cherie.say "В канцелярии заместителя мэра отказались от осмотра участка, а нашу заявку на застройку в восточной части города перенесли на следующий цикл рассмотрения."
-
 # bg/ceo/ceo.rpy:1722
 translate russian result_meeting_cassidy_cherie_01_male_01191ca1:
     "Энтони" "Это четыре месяца. Четыре месяца содержания участка, за который мы уже заплатили, — сто шестьдесят тысяч."
@@ -3132,10 +3096,6 @@ translate russian meeting_cherie_01_male_14967aac:
 translate russian meeting_cherie_01_male_37bfba62:
     cherie.say "Как жаль, что никто не сделал того же в случае с моим мужем, мистер Макраклур!"
 
-# bg/ceo/ceo.rpy:1915
-translate russian meeting_cherie_01_male_f9b96877:
-    cherie.say "Много лет назад, в этом здании. Пока я сидела дома и украшала его репутацию."
-
 # bg/ceo/ceo.rpy:1917
 translate russian meeting_cherie_01_male_7047111e:
     "Артур открывает рот, а потом впервые за всё наше знакомство снова его закрывает."
@@ -3171,10 +3131,6 @@ translate russian meeting_cherie_01_male_6effe337:
 # bg/ceo/ceo.rpy:1933
 translate russian meeting_cherie_01_male_833410d9:
     "Артур собирает бумаги с видом, в котором я предпочитаю видеть одобрение."
-
-# bg/ceo/ceo.rpy:1937
-translate russian meeting_cherie_01_male_aa9029ef:
-    "Я изо всех сил стараюсь выкинуть из головы пылкие слова Шери."
 
 # bg/ceo/ceo.rpy:1938
 translate russian meeting_cherie_01_male_a4f6a566:
@@ -3343,10 +3299,6 @@ translate russian meeting_cherie_02_male_c7b72d90:
 # bg/ceo/ceo.rpy:2035
 translate russian meeting_cherie_02_male_22529506:
     "Артур" "Я трижды спрашивал, кто конечный владелец, и трижды слышал в ответ, что это «семейный бизнес»."
-
-# bg/ceo/ceo.rpy:2038
-translate russian meeting_cherie_02_male_d43e2ee8:
-    cherie.say "Это {i}и есть{/i} семейный бизнес. Просто у таких семей так принято."
 
 # bg/ceo/ceo.rpy:2041
 translate russian meeting_cherie_02_male_1b6730d3:
@@ -3964,10 +3916,6 @@ translate russian meeting_cherie_04_male_5aaede42:
 translate russian meeting_cherie_04_male_5340b4d3:
     "Вместо двух миллионов четырёхсот тысяч выходит восемьдесят тысяч."
 
-# bg/ceo/ceo.rpy:2376
-translate russian meeting_cherie_04_male_5edc7631:
-    "Но куда ценнее видеть, что теперь Шери здесь счастливее."
-
 # bg/ceo/ceo.rpy:2389
 translate russian result_meeting_cherie_04_male_f79b3a8e:
     "Подрядчики полностью переделывают кабинет Дуэйна. В итоге там полно столов и стоит чьё-то жуткое комнатное растение."
@@ -4344,10 +4292,6 @@ translate russian meeting_cherie_06_male_aed3807f:
 translate russian meeting_cherie_06_male_663000c6:
     "Уильям" "А одобрять его придётся тому самому человеку, который изначально выбрал нас."
 
-# bg/ceo/ceo.rpy:2608
-translate russian meeting_cherie_06_male_ea13d5ba:
-    "Уильям" "Они не ищут альтернативу. Они изображают поиск."
-
 # bg/ceo/ceo.rpy:2609
 translate russian meeting_cherie_06_male_23ba74a4:
     "Уильям" "Цену сохраняем, а вместо скидки предложим обслуживание по более высокому тарифу. Нам это обойдётся в сорок тысяч, для них будет выглядеть как сто восемьдесят."
@@ -4503,10 +4447,6 @@ translate russian result_meeting_cherie_06_male_b728d3f4:
 # bg/ceo/ceo.rpy:2698
 translate russian result_meeting_cherie_06_male_3d4fb2d8:
     "Впервые слышу, чтобы он говорил что-то без задней мысли."
-
-# bg/ceo/ceo.rpy:2700
-translate russian result_meeting_cherie_06_male_c808bc83:
-    "Торн немедленно соглашаются на двадцатипроцентную скидку. Это первый плохой знак."
 
 # bg/ceo/ceo.rpy:2702
 translate russian result_meeting_cherie_06_male_4650ab98:
@@ -6328,10 +6268,6 @@ translate russian result_meeting_board_01_male_57512e50:
 translate russian result_meeting_board_01_male_177ff80c:
     "Артур" "Совсем немного... возможно."
 
-# bg/ceo/ceo.rpy:3771
-translate russian result_meeting_board_01_male_10d3d678:
-    "В итоге это обходится нам в год терпения Энтони и примерно одиннадцать месяцев невыносимого Артура."
-
 # bg/ceo/ceo.rpy:3783
 translate russian meeting_board_02_male_f614225e:
     "На совещании Энтони и Артур опять сцепились."
@@ -6600,10 +6536,6 @@ translate russian meeting_board_03_male_31eae556:
 translate russian meeting_board_03_male_57d6a516:
     "Уильям" "А если подождём, они выйдут первыми! А главное — быть первым!"
 
-# bg/ceo/ceo.rpy:3928
-translate russian meeting_board_03_male_66211f95:
-    "Артур" "Второе место — целая компания. Первое — уголовное дело и пример в учебнике!"
-
 # bg/ceo/ceo.rpy:3931
 translate russian meeting_board_03_male_80f54715:
     "Уильям" "Сэр, при всём уважении к Артуру, с его скоростью мы навсегда останемся маленькой компанией."
@@ -6844,10 +6776,6 @@ translate russian meeting_board_04_male_0cff5885:
 translate russian meeting_board_04_male_8669a655:
     "Уильям" "Их совет заседает ЧЕРЕЗ ДВА ДНЯ!"
 
-# bg/ceo/ceo.rpy:4072
-translate russian meeting_board_04_male_36e39de8:
-    "Артур" "Пусть заседает. Через три месяца соберётся снова. А мы всё ещё будем здесь, без жалоб на нас."
-
 # bg/ceo/ceo.rpy:4074
 translate russian meeting_board_04_male_f2dfdf7f:
     "Уильям выглядит так, будто сейчас самовоспламенится."
@@ -6871,10 +6799,6 @@ translate russian meeting_board_04_male_1186f40e:
 # bg/ceo/ceo.rpy:4082
 translate russian meeting_board_04_male_b35415e2:
     "Уильям" "Босс, я вас не подведу."
-
-# bg/ceo/ceo.rpy:4084
-translate russian meeting_board_04_male_74f4575c:
-    "Я поворачиваюсь к Артуру, прежде чем тот успевает возразить."
 
 # bg/ceo/ceo.rpy:4085
 translate russian meeting_board_04_male_e1034d3b:

@@ -2864,10 +2864,6 @@ translate russian lavish_shiori_propose_male_d5d90334:
 translate russian lavish_shiori_propose_male_78889186:
     "Мне хочется ущипнуть себя, чтобы убедиться, что всё происходит наяву."
 
-# ch/harems_full/office/events/office_harem_common.rpy:1117
-translate russian lavish_shiori_propose_male_f7431606:
-    "Я правда женюсь на обеих?"
-
 # ch/harems_full/office/events/office_harem_common.rpy:1118
 translate russian lavish_shiori_propose_male_02ef4a87:
     lavish.say "Ну... он может сказать о нас то же самое, Одри!"
@@ -2883,10 +2879,6 @@ translate russian lavish_shiori_propose_male_ad6ee511:
 # ch/harems_full/office/events/office_harem_common.rpy:1121
 translate russian lavish_shiori_propose_male_c38cab66:
     shiori.say "[lssb_common.hero_name()] может командовать мной сколько угодно!"
-
-# ch/harems_full/office/events/office_harem_common.rpy:1122
-translate russian lavish_shiori_propose_male_15b9ffd0:
-    "Слушая их разговор, я невольно улыбаюсь."
 
 # ch/harems_full/office/events/office_harem_common.rpy:1123
 translate russian lavish_shiori_propose_male_a8d31bfa:
@@ -3236,10 +3228,6 @@ translate russian audrey_shiori_propose_male_d5d90334:
 translate russian audrey_shiori_propose_male_78889186:
     "Мне хочется ущипнуть себя, чтобы убедиться, что всё происходит наяву."
 
-# ch/harems_full/office/events/office_harem_common.rpy:1237
-translate russian audrey_shiori_propose_male_f7431606:
-    "Я правда женюсь на обеих?"
-
 # ch/harems_full/office/events/office_harem_common.rpy:1238
 translate russian audrey_shiori_propose_male_3e2cce37:
     audrey.say "Да, [lssb_common.hero_name()], теперь твоя задница принадлежит нам!"
@@ -3259,10 +3247,6 @@ translate russian audrey_shiori_propose_male_cee381b3:
 # ch/harems_full/office/events/office_harem_common.rpy:1242
 translate russian audrey_shiori_propose_male_65f608cb:
     audrey.say "Вот так и становятся тряпкой, Сиори!"
-
-# ch/harems_full/office/events/office_harem_common.rpy:1243
-translate russian audrey_shiori_propose_male_15b9ffd0:
-    "Слушая их разговор, я невольно улыбаюсь."
 
 # ch/harems_full/office/events/office_harem_common.rpy:1244
 translate russian audrey_shiori_propose_male_a8d31bfa:
@@ -3596,18 +3580,6 @@ translate russian audrey_lavish_propose_male_d5d90334:
 translate russian audrey_lavish_propose_male_78889186:
     "Мне хочется ущипнуть себя, чтобы убедиться, что всё происходит наяву."
 
-# ch/harems_full/office/events/office_harem_common.rpy:1355
-translate russian audrey_lavish_propose_male_f7431606:
-    "Я правда женюсь на обеих?"
-
-# ch/harems_full/office/events/office_harem_common.rpy:1356
-translate russian audrey_lavish_propose_male_4c5a0d94:
-    aletta.say "Конец разгульной жизни, [lssb_common.hero_name()]."
-
-# ch/harems_full/office/events/office_harem_common.rpy:1357
-translate russian audrey_lavish_propose_male_3c7629de:
-    aletta.say "Ты станешь женатым человеком!"
-
 # ch/harems_full/office/events/office_harem_common.rpy:1358
 translate russian audrey_lavish_propose_male_3e2cce37:
     audrey.say "Да, [lssb_common.hero_name()], теперь твоя задница принадлежит нам!"
@@ -3619,26 +3591,6 @@ translate russian audrey_lavish_propose_male_02ef4a87:
 # ch/harems_full/office/events/office_harem_common.rpy:1360
 translate russian audrey_lavish_propose_male_3d0aa6e6:
     lavish.say "В конце концов, брак — равноправное партнёрство."
-
-# ch/harems_full/office/events/office_harem_common.rpy:1361
-translate russian audrey_lavish_propose_male_ad6ee511:
-    shiori.say "Я... я не против быть старомодной женой."
-
-# ch/harems_full/office/events/office_harem_common.rpy:1362
-translate russian audrey_lavish_propose_male_c38cab66:
-    shiori.say "[lssb_common.hero_name()] может командовать мной сколько угодно!"
-
-# ch/harems_full/office/events/office_harem_common.rpy:1363
-translate russian audrey_lavish_propose_male_cee381b3:
-    audrey.say "Господи..."
-
-# ch/harems_full/office/events/office_harem_common.rpy:1364
-translate russian audrey_lavish_propose_male_65f608cb:
-    audrey.say "Вот так и становятся тряпкой, Сиори!"
-
-# ch/harems_full/office/events/office_harem_common.rpy:1365
-translate russian audrey_lavish_propose_male_15b9ffd0:
-    "Слушая их разговор, я невольно улыбаюсь."
 
 # ch/harems_full/office/events/office_harem_common.rpy:1366
 translate russian audrey_lavish_propose_male_a8d31bfa:
@@ -4000,10 +3952,6 @@ translate russian aletta_shiori_propose_male_d5d90334:
 translate russian aletta_shiori_propose_male_78889186:
     "Мне хочется ущипнуть себя, чтобы убедиться, что всё происходит наяву."
 
-# ch/harems_full/office/events/office_harem_common.rpy:1484
-translate russian aletta_shiori_propose_male_f7431606:
-    "Я правда женюсь на обеих?"
-
 # ch/harems_full/office/events/office_harem_common.rpy:1485
 translate russian aletta_shiori_propose_male_4c5a0d94:
     aletta.say "Конец разгульной жизни, [lssb_common.hero_name()]."
@@ -4019,10 +3967,6 @@ translate russian aletta_shiori_propose_male_ad6ee511:
 # ch/harems_full/office/events/office_harem_common.rpy:1488
 translate russian aletta_shiori_propose_male_c38cab66:
     shiori.say "[lssb_common.hero_name()] может командовать мной сколько угодно!"
-
-# ch/harems_full/office/events/office_harem_common.rpy:1489
-translate russian aletta_shiori_propose_male_15b9ffd0:
-    "Слушая их разговор, я невольно улыбаюсь."
 
 # ch/harems_full/office/events/office_harem_common.rpy:1490
 translate russian aletta_shiori_propose_male_a8d31bfa:
@@ -4352,10 +4296,6 @@ translate russian aletta_lavish_propose_male_d5d90334:
 translate russian aletta_lavish_propose_male_78889186:
     "Мне хочется ущипнуть себя, чтобы убедиться, что всё происходит наяву."
 
-# ch/harems_full/office/events/office_harem_common.rpy:1601
-translate russian aletta_lavish_propose_male_f7431606:
-    "Я правда женюсь на обеих?"
-
 # ch/harems_full/office/events/office_harem_common.rpy:1602
 translate russian aletta_lavish_propose_male_4c5a0d94:
     aletta.say "Конец разгульной жизни, [lssb_common.hero_name()]."
@@ -4371,10 +4311,6 @@ translate russian aletta_lavish_propose_male_02ef4a87:
 # ch/harems_full/office/events/office_harem_common.rpy:1605
 translate russian aletta_lavish_propose_male_3d0aa6e6:
     lavish.say "В конце концов, брак — равноправное партнёрство."
-
-# ch/harems_full/office/events/office_harem_common.rpy:1606
-translate russian aletta_lavish_propose_male_15b9ffd0:
-    "Слушая их разговор, я невольно улыбаюсь."
 
 # ch/harems_full/office/events/office_harem_common.rpy:1607
 translate russian aletta_lavish_propose_male_a8d31bfa:
@@ -4704,10 +4640,6 @@ translate russian aletta_audrey_propose_male_d5d90334:
 translate russian aletta_audrey_propose_male_78889186:
     "Мне хочется ущипнуть себя, чтобы убедиться, что всё происходит наяву."
 
-# ch/harems_full/office/events/office_harem_common.rpy:1717
-translate russian aletta_audrey_propose_male_f7431606:
-    "Я правда женюсь на обеих?"
-
 # ch/harems_full/office/events/office_harem_common.rpy:1718
 translate russian aletta_audrey_propose_male_4c5a0d94:
     aletta.say "Конец разгульной жизни, [lssb_common.hero_name()]."
@@ -4727,10 +4659,6 @@ translate russian aletta_audrey_propose_male_cee381b3:
 # ch/harems_full/office/events/office_harem_common.rpy:1722
 translate russian aletta_audrey_propose_male_65f608cb:
     audrey.say "Вот так и становятся тряпкой, Сиори!"
-
-# ch/harems_full/office/events/office_harem_common.rpy:1723
-translate russian aletta_audrey_propose_male_15b9ffd0:
-    "Слушая их разговор, я невольно улыбаюсь."
 
 # ch/harems_full/office/events/office_harem_common.rpy:1724
 translate russian aletta_audrey_propose_male_a8d31bfa:
@@ -8347,10 +8275,6 @@ translate russian aletta_audrey_lavish_male_ending_0092b8b7:
 # ch/harems_full/office/events/office_harem_common.rpy:2759
 translate russian aletta_audrey_lavish_male_ending_059e8d07:
     audrey.say "Так могла ли я представить брак сразу с несколькими?!"
-
-# ch/harems_full/office/events/office_harem_common.rpy:2760
-translate russian aletta_audrey_lavish_male_ending_a39ef370:
-    audrey.say "Ну... может, я именно поэтому и согласилась: идея-то безумная!"
 
 # ch/harems_full/office/events/office_harem_common.rpy:2761
 translate russian aletta_audrey_lavish_male_ending_f9b87953:

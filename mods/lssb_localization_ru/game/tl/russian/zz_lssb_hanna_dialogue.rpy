@@ -3708,10 +3708,6 @@ translate russian hanna_event_03_03027364:
 translate russian hanna_event_03_c27c7492:
     "Сжимает груди вокруг меня, усиливая трение, совершенно в своей стихии."
 
-# ch/hanna/events.rpy:817
-translate russian hanna_event_03_ad9f954d:
-    "Губы обхватывают головку, и она начинает двигаться вдоль члена, не сводя с меня глаз — ищет одобрения, жаждет доставить мне удовольствие."
-
 # ch/hanna/events.rpy:818
 translate russian hanna_event_03_c5d4a851:
     "Мокрая ткань обволакивает член. Честно говоря, ничего подобного я раньше не чувствовал."
@@ -4623,10 +4619,6 @@ translate russian hanna_event_06_088d3020:
 # ch/hanna/events.rpy:1278
 translate russian hanna_event_06_a97b41be:
     mike.say "Но если так продолжится, ты увидишь, как отец разрушит всё, что построил."
-
-# ch/hanna/events.rpy:1279
-translate russian hanna_event_06_3adc633c:
-    mike.say "Лучше покончить с этим сейчас и найти для него необходимую помощь, пока не стало слишком поздно."
 
 # ch/hanna/events.rpy:1283
 translate russian hanna_event_06_4667cc3d:
@@ -6023,10 +6015,6 @@ translate russian hanna_event_08_725015ef:
 # ch/hanna/events.rpy:1979
 translate russian hanna_event_08_6e541434:
     "Ханна шагает по сцене и обвивается вокруг пилона."
-
-# ch/hanna/events.rpy:1980
-translate russian hanna_event_08_233e995d:
-    "Я столько раз видел это упругое, чувственное тело в движении в спортзале."
 
 # ch/hanna/events.rpy:1981
 translate russian hanna_event_08_dacb7a6f:
@@ -11151,10 +11139,6 @@ translate russian hanna_gym_bj_58e75624:
 # ch/hanna/events.rpy:4207
 translate russian hanna_gym_bj_feec684a:
     "Ханна усиливает мою естественную реакцию: гладит ствол и целует головку."
-
-# ch/hanna/events.rpy:4211
-translate russian hanna_gym_bj_f45881e0:
-    "А потом окончательно берёт инициативу на себя, обхватив его губами."
 
 # ch/hanna/events.rpy:4212
 translate russian hanna_gym_bj_eb335cc2:

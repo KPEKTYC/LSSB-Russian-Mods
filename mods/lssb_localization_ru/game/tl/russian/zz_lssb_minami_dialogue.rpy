@@ -3536,10 +3536,6 @@ translate russian minami_peeping_scene_male_8e893a98:
 translate russian minami_peeping_scene_male_22a45504:
     "Я только хотел тихонько её прикрыть — честно!"
 
-# ch/minami/date.rpy:486
-translate russian minami_peeping_scene_male_1959dbd1:
-    "Но тут я не могу побороть желание украдкой заглянуть внутрь..."
-
 # ch/minami/date.rpy:487
 translate russian minami_peeping_scene_male_f352da98:
     "И вот она — Минами, стоящая под душем."
@@ -6928,10 +6924,6 @@ translate russian minami_practice_blowjob_f1d8a63c:
 translate russian minami_practice_blowjob_66863be9:
     mike.say "Тебе не кажется, что самое важное мы уже разобрали, Минами?"
 
-# ch/minami/events.rpy:1762
-translate russian minami_practice_blowjob_52a60f5d:
-    mike.say "Что можно и нельзя делать на свидании, поцелуи на практике, даже то, как выглядит мужское хозяйство."
-
 # ch/minami/events.rpy:1763
 translate russian minami_practice_blowjob_7a7d300c:
     mike.say "По-моему, ты полностью готова!"
@@ -7595,10 +7587,6 @@ translate russian minami_practice_sex_4edbccce:
 # ch/minami/events.rpy:2002
 translate russian minami_practice_sex_abac8eee:
     "Я пытаюсь сохранить отстранённость и не поддаваться чувствам, но одного взгляда на Минами хватает, чтобы понять: это невозможно."
-
-# ch/minami/events.rpy:2004
-translate russian minami_practice_sex_9a8284ee:
-    "Несколько секунд она стоит совершенно голая."
 
 # ch/minami/events.rpy:2005
 translate russian minami_practice_sex_9a794ba2:
@@ -17260,10 +17248,6 @@ translate russian spank_minami_022e696f:
 translate russian spank_minami_2b88133f:
     mike.say "Вы понимаете, что ваши вопли слышны даже в космосе?"
 
-# ch/minami/events.rpy:5821
-translate russian spank_minami_705366f8:
-    "Я надеялся, что это немного разрядит обстановку."
-
 # ch/minami/events.rpy:5822
 translate russian spank_minami_7782f3ff:
     "Но вместо этого Саша и Минами поворачиваются ко мне."
@@ -18707,10 +18691,6 @@ translate russian minami_pregnant_request_940a26aa:
 # ch/minami/events.rpy:6456
 translate russian minami_pregnant_request_f15ed075:
     "Но уже чувствую, как внутри нарастает тревога."
-
-# ch/minami/events.rpy:6457
-translate russian minami_pregnant_request_43d544aa:
-    "О чём же она собирается попросить?"
 
 # ch/minami/events.rpy:6458
 translate russian minami_pregnant_request_0dcac9e9:
@@ -21640,10 +21620,6 @@ translate russian minami_birthday_date_male_c6ecf27d:
 translate russian minami_birthday_date_male_a5a7f128_1:
     "Стоит ей увидеть, что скрывается под обёрткой, как её лицо меняется."
 
-# ch/minami/events.rpy:7512
-translate russian minami_birthday_date_male_e86bc48a:
-    "Предвкушение сменяется явным разочарованием."
-
 # ch/minami/events.rpy:7513
 translate russian minami_birthday_date_male_0a06cc7f:
     "Но она всё же старается скрыть его как может."
@@ -23168,10 +23144,6 @@ translate russian minami_fuck_date_intro_male_e3951236:
 translate russian minami_fuck_date_intro_male_3d53b1a9:
     "Клянусь, я чувствую всё желание в её теле, всю накопившуюся энергию."
 
-# ch/minami/fuck.rpy:424
-translate russian minami_fuck_date_intro_male_9c76ddd5:
-    "Не успеваю опомниться, как мы уже стягиваем друг с друга одежду."
-
 # ch/minami/fuck.rpy:425
 translate russian minami_fuck_date_intro_male_64fd8422:
     "Минами отчаянно кивает и часто дышит, пока я пытаюсь её раздеть."
@@ -24155,10 +24127,6 @@ translate russian minami_fuck_date_spank_211b436b:
 # ch/minami/fuck.rpy:832
 translate russian minami_fuck_date_spank_3fa180f2:
     "Едва ладонь касается ягодиц, Минами вскрикивает."
-
-# ch/minami/fuck.rpy:833
-translate russian minami_fuck_date_spank_3f422dce:
-    "Скорее от неожиданности, чем от боли."
 
 # ch/minami/fuck.rpy:835
 translate russian minami_fuck_date_spank_a8b3d860:

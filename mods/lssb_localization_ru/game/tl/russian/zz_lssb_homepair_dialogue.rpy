@@ -276,10 +276,6 @@ translate russian home_harem_preg_talk_70ee12d5:
 translate russian home_harem_preg_talk_f02bee2f:
     "Саша смотрит на меня с неожиданным раздражением, а [lssb_homepair.bree_name()] поворачивается к ней, пытаясь сдержать хихиканье."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:428
-translate russian home_harem_preg_talk_da105f10:
-    "Озадаченный этой реакцией, я перевожу взгляд с одной на другую и обратно."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:429
 translate russian home_harem_preg_talk_9aa60064:
     "Правда не понимаю, что такого странного я сказал."
@@ -1080,10 +1076,6 @@ translate russian bree_sasha_showdown_3b0b4518:
 translate russian bree_sasha_showdown_26753f7d:
     bree.say "Тебе бы футболку с такой надписью."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:796
-translate russian bree_sasha_showdown_040f1be3:
-    bree.say "Или табличку на шею повесить. Тебе тоже, Саша!"
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:800
 translate russian bree_sasha_showdown_35467189:
     "Я чувствую, как Саша берёт меня под руку и прижимается ко мне."
@@ -1668,10 +1660,6 @@ translate russian bree_sasha_showdown_e7b9a501:
 translate russian bree_sasha_showdown_4c4d43ad:
     sasha.say "Ты жалок."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:1079
-translate russian bree_sasha_showdown_71a15bfd:
-    "Эти слова могли бы больно меня задеть, если бы меня не захлестнуло облегчение. Я тут же сажусь рядом."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1081
 translate russian bree_sasha_showdown_785ca42e:
     sasha.say "Если ты ещё когда-нибудь, слышишь, *когда-нибудь*, выкинешь что-то подобное, ты пожалеешь."
@@ -1819,10 +1807,6 @@ translate russian bree_sasha_showdown_9c53a9a7:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1143
 translate russian bree_sasha_showdown_b860794b:
     "Я медленно оседаю на диван, проклиная себя за то, как сильно её обидел."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:1145
-translate russian bree_sasha_showdown_232cabaa:
-    "Я почти не замечаю, как рядом садится [lssb_homepair.bree_name()], пока её ладонь не касается моей спины. Она медленно гладит меня, пытаясь утешить."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1147
 translate russian bree_sasha_showdown_669cf439:
@@ -3220,10 +3204,6 @@ translate russian bree_sasha_threesome_2_e08287ac_3:
 translate russian bree_sasha_threesome_2_f20479f2:
     "[lssb_homepair.bree_name()] почти отчаянно прижимает фаллоимитатор к своему анусу. Её попка тёплая и скользкая от пота."
 
-# ch/harems/home/events/home_harem_bree_sasha.rpy:1827
-translate russian bree_sasha_threesome_2_3d6edac3:
-    "Не успеваю я опомниться, как игрушка уже проникает всё глубже в её задницу."
-
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1828
 translate russian bree_sasha_threesome_2_a5d3fc50_3:
     "Не умея полностью разделить внимание, я толкаюсь в Сашу и двигаю рукой в том же ритме. [lssb_homepair.bree_name()] получает свои ласки одновременно."
@@ -3327,10 +3307,6 @@ translate russian bree_sasha_threesome_2_08268498:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1893
 translate russian bree_sasha_threesome_2_9403c47f:
     "Вскоре обе уже кивают и стонут от удовольствия, пока я шлёпаю их."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:1899
-translate russian bree_sasha_threesome_2_bfac95db:
-    "Их ягодицы колышутся и начинают краснеть, пока я шлёпаю их снова и снова."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1900
 translate russian bree_sasha_threesome_2_2824d811_1:
@@ -3471,10 +3447,6 @@ translate russian bree_sasha_threesome_2_3094d9ea:
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1969
 translate russian bree_sasha_threesome_2_b18864cd:
     "Один за другим мы укладываемся, переплетаясь руками и ногами среди влажного от пота белья."
-
-# ch/harems/home/events/home_harem_bree_sasha.rpy:1970
-translate russian bree_sasha_threesome_2_d3fefacd:
-    "Кажется, ни у кого не осталось сил говорить — только тяжело дышать, изнемогая."
 
 # ch/harems/home/events/home_harem_bree_sasha.rpy:1971
 translate russian bree_sasha_threesome_2_eccd74c2:

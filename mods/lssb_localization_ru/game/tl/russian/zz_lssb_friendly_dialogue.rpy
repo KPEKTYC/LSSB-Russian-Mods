@@ -1164,10 +1164,6 @@ translate russian emma_samantha_threesome_intro_75a25f1a:
 translate russian emma_samantha_threesome_intro_3ac6efb5:
     "И всё же очень любопытно смотреть, как Эмма тоже пытается вести себя соблазнительно."
 
-# ch/harems/friendly/events.rpy:470
-translate russian emma_samantha_threesome_intro_06d91760:
-    "Пожалуй, то, как неловко у неё это выходит, даже заводит!"
-
 # ch/harems/friendly/events.rpy:471
 translate russian emma_samantha_threesome_intro_67c80c59:
     mike.say "Минутку..."
@@ -1411,10 +1407,6 @@ translate russian emma_samantha_threesome_appointment_intro_d67d88ca:
 # ch/harems/friendly/events.rpy:569
 translate russian emma_samantha_threesome_now_intro_ad7410ce:
     samantha.say "Позвоню Эмме и скажу, чтобы пришла сюда."
-
-# ch/harems/friendly/events.rpy:571
-translate russian emma_samantha_threesome_now_intro_b32160d6:
-    "Через несколько мгновений по дому разносится звонок в дверь."
 
 # ch/harems/friendly/events.rpy:573
 translate russian emma_samantha_threesome_now_intro_f228de18:
@@ -2852,10 +2844,6 @@ translate russian emma_samantha_threesome_4d90d2a6_1:
 translate russian emma_samantha_threesome_e99c1426_1:
     emma.say "Т... ты внутри меня!"
 
-# ch/harems/friendly/events.rpy:1045
-translate russian emma_samantha_threesome_8e891a16_1:
-    "Эмме незачем говорить мне об этом: сейчас я только это и чувствую!"
-
 # ch/harems/friendly/events.rpy:1046
 translate russian emma_samantha_threesome_556aa897:
     "Её попка уже поддаётся мне: мышцы мягко уступают, впуская меня внутрь."
@@ -3392,10 +3380,6 @@ translate russian emma_samantha_propose_male_1a98b4f7_1:
 translate russian emma_samantha_propose_male_b26c34d8:
     "Выслушав Сэм, Эмма кивает."
 
-# ch/harems/friendly/events.rpy:1237
-translate russian emma_samantha_propose_male_6126a2e5:
-    "Затем добавляет свой ответ."
-
 # ch/harems/friendly/events.rpy:1238
 translate russian emma_samantha_propose_male_0f041d3a_1:
     emma.say "Я тоже не могу выйти за тебя, [lssb_common.hero_name()]."
@@ -3483,10 +3467,6 @@ translate russian emma_samantha_male_ending_adcef476:
 # ch/harems/friendly/events.rpy:1278
 translate russian emma_samantha_male_ending_accc0c68:
     "Определённо не сон!"
-
-# ch/harems/friendly/events.rpy:1279
-translate russian emma_samantha_male_ending_182f07fe:
-    "Я и правда стою у алтаря в нарядном костюме."
 
 # ch/harems/friendly/events.rpy:1280
 translate russian emma_samantha_male_ending_362238ce:
@@ -3591,10 +3571,6 @@ translate russian emma_samantha_male_ending_b13c9411:
 # ch/harems/friendly/events.rpy:1310
 translate russian emma_samantha_male_ending_b660573d:
     "Я так увлечённо любуюсь ими обеими, что забываю обо всём."
-
-# ch/harems/friendly/events.rpy:1314
-translate russian emma_samantha_male_ending_f12cf76d:
-    "И когда они подходят к алтарю, я едва не вздрагиваю от неожиданности."
 
 # ch/harems/friendly/events.rpy:1315
 translate russian emma_samantha_male_ending_85c1b0e8:
@@ -3887,10 +3863,6 @@ translate russian emma_samantha_male_ending_c2511310:
 # ch/harems/friendly/events.rpy:1409
 translate russian emma_samantha_male_ending_18d11f6f:
     emma.say "Хотя это правда."
-
-# ch/harems/friendly/events.rpy:1411
-translate russian emma_samantha_male_ending_12e456c1:
-    samantha.say "Говорят, именно за такие маленькие причуды и любят человека."
 
 # ch/harems/friendly/events.rpy:1412
 translate russian emma_samantha_male_ending_39909c80:

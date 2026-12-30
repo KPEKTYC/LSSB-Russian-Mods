@@ -128,10 +128,6 @@ translate russian bree_kat_threesome_af547411:
 translate russian bree_kat_threesome_1b96789a:
     bree.say "Ах да?"
 
-# ch/harems_full/gaming/events.rpy:98
-translate russian bree_kat_threesome_04989d2d:
-    bree.say "Ещё посмотрим, чья задница пострадает, [lssb_common.hero_name()]!"
-
 # ch/harems_full/gaming/events.rpy:99
 translate russian bree_kat_threesome_1021b2f7:
     "Теперь мы буквально сверлим друг друга взглядами."
@@ -740,10 +736,6 @@ translate russian gaming_harem_event_03_fuck_8f48654a:
 translate russian gaming_harem_event_03_fuck_730390e9:
     bree.say "Обещаю: будем беречь тебя, как винтажную консоль!"
 
-# ch/harems_full/gaming/events.rpy:336
-translate russian gaming_harem_event_03_fuck_f2cf5e16:
-    "[bree.name] подмигивает мне и пододвигается по полу к Кэт."
-
 # ch/harems_full/gaming/events.rpy:337
 translate russian gaming_harem_event_03_fuck_c32ae38b:
     "Та всё ещё нервничает, но не отстраняется."
@@ -879,10 +871,6 @@ translate russian gaming_harem_event_03_fuck_d42b4ba4:
 # ch/harems_full/gaming/events.rpy:384
 translate russian gaming_harem_event_03_fuck_42fcbab9:
     "После всего мы лежим вперемешку: сплетённые конечности и вспотевшие тела."
-
-# ch/harems_full/gaming/events.rpy:385
-translate russian gaming_harem_event_03_fuck_04820e1d:
-    "По полу гостиной разбросаны одежда и геймпады."
 
 # ch/harems_full/gaming/events.rpy:386
 translate russian gaming_harem_event_03_fuck_cf99e799:
@@ -1052,10 +1040,6 @@ translate russian gaming_harem_threesome_fuck_641d4eba:
 translate russian gaming_harem_threesome_fuck_48bc4681:
     "Мы ведь как бы посвящаем Кэт в такие развлечения."
 
-# ch/harems_full/gaming/events.rpy:454
-translate russian gaming_harem_threesome_fuck_f7596d4c:
-    "Так что нет смысла всё излишне усложнять."
-
 # ch/harems_full/gaming/events.rpy:455
 translate russian gaming_harem_threesome_fuck_fe39282a:
     "Поэтому я направляю член чуть выше."
@@ -1115,10 +1099,6 @@ translate russian gaming_harem_threesome_fuck_cf6ed9df:
 # ch/harems_full/gaming/events.rpy:471
 translate russian gaming_harem_threesome_fuck_ea9cc6f1:
     "Она сжимает обнажённые груди и довольно сильно щиплет соски."
-
-# ch/harems_full/gaming/events.rpy:472
-translate russian gaming_harem_threesome_fuck_63068ef8:
-    "Затем одна рука скользит вниз, по животу к киске."
 
 # ch/harems_full/gaming/events.rpy:473
 translate russian gaming_harem_threesome_fuck_ca14bb82:
@@ -1343,10 +1323,6 @@ translate russian gaming_harem_threesome_fuck_cf6ed9df_1:
 # ch/harems_full/gaming/events.rpy:542
 translate russian gaming_harem_threesome_fuck_ea9cc6f1_1:
     "Она сжимает обнажённые груди и довольно сильно щиплет соски."
-
-# ch/harems_full/gaming/events.rpy:543
-translate russian gaming_harem_threesome_fuck_63068ef8_1:
-    "Затем одна рука скользит вниз, по животу к киске."
 
 # ch/harems_full/gaming/events.rpy:544
 translate russian gaming_harem_threesome_fuck_ca14bb82_1:

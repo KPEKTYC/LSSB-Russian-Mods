@@ -360,10 +360,6 @@ translate russian danny_beats_mike_female_4d75bc95:
 translate russian danny_beats_mike_female_1bbb12ff:
     "Потому что бой выходит совершенно односторонним."
 
-# dlc_breemc/ch/danny/base.rpy:210
-translate russian danny_beats_mike_female_b3edda72:
-    "Кулаками, ногами и головой Дэнни быстро прокладывает себе путь к победе."
-
 # dlc_breemc/ch/danny/base.rpy:211
 translate russian danny_beats_mike_female_b5dc6434:
     "А когда [active_girl.name] падает на колени, Дэнни хватает его за горло обеими руками."
@@ -803,10 +799,6 @@ translate russian danny_propose_female_acb6c57b:
 # dlc_breemc/ch/danny/base.rpy:373
 translate russian danny_propose_female_050e49e1:
     "Но я почему-то всё ещё здесь и жду момента, чтобы задать ему тот самый вопрос."
-
-# dlc_breemc/ch/danny/base.rpy:374
-translate russian danny_propose_female_28c60496:
-    "И это вовсе не те вопросы, которые он обычно любит слышать."
 
 # dlc_breemc/ch/danny/base.rpy:375
 translate russian danny_propose_female_3c90e4c2:
@@ -3108,10 +3100,6 @@ translate russian danny_mad_condom_021b34ff:
 translate russian danny_mad_condom_65c8a953:
     "С этими словами Дэнни сгребает остальную одежду и уходит."
 
-# dlc_breemc/ch/danny/condom.rpy:98
-translate russian danny_mad_condom_5fd68061:
-    "А я остаюсь одна, и досада меня берёт нешуточная."
-
 # dlc_breemc/ch/danny/condom.rpy:100
 translate russian danny_mad_condom_b157134e:
     bree.say "Ты издеваешься?"
@@ -3243,10 +3231,6 @@ translate russian danny_after_dance_success_with_female_2d359376:
 # dlc_breemc/ch/danny/date.rpy:20
 translate russian danny_after_dance_success_with_female_f8ea37d9:
     danny.say "Ты чё, прикалываешься, [hero.name]?"
-
-# dlc_breemc/ch/danny/date.rpy:21
-translate russian danny_after_dance_success_with_female_e26a85a0:
-    danny.say "Я в жизни не видал, чтоб девчонка так двигалась!"
 
 # dlc_breemc/ch/danny/date.rpy:22
 translate russian danny_after_dance_success_with_female_3d3e95b0:
@@ -3583,10 +3567,6 @@ translate russian danny_halloween_invitation_female_eac2bdfb:
 # dlc_breemc/ch/danny/date.rpy:126
 translate russian danny_halloween_invitation_female_ced55e6f:
     danny.say "Тебя я ещё потерплю, [hero.name]."
-
-# dlc_breemc/ch/danny/date.rpy:127
-translate russian danny_halloween_invitation_female_3313e7d8:
-    danny.say "Но мне насрать на всех этих твоих знакомых слюнтяев."
 
 # dlc_breemc/ch/danny/date.rpy:128
 translate russian danny_halloween_invitation_female_f7da0d76:
@@ -4351,10 +4331,6 @@ translate russian danny_halloween_sex_female_c2923e34:
 # dlc_breemc/ch/danny/date.rpy:358
 translate russian danny_halloween_sex_female_6e4062ea:
     "И рука, которой они принадлежат, вся в татуировках и кольцах."
-
-# dlc_breemc/ch/danny/date.rpy:359
-translate russian danny_halloween_sex_female_2b12c0e4:
-    "Так что у меня нет ни малейших сомнений, чья это рука."
 
 # dlc_breemc/ch/danny/date.rpy:361
 translate russian danny_halloween_sex_female_6f4d5fb2:
@@ -10488,10 +10464,6 @@ translate russian danny_female_event_05_47ae8c5d:
 translate russian danny_female_event_05_cd30a7f0:
     bree.say "Чем грязнее сделка, тем сильнее мне хочется место в первом ряду."
 
-# dlc_breemc/ch/danny/events.rpy:2346
-translate russian danny_female_event_05_16a59eae:
-    "Дэнни по-волчьи ухмыляется мне и идёт дальше по переулку."
-
 # dlc_breemc/ch/danny/events.rpy:2348
 translate russian danny_female_event_05_57237f88:
     "А потом останавливается: из-за мусорного бака выступает тёмная фигура."
@@ -12092,10 +12064,6 @@ translate russian danny_birthday_date_female_c6e213b3:
 translate russian danny_birthday_date_female_86803e74:
     bree.say "Это же нож для рыбы!"
 
-# dlc_breemc/ch/danny/events.rpy:2912
-translate russian danny_birthday_date_female_9b85f761_1:
-    "Дэнни изумлённо таращится на нож."
-
 # dlc_breemc/ch/danny/events.rpy:2913
 translate russian danny_birthday_date_female_1fe73763_1:
     "И качает головой."
@@ -12607,10 +12575,6 @@ translate russian danny_birthday_sex_female_fb436162:
 # dlc_breemc/ch/danny/events.rpy:3100
 translate russian danny_birthday_sex_female_1eb2a8a1:
     danny.say "Укромное местечко на отшибе."
-
-# dlc_breemc/ch/danny/events.rpy:3102
-translate russian danny_birthday_sex_female_4d255f24:
-    danny.say "И даже свой бассейн есть, видишь?"
 
 # dlc_breemc/ch/danny/events.rpy:3103
 translate russian danny_birthday_sex_female_ea33f6a9:
@@ -13708,10 +13672,6 @@ translate russian danny_hottub_sex_female_075c9035:
 translate russian danny_hottub_sex_female_b49337bf:
     "Я ведь довольно умная девушка, так?"
 
-# dlc_breemc/ch/danny/fuck.rpy:171
-translate russian danny_hottub_sex_female_f1e0ec9d:
-    "Современная женщина, у которой должен быть иммунитет ко всей этой мачо-чуши!"
-
 # dlc_breemc/ch/danny/fuck.rpy:172
 translate russian danny_hottub_sex_female_9d038c7b:
     "Но сейчас я знаю только одно: я хочу эту штуку в себе!"
@@ -13827,10 +13787,6 @@ translate russian danny_hottub_sex_female_bf6aada0:
 # dlc_breemc/ch/danny/fuck.rpy:200
 translate russian danny_hottub_sex_female_91110f36:
     "О боже... долго это не продлится."
-
-# dlc_breemc/ch/danny/fuck.rpy:201
-translate russian danny_hottub_sex_female_d5d0caed:
-    "Но когда всё закончится, это будет нечто!"
 
 # dlc_breemc/ch/danny/fuck.rpy:202
 translate russian danny_hottub_sex_female_9920efc1:
@@ -14011,10 +13967,6 @@ translate russian give_danny_lapdance_97549a72:
 # dlc_breemc/ch/danny/fuck.rpy:263
 translate russian give_danny_lapdance_76ff00d6:
     danny.say "О да!"
-
-# dlc_breemc/ch/danny/fuck.rpy:264
-translate russian give_danny_lapdance_30f19fbd:
-    danny.say "Вот это я понимаю!"
 
 # dlc_breemc/ch/danny/fuck.rpy:265
 translate russian give_danny_lapdance_bb410a6b:
@@ -15764,10 +15716,6 @@ translate russian danny_fuck_date_blowjob_eb14155e:
 translate russian danny_fuck_date_blowjob_46593561:
     "А потом терпеливо жду, пока он покачивается перед моим лицом."
 
-# dlc_breemc/ch/danny/fuck.rpy:975
-translate russian danny_fuck_date_blowjob_a434a5b9:
-    "Я закрываю глаза и не вижу, как это происходит."
-
 # dlc_breemc/ch/danny/fuck.rpy:978
 translate russian danny_fuck_date_blowjob_3f64ee76:
     "Зато чувствую, как сперма брызгает мне на лицо."
@@ -15871,10 +15819,6 @@ translate russian danny_fuck_date_blowjob_ec6b3bfe:
 # dlc_breemc/ch/danny/fuck.rpy:1009
 translate russian danny_fuck_date_blowjob_3ad1953d:
     "А следом, медленно поднимаясь, показывается и вся головка."
-
-# dlc_breemc/ch/danny/fuck.rpy:1010
-translate russian danny_fuck_date_blowjob_f7e26200:
-    "Когда она выскакивает, я не забываю изобразить притворное удивление."
 
 # dlc_breemc/ch/danny/fuck.rpy:1011
 translate russian danny_fuck_date_blowjob_043bc761:
@@ -16488,10 +16432,6 @@ translate russian danny_fuck_date_standing_21e43727:
 translate russian danny_fuck_date_standing_f2616c09:
     "Дэнни, похоже, чувствует эту дрожь и принимает её за действие своих телесных стараний."
 
-# dlc_breemc/ch/danny/fuck.rpy:1265
-translate russian danny_fuck_date_standing_f210975a:
-    "Потому что я слышу его грязный смешок, а потом он начинает двигаться ещё быстрее и сильнее, чем раньше!"
-
 # dlc_breemc/ch/danny/fuck.rpy:1266
 translate russian danny_fuck_date_standing_4a33edd0:
     "Это застаёт меня врасплох: такого я от него точно не ждала."
@@ -16984,10 +16924,6 @@ translate russian danny_fuck_date_standing_21e43727_1:
 translate russian danny_fuck_date_standing_f2616c09_1:
     "Дэнни, похоже, чувствует эту дрожь и принимает её за результат своих телесных стараний."
 
-# dlc_breemc/ch/danny/fuck.rpy:1446
-translate russian danny_fuck_date_standing_f210975a_1:
-    "Потому что я слышу, как он похабно посмеивается, а потом начинает двигаться ещё быстрее и жёстче, чем раньше!"
-
 # dlc_breemc/ch/danny/fuck.rpy:1447
 translate russian danny_fuck_date_standing_4a33edd0_1:
     "Это застаёт меня врасплох: такого я от него никак не ожидала."
@@ -17115,10 +17051,6 @@ translate russian danny_fuck_date_doggy_cca293cd:
 # dlc_breemc/ch/danny/fuck.rpy:1504
 translate russian danny_fuck_date_doggy_a86fd44b:
     "Он молча смотрит, и глаза у него становятся всё шире."
-
-# dlc_breemc/ch/danny/fuck.rpy:1505
-translate russian danny_fuck_date_doggy_9bc5b0e8:
-    "Я медленно ползу по полу на четвереньках, не торопясь."
 
 # dlc_breemc/ch/danny/fuck.rpy:1509
 translate russian danny_fuck_date_doggy_ac410093:
@@ -17915,10 +17847,6 @@ translate russian danny_fuck_date_doggy_7a87670b_2:
 # dlc_breemc/ch/danny/fuck.rpy:1835
 translate russian danny_fuck_date_doggy_c220ade2_2:
     "Он двигается так быстро и жёстко, что ему никак не сдержаться."
-
-# dlc_breemc/ch/danny/fuck.rpy:1837
-translate russian danny_fuck_date_doggy_930064c8_1:
-    "Неожиданно ему всё же удаётся вытащить член."
 
 # dlc_breemc/ch/danny/fuck.rpy:1838
 translate russian danny_fuck_date_doggy_b7ebc691_2:

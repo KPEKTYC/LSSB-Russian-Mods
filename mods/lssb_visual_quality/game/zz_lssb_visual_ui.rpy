@@ -36,6 +36,11 @@ init 1000 python:
         if _lssb_visual_map_state.hovered is not None and (not renpy.get_screen("map")
                 or renpy.get_screen("smartphone") or renpy.get_screen("story_tracker")):
             _lssb_visual_map_state.hovered = None
+        # 26.12.0: a click between the places zooms in, and the game keeps that zoom. With "the whole city" chosen
+        # the next visit to the map starts from the whole city again.
+        if (_lssb_visual_map_can_fit and persistent.lssb_map_camera != "game" and not renpy.get_screen("map")
+                and ScrollingMap._target_width != ScrollingMap.MIN_SIZE[0]):
+            _lssb_visual_map_camera()
 
     config.interact_callbacks.append(_lssb_visual_map_forget_hover)
 
@@ -51,8 +56,13 @@ init 1000 python:
             persistent.lssb_map_camera = mode
         if _lssb_visual_map_can_fit:
             whole = persistent.lssb_map_camera != "game"
-            ScrollingMap.MIN_SIZE = (config.screen_width, config.screen_height) if whole else _lssb_visual_map_native_size
+            size = (config.screen_width, config.screen_height) if whole else _lssb_visual_map_native_size
+            ScrollingMap.MIN_SIZE = size
             ScrollingMap.reset()
+            # 26.12.0: reset() keeps the zoom and the place it had, so the opening view is set here.
+            ScrollingMap._target_width = float(size[0])
+            ScrollingMap._set_width(size[0])
+            ScrollingMap._scroll = None
 
     if _lssb_visual_map_can_fit:
         _lssb_visual_map_camera()
@@ -302,21 +312,6 @@ screen _lssb_visual_map_place(location, x, y, label_dx=0, label_below=False, edg
             alt ""
             # This font sits low in its line box; 1 px centres the Russian capitals.
             text _lssb_visual_ui_translate(location_name) style "lssb_visual_map_label" size size["text"] xmaximum (label_width - 2 * size["padding"][0]) yoffset (-1 if renpy.game.preferences.language == "russian" else 0) alt ""
-
-screen map(locations):
-    variant "lssb_visual_ui_26_8_0d"
-    if not (renpy.get_screen("smartphone") or renpy.get_screen("story_tracker")):
-        fixed:
-            at master_bleed
-            add "bg map"
-            for location in locations:
-                $ x, y = map_location_positions[location.id]
-                $ label_dx, label_below = _lssb_visual_ui_label_offsets.get(location.id, (0, False))
-                use _lssb_visual_map_place(location, x, y, label_dx, label_below, config.screen_width)
-
-        if persistent.new_ui:
-            use actions([(a, a.icon, a.display_name) for a in Activity.valid_activities()])
-            use tooltip
 
 # Game 26.11.1: the game's own `map` screen scrolls and zooms the city; this copy draws the places on it.
 screen map_locations(locations):
@@ -802,6 +797,7 @@ screen overlay_ui():
                         if not IN_EVENT_WITH and not IN_ACTIVITY_WITH:
 
                             $ valid_activities = [(valid_activity, valid_activity.icon, valid_activity.display_name) for valid_activity in Activity.valid_activities()]
+                            $ action_objects = [action_object for action_object, _icon, _name in valid_activities]
 
                             frame:
 
@@ -818,8 +814,7 @@ screen overlay_ui():
                                 vbox:
 
                                     hbox spacing 5:
-
-                                        for (action_object, action_icon, action_display_name) in valid_activities:
+                                        for i, (action_object, action_icon, action_display_name) in enumerate(valid_activities):
 
                                             fixed:
 
@@ -842,6 +837,8 @@ screen overlay_ui():
                                                     alt action_display_name
 
                                                 use keep_at_it_button(action_object)
+                                                if renpy.variant("pc") and persistent.keyboard_shortcuts_display:
+                                                    use key_hint(KeyboardShortcuts.action_hint(action_objects, i))
 
                     frame:
 

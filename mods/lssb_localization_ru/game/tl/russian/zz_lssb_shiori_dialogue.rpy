@@ -1040,10 +1040,6 @@ translate russian shiori_love_0_male_70ff3e72:
 translate russian shiori_love_0_male_b8c7035d:
     mike.say "Надо же, ты права. Спасибо за совет, Сиори."
 
-# ch/shiori/chat.rpy:183
-translate russian shiori_love_0_male_2d1b7b64:
-    mike.say "Иногда не знаю, что бы я делал без твоей заботы!"
-
 # ch/shiori/chat.rpy:189
 translate russian shiori_love_1_male_dbb4b3ca:
     shiori.say "[lssb_shiori.hero_name()], мне только что позвонили и сказали, что сын заболел."
@@ -1083,10 +1079,6 @@ translate russian shiori_love_1_male_170cbd92:
 # ch/shiori/chat.rpy:214
 translate russian shiori_love_2_male_de153c2b:
     shiori.say "[lssb_shiori.hero_name()], сейчас мне очень туго с деньгами... можно прибавку?"
-
-# ch/shiori/chat.rpy:217
-translate russian shiori_love_2_male_995b1e54:
-    mike.say "Ни за что, Сиори. Сначала возьмись за ум и перестань быть такой рассеянной неумехой."
 
 # ch/shiori/chat.rpy:220
 translate russian shiori_love_2_male_da4cd8c3:
@@ -10108,10 +10100,6 @@ translate russian shiori_meeting_662888a3:
 translate russian shiori_meeting_c51230f6:
     mike.say "Да ладно, Сиори."
 
-# ch/shiori/events.rpy:2788
-translate russian shiori_meeting_6992ccf1:
-    mike.say "А теперь поищем в шкафу с канцтоварами булавки или зажимы."
-
 # ch/shiori/events.rpy:2789
 translate russian shiori_meeting_8a7b00a9:
     mike.say "Чтобы привести твою одежду в порядок!"
@@ -11699,10 +11687,6 @@ translate russian shiori_work_no_show_37758f2e:
 # ch/shiori/events.rpy:3294
 translate russian shiori_work_no_show_b7cd1441:
     "Я не из тех, кто превращается в тирана из-за пунктуальности."
-
-# ch/shiori/events.rpy:3295
-translate russian shiori_work_no_show_d3ff5f3a:
-    "И злюсь обычно только тогда, когда чужое безделье мешает работать мне."
 
 # ch/shiori/events.rpy:3296
 translate russian shiori_work_no_show_b08038cc:
@@ -13355,10 +13339,6 @@ translate russian shiori_birthday_date_male_b9b702ca:
 # ch/shiori/events.rpy:3799
 translate russian shiori_birthday_date_male_9f0b6f55:
     "И всё же с самого выхода из дома она не перестаёт волноваться и смотреть в телефон."
-
-# ch/shiori/events.rpy:3800
-translate russian shiori_birthday_date_male_86934f5c:
-    "Даже теперь, в фойе, она не собирается прекращать."
 
 # ch/shiori/events.rpy:3801
 translate russian shiori_birthday_date_male_9b86cecb:
@@ -16272,10 +16252,6 @@ translate russian shiori_fuck_date_intro_male_291025af:
 translate russian shiori_fuck_date_intro_male_8e7dfa4d:
     "Но Сиори, похоже, наслаждается тем, какой услужливой и даже немного запуганной это её делает."
 
-# ch/shiori/fuck.rpy:441
-translate russian shiori_fuck_date_intro_male_9977a2a7:
-    "Полностью раздев меня, она с изумлением смотрит на мой член."
-
 # ch/shiori/fuck.rpy:442
 translate russian shiori_fuck_date_intro_male_355000e7:
     shiori.say "М-м-м... интересно, каково будет почувствовать его во рту."
@@ -16471,10 +16447,6 @@ translate russian shiori_fuck_date_intro_male_59a2ef7c:
 # ch/shiori/fuck.rpy:502
 translate russian shiori_fuck_date_intro_male_78dd0184:
     "Сиори останавливается у самой кровати и отпускает мою руку."
-
-# ch/shiori/fuck.rpy:503
-translate russian shiori_fuck_date_intro_male_79db1973:
-    "Потом она мнёт собственные пальцы и смотрит на меня с обожанием."
 
 # ch/shiori/fuck.rpy:505
 translate russian shiori_fuck_date_intro_male_f86a3464_1:
@@ -17003,10 +16975,6 @@ translate russian shiori_fuck_date_doggy_7b06e6ac:
 # ch/shiori/fuck.rpy:751
 translate russian shiori_fuck_date_doggy_0a9d504a:
     "Возможно, именно поэтому её тугая маленькая попка так неудержимо меня притягивает."
-
-# ch/shiori/fuck.rpy:753
-translate russian shiori_fuck_date_doggy_fefd61bc:
-    "Раздвинув её ягодицы как можно шире, я вытаскиваю пробку и немного трусь головкой члена о её анус."
 
 # ch/shiori/fuck.rpy:755
 translate russian shiori_fuck_date_doggy_3335009f:
@@ -24695,10 +24663,6 @@ translate russian shiori_talk_food_male_db93ebd0:
 # ch/shiori/talk.rpy:57
 translate russian shiori_talk_travels_male_fba19591:
     mike.say "Всегда хотел взять год отпуска и попутешествовать, ну, посмотреть мир."
-
-# ch/shiori/talk.rpy:59
-translate russian shiori_talk_travels_male_b17f211a:
-    shiori.say "А я нет. Мне и здесь прекрасно."
 
 # ch/shiori/talk.rpy:66
 translate russian shiori_talk_tv_male_c9f0741a:

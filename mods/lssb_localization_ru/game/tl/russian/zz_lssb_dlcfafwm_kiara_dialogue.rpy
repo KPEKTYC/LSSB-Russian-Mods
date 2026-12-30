@@ -1,28 +1,8 @@
 # DLC fafwm, kiara. Native identifiers; translation only.
 
-# dlc_fafwm/ch/kiara/base.rpy:22
-translate russian kiara_greet_cc437664:
-    kiara.say "[hero.name]. Иди сюда, посиди со мной немного. Твой ребёнок с самого утра не даёт мне покоя."
-
-# dlc_fafwm/ch/kiara/base.rpy:24
-translate russian kiara_greet_3133c4dd:
-    kiara.say "А, [hero.name]. Хорошо. В последнее время я быстрее устаю, хотя никому, кроме тебя, в этом не призналась бы."
-
 # dlc_fafwm/ch/kiara/base.rpy:26
 translate russian kiara_greet_19fa07d7:
     kiara.say "Вот и ты, [hero.name]. Принеси мне чего-нибудь сладкого, прежде чем скажешь ещё хоть слово, и не задавай вопросов."
-
-# dlc_fafwm/ch/kiara/base.rpy:29
-translate russian kiara_greet_d0fda0bd:
-    kiara.say "Вот и ты, [hero.name]. Я уже начала думать, не пора ли напомнить тебе, перед кем ты держишь ответ."
-
-# dlc_fafwm/ch/kiara/base.rpy:31
-translate russian kiara_greet_69a96c08:
-    kiara.say "Подойди, [hero.name]. Не заставляй меня ждать. Ты знаешь, как я не люблю ждать."
-
-# dlc_fafwm/ch/kiara/base.rpy:33
-translate russian kiara_greet_89657b06:
-    kiara.say "Посмотри на меня, [hero.name]. Хорошо. Теперь можешь поприветствовать меня как следует."
 
 # dlc_fafwm/ch/kiara/base.rpy:36
 translate russian kiara_greet_1de443ae:
@@ -31,18 +11,6 @@ translate russian kiara_greet_1de443ae:
 # dlc_fafwm/ch/kiara/base.rpy:38
 translate russian kiara_greet_2689157f:
     kiara.say "Добрый день, [hero.name]. Только скажи, что тебе нужно, и это твоё."
-
-# dlc_fafwm/ch/kiara/base.rpy:40
-translate russian kiara_greet_8b309ba6:
-    kiara.say "[hero.name]. Я рада, что ты пришёл. Мне не хотелось ничего начинать без тебя."
-
-# dlc_fafwm/ch/kiara/base.rpy:43
-translate russian kiara_greet_0a80f382:
-    kiara.say "[hero.name]. Вот и ты. Стоит тебе войти, и в комнате становится теплее."
-
-# dlc_fafwm/ch/kiara/base.rpy:45
-translate russian kiara_greet_52b7619b:
-    kiara.say "А, [hero.name]. Я думала о тебе, и вот ты стоишь передо мной. Этот город добрее, чем я о нём думаю."
 
 # dlc_fafwm/ch/kiara/base.rpy:47
 translate russian kiara_greet_9b33ca97:
@@ -307,10 +275,6 @@ translate russian kiara_kiss_069b6f2a:
 # dlc_fafwm/ch/kiara/base.rpy:191
 translate russian kiara_kiss_90d31e6d:
     kiara.say "Пока что достаточно, [hero.name]. Ты берёшь лишь то, что я решу тебе дать."
-
-# dlc_fafwm/ch/kiara/base.rpy:194
-translate russian kiara_kiss_eb3c515c:
-    kiara.say "Не останавливайся, [hero.name]. Прошу. Я не говорила, что ты можешь остановиться."
 
 # dlc_fafwm/ch/kiara/base.rpy:209
 translate russian kiara_cheated_b476f024:
@@ -608,10 +572,6 @@ translate russian kiara_ask_date_male_d98a3e41:
 translate russian kiara_ask_date_male_2ee54000:
     mike.say "Можно нам снова воспользоваться твоим пляжем, вместе с Шери и Клэр?"
 
-# dlc_fafwm/ch/kiara/base.rpy:329
-translate russian kiara_ask_date_male_63cc001d:
-    kiara.say "Мой пляж для тебя всегда открыт, [hero.name]. Приводи их."
-
 # dlc_fafwm/ch/kiara/base.rpy:337
 translate russian kiara_ask_date_camila_kiara_30d99754:
     mike.say "Киара, как насчёт ещё одной поездки в твоём лимузине с Камилой?"
@@ -632,21 +592,9 @@ translate russian kiara_ask_date_alone_male_aec0940f:
 translate russian kiara_ask_date_alone_male_0d757c3f:
     kiara.say "Прости, [hero.name], но я не вижу тебя в этом качестве."
 
-# dlc_fafwm/ch/kiara/base.rpy:358
-translate russian kiara_ask_date_alone_male_bbabc91d:
-    kiara.say "Свидание, в моём положении? Как это заботливо с твоей стороны, [hero.name]. Да. Отведи меня туда, где я смогу сидеть, а меня будут обожать. Когда?"
-
-# dlc_fafwm/ch/kiara/base.rpy:360
-translate russian kiara_ask_date_alone_male_dcf1082a:
-    kiara.say "Свидание. Что ж, [hero.name]. Можешь меня куда-нибудь сводить, и ты постараешься, чтобы я не пожалела. Когда?"
-
 # dlc_fafwm/ch/kiara/base.rpy:362
 translate russian kiara_ask_date_alone_male_f814702a:
     kiara.say "Куда захочешь, [hero.name]. Лишь назови время, и я твоя."
-
-# dlc_fafwm/ch/kiara/base.rpy:364
-translate russian kiara_ask_date_alone_male_694e799c:
-    kiara.say "Ничего бы так не хотела, [hero.name]. С тобой почти неважно, куда. Когда пойдём?"
 
 # dlc_fafwm/ch/kiara/base.rpy:366
 translate russian kiara_ask_date_alone_male_b1b98950:
@@ -736,10 +684,6 @@ translate russian kiara_desire_0_male_91eaf4ab:
 translate russian kiara_desire_0_male_b9926e8b:
     kiara.say "Замечаешь, [hero.name]. Всегда замечал, и я больше не притворяюсь, будто меня это не трогает."
 
-# dlc_fafwm/ch/kiara/chat.rpy:33
-translate russian kiara_desire_0_male_ec3f5aa2:
-    kiara.say "Знаешь, сколько времени прошло с тех пор, как мужчина видел мою работу, а не только женщину? Слишком много."
-
 # dlc_fafwm/ch/kiara/chat.rpy:35
 translate russian kiara_desire_0_male_0bc9feb6:
     kiara.say "Ты правда так внимателен ко мне?"
@@ -783,10 +727,6 @@ translate russian kiara_desire_1_male_01a439e3:
 # dlc_fafwm/ch/kiara/chat.rpy:53
 translate russian kiara_desire_1_male_2eb60069:
     kiara.say "Ты всегда знаешь, что мне нужно услышать, и, что хуже, говоришь это всерьёз."
-
-# dlc_fafwm/ch/kiara/chat.rpy:54
-translate russian kiara_desire_1_male_0b831dff:
-    kiara.say "Опасное качество для мужчины, [hero.name]. Я решила держать тебя поближе, чтобы за ним приглядывать."
 
 # dlc_fafwm/ch/kiara/chat.rpy:56
 translate russian kiara_desire_1_male_5c9eda43:
@@ -940,14 +880,6 @@ translate russian kiara_desire_2_male_6650f928:
 translate russian kiara_desire_2_male_2a4fa74f:
     mike.say "Сейчас так говорить не модно, но, может, ты была бы счастливее домохозяйкой!"
 
-# dlc_fafwm/ch/kiara/chat.rpy:115
-translate russian kiara_desire_2_male_3e12fe36:
-    kiara.say "Домохозяйкой. Ты тянешься за поводком и обнаруживаешь, что я уже выскользнула из него, [hero.name]."
-
-# dlc_fafwm/ch/kiara/chat.rpy:116
-translate russian kiara_desire_2_male_7821c102:
-    kiara.say "Сгорают у меня только мужчины, которые меня недооценивают. Уж постарайся не стать одним из них."
-
 # dlc_fafwm/ch/kiara/chat.rpy:118
 translate russian kiara_desire_2_male_fa255067:
     kiara.say "Хм... первым делом мне хочется сказать «нет», что ты ошибаешься на все сто процентов."
@@ -967,10 +899,6 @@ translate russian kiara_desire_2_male_d0e4eb5b:
 # dlc_fafwm/ch/kiara/chat.rpy:124
 translate russian kiara_desire_2_male_665e1bb3:
     mike.say "Надеюсь только, что я буду рядом, когда это случится!"
-
-# dlc_fafwm/ch/kiara/chat.rpy:126
-translate russian kiara_desire_2_male_d9a1eb4d:
-    kiara.say "Тогда позволь лучше мне греться в твоих лучах, [hero.name]. Всё моё величие я кладу к твоим ногам."
 
 # dlc_fafwm/ch/kiara/chat.rpy:127
 translate russian kiara_desire_2_male_02420eae:
@@ -1008,14 +936,6 @@ translate russian kiara_desire_3_male_c5a62aae:
 translate russian kiara_desire_3_male_d8c216fb:
     mike.say "Потому что, если бы ты и правда это ненавидела, ты бы просто взяла и уволилась, нашла другую работу."
 
-# dlc_fafwm/ch/kiara/chat.rpy:144
-translate russian kiara_desire_3_male_d3df47eb:
-    kiara.say "Я не увольняюсь, [hero.name]. Я заставляю других нести груз, который больше не хочу тащить сама."
-
-# dlc_fafwm/ch/kiara/chat.rpy:145
-translate russian kiara_desire_3_male_c96c081d:
-    kiara.say "Ты только что весьма мило вызвался добровольцем. Я это запомню."
-
 # dlc_fafwm/ch/kiara/chat.rpy:147
 translate russian kiara_desire_3_male_76d4295e:
     kiara.say "У тебя всё звучит так просто, [hero.name]."
@@ -1035,10 +955,6 @@ translate russian kiara_desire_3_male_a24bb7f7:
 # dlc_fafwm/ch/kiara/chat.rpy:153
 translate russian kiara_desire_3_male_44f9b5b0:
     mike.say "И если тебе нужно, чтобы кто-то взял бразды правления, ты всегда можешь попросить меня."
-
-# dlc_fafwm/ch/kiara/chat.rpy:155
-translate russian kiara_desire_3_male_628dcf62:
-    kiara.say "Возьми их, [hero.name]. Я так устала держать бразды, а твоя рука твёрже моей."
 
 # dlc_fafwm/ch/kiara/chat.rpy:156
 translate russian kiara_desire_3_male_ce81de5d:
@@ -1108,18 +1024,6 @@ translate russian kiara_desire_4_male_dd3cbaeb:
 translate russian kiara_desire_4_male_1141e4c1:
     kiara.say "О, [hero.name], ты такой страстный зверь, и теперь во мне растёт живое тому доказательство."
 
-# dlc_fafwm/ch/kiara/chat.rpy:185
-translate russian kiara_desire_4_male_a0b00d67:
-    kiara.say "Приходи ко мне сегодня ночью и будь нежен со своей дикаркой. Она носит драгоценный груз."
-
-# dlc_fafwm/ch/kiara/chat.rpy:187
-translate russian kiara_desire_4_male_8f55e1b7:
-    kiara.say "Моё самое смелое воображение давно уже за тобой не поспевает, [hero.name]."
-
-# dlc_fafwm/ch/kiara/chat.rpy:188
-translate russian kiara_desire_4_male_04429c5a:
-    kiara.say "Ты отбил у меня вкус к фантазиям. Теперь я хочу только настоящего, а настоящее — это ты."
-
 # dlc_fafwm/ch/kiara/chat.rpy:190
 translate russian kiara_desire_4_male_1c2cfbf6:
     kiara.say "О, [hero.name], ты такой страстный зверь."
@@ -1159,14 +1063,6 @@ translate russian kiara_desire_4_male_613e0b5e:
 # dlc_fafwm/ch/kiara/chat.rpy:203
 translate russian kiara_desire_4_male_9e2ab98b:
     mike.say "Когда мы будем вместе, просто скажи, чего ты хочешь, и я всё сделаю."
-
-# dlc_fafwm/ch/kiara/chat.rpy:205
-translate russian kiara_desire_4_male_8a72827f:
-    kiara.say "Нет, [hero.name]. Ты путаешь, кто из нас теперь отдаёт приказы."
-
-# dlc_fafwm/ch/kiara/chat.rpy:206
-translate russian kiara_desire_4_male_698ac14b:
-    kiara.say "Расскажи мне обо всех своих прихотях, и исполнять их станет для меня величайшим наслаждением."
 
 # dlc_fafwm/ch/kiara/chat.rpy:208
 translate russian kiara_desire_4_male_61783c9d:
@@ -1248,14 +1144,6 @@ translate russian kiara_desire_5_male_3b8c3cd3:
 translate russian kiara_desire_5_male_b32688fa:
     mike.say "Я выучу его наизусть по дороге, а потом воплощу всё это в жизнь!"
 
-# dlc_fafwm/ch/kiara/chat.rpy:241
-translate russian kiara_desire_5_male_08079f09:
-    kiara.say "Госпожа. Мне не пришлось просить об этом слове, [hero.name]. Ты сам его предложил."
-
-# dlc_fafwm/ch/kiara/chat.rpy:242
-translate russian kiara_desire_5_male_3405ec5e:
-    kiara.say "Принеси список, выученный наизусть, а себя доставь на коленях. Требуется и то и другое."
-
 # dlc_fafwm/ch/kiara/chat.rpy:244
 translate russian kiara_desire_5_male_027e30bf:
     kiara.say "Ох, [hero.name], ты такой внимательный и такой расторопный."
@@ -1291,10 +1179,6 @@ translate russian kiara_love_0_male_b3e55041:
 # dlc_fafwm/ch/kiara/chat.rpy:259
 translate russian kiara_love_0_male_0885bb93:
     kiara.say "Ты возвращался, потому что я этого хотела, [hero.name]. Я лишь позволила тебе думать, что это твоя идея."
-
-# dlc_fafwm/ch/kiara/chat.rpy:260
-translate russian kiara_love_0_male_31dd1b50:
-    kiara.say "Так я удерживаю тех, кого стоит удержать. Теперь ты знаешь."
 
 # dlc_fafwm/ch/kiara/chat.rpy:262
 translate russian kiara_love_0_male_9b1d291c:
@@ -1335,10 +1219,6 @@ translate russian kiara_love_0_male_49d05aec:
 # dlc_fafwm/ch/kiara/chat.rpy:275
 translate russian kiara_love_0_male_5163114e:
     mike.say "И я был бы бессилен противиться твоему приказу!"
-
-# dlc_fafwm/ch/kiara/chat.rpy:277
-translate russian kiara_love_0_male_a1d463b9:
-    kiara.say "Как всё переменилось, [hero.name]. Теперь это я жду, когда меня позовут."
 
 # dlc_fafwm/ch/kiara/chat.rpy:278
 translate russian kiara_love_0_male_be6785a0:
@@ -1468,10 +1348,6 @@ translate russian kiara_love_2_male_654f88b5:
 translate russian kiara_love_2_male_de2d81c3:
     kiara.say "Именно так, [hero.name], и она стала крепче, чем любой из нас смел представить."
 
-# dlc_fafwm/ch/kiara/chat.rpy:332
-translate russian kiara_love_2_male_ce3e590d:
-    kiara.say "Теперь между нами бьётся третье сердце. Крепче узы быть не могут."
-
 # dlc_fafwm/ch/kiara/chat.rpy:334
 translate russian kiara_love_2_male_a0034cbf:
     kiara.say "Именно так, [hero.name]..."
@@ -1556,10 +1432,6 @@ translate russian kiara_love_3_male_40211e2c:
 translate russian kiara_love_3_male_69272826:
     kiara.say "Ты уже смотрел достаточно долго, чтобы увидеть дно, [hero.name], и остался."
 
-# dlc_fafwm/ch/kiara/chat.rpy:368
-translate russian kiara_love_3_male_e2089610:
-    kiara.say "Ни одному мужчине до тебя не было позволено заглянуть так глубоко. Это последняя из моих тайн, и она твоя."
-
 # dlc_fafwm/ch/kiara/chat.rpy:370
 translate russian kiara_love_3_male_262bdc2a:
     kiara.say "Будь осторожен, когда вглядываешься в бездну, [hero.name], ведь она вглядывается в тебя."
@@ -1608,14 +1480,6 @@ translate russian kiara_love_3_male_3d68f574:
 translate russian kiara_love_3_male_20406aed:
     mike.say "Ты могла бы запустить руку мне в грудь и просто вырвать оттуда сердце."
 
-# dlc_fafwm/ch/kiara/chat.rpy:389
-translate russian kiara_love_3_male_19fb22ec:
-    kiara.say "Предлагаешь мне вырвать твоё сердце. Как доверчиво, [hero.name]. И как удобно."
-
-# dlc_fafwm/ch/kiara/chat.rpy:390
-translate russian kiara_love_3_male_5de1df7b:
-    kiara.say "Пока оставь его на месте. Поводок уже у меня в руке, и этого вполне достаточно."
-
 # dlc_fafwm/ch/kiara/chat.rpy:392
 translate russian kiara_love_3_male_43d06233:
     kiara.say "Боже мой, это, пожалуй, было бы уже чересчур!"
@@ -1651,10 +1515,6 @@ translate russian kiara_love_4_male_0c0daf56:
 # dlc_fafwm/ch/kiara/chat.rpy:407
 translate russian kiara_love_4_male_14859100:
     kiara.say "Я и сама не сказала бы лучше, [hero.name]."
-
-# dlc_fafwm/ch/kiara/chat.rpy:408
-translate russian kiara_love_4_male_4ad9cb22:
-    kiara.say "А теперь судьба оставила нам доказательство своих трудов, вот здесь, под моей ладонью. Некоторым вещам просто суждено случиться."
 
 # dlc_fafwm/ch/kiara/chat.rpy:410
 translate russian kiara_love_4_male_28771206:
@@ -1739,18 +1599,6 @@ translate russian kiara_love_5_male_390518ee:
 # dlc_fafwm/ch/kiara/chat.rpy:443
 translate russian kiara_love_5_male_14a29026:
     kiara.say "Узнают, любовь моя. Им достаточно взглянуть на меня, чтобы понять, как глубоко я тебя впустила."
-
-# dlc_fafwm/ch/kiara/chat.rpy:444
-translate russian kiara_love_5_male_cf41c9d8:
-    kiara.say "Теперь я ношу в себе доказательство этого, и никогда в жизни я так мало не боялась чужих глаз."
-
-# dlc_fafwm/ch/kiara/chat.rpy:446
-translate russian kiara_love_5_male_b488da48:
-    kiara.say "Узнают, любовь моя. Я, оберегавшая каждое своё чувство, теперь объявляю о нём всякому, кто готов слушать."
-
-# dlc_fafwm/ch/kiara/chat.rpy:447
-translate russian kiara_love_5_male_90aa3b62:
-    kiara.say "Это сделал ты, [hero.name]. Ты научил неприступную женщину произносить это слово вслух."
 
 # dlc_fafwm/ch/kiara/chat.rpy:449
 translate russian kiara_love_5_male_4999ae69:
@@ -2316,10 +2164,6 @@ translate russian kiara_date_intro_valentine_male_409cb63b:
 translate russian kiara_date_intro_valentine_male_8b1854b8:
     kiara.say "К тому же теперь мне нужно думать о драгоценном грузе, [hero.name]."
 
-# dlc_fafwm/ch/kiara/date.rpy:22
-translate russian kiara_date_intro_valentine_male_8084dd10:
-    kiara.say "Так что вечер будет пристойным, да? Ни дыма, ни шума, ничего, что потревожит малыша."
-
 # dlc_fafwm/ch/kiara/date.rpy:24
 translate russian kiara_date_intro_valentine_male_382b31b0:
     "Она подходит ближе и кладёт ладонь мне на грудь, отложив на этот вечер броню босса."
@@ -2464,14 +2308,6 @@ translate russian kiara_date_intro_christmas_male_ec10b63e:
 translate russian kiara_date_intro_christmas_male_79095be7:
     "Улыбка Киары теряет привычную остроту, и на миг она кажется почти застенчивой."
 
-# dlc_fafwm/ch/kiara/date.rpy:93
-translate russian kiara_date_intro_christmas_male_a9bf7622:
-    kiara.say "Тебе не нужны ни омела, [hero.name], ни вообще какой-либо повод."
-
-# dlc_fafwm/ch/kiara/date.rpy:94
-translate russian kiara_date_intro_christmas_male_62bf148e:
-    kiara.say "Вот что значит владеть моим сердцем. А теперь идём, пока мы не замёрзли."
-
 # dlc_fafwm/ch/kiara/date.rpy:97
 translate russian kiara_date_intro_christmas_male_fa1b81c8:
     "Киара выгибает бровь: её забавляет, что я пытаюсь торговаться об условиях поцелуя."
@@ -2535,10 +2371,6 @@ translate russian kiara_date_intro_birthday_male_f8ca895c:
 # dlc_fafwm/ch/kiara/date.rpy:124
 translate russian kiara_date_intro_birthday_male_e70d1806:
     kiara.say "Ты не представляешь, что это значит, [hero.name], когда кто-то помнит."
-
-# dlc_fafwm/ch/kiara/date.rpy:125
-translate russian kiara_date_intro_birthday_male_ec4f3b81:
-    kiara.say "На родине я научилась ничего ни от кого не ждать. Ты доказал, что этот урок был ложью."
 
 # dlc_fafwm/ch/kiara/date.rpy:127
 translate russian kiara_date_intro_birthday_male_65a4dc1a:
@@ -2783,14 +2615,6 @@ translate russian kiara_date_buy_a_round_fdcc0ad7:
 # dlc_fafwm/ch/kiara/date.rpy:226
 translate russian kiara_date_buy_a_round_cda1c81e:
     kiara.say "Я выпью ещё один такой же."
-
-# dlc_fafwm/ch/kiara/date.rpy:234
-translate russian kiara_dance_with_e6e0c6bb:
-    mike.say "Эй, Киара, давай потанцуем!"
-
-# dlc_fafwm/ch/kiara/date.rpy:235
-translate russian kiara_dance_with_639a507c:
-    kiara.say "Какая хорошая мысль! Идём!"
 
 # dlc_fafwm/ch/kiara/date.rpy:236
 translate russian kiara_dance_with_8efc7a49:
@@ -3808,22 +3632,6 @@ translate russian kiara_date_amusement_ice_cream_male_4c4f7265:
 translate russian kiara_date_amusement_ice_cream_male_638f5f63:
     "И всё это за цену одного рожка мороженого."
 
-# dlc_fafwm/ch/kiara/date.rpy:579
-translate russian kiara_date_amusement_ice_cream_male_4198e8db:
-    kiara.say "Видишь, [hero.name]? Дело никогда не было в деньгах, что бы я ни позволяла думать людям."
-
-# dlc_fafwm/ch/kiara/date.rpy:580
-translate russian kiara_date_amusement_ice_cream_male_3bca7c08:
-    kiara.say "Самое вкусное, что я пробовала, почти ничего не стоило. Мне просто нужен был тот, с кем это разделить."
-
-# dlc_fafwm/ch/kiara/date.rpy:582
-translate russian kiara_date_amusement_ice_cream_male_4b8f65db:
-    kiara.say "Маленькое удовольствие, [hero.name], но я научилась ни одного не упускать."
-
-# dlc_fafwm/ch/kiara/date.rpy:583
-translate russian kiara_date_amusement_ice_cream_male_183fd7f1:
-    kiara.say "Даже империя строится из множества мелких, дешёвых дел, сделанных хорошо."
-
 # dlc_fafwm/ch/kiara/date.rpy:588
 translate russian kiara_hottub_0a7730ec:
     "Киара входит в воду совершенно обнажённой, и ей абсолютно нечего этим доказывать."
@@ -3843,14 +3651,6 @@ translate russian kiara_hottub_9115c3ca:
 # dlc_fafwm/ch/kiara/date.rpy:592
 translate russian kiara_hottub_cab2ab41:
     "Она раскидывает руки по бортику, и между нами поднимается пар."
-
-# dlc_fafwm/ch/kiara/date.rpy:593
-translate russian kiara_hottub_c07cc909:
-    kiara.say "Одежда нужна для удобства других. И очень редко — для собственного."
-
-# dlc_fafwm/ch/kiara/date.rpy:594
-translate russian kiara_hottub_5db12bdc:
-    kiara.say "А здесь нет никого, о чьём удобстве я обязана беспокоиться."
 
 # dlc_fafwm/ch/kiara/date.rpy:595
 translate russian kiara_hottub_378e261a:
@@ -3888,17 +3688,9 @@ translate russian kiara_hottub_623f1a01:
 translate russian kiara_hottub_9e356e08:
     kiara.say "Знаешь, что мне в этом нравится? Здесь ничто не требует от меня быть умной."
 
-# dlc_fafwm/ch/kiara/date.rpy:605
-translate russian kiara_hottub_5bdb9810:
-    kiara.say "Я чрезвычайно умна, [hero.name]. Это изматывает."
-
 # dlc_fafwm/ch/kiara/date.rpy:606
 translate russian kiara_hottub_5587b374:
     "Я говорю ей, что у меня во дворе она может быть сколь угодно неумной."
-
-# dlc_fafwm/ch/kiara/date.rpy:607
-translate russian kiara_hottub_268105d0:
-    kiara.say "Как щедро. Немедленно воспользуюсь твоим предложением."
 
 # dlc_fafwm/ch/kiara/date.rpy:608
 translate russian kiara_hottub_a32c6f0f:
@@ -6772,14 +6564,6 @@ translate russian kiara_event_04_3bbd9d39:
 translate russian kiara_event_04_e90de87f:
     kiara.say "Гораздо лучше оттого, что ты здесь, рядом со мной!"
 
-# dlc_fafwm/ch/kiara/events.rpy:1291
-translate russian kiara_event_04_6c71fc25:
-    kiara.say "Ты хорошо держался сегодня, друг мой."
-
-# dlc_fafwm/ch/kiara/events.rpy:1292
-translate russian kiara_event_04_63e6997a:
-    kiara.say "Запомни эту гордость: гордость за то, что ты был мне полезен, когда это было важно."
-
 # dlc_fafwm/ch/kiara/events.rpy:1294
 translate russian kiara_event_04_06333f3f:
     "Даже выжатая до капли, она не снимает короны. И почему-то от этого мне только сильнее хочется заслужить её одобрение."
@@ -6795,14 +6579,6 @@ translate russian kiara_event_04_777e5862:
 # dlc_fafwm/ch/kiara/events.rpy:1300
 translate russian kiara_event_04_bf69380f:
     "Женщина, которая властвует над любым залом, просит меня её успокоить. Я знаю, какая это редкость, и обнимаю её чуть крепче."
-
-# dlc_fafwm/ch/kiara/events.rpy:1302
-translate russian kiara_event_04_a8da062d:
-    kiara.say "Странное это чувство: позволить другому нести часть груза."
-
-# dlc_fafwm/ch/kiara/events.rpy:1303
-translate russian kiara_event_04_128797cd:
-    kiara.say "Но с тобой, я замечаю, оно меня не так уж тяготит."
 
 # dlc_fafwm/ch/kiara/events.rpy:1305
 translate russian kiara_event_04_26211cce:
@@ -7876,14 +7652,6 @@ translate russian kiara_event_06_38f8c139:
 translate russian kiara_event_06_ce62e050:
     "Ничего ближе к признанию я от неё ещё не слышал, и это значит для меня больше любой похвалы."
 
-# dlc_fafwm/ch/kiara/events.rpy:1763
-translate russian kiara_event_06_de037c1e:
-    kiara.say "В моём деле быстро учишься не доверять тому, что не было сперва проверено."
-
-# dlc_fafwm/ch/kiara/events.rpy:1764
-translate russian kiara_event_06_741091b3:
-    kiara.say "Не принимай это близко к сердцу. Проверяют всех, [hero.name]."
-
 # dlc_fafwm/ch/kiara/events.rpy:1766
 translate russian kiara_event_06_c5b41ebd:
     "Вокруг Киары стены, края которых я едва нащупал. Её проверку я пока прошёл, и этим придётся довольствоваться."
@@ -8659,14 +8427,6 @@ translate russian kiara_event_07_fce42e65:
 # dlc_fafwm/ch/kiara/events.rpy:2051
 translate russian kiara_event_07_f48c5ad2:
     "Что-то, что едва заметно, но очень ощутимо продвинуло наши отношения вперёд."
-
-# dlc_fafwm/ch/kiara/events.rpy:2054
-translate russian kiara_event_07_e5325803:
-    kiara.say "Ты тоже это чувствуешь, [hero.name]? Что стен между нами стало меньше, чем было?"
-
-# dlc_fafwm/ch/kiara/events.rpy:2055
-translate russian kiara_event_07_f043d196:
-    kiara.say "Я никого за них не пускаю. И всё же каким-то образом ты здесь."
 
 # dlc_fafwm/ch/kiara/events.rpy:2057
 translate russian kiara_event_07_d5044a60:
@@ -9492,14 +9252,6 @@ translate russian kiara_event_09_5d085929:
 translate russian kiara_event_09_25592daf:
     "Киара кладёт ладонь на округлившийся живот: теперь его ни с чем не спутаешь."
 
-# dlc_fafwm/ch/kiara/events.rpy:2395
-translate russian kiara_event_09_821a4a7f:
-    kiara.say "И ты уже стал, [hero.name]. Наш наследник тому доказательство."
-
-# dlc_fafwm/ch/kiara/events.rpy:2396
-translate russian kiara_event_09_ebbf57d3:
-    kiara.say "Моя кровь и твоя, слитые воедино. С нас двоих начинается династия."
-
 # dlc_fafwm/ch/kiara/events.rpy:2398
 translate russian kiara_event_09_c8b8e49e:
     "Есть что-то царственное в том, как она это произносит, словно королева говорит о своём роде."
@@ -10119,10 +9871,6 @@ translate russian kiara_male_ending_5bc1ba70:
 # dlc_fafwm/ch/kiara/events.rpy:2614
 translate russian kiara_male_ending_dd450084:
     "Priest" "Лады, лады..."
-
-# dlc_fafwm/ch/kiara/events.rpy:2615
-translate russian kiara_male_ending_20781125:
-    "Priest" "Похоже, на этот раз желающих нету."
 
 # dlc_fafwm/ch/kiara/events.rpy:2616
 translate russian kiara_male_ending_1586fe0d:
@@ -12431,14 +12179,6 @@ translate russian kiara_event_09b_3534bc41:
 # dlc_fafwm/ch/kiara/events.rpy:3528
 translate russian kiara_event_09b_5df62be3:
     "Рука Киары ложится на округлившийся живот и замирает там, пока над руинами стелется дым."
-
-# dlc_fafwm/ch/kiara/events.rpy:3530
-translate russian kiara_event_09b_1d0afac6:
-    kiara.say "В каком-то смысле это символично. Старая жизнь кончается, а новая растёт здесь, во мне."
-
-# dlc_fafwm/ch/kiara/events.rpy:3531
-translate russian kiara_event_09b_4d708144:
-    kiara.say "Этот ребёнок никогда не узнает мира, из которого я пришла, [hero.name]. Об этом я позабочусь."
 
 # dlc_fafwm/ch/kiara/events.rpy:3533
 translate russian kiara_event_09b_74ddc4d2:
@@ -18924,10 +18664,6 @@ translate russian kiara_hottub_sex_male_6b7bd80b:
 translate russian kiara_hottub_sex_male_0d854580:
     "Киара снимает мою руку со своей груди и роняет её в воду."
 
-# dlc_fafwm/ch/kiara/fuck.rpy:399
-translate russian kiara_hottub_sex_male_7645b693:
-    kiara.say "Плохой инструктор по йоге и то растягивал меня сильнее, [hero.name]. Заканчивай. Вода остывает."
-
 # dlc_fafwm/ch/kiara/fuck.rpy:400
 translate russian kiara_hottub_sex_male_37e99c4b:
     "Она не вздыхает и не запрокидывает голову. Смотрит на небо, будто там её ждёт встреча, на которую она опаздывает."
@@ -21076,10 +20812,6 @@ translate russian kiara_fuck_date_cowgirl_d9e151a1:
 translate russian kiara_fuck_date_cowgirl_65c9fc9f:
     "Киара перестаёт скакать на мне и откидывается назад, скрестив руки на груди."
 
-# dlc_fafwm/ch/kiara/fuck.rpy:1382
-translate russian kiara_fuck_date_cowgirl_45cc07d5:
-    kiara.say "Нет. Я не стану стонать ради этого. Переговоры — моя профессия, [hero.name], а ты ничего не выложил на стол."
-
 # dlc_fafwm/ch/kiara/fuck.rpy:1383
 translate russian kiara_fuck_date_cowgirl_cc3746e0:
     kiara.say "Истинно современный мужчина пустил бы в ход хотя бы пальцы. Давай, заканчивай."
@@ -22395,10 +22127,6 @@ translate russian kiara_fuck_date_missionary_31c30c01:
 # dlc_fafwm/ch/kiara/fuck.rpy:2119
 translate russian kiara_fuck_date_missionary_ec5d92b2:
     "Киара сжимает меня ногами и издаёт один долгий, отрепетированный стон."
-
-# dlc_fafwm/ch/kiara/fuck.rpy:2120
-translate russian kiara_fuck_date_missionary_d8a56a82:
-    kiara.say "Вот. Это было чудесно. А теперь заканчивай, в девять у меня звонок."
 
 # dlc_fafwm/ch/kiara/fuck.rpy:2121
 translate russian kiara_fuck_date_missionary_df0d78bb:
@@ -24200,10 +23928,6 @@ translate russian kiara_male_beach_date_event_01_82173166:
 translate russian kiara_male_beach_date_event_01_1d2174ee:
     "Отдавая всё, что во мне есть, одной огромной волной разрядки."
 
-# dlc_fafwm/ch/kiara/fuck.rpy:3004
-translate russian kiara_male_beach_date_event_01_2cb966b7:
-    "Похоже, эти ощущения захлёстывают её и мгновенно удваивают её собственный оргазм."
-
 # dlc_fafwm/ch/kiara/fuck.rpy:3005
 translate russian kiara_male_beach_date_event_01_f09fa01d:
     "Она выгибается и извивается подо мной, пока природа берёт своё."
@@ -24219,10 +23943,6 @@ translate russian kiara_male_beach_date_event_01_afe6c1ba:
 # dlc_fafwm/ch/kiara/fuck.rpy:3014
 translate russian kiara_male_beach_date_event_01_af8eee81:
     "Но и то, что я вышел из неё, производит свой поразительный эффект."
-
-# dlc_fafwm/ch/kiara/fuck.rpy:3016
-translate russian kiara_male_beach_date_event_01_1f2d154b:
-    "Похоже, эти ощущения захлёстывают Киару и мгновенно удваивают её собственный оргазм."
 
 # dlc_fafwm/ch/kiara/fuck.rpy:3017
 translate russian kiara_male_beach_date_event_01_f09fa01d_1:
@@ -24332,10 +24052,6 @@ translate russian kiara_male_beach_date_event_01_497cd5d6:
 translate russian kiara_male_beach_date_event_01_1d2174ee_1:
     "Отдавая всё, что во мне есть, одной огромной волной разрядки."
 
-# dlc_fafwm/ch/kiara/fuck.rpy:3072
-translate russian kiara_male_beach_date_event_01_2cb966b7_1:
-    "Похоже, эти ощущения захлёстывают её и мгновенно удваивают её собственный оргазм."
-
 # dlc_fafwm/ch/kiara/fuck.rpy:3073
 translate russian kiara_male_beach_date_event_01_f09fa01d_2:
     "Она выгибается и извивается подо мной, пока природа берёт своё."
@@ -24351,10 +24067,6 @@ translate russian kiara_male_beach_date_event_01_596e8e76:
 # dlc_fafwm/ch/kiara/fuck.rpy:3082
 translate russian kiara_male_beach_date_event_01_af8eee81_1:
     "Но и то, что я вышел из неё, производит свой поразительный эффект."
-
-# dlc_fafwm/ch/kiara/fuck.rpy:3084
-translate russian kiara_male_beach_date_event_01_1f2d154b_1:
-    "Похоже, эти ощущения захлёстывают Киару и мгновенно удваивают её собственный оргазм."
 
 # dlc_fafwm/ch/kiara/fuck.rpy:3085
 translate russian kiara_male_beach_date_event_01_f09fa01d_3:
@@ -25532,17 +25244,9 @@ translate russian kiara_slap_ass_happy_male_00cf3168:
 translate russian kiara_slap_ass_happy_male_df1fbf77:
     kiara.say "Только в ближайшее время будь со мной понежнее, [hero.name]. Я всё-таки ношу драгоценный груз."
 
-# dlc_fafwm/ch/kiara/reactions.rpy:150
-translate russian kiara_slap_ass_happy_male_8d9380c7:
-    kiara.say "Но не принимай моё терпение за разрешение, [hero.name]. Это тело я предлагаю сама, а брать его тебе не позволено."
-
 # dlc_fafwm/ch/kiara/reactions.rpy:152
 translate russian kiara_slap_ass_happy_male_e854bad5:
     kiara.say "По правде говоря, [hero.name], ты можешь делать со мной всё, что пожелаешь. Я даже надеялась на это."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:154
-translate russian kiara_slap_ass_happy_male_ff0f70cf:
-    kiara.say "По правде говоря, тебе я бы многое спустила с рук, [hero.name]. Ты сделал меня мягкой."
 
 # dlc_fafwm/ch/kiara/reactions.rpy:158
 translate russian kiara_slap_ass_angry_male_61e1fbfb:
@@ -25563,10 +25267,6 @@ translate russian kiara_slap_ass_angry_male_ebcac72c:
 # dlc_fafwm/ch/kiara/reactions.rpy:163
 translate russian kiara_slap_ass_angry_male_070792c9:
     kiara.say "А в моём нынешнем положении, [hero.name], я вспыхиваю ещё быстрее обычного. Считай, что тебя предупредили."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:165
-translate russian kiara_slap_ass_angry_male_1047556d:
-    kiara.say "Тебе стоит помнить, кто из нас держит поводок, [hero.name]. И это никогда не был ты."
 
 # dlc_fafwm/ch/kiara/reactions.rpy:167
 translate russian kiara_slap_ass_angry_male_40c7d006:
@@ -25940,10 +25640,6 @@ translate russian kiara_massage_accept_male_c6dea4a8:
 translate russian kiara_massage_accept_male_4b5b62f9:
     kiara.say "Хотя по праву это я должна заботиться о тебе, [hero.name], а не наоборот."
 
-# dlc_fafwm/ch/kiara/reactions.rpy:339
-translate russian kiara_massage_accept_male_12ac3b89:
-    kiara.say "Считай за честь, что тебе позволено прикоснуться ко мне, [hero.name]. Мало кто её удостаивается."
-
 # dlc_fafwm/ch/kiara/reactions.rpy:341
 translate russian kiara_massage_accept_male_935bbbdd:
     kiara.say "По правде говоря, я ухвачусь за любой повод почувствовать на себе твои руки, [hero.name]."
@@ -25996,18 +25692,6 @@ translate russian kiara_piercing_nipples_reaction_male_3ece3e4f:
 translate russian kiara_piercing_nipples_reaction_male_05c7f7e9:
     mike.say "Потрясающе! И чертовски сексуально!"
 
-# dlc_fafwm/ch/kiara/reactions.rpy:365
-translate russian kiara_piercing_nipples_reaction_male_8be96f3e:
-    kiara.say "Не то чтобы я сделала это ради твоего одобрения, [hero.name]. Я сделала это, потому что мне нравится, когда мной восхищаются."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:367
-translate russian kiara_piercing_nipples_reaction_male_ecd7e087:
-    kiara.say "Я сделала это для тебя, [hero.name]. Всё, что я теперь делаю с этим телом, я делаю, думая о тебе."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:369
-translate russian kiara_piercing_nipples_reaction_male_886d31c8:
-    kiara.say "Я рада, что тебе нравится, [hero.name]. Твой взгляд до сих пор заставляет моё сердце биться чаще."
-
 # dlc_fafwm/ch/kiara/reactions.rpy:371
 translate russian kiara_piercing_nipples_reaction_male_ab1811ec:
     kiara.say "Рада слышать, что ты одобряешь."
@@ -26027,18 +25711,6 @@ translate russian kiara_piercing_navel_reaction_male_20f7c0ae:
 # dlc_fafwm/ch/kiara/reactions.rpy:379
 translate russian kiara_piercing_navel_reaction_male_05c7f7e9:
     mike.say "Потрясающе! И чертовски сексуально!"
-
-# dlc_fafwm/ch/kiara/reactions.rpy:381
-translate russian kiara_piercing_navel_reaction_male_8be96f3e:
-    kiara.say "Не то чтобы я сделала это ради твоего одобрения, [hero.name]. Я сделала это, потому что мне нравится, когда мной восхищаются."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:383
-translate russian kiara_piercing_navel_reaction_male_ecd7e087:
-    kiara.say "Я сделала это для тебя, [hero.name]. Всё, что я теперь делаю с этим телом, я делаю, думая о тебе."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:385
-translate russian kiara_piercing_navel_reaction_male_886d31c8:
-    kiara.say "Я рада, что тебе нравится, [hero.name]. Твой взгляд до сих пор заставляет моё сердце биться чаще."
 
 # dlc_fafwm/ch/kiara/reactions.rpy:387
 translate russian kiara_piercing_navel_reaction_male_ab1811ec:
@@ -26060,18 +25732,6 @@ translate russian kiara_piercing_clit_reaction_male_29b2592a:
 translate russian kiara_piercing_clit_reaction_male_05c7f7e9:
     mike.say "Потрясающе! И чертовски сексуально!"
 
-# dlc_fafwm/ch/kiara/reactions.rpy:397
-translate russian kiara_piercing_clit_reaction_male_8be96f3e:
-    kiara.say "Не то чтобы я сделала это ради твоего одобрения, [hero.name]. Я сделала это, потому что мне нравится, когда мной восхищаются."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:399
-translate russian kiara_piercing_clit_reaction_male_ecd7e087:
-    kiara.say "Я сделала это для тебя, [hero.name]. Всё, что я теперь делаю с этим телом, я делаю, думая о тебе."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:401
-translate russian kiara_piercing_clit_reaction_male_886d31c8:
-    kiara.say "Я рада, что тебе нравится, [hero.name]. Твой взгляд до сих пор заставляет моё сердце биться чаще."
-
 # dlc_fafwm/ch/kiara/reactions.rpy:403
 translate russian kiara_piercing_clit_reaction_male_ab1811ec:
     kiara.say "Рада слышать, что ты одобряешь."
@@ -26091,18 +25751,6 @@ translate russian kiara_piercing_ears_reaction_male_8dd43dbb:
 # dlc_fafwm/ch/kiara/reactions.rpy:411
 translate russian kiara_piercing_ears_reaction_male_05c7f7e9:
     mike.say "Потрясающе! И чертовски сексуально!"
-
-# dlc_fafwm/ch/kiara/reactions.rpy:413
-translate russian kiara_piercing_ears_reaction_male_8be96f3e:
-    kiara.say "Не то чтобы я сделала это ради твоего одобрения, [hero.name]. Я сделала это, потому что мне нравится, когда мной восхищаются."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:415
-translate russian kiara_piercing_ears_reaction_male_ecd7e087:
-    kiara.say "Я сделала это для тебя, [hero.name]. Всё, что я теперь делаю с этим телом, я делаю, думая о тебе."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:417
-translate russian kiara_piercing_ears_reaction_male_886d31c8:
-    kiara.say "Я рада, что тебе нравится, [hero.name]. Твой взгляд до сих пор заставляет моё сердце биться чаще."
 
 # dlc_fafwm/ch/kiara/reactions.rpy:419
 translate russian kiara_piercing_ears_reaction_male_ab1811ec:
@@ -26124,18 +25772,6 @@ translate russian kiara_piercing_head_reaction_male_4f06adc4:
 translate russian kiara_piercing_head_reaction_male_05c7f7e9:
     mike.say "Потрясающе! И чертовски сексуально!"
 
-# dlc_fafwm/ch/kiara/reactions.rpy:429
-translate russian kiara_piercing_head_reaction_male_8be96f3e:
-    kiara.say "Не то чтобы я сделала это ради твоего одобрения, [hero.name]. Я сделала это, потому что мне нравится, когда мной восхищаются."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:431
-translate russian kiara_piercing_head_reaction_male_ecd7e087:
-    kiara.say "Я сделала это для тебя, [hero.name]. Всё, что я теперь делаю с этим телом, я делаю, думая о тебе."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:433
-translate russian kiara_piercing_head_reaction_male_886d31c8:
-    kiara.say "Я рада, что тебе нравится, [hero.name]. Твой взгляд до сих пор заставляет моё сердце биться чаще."
-
 # dlc_fafwm/ch/kiara/reactions.rpy:435
 translate russian kiara_piercing_head_reaction_male_ab1811ec:
     kiara.say "Рада слышать, что ты одобряешь."
@@ -26155,18 +25791,6 @@ translate russian kiara_piercing_nose_reaction_male_c7da3a67:
 # dlc_fafwm/ch/kiara/reactions.rpy:443
 translate russian kiara_piercing_nose_reaction_male_05c7f7e9:
     mike.say "Потрясающе! И чертовски сексуально!"
-
-# dlc_fafwm/ch/kiara/reactions.rpy:445
-translate russian kiara_piercing_nose_reaction_male_8be96f3e:
-    kiara.say "Не то чтобы я сделала это ради твоего одобрения, [hero.name]. Я сделала это, потому что мне нравится, когда мной восхищаются."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:447
-translate russian kiara_piercing_nose_reaction_male_ecd7e087:
-    kiara.say "Я сделала это для тебя, [hero.name]. Всё, что я теперь делаю с этим телом, я делаю, думая о тебе."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:449
-translate russian kiara_piercing_nose_reaction_male_886d31c8:
-    kiara.say "Я рада, что тебе нравится, [hero.name]. Твой взгляд до сих пор заставляет моё сердце биться чаще."
 
 # dlc_fafwm/ch/kiara/reactions.rpy:451
 translate russian kiara_piercing_nose_reaction_male_ab1811ec:
@@ -26312,25 +25936,9 @@ translate russian kiara_life_fitness_male_ef68c6c7:
 translate russian kiara_life_fitness_male_1068fbeb:
     kiara.say "Ты работал над своим телом, и это заметно. Мне нравятся мужчины, которые могут отнести меня в постель, если я попрошу."
 
-# dlc_fafwm/ch/kiara/reactions.rpy:529
-translate russian kiara_life_flush_male_5a2d1685:
-    kiara.say "Сегодня ты держишься иначе, [hero.name]. Деньги так действуют на мужчину."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:530
-translate russian kiara_life_flush_male_70b2ed90:
-    kiara.say "Хорошо. Тебе это идёт. Теперь посмотрим, умеешь ли ты тратить их на женщину."
-
 # dlc_fafwm/ch/kiara/reactions.rpy:537
 translate russian kiara_life_broke_male_0073d230:
     kiara.say "Снова пустые карманы, [hero.name]?"
-
-# dlc_fafwm/ch/kiara/reactions.rpy:539
-translate russian kiara_life_broke_male_15d4f31f:
-    kiara.say "Моё время стоит денег, а сейчас ты можешь позволить себе совсем немного."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:547
-translate russian kiara_stink_male_fb3ef359:
-    kiara.say "[hero.name]. Остановись, прошу тебя. Ни шагу ближе."
 
 # dlc_fafwm/ch/kiara/reactions.rpy:548
 translate russian kiara_stink_male_91a36430:
@@ -26348,10 +25956,6 @@ translate russian kiara_act_refuse_male_8a5ee9a6:
 translate russian kiara_act_refuse_male_61e5a383:
     kiara.say "Мы с тобой ещё не созрели до такого. Пока нет."
 
-# dlc_fafwm/ch/kiara/reactions.rpy:559
-translate russian kiara_act_refuse_male_b06ce1b1:
-    kiara.say "За такое ты пока ничего не предложил взамен. Выбирай снова."
-
 # dlc_fafwm/ch/kiara/reactions.rpy:565
 translate russian kiara_act_refuse_hard_male_8b7ecd8e:
     kiara.say "Не могу поверить, что ты вообще предлагаешь такое, [hero.name]."
@@ -26367,14 +25971,6 @@ translate russian kiara_act_refuse_hard_male_9fcb1534:
 # dlc_fafwm/ch/kiara/reactions.rpy:568
 translate russian kiara_act_refuse_hard_male_5e8b2345:
     kiara.say "На одну ночь достаточно."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:572
-translate russian kiara_movie_disliked_reaction_male_3a9edc11:
-    kiara.say "Это была пустая трата моего времени, [hero.name]."
-
-# dlc_fafwm/ch/kiara/reactions.rpy:573
-translate russian kiara_movie_disliked_reaction_male_fdd7ebe4:
-    kiara.say "А моё время недёшево."
 
 # dlc_fafwm/ch/kiara/reactions.rpy:577
 translate russian kiara_movie_indifferent_reaction_male_b4767400:
@@ -26407,26 +26003,6 @@ translate russian kiara_talk_love_male_e487ddf7:
 # dlc_fafwm/ch/kiara/talk.rpy:6
 translate russian kiara_talk_love_male_8040d7e0:
     kiara.say "Будто говорить о любви — какое-то табу."
-
-# dlc_fafwm/ch/kiara/talk.rpy:8
-translate russian kiara_talk_love_male_61b0ee10:
-    kiara.say "А теперь я ношу под сердцем доказательство этого, [hero.name]. У нас говорят, что ребёнок — это любовь, которую можно подержать в руках."
-
-# dlc_fafwm/ch/kiara/talk.rpy:11
-translate russian kiara_talk_love_male_08bf6f0a:
-    kiara.say "Не путай мою открытость с мягкостью, [hero.name]. Я сама решаю, кого подпустить ближе, а ты этого пока не заслужил."
-
-# dlc_fafwm/ch/kiara/talk.rpy:13
-translate russian kiara_talk_love_male_0825b10c:
-    kiara.say "Хотя с тобой, [hero.name], я лучше послушаю, чем стану поучать. Скажи, что мне об этом думать."
-
-# dlc_fafwm/ch/kiara/talk.rpy:15
-translate russian kiara_talk_love_male_47118985:
-    kiara.say "С тобой я перестала это охранять, [hero.name]. Для такой женщины, как я, это немало."
-
-# dlc_fafwm/ch/kiara/talk.rpy:17
-translate russian kiara_talk_love_male_73cdae58:
-    kiara.say "Но эту дверь я открываю не каждому, [hero.name]. Доверие, как и всё остальное, нужно заслужить."
 
 # dlc_fafwm/ch/kiara/talk.rpy:21
 translate russian kiara_talk_love_male_09562836:
@@ -26476,25 +26052,13 @@ translate russian kiara_talk_sex_male_095c3909:
 translate russian kiara_talk_sex_male_4423732f:
     kiara.say "Поэтому я считаю, что о нём нужно говорить больше. Ты согласен?"
 
-# dlc_fafwm/ch/kiara/talk.rpy:46
-translate russian kiara_talk_sex_male_b6ea12d3:
-    kiara.say "И он создал вот это, [hero.name]. Нет ничего естественнее и ничто не связывает крепче, чем то, что сейчас растёт во мне."
-
 # dlc_fafwm/ch/kiara/talk.rpy:49
 translate russian kiara_talk_sex_male_4613df15:
     kiara.say "Так что не робей со мной, [hero.name]. Когда я захочу от тебя чего-то, ты это поймёшь и дашь мне это."
 
-# dlc_fafwm/ch/kiara/talk.rpy:51
-translate russian kiara_talk_sex_male_d6851681:
-    kiara.say "Познавай это на мне, как пожелаешь, [hero.name]. Теперь моё тело подчиняется тебе, а не наоборот."
-
 # dlc_fafwm/ch/kiara/talk.rpy:53
 translate russian kiara_talk_sex_male_4afb17a5:
     kiara.say "С тобой я наконец могу говорить об этом без маски, [hero.name]. Ты знаешь, как редко со мной такое бывает?"
-
-# dlc_fafwm/ch/kiara/talk.rpy:55
-translate russian kiara_talk_sex_male_09776e90:
-    kiara.say "Но слова ничего не стоят, [hero.name]. Мне не хватает терпения на мужчину, который изучает меню, но так и не садится за стол."
 
 # dlc_fafwm/ch/kiara/talk.rpy:59
 translate russian kiara_talk_sex_male_21a55229:
@@ -26543,26 +26107,6 @@ translate russian kiara_talk_politics_male_092ebab8:
 # dlc_fafwm/ch/kiara/talk.rpy:82
 translate russian kiara_talk_politics_male_37b8db6c:
     kiara.say "Что ж, я их совершенно не различаю!"
-
-# dlc_fafwm/ch/kiara/talk.rpy:84
-translate russian kiara_talk_politics_male_5004d694:
-    kiara.say "В последнее время я думаю не столько о них, сколько о мире, в котором родится мой ребёнок, [hero.name]. Приоритеты меняются, нет?"
-
-# dlc_fafwm/ch/kiara/talk.rpy:87
-translate russian kiara_talk_politics_male_2eff097f:
-    kiara.say "Они марионетки, [hero.name]. Я предпочитаю быть рукой, которая ими управляет. Помни, с кем из нас ты говоришь."
-
-# dlc_fafwm/ch/kiara/talk.rpy:89
-translate russian kiara_talk_politics_male_c9793a01:
-    kiara.say "Скажи, за кого из них мне болеть душой, [hero.name], и я буду. Твоё суждение я с радостью возьму взаймы."
-
-# dlc_fafwm/ch/kiara/talk.rpy:91
-translate russian kiara_talk_politics_male_6174be10:
-    kiara.say "Это я говорю только тебе, [hero.name]. В моей стране женщина, которая так свободно рассуждает о власти, учится следить за тем, кто её слышит."
-
-# dlc_fafwm/ch/kiara/talk.rpy:93
-translate russian kiara_talk_politics_male_e988dce7:
-    kiara.say "Не то чтобы меня это тревожило, [hero.name]. Я заметила, что те, кто на самом деле всем заправляет, редко стоят за трибуной."
 
 # dlc_fafwm/ch/kiara/talk.rpy:97
 translate russian kiara_talk_politics_male_ee074899:
@@ -26620,14 +26164,6 @@ translate russian kiara_talk_food_male_485c0009:
 translate russian kiara_talk_food_male_54ad99a1:
     kiara.say "Ты будешь есть то, что я перед тобой поставлю, [hero.name], и скажешь мне за это спасибо. Для неблагодарных я не готовлю."
 
-# dlc_fafwm/ch/kiara/talk.rpy:127
-translate russian kiara_talk_food_male_d901e17d:
-    kiara.say "Я бы готовила тебе каждый вечер, если бы ты попросил, [hero.name]. Для меня это была бы честь, не меньше."
-
-# dlc_fafwm/ch/kiara/talk.rpy:129
-translate russian kiara_talk_food_male_2e6fb56a:
-    kiara.say "Ты один из немногих, для кого я готовлю своими руками, [hero.name]. У нас так признаются в любви."
-
 # dlc_fafwm/ch/kiara/talk.rpy:131
 translate russian kiara_talk_food_male_b8a574b6:
     kiara.say "Кафе — это бизнес, [hero.name], и никаких сантиментов. Но свою кухню я держу не просто так."
@@ -26684,21 +26220,9 @@ translate russian kiara_talk_travels_male_0c4dfe67:
 translate russian kiara_talk_travels_male_efa754a5:
     kiara.say "Хотя с путешествиями мне теперь придётся повременить, [hero.name]. Скоро появится малыш, которому ещё рано летать."
 
-# dlc_fafwm/ch/kiara/talk.rpy:163
-translate russian kiara_talk_travels_male_99410b80:
-    kiara.say "Я пересекала такие границы, которые большинство мужчин не осмелились бы пересечь, [hero.name]. Не поучай меня насчёт мира. Слушай и учись у меня."
-
 # dlc_fafwm/ch/kiara/talk.rpy:165
 translate russian kiara_talk_travels_male_abc37531:
     kiara.say "Я пойду за тобой куда угодно, [hero.name]. Назови место, и я соберу вещи."
-
-# dlc_fafwm/ch/kiara/talk.rpy:167
-translate russian kiara_talk_travels_male_32bd1600:
-    kiara.say "Самое странное, чему меня научили все мои странствия, [hero.name], — что дом оказался человеком."
-
-# dlc_fafwm/ch/kiara/talk.rpy:169
-translate russian kiara_talk_travels_male_b7854895:
-    kiara.say "Я видела в этом мире больше, чем готова рассказать, [hero.name]. Легче всего путешествует женщина, которая никому не доверяет."
 
 # dlc_fafwm/ch/kiara/talk.rpy:173
 translate russian kiara_talk_travels_male_e0bd05d8:
@@ -26752,17 +26276,9 @@ translate russian kiara_talk_tv_male_69e15c8c:
 translate russian kiara_talk_tv_male_c08b3664:
     kiara.say "Моё время уходит на управление тем, о чём большинство мужчин только мечтает, [hero.name]. Я не растрачиваю его на экраны, и тебе не советую."
 
-# dlc_fafwm/ch/kiara/talk.rpy:203
-translate russian kiara_talk_tv_male_ae82bb04:
-    kiara.say "Выбери, что мне смотреть, [hero.name], и я с радостью посмотрю. У меня нет предпочтений, которые ты не мог бы отменить."
-
 # dlc_fafwm/ch/kiara/talk.rpy:205
 translate russian kiara_talk_tv_male_f196e3b0:
     kiara.say "Хотя я с удовольствием потратила бы вечер на какую-нибудь глупость, [hero.name], если бы ты тратил его рядом со мной."
-
-# dlc_fafwm/ch/kiara/talk.rpy:207
-translate russian kiara_talk_tv_male_da3a397f:
-    kiara.say "Моё время стоит денег, [hero.name]. Я не трачу его попусту на кого попало."
 
 # dlc_fafwm/ch/kiara/talk.rpy:211
 translate russian kiara_talk_tv_male_12174e0d:
@@ -26816,10 +26332,6 @@ translate russian kiara_talk_sports_male_ffbb29e7:
 translate russian kiara_talk_sports_male_8793972b:
     kiara.say "Хотя, признаюсь, теперь я по-новому ценю хорошую форму, [hero.name]. После этого я захочу поскорее вернуть свою фигуру."
 
-# dlc_fafwm/ch/kiara/talk.rpy:239
-translate russian kiara_talk_sports_male_1fab6263:
-    kiara.say "У меня нет времени на взрослых мужчин, гоняющихся за мячом, [hero.name]. Свою силу я доказываю в зале заседаний."
-
 # dlc_fafwm/ch/kiara/talk.rpy:241
 translate russian kiara_talk_sports_male_92f6ba42:
     kiara.say "Если тебе нравятся твои игры, [hero.name], я научусь их любить. Объясни мне правила, и я буду им следовать."
@@ -26827,10 +26339,6 @@ translate russian kiara_talk_sports_male_92f6ba42:
 # dlc_fafwm/ch/kiara/talk.rpy:243
 translate russian kiara_talk_sports_male_3beaa4d7:
     kiara.say "Ты, наверное, смог бы заставить меня полюбить даже самый скучный матч, [hero.name]. Вот как ты на меня действуешь."
-
-# dlc_fafwm/ch/kiara/talk.rpy:245
-translate russian kiara_talk_sports_male_ba3877db:
-    kiara.say "В моём мире, [hero.name], важна только игра всерьёз, до конца. Всё остальное — пустое развлечение."
 
 # dlc_fafwm/ch/kiara/talk.rpy:249
 translate russian kiara_talk_sports_male_d70bca1f:
@@ -26884,10 +26392,6 @@ translate russian kiara_talk_fashion_male_ba0448e2:
 translate russian kiara_talk_fashion_male_bb5d5ade:
     kiara.say "И в этом секрет: как оставаться в моде, что бы ни было модно сейчас."
 
-# dlc_fafwm/ch/kiara/talk.rpy:275
-translate russian kiara_talk_fashion_male_96815cac:
-    kiara.say "Хотя пока мой гардероб вынужден приспосабливаться, [hero.name]. Даже элегантности приходится подстраиваться под растущий живот."
-
 # dlc_fafwm/ch/kiara/talk.rpy:278
 translate russian kiara_talk_fashion_male_f3807568:
     kiara.say "Я одеваюсь так, чтобы комната помнила, кто в ней хозяйка, [hero.name]. А тебе стоило бы одеваться так, чтобы заслужить место рядом со мной."
@@ -26899,10 +26403,6 @@ translate russian kiara_talk_fashion_male_04dca7b0:
 # dlc_fafwm/ch/kiara/talk.rpy:282
 translate russian kiara_talk_fashion_male_2a09e6e9:
     kiara.say "Я всегда одевалась для себя, [hero.name]. Но в последнее время замечаю, что немножко одеваюсь и для тебя."
-
-# dlc_fafwm/ch/kiara/talk.rpy:284
-translate russian kiara_talk_fashion_male_5f7ca90c:
-    kiara.say "Стиль — это доспехи, [hero.name]. Мои ещё никому не позволили увидеть больше, чем я сама решу показать."
 
 # dlc_fafwm/ch/kiara/talk.rpy:288
 translate russian kiara_talk_fashion_male_4f6c9a48:
@@ -26960,18 +26460,6 @@ translate russian kiara_talk_books_male_07ef42c1:
 translate russian kiara_talk_books_male_1157a542:
     kiara.say "Мои вкусы далеко превосходят вкусы большинства мужчин, [hero.name]. Поспевай за мной или имей достоинство признать, что не можешь."
 
-# dlc_fafwm/ch/kiara/talk.rpy:318
-translate russian kiara_talk_books_male_33035808:
-    kiara.say "Я прочитала бы всё, что ты вложишь мне в руки, [hero.name]. Твоя рекомендация для меня — уже приказ."
-
-# dlc_fafwm/ch/kiara/talk.rpy:320
-translate russian kiara_talk_books_male_a1e780f2:
-    kiara.say "Тебе я бы её одолжила, [hero.name], и больше никому не доверила бы её вернуть. Маленькие признания для такой женщины, как я."
-
-# dlc_fafwm/ch/kiara/talk.rpy:322
-translate russian kiara_talk_books_male_e813d91e:
-    kiara.say "Я не одалживаю свои книги, [hero.name]. Люди небрежны с тем, что важнее всего."
-
 # dlc_fafwm/ch/kiara/talk.rpy:326
 translate russian kiara_talk_books_male_dc3f27d3:
     mike.say "Я бы с удовольствием узнал, как называется книга, Киара."
@@ -27028,17 +26516,9 @@ translate russian kiara_talk_people_male_c65a2671:
 translate russian kiara_talk_people_male_45482606:
     kiara.say "Я читаю людей за секунды, [hero.name], а тебя прочитала давным-давно. Не воображай, что теперь сможешь меня удивить."
 
-# dlc_fafwm/ch/kiara/talk.rpy:356
-translate russian kiara_talk_people_male_48e26abe:
-    kiara.say "Ты единственный мужчина, которого я перестала пытаться прочитать, [hero.name]. Я просто подчиняюсь, и этого довольно."
-
 # dlc_fafwm/ch/kiara/talk.rpy:359
 translate russian kiara_talk_people_male_8fefef0e:
     kiara.say "Ты оказался тем, кто не вписался в шаблон, [hero.name]. Поэтому я до сих пор с тобой разговариваю."
-
-# dlc_fafwm/ch/kiara/talk.rpy:361
-translate russian kiara_talk_people_male_3c21cc5d:
-    kiara.say "Каждому что-то нужно, [hero.name]. Моё ремесло — знать, что именно, прежде чем человек скажет хоть слово."
 
 # dlc_fafwm/ch/kiara/talk.rpy:365
 translate russian kiara_talk_people_male_e981608d:
@@ -27088,10 +26568,6 @@ translate russian kiara_talk_people_male_b6fe9eec:
 translate russian kiara_talk_people_male_cc3b6adc:
     kiara.say "Конечно. Я не слепая, [hero.name], и уж точно не лицемерка."
 
-# dlc_fafwm/ch/kiara/talk.rpy:387
-translate russian kiara_talk_people_male_11ba5bed:
-    kiara.say "Женщина с правильной походкой, с правильными губами... Я ценю её ровно так же, как красивого мужчину. Красота есть красота, нет?"
-
 # dlc_fafwm/ch/kiara/talk.rpy:390
 translate russian kiara_talk_people_male_c8050b01:
     mike.say "И всё же ни одна из этих девушек не кружит тебе голову так, как мужчина. Ведь правда?"
@@ -27120,10 +26596,6 @@ translate russian kiara_talk_computers_male_e4e0a3b7:
 translate russian kiara_talk_computers_male_3f200c62:
     kiara.say "Теперь я терплю их, только чтобы в три часа ночи читать о младенцах, [hero.name]. Никому ни слова."
 
-# dlc_fafwm/ch/kiara/talk.rpy:406
-translate russian kiara_talk_computers_male_0dafe316:
-    kiara.say "Я плачу умным молодым людям, чтобы они возились с этим за меня, [hero.name]. Власть — это знать, что поручить другим."
-
 # dlc_fafwm/ch/kiara/talk.rpy:408
 translate russian kiara_talk_computers_male_b4f3058d:
     kiara.say "Если в них разбираешься ты, [hero.name], то мне не нужно разбираться ни в чём. С радостью оставляю всё в твоих руках."
@@ -27131,10 +26603,6 @@ translate russian kiara_talk_computers_male_b4f3058d:
 # dlc_fafwm/ch/kiara/talk.rpy:410
 translate russian kiara_talk_computers_male_15303978:
     kiara.say "Ты терпелив со мной, когда дело касается их, [hero.name], а я мало кому позволяю хоть чему-то меня учить."
-
-# dlc_fafwm/ch/kiara/talk.rpy:412
-translate russian kiara_talk_computers_male_5d1fe990:
-    kiara.say "Я доверяю машинам примерно так же, как людям, [hero.name]. То есть не слишком."
 
 # dlc_fafwm/ch/kiara/talk.rpy:416
 translate russian kiara_talk_computers_male_2e54191f:
@@ -27172,25 +26640,13 @@ translate russian kiara_talk_music_male_4a86fb4a:
 translate russian kiara_talk_music_male_5e3135ea:
     kiara.say "Но откуда взяться новой классике? Где новый Боуи, Марли или Симон?"
 
-# dlc_fafwm/ch/kiara/talk.rpy:441
-translate russian kiara_talk_music_male_ddc5e036:
-    kiara.say "Я взяла привычку напевать своему животу, [hero.name]. Старые песни, что пела мне мать. Глупо, наверное."
-
 # dlc_fafwm/ch/kiara/talk.rpy:444
 translate russian kiara_talk_music_male_03c227ca:
     kiara.say "Мой вкус сложился задолго до того, как ты вырос, [hero.name]. Можешь слушать и учиться, если окажешься этого достоин."
 
-# dlc_fafwm/ch/kiara/talk.rpy:446
-translate russian kiara_talk_music_male_0ed1dc47:
-    kiara.say "Включи мне то, что нравится тебе, [hero.name], и это понравится мне. Теперь я доверяю твоему слуху."
-
 # dlc_fafwm/ch/kiara/talk.rpy:448
 translate russian kiara_talk_music_male_804d226a:
     kiara.say "Есть одна песня с моей родины, которую я никому не ставила, [hero.name]. Может быть, однажды я поставлю её тебе."
-
-# dlc_fafwm/ch/kiara/talk.rpy:450
-translate russian kiara_talk_music_male_f720497c:
-    kiara.say "Музыка — одна из немногих честных вещей, что остались, [hero.name]. В отличие от большинства людей, которых я встречаю."
 
 # dlc_fafwm/ch/kiara/talk.rpy:454
 translate russian kiara_talk_music_male_84805980:
@@ -27239,18 +26695,6 @@ translate russian kiara_talk_birthday_male_31ef32c7:
 # dlc_fafwm/ch/kiara/talk.rpy:484
 translate russian kiara_talk_birthday_male_751c289d:
     kiara.say "Не воображай, что подарок купит тебе снисхождение, [hero.name]. Хотя, признаюсь, он выбран удачно."
-
-# dlc_fafwm/ch/kiara/talk.rpy:486
-translate russian kiara_talk_birthday_male_d22879b8:
-    kiara.say "Подарок уже в том, что ты вообще вспомнил, [hero.name]. Это мне положено баловать тебя, а не наоборот."
-
-# dlc_fafwm/ch/kiara/talk.rpy:488
-translate russian kiara_talk_birthday_male_d10f9ee0:
-    kiara.say "Ты вспомнил, [hero.name]. У меня на родине говорят, что дату помнят только те, кто по-настоящему тебя любит."
-
-# dlc_fafwm/ch/kiara/talk.rpy:490
-translate russian kiara_talk_birthday_male_eecc9a52:
-    kiara.say "Мало кто знает эту дату, [hero.name]. И ещё меньше тех, кто утруждает себя её помнить. Ты меня удивил."
 
 # dlc_fafwm/ch/kiara/texts.rpy:13
 translate russian kiara_friendly_texts_17131481:
@@ -27352,14 +26796,6 @@ translate russian kiara_friendly_texts_29a9d781:
 translate russian kiara_friendly_texts_3ed811c1:
     kiara_nvl "Просто проверяю, цел ли ты и невредим, дорогой."
 
-# dlc_fafwm/ch/kiara/texts.rpy:47
-translate russian kiara_friendly_texts_af5a6e50:
-    kiara_nvl "До тебя у меня не было такой привычки: тревожиться об одном-единственном человеке."
-
-# dlc_fafwm/ch/kiara/texts.rpy:48
-translate russian kiara_friendly_texts_e943548f:
-    kiara_nvl "Ты сделал меня мягкой, [hero.name], и, как ни странно, я не против."
-
 # dlc_fafwm/ch/kiara/texts.rpy:50
 translate russian kiara_friendly_texts_fa8dec6e_1:
     kiara_nvl "Короткое сообщение, чтобы убедиться, что ты цел и невредим."
@@ -27412,10 +26848,6 @@ translate russian kiara_friendly_texts_706ce8ab:
 translate russian kiara_friendly_texts_f3ffa185_2:
     kiara_nvl "Когда я снова тебя увижу, [hero.name]?"
 
-# dlc_fafwm/ch/kiara/texts.rpy:68
-translate russian kiara_friendly_texts_cc3a0471:
-    kiara_nvl "Раньше я измеряла время сделками и сроками. Теперь я измеряю его тобой."
-
 # dlc_fafwm/ch/kiara/texts.rpy:69
 translate russian kiara_friendly_texts_b2f06372:
     kiara_nvl "Кажется, целая вечность прошла с тех пор, как ты был рядом. Будь добр, исправь это."
@@ -27448,10 +26880,6 @@ translate russian kiara_flirty_texts_70431abe:
 translate russian kiara_flirty_texts_bc24bd62:
     kiara_nvl "Как бы я хотела, чтобы ты был сейчас здесь, со мной, [hero.name]."
 
-# dlc_fafwm/ch/kiara/texts.rpy:88
-translate russian kiara_flirty_texts_e3763830:
-    kiara_nvl "Не то чтобы желать было в моих привычках. Я предпочитаю просто вызывать."
-
 # dlc_fafwm/ch/kiara/texts.rpy:89
 translate russian kiara_flirty_texts_5312376c:
     kiara_nvl "Так что считай, что тебя вызвали, и не заставляй меня тосковать."
@@ -27475,10 +26903,6 @@ translate russian kiara_flirty_texts_bc24bd62_1:
 # dlc_fafwm/ch/kiara/texts.rpy:96
 translate russian kiara_flirty_texts_54e73d08:
     kiara_nvl "Я желаю этого каждый день, а раньше ни ради кого такого не делала."
-
-# dlc_fafwm/ch/kiara/texts.rpy:97
-translate russian kiara_flirty_texts_d6282b50:
-    kiara_nvl "Приходи и будь рядом. Ты совершенно лишил меня самообладания."
 
 # dlc_fafwm/ch/kiara/texts.rpy:99
 translate russian kiara_flirty_texts_e1f33825_1:
@@ -27531,10 +26955,6 @@ translate russian kiara_flirty_texts_c19c1ed8:
 # dlc_fafwm/ch/kiara/texts.rpy:116
 translate russian kiara_flirty_texts_ab6e1421_2:
     kiara_nvl "Как ты сумел сделать со мной такое, [hero.name]?"
-
-# dlc_fafwm/ch/kiara/texts.rpy:117
-translate russian kiara_flirty_texts_e5423dbd:
-    kiara_nvl "Я выстроила всю свою жизнь так, чтобы никто не мог до меня добраться. А потом появился ты."
 
 # dlc_fafwm/ch/kiara/texts.rpy:118
 translate russian kiara_flirty_texts_ee2a9311:
@@ -27596,10 +27016,6 @@ translate russian kiara_flirty_texts_1e79b69d:
 translate russian kiara_flirty_texts_3eb51e62:
     kiara_nvl "Ни дел, ни империи, только ты и я за запертой дверью."
 
-# dlc_fafwm/ch/kiara/texts.rpy:139
-translate russian kiara_flirty_texts_df7f3657:
-    kiara_nvl "Такого уединения я не дарю больше никому на свете, [hero.name]."
-
 # dlc_fafwm/ch/kiara/texts.rpy:141
 translate russian kiara_flirty_texts_f8ee765b:
     kiara_nvl "Когда в следующий раз заглянешь в клуб, я освобожу VIP-комнату."
@@ -27627,10 +27043,6 @@ translate russian kiara_dirty_texts_bd8dc62f:
 # dlc_fafwm/ch/kiara/texts.rpy:157
 translate russian kiara_dirty_texts_88fdd588:
     kiara_nvl "Ты скоро придёшь ко мне, [hero.name]."
-
-# dlc_fafwm/ch/kiara/texts.rpy:158
-translate russian kiara_dirty_texts_ea80f12c:
-    kiara_nvl "Моя потребность в тебе стала сильной, а то, что мне нужно, я беру."
 
 # dlc_fafwm/ch/kiara/texts.rpy:159
 translate russian kiara_dirty_texts_06e0bbd0:
@@ -27700,21 +27112,9 @@ translate russian kiara_dirty_texts_628cbb3c:
 translate russian kiara_dirty_texts_3dd4f0c0:
     kiara_nvl "[hero.name], признаюсь, от одной мысли о тебе я совершенно теряю голову..."
 
-# dlc_fafwm/ch/kiara/texts.rpy:183
-translate russian kiara_dirty_texts_937daed1:
-    kiara_nvl "Тебе приятно знать, что у тебя есть надо мной такая власть?"
-
 # dlc_fafwm/ch/kiara/texts.rpy:184
 translate russian kiara_dirty_texts_aa708fc0:
     kiara_nvl "Я твоя, делай со мной что хочешь. Тебе нужно лишь прийти и взять меня."
-
-# dlc_fafwm/ch/kiara/texts.rpy:186
-translate russian kiara_dirty_texts_f6e2bef0:
-    kiara_nvl "[hero.name], от одной мысли о тебе я теряю голову и уже перестала этого стыдиться."
-
-# dlc_fafwm/ch/kiara/texts.rpy:187
-translate russian kiara_dirty_texts_fce783d3:
-    kiara_nvl "Ты единственный, кому когда-либо удавалось так пробить мою защиту."
 
 # dlc_fafwm/ch/kiara/texts.rpy:188
 translate russian kiara_dirty_texts_7ea5ecaa:
@@ -27964,10 +27364,6 @@ translate russian kiara_flirty_texts_male_f17b967c:
 translate russian kiara_flirty_texts_male_0c01853c:
     kiara_nvl "Теперь ты всегда в моих мыслях, [hero.name], и я перестала с этим бороться..."
 
-# dlc_fafwm/ch/kiara/texts.rpy:309
-translate russian kiara_flirty_texts_male_f2bc9cf3:
-    kiara_nvl "Неприступная женщина, сражённая одним мужчиной. Только не зазнавайся!"
-
 # dlc_fafwm/ch/kiara/texts.rpy:311
 translate russian kiara_flirty_texts_male_8f87deed:
     kiara_nvl "Признаюсь, ты тоже в моих мыслях, [hero.name]..."
@@ -28063,10 +27459,6 @@ translate russian kiara_dirty_texts_male_4955a8bf:
 # dlc_fafwm/ch/kiara/texts.rpy:366
 translate russian kiara_dirty_texts_male_748c2dce:
     kiara_nvl "Ты не знаешь, что твои слова со мной делают, [hero.name], и как редко такое бывает..."
-
-# dlc_fafwm/ch/kiara/texts.rpy:367
-translate russian kiara_dirty_texts_male_7f24de5e:
-    kiara_nvl "Ни один мужчина ещё не пробивался так глубоко сквозь мою защиту. Приходи, пока я не сказала чего-нибудь ещё нежнее."
 
 # dlc_fafwm/ch/kiara/texts.rpy:369
 translate russian kiara_dirty_texts_male_5588e3e3:

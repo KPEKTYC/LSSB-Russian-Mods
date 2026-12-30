@@ -3052,10 +3052,6 @@ translate russian criminal_harem_event_04_d98b8afc:
 translate russian criminal_harem_event_04_0ad36703:
     "Я смеюсь над собственной шуткой."
 
-# ch/harems_full/criminal/events.rpy:1153
-translate russian criminal_harem_event_04_a07524fc:
-    "Но вижу, что Камила и Лекси совсем не в восторге."
-
 # ch/harems_full/criminal/events.rpy:1157
 translate russian criminal_harem_event_04_217d229b:
     "Киваю и нарочито дружелюбно улыбаюсь, начиная объяснять."
@@ -3091,10 +3087,6 @@ translate russian criminal_harem_event_04_33314b1a_1:
 # ch/harems_full/criminal/events.rpy:1167
 translate russian criminal_harem_event_04_2f063bdd:
     mike.say "Некоторые вообще-то считают это деликатесом."
-
-# ch/harems_full/criminal/events.rpy:1168
-translate russian criminal_harem_event_04_813bb20a:
-    mike.say "Но понимаю, почему на слух не впечатляет."
 
 # ch/harems_full/criminal/events.rpy:1169
 translate russian criminal_harem_event_04_e0a87d99:
@@ -3320,10 +3312,6 @@ translate russian criminal_harem_event_04_304208e1_1:
 translate russian criminal_harem_event_04_3c706e7a_1:
     "Протягиваю руку и забираю тарелку."
 
-# ch/harems_full/criminal/events.rpy:1246
-translate russian criminal_harem_event_04_6d2663c5:
-    "Затем принимаюсь уничтожать остатки ужина Лекси."
-
 # ch/harems_full/criminal/events.rpy:1247
 translate russian criminal_harem_event_04_b2908914_1:
     "При этом замечаю, что она начинает краснеть."
@@ -3383,10 +3371,6 @@ translate russian criminal_harem_event_04_304208e1_2:
 # ch/harems_full/criminal/events.rpy:1267
 translate russian criminal_harem_event_04_9deeb8fa:
     "Протягиваю руки и забираю тарелки."
-
-# ch/harems_full/criminal/events.rpy:1268
-translate russian criminal_harem_event_04_c2f6a3bf:
-    "Затем принимаюсь уничтожать остатки ужина Камилы и Лекси."
 
 # ch/harems_full/criminal/events.rpy:1269
 translate russian criminal_harem_event_04_462a1715:
@@ -3863,10 +3847,6 @@ translate russian criminal_harem_event_04_b872be27:
 # ch/harems_full/criminal/events.rpy:1434
 translate russian criminal_harem_event_04_476aee4b:
     lexi.say "Какие же вы СКУЧНЫЕ!"
-
-# ch/harems_full/criminal/events.rpy:1435
-translate russian criminal_harem_event_04_99c70600:
-    "Я заказываю кофе, стараясь их не слушать."
 
 # ch/harems_full/criminal/events.rpy:1436
 translate russian criminal_harem_event_04_4ce57047:
@@ -6607,10 +6587,6 @@ translate russian camila_lexi_threesome_fuck_d3fbe4c3_1:
 # ch/harems_full/criminal/events.rpy:2530
 translate russian camila_lexi_threesome_fuck_b35a9de0_1:
     "И именно так и поступаю, наслаждаясь разрядкой."
-
-# ch/harems_full/criminal/events.rpy:2532
-translate russian camila_lexi_threesome_fuck_1ad4478c:
-    "Судя по звукам, которые издаёт Лекси, она тоже кончает."
 
 # ch/harems_full/criminal/events.rpy:2534
 translate russian camila_lexi_threesome_fuck_c99ca9ae_5:

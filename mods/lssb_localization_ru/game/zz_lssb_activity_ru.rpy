@@ -210,6 +210,9 @@ screen old_ui_helper(helper):
 
 screen actions(activities, helper=False):
     variant "lssb_activities_ru_26_8_0d"
+    $ action_objects = [action_object for action_object, _icon, _name in activities]
+    if not renpy.get_screen(["smartphone", "story_tracker", "smartphone_choice"]):
+        use action_keys(action_objects)
 
     if persistent.new_ui:
         if not renpy.get_screen(["smartphone", "story_tracker", "smartphone_choice"]):
@@ -227,7 +230,7 @@ screen actions(activities, helper=False):
                     vbox:
                         spacing 5
                         align (0.5, 0.5)
-                        for (action_object, action_icon, action_display_name) in activities[i*ceil(len(activities)/div):(i+1)*ceil(len(activities)/div)]:
+                        for i, (action_object, action_icon, action_display_name) in list(enumerate(activities))[i*ceil(len(activities)/div):(i+1)*ceil(len(activities)/div)]:
                             fixed:
                                 fit_first True
                                 imagebutton:
@@ -237,6 +240,8 @@ screen actions(activities, helper=False):
                                     tooltip action_object
                                     alt _lssb_ui_translate(action_display_name)
                                 use keep_at_it_button(action_object)
+                                if renpy.variant("pc") and persistent.keyboard_shortcuts_display:
+                                    use key_hint(KeyboardShortcuts.action_hint(action_objects, i))
 
     else:
         frame:
@@ -259,7 +264,7 @@ screen actions(activities, helper=False):
                     hbox:
                         xalign 0.5
                         spacing 5
-                        for (action_object, action_icon, action_display_name) in activities[i*ceil(len(activities)/div):(i+1)*ceil(len(activities)/div)]:
+                        for index, (action_object, action_icon, action_display_name) in list(enumerate(activities))[i*ceil(len(activities)/div):(i+1)*ceil(len(activities)/div)]:
                             fixed:
                                 fit_first True
                                 imagebutton:
@@ -271,6 +276,8 @@ screen actions(activities, helper=False):
                                     tooltip action_object
                                     alt _lssb_ui_translate(action_display_name)
                                 use keep_at_it_button(action_object)
+                                if renpy.variant("pc") and persistent.keyboard_shortcuts_display:
+                                    use key_hint(KeyboardShortcuts.action_hint(action_objects, index))
 
 screen notification_popup(notif, pos):
     variant "lssb_activities_ru_26_8_0d"

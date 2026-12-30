@@ -3208,10 +3208,6 @@ translate russian emma_halloween_sex_43c1e85c:
 translate russian emma_halloween_sex_57409fbc:
     "Не знаю, совпадение это или именно Эмма доводит меня до предела."
 
-# ch/emma/date.rpy:786
-translate russian emma_halloween_sex_5e44e145:
-    "Но в любом случае я чувствую, что вот-вот сорвусь!"
-
 # ch/emma/date.rpy:788
 translate russian emma_halloween_sex_f84748ec:
     "Последним толчком я вхожу в неё как можно глубже."

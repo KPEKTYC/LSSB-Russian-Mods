@@ -20,41 +20,13 @@ translate russian claire_greet_8ef7726d:
 translate russian claire_greet_a7757de3:
     claire.say "Добрый вечер, [hero.name]."
 
-# dlc_fafwm/ch/claire/base.rpy:34
-translate russian claire_greet_61b4d7c0:
-    claire.say "Ох, ты только посмотри на меня, [hero.name]: сияю, как фонарик, и хожу вперевалочку."
-
 # dlc_fafwm/ch/claire/base.rpy:35
 translate russian claire_greet_abf49979:
     claire.say "Мы с малышом оба так рады тебя видеть."
 
-# dlc_fafwm/ch/claire/base.rpy:39
-translate russian claire_greet_89487b95:
-    claire.say "Я живу ради того мгновения, когда ты входишь, господин."
-
-# dlc_fafwm/ch/claire/base.rpy:40
-translate russian claire_greet_6018a33f:
-    claire.say "Скажи, чем я могу порадовать тебя сегодня."
-
-# dlc_fafwm/ch/claire/base.rpy:44
-translate russian claire_greet_2b487ca3:
-    claire.say "Я вся твоя, [hero.name], что бы тебе от меня ни понадобилось."
-
-# dlc_fafwm/ch/claire/base.rpy:48
-translate russian claire_greet_f927d55c:
-    claire.say "У меня до сих пор сердце замирает каждый раз, когда я тебя вижу, [hero.name]."
-
-# dlc_fafwm/ch/claire/base.rpy:49
-translate russian claire_greet_20074d4e:
-    claire.say "Я и не знала, что могу чувствовать себя такой свободной."
-
 # dlc_fafwm/ch/claire/base.rpy:53
 translate russian claire_greet_5f21bbae:
     claire.say "Я рада тебя видеть, [hero.name]... хотя не стоит говорить это слишком громко."
-
-# dlc_fafwm/ch/claire/base.rpy:54
-translate russian claire_greet_18ab3633:
-    claire.say "Замужней женщине нужно быть осторожной с тем, кому она улыбается."
 
 # dlc_fafwm/ch/claire/base.rpy:62
 translate russian claire_greet_dialogues_male_c0c0594a:
@@ -123,22 +95,6 @@ translate russian claire_bye_640cdd78:
 # dlc_fafwm/ch/claire/base.rpy:108
 translate russian claire_bye_0c997b93:
     claire.say "Пойду оденусь."
-
-# dlc_fafwm/ch/claire/base.rpy:110
-translate russian claire_bye_65cac7d5:
-    claire.say "Пожелай нам удачи, [hero.name]. Этот малыш не даёт мне скучать, хотя ещё даже не родился."
-
-# dlc_fafwm/ch/claire/base.rpy:112
-translate russian claire_bye_193d7720:
-    claire.say "Я буду считать минуты, пока ты снова меня не позовёшь, господин."
-
-# dlc_fafwm/ch/claire/base.rpy:114
-translate russian claire_bye_3f2ad95e:
-    claire.say "Отпускай меня, только если ты уверен, [hero.name]. Я бы с куда большей радостью осталась и позаботилась о тебе."
-
-# dlc_fafwm/ch/claire/base.rpy:116
-translate russian claire_bye_45fa1c91:
-    claire.say "Мне так не хочется расставаться с тобой даже на час, [hero.name]. Найди меня поскорее."
 
 # dlc_fafwm/ch/claire/base.rpy:118
 translate russian claire_bye_c944eaec:
@@ -303,14 +259,6 @@ translate russian claire_kiss_d5186a0b:
 # dlc_fafwm/ch/claire/base.rpy:224
 translate russian claire_kiss_e01f7eb5:
     "Потому что каждый поцелуй почти такой же сильный и страстный, как самый первый."
-
-# dlc_fafwm/ch/claire/base.rpy:226
-translate russian claire_kiss_85fefe91:
-    claire.say "М-м-м... осторожнее, [hero.name], я ведь так и в обморок упаду, а мне теперь надо удерживать на ногах нас двоих."
-
-# dlc_fafwm/ch/claire/base.rpy:228
-translate russian claire_kiss_f09fd651:
-    claire.say "Целуй меня сколько хочешь, господин. Мои губы принадлежат тебе."
 
 # dlc_fafwm/ch/claire/base.rpy:230
 translate russian claire_kiss_82a31d60:
@@ -528,14 +476,6 @@ translate russian claire_propose_male_31a5585d:
 translate russian claire_propose_male_39d35fb5:
     claire.say "И у нашего малыша будут мама и папа, которые женаты. Ох, [hero.name]!"
 
-# dlc_fafwm/ch/claire/base.rpy:326
-translate russian claire_propose_male_10640ee5:
-    claire.say "Быть сразу и твоей женой, и твоей преданной девочкой... Я самая счастливая женщина на свете, господин."
-
-# dlc_fafwm/ch/claire/base.rpy:329
-translate russian claire_propose_male_f707e517:
-    claire.say "Я буду лучшей женой, о какой ты только мог мечтать, [hero.name]. Твоей, навсегда."
-
 # dlc_fafwm/ch/claire/base.rpy:332
 translate russian claire_propose_male_964a7d06:
     "Почти в тот же миг, как Клэр замечает кольцо, меня колет разочарование."
@@ -652,18 +592,6 @@ translate russian claire_ask_date_alone_male_0019a5a8:
 translate russian claire_ask_date_alone_male_a6b68e0c:
     claire.say "Свидание, в моём положении? Ох, [hero.name], какой ты милый. Да, давай."
 
-# dlc_fafwm/ch/claire/base.rpy:394
-translate russian claire_ask_date_alone_male_d13bd2ee:
-    claire.say "Если тебе это будет приятно, господин, то для меня нет ничего приятнее."
-
-# dlc_fafwm/ch/claire/base.rpy:396
-translate russian claire_ask_date_alone_male_813823c9:
-    claire.say "Куда захочешь, [hero.name]. Я просто счастлива быть твоей весь день."
-
-# dlc_fafwm/ch/claire/base.rpy:398
-translate russian claire_ask_date_alone_male_687302ea:
-    claire.say "С огромным удовольствием, [hero.name]. Только скажи когда, и я твоя."
-
 # dlc_fafwm/ch/claire/base.rpy:400
 translate russian claire_ask_date_alone_male_63f656ae:
     claire.say "Я... полагаю, хуже от этого не будет. Только где-нибудь в тихом месте, если ты не против."
@@ -687,18 +615,6 @@ translate russian claire_desire_0_male_07769fa7:
 # dlc_fafwm/ch/claire/chat.rpy:5
 translate russian claire_desire_0_male_7db19708:
     claire.say "Но не ты. Ты другой."
-
-# dlc_fafwm/ch/claire/chat.rpy:7
-translate russian claire_desire_0_male_492086ba:
-    claire.say "И после всего, что было, я наконец могу сказать это вслух. Ты действительно меня видишь, [hero.name]."
-
-# dlc_fafwm/ch/claire/chat.rpy:9
-translate russian claire_desire_0_male_36ceb4d4:
-    claire.say "Мне не стоило бы даже признаваться в таком. Я всё ещё чужая жена, а значит, это грех."
-
-# dlc_fafwm/ch/claire/chat.rpy:11
-translate russian claire_desire_0_male_310d6448:
-    claire.say "Так что, прошу, просто скажи, какой ты хочешь меня видеть. Мне хорошо, только когда я тебя радую."
 
 # dlc_fafwm/ch/claire/chat.rpy:14
 translate russian claire_desire_0_male_bc1c17dc:
@@ -775,18 +691,6 @@ translate russian claire_desire_1_male_4dd79b3f:
 # dlc_fafwm/ch/claire/chat.rpy:46
 translate russian claire_desire_1_male_ecfdf88d:
     claire.say "Которая всё ещё вполне ничего, и кое-кому из них она очень даже нравится!"
-
-# dlc_fafwm/ch/claire/chat.rpy:48
-translate russian claire_desire_1_male_5ec15c58:
-    claire.say "Ну, теперь-то никто не примет меня за молодую горячую мачеху, правда? Только не с нашим маленьким животиком."
-
-# dlc_fafwm/ch/claire/chat.rpy:50
-translate russian claire_desire_1_male_b90551a5:
-    claire.say "Хотя для меня важно только одно: принадлежать тебе, господин."
-
-# dlc_fafwm/ch/claire/chat.rpy:52
-translate russian claire_desire_1_male_3de3796d:
-    claire.say "Хотя для меня важно только одно: принадлежать тебе, [hero.name]."
 
 # dlc_fafwm/ch/claire/chat.rpy:55
 translate russian claire_desire_1_male_4c1f3b1a:
@@ -876,10 +780,6 @@ translate russian claire_desire_1_male_fe5df861:
 translate russian claire_desire_1_male_41e2dbed:
     claire.say "О! Я... боже мой. Разве можно такое спрашивать у дамы?"
 
-# dlc_fafwm/ch/claire/chat.rpy:85
-translate russian claire_desire_1_male_436ead9f:
-    claire.say "Но, если честно... Я ловила на себе взгляд симпатичной девушки и чувствовала, как у меня горят щёки. Раз или два. Даже признаваться в этом ужасно порочно."
-
 # dlc_fafwm/ch/claire/chat.rpy:88
 translate russian claire_desire_1_male_ad3edb04:
     mike.say "Но тебя же всегда интересовали только мужчины. Правда?"
@@ -887,10 +787,6 @@ translate russian claire_desire_1_male_ad3edb04:
 # dlc_fafwm/ch/claire/chat.rpy:89
 translate russian claire_desire_1_male_4221563d:
     claire.say "О да. Уж это я о себе знаю точно, [hero.name]."
-
-# dlc_fafwm/ch/claire/chat.rpy:90
-translate russian claire_desire_1_male_bd296f85:
-    claire.say "Я всегда жаждала именно мужского внимания. Женское никогда не кружило мне голову так же."
 
 # dlc_fafwm/ch/claire/chat.rpy:95
 translate russian claire_desire_2_male_92a3ffb9:
@@ -904,17 +800,9 @@ translate russian claire_desire_2_male_95b4f2be:
 translate russian claire_desire_2_male_e554a775:
     claire.say "Иногда мне кажется, что он видел во мне скорее прислугу, чем жену!"
 
-# dlc_fafwm/ch/claire/chat.rpy:99
-translate russian claire_desire_2_male_66f2f8ff:
-    claire.say "Но ты всё это изменил, [hero.name]. Благодаря тебе я поверила, что в браке можно чувствовать себя любимой и бесценной."
-
 # dlc_fafwm/ch/claire/chat.rpy:101
 translate russian claire_desire_2_male_42d5b71e:
     claire.say "Мне ужасно стыдно говорить такое, пока я ещё живу под его крышей. Хорошей женой меня это не делает, правда?"
-
-# dlc_fafwm/ch/claire/chat.rpy:103
-translate russian claire_desire_2_male_11f4ded5:
-    claire.say "А с тобой всё иначе. Служа тебе, я ни разу не почувствовала себя прислугой."
 
 # dlc_fafwm/ch/claire/chat.rpy:106
 translate russian claire_desire_2_male_962dde60:
@@ -1008,14 +896,6 @@ translate russian claire_desire_3_male_a56fd58b:
 translate russian claire_desire_3_male_eb678936:
     claire.say "Что если подвернётся шанс на что-то страстное и настоящее, то я ухвачусь за него, и к чёрту последствия!"
 
-# dlc_fafwm/ch/claire/chat.rpy:140
-translate russian claire_desire_3_male_69bb08d2:
-    claire.say "И посмотри, к чему это меня привело. Я ношу твоего ребёнка и счастлива так, как даже не мечтала."
-
-# dlc_fafwm/ch/claire/chat.rpy:142
-translate russian claire_desire_3_male_2a263610:
-    claire.say "И то страстное и настоящее, за что я ухватилась, — это ты, [hero.name]. Я хочу принадлежать тебе целиком."
-
 # dlc_fafwm/ch/claire/chat.rpy:145
 translate russian claire_desire_3_male_760718c3:
     mike.say "Полностью согласен, Клэр. Всё остальное было бы просто капитуляцией."
@@ -1107,18 +987,6 @@ translate russian claire_desire_4_male_45a24527:
 # dlc_fafwm/ch/claire/chat.rpy:177
 translate russian claire_desire_4_male_cf11cbe7:
     claire.say "А может, поищем что-нибудь здесь, что нам будет по карману вдвоём?"
-
-# dlc_fafwm/ch/claire/chat.rpy:179
-translate russian claire_desire_4_male_be7d88a9:
-    claire.say "Я не хочу провести без тебя больше ни одной ночи, [hero.name]. Хватит делать вид, что это не так."
-
-# dlc_fafwm/ch/claire/chat.rpy:181
-translate russian claire_desire_4_male_c0af143b:
-    claire.say "Ты только послушай меня, уже строю планы. А ведь я всё ещё замужем. У меня щёки горят."
-
-# dlc_fafwm/ch/claire/chat.rpy:183
-translate russian claire_desire_4_male_f4abcfd9:
-    claire.say "И скоро не только мне нужно будет, чтобы ты был рядом. Малышу тоже захочется, чтобы папа был поблизости."
 
 # dlc_fafwm/ch/claire/chat.rpy:186
 translate russian claire_desire_4_male_43fa8fa0:
@@ -1212,18 +1080,6 @@ translate russian claire_desire_5_male_ff5bc83b:
 translate russian claire_desire_5_male_be4fabb6:
     claire.say "Я хочу тебя, ты мне нужен, и я никогда не стану извиняться за то, что говорю это вслух!"
 
-# dlc_fafwm/ch/claire/chat.rpy:220
-translate russian claire_desire_5_male_b4605fff:
-    claire.say "Хватит прятаться и становиться незаметной. Любить тебя — самый смелый поступок в моей жизни."
-
-# dlc_fafwm/ch/claire/chat.rpy:222
-translate russian claire_desire_5_male_d741f04f:
-    claire.say "Меня до сих пор бросает в дрожь, когда я это говорю: хотеть мужчину, который мне не муж. Но я ничего не могу с собой поделать."
-
-# dlc_fafwm/ch/claire/chat.rpy:224
-translate russian claire_desire_5_male_f37130f5:
-    claire.say "И вот самое честное признание: я твоя, приказывай, [hero.name]."
-
 # dlc_fafwm/ch/claire/chat.rpy:227
 translate russian claire_desire_5_male_6f13e5ca:
     mike.say "Мы объявим об этом всему миру, Клэр..."
@@ -1315,14 +1171,6 @@ translate russian claire_love_0_male_3faa6004:
 # dlc_fafwm/ch/claire/chat.rpy:259
 translate russian claire_love_0_male_d6d8b84e:
     claire.say "Но очень скоро я поняла, что между нами было совсем не то, что я себе представляла."
-
-# dlc_fafwm/ch/claire/chat.rpy:261
-translate russian claire_love_0_male_b0724e05:
-    claire.say "Но ты показал мне, что это такое на самом деле, [hero.name]. Наконец-то я это понимаю."
-
-# dlc_fafwm/ch/claire/chat.rpy:263
-translate russian claire_love_0_male_819d8a97:
-    claire.say "И вот я, замужняя женщина, которая едва знает это слово, говорю о нём с тобой. Мне должно быть стыдно."
 
 # dlc_fafwm/ch/claire/chat.rpy:266
 translate russian claire_love_0_male_e0ed59c3:
@@ -1416,14 +1264,6 @@ translate russian claire_love_1_male_a1b4346a:
 translate russian claire_love_1_male_f65db625:
     claire.say "Так что твои звонки и сообщения были для меня как лучик света во тьме."
 
-# dlc_fafwm/ch/claire/chat.rpy:300
-translate russian claire_love_1_male_b5701fc9:
-    claire.say "А теперь ты дал мне больше, чем просто общение, [hero.name]. Ты дал мне семью, за которую можно держаться."
-
-# dlc_fafwm/ch/claire/chat.rpy:302
-translate russian claire_love_1_male_b964374a:
-    claire.say "Теперь ты для меня весь мир. Только скажи, что тебе нужно, и это твоё."
-
 # dlc_fafwm/ch/claire/chat.rpy:305
 translate russian claire_love_1_male_f134a46d:
     mike.say "Надеюсь, ты не думаешь, что я делал это из жалости или из чувства долга, Клэр?"
@@ -1515,18 +1355,6 @@ translate russian claire_love_2_male_31788b37:
 # dlc_fafwm/ch/claire/chat.rpy:337
 translate russian claire_love_2_male_09e947f8:
     claire.say "А может, осмелюсь сказать, даже чем-то большим?"
-
-# dlc_fafwm/ch/claire/chat.rpy:339
-translate russian claire_love_2_male_c93753e2:
-    claire.say "И я больше не боюсь этого слова. Чего-то большего я с тобой и хочу."
-
-# dlc_fafwm/ch/claire/chat.rpy:341
-translate russian claire_love_2_male_01ab6ac6:
-    claire.say "Ох, не стоит мне так дразнить. Замужняя женщина, а говорит такие вещи. Прости меня."
-
-# dlc_fafwm/ch/claire/chat.rpy:343
-translate russian claire_love_2_male_3443658b:
-    claire.say "Кем бы мы ни были друг другу, я знаю своё место, [hero.name]. Вот здесь, у твоих ног."
 
 # dlc_fafwm/ch/claire/chat.rpy:346
 translate russian claire_love_2_male_cdd11d11:
@@ -1624,10 +1452,6 @@ translate russian claire_love_3_male_1f22565a:
 translate russian claire_love_3_male_0c14508a:
     claire.say "А скоро появится малыш, который будет узнавать нас обоих. Разве от этого сердце не тает?"
 
-# dlc_fafwm/ch/claire/chat.rpy:382
-translate russian claire_love_3_male_6936385a:
-    claire.say "А настоящая я совсем не сложная, [hero.name]. Она просто хочет принадлежать тебе."
-
 # dlc_fafwm/ch/claire/chat.rpy:385
 translate russian claire_love_3_male_1549846b:
     mike.say "Мне всегда хотелось узнать, какая ты на самом деле, Клэр."
@@ -1720,21 +1544,9 @@ translate russian claire_love_4_male_3b83c7c1:
 translate russian claire_love_4_male_c905e2e9:
     claire.say "А ты... ну, ты был мне другом, жилеткой, в которую можно поплакаться. Ты был моей опорой!"
 
-# dlc_fafwm/ch/claire/chat.rpy:419
-translate russian claire_love_4_male_45733cef:
-    claire.say "И теперь, когда я наконец свободна от Гектора, я могу каждый день доказывать, как много ты для меня значишь."
-
-# dlc_fafwm/ch/claire/chat.rpy:421
-translate russian claire_love_4_male_5ee49370:
-    claire.say "Я так устала это скрывать, [hero.name]. Совсем скоро я буду каждый день доказывать, как много ты для меня значишь."
-
 # dlc_fafwm/ch/claire/chat.rpy:423
 translate russian claire_love_4_male_ef82a57c:
     claire.say "Как бы мне хотелось опираться на тебя открыто, а не вечно оглядываться, нет ли рядом Гектора."
-
-# dlc_fafwm/ch/claire/chat.rpy:425
-translate russian claire_love_4_male_9d818e42:
-    claire.say "Ты поддерживал меня во всём этом, а теперь ещё и станешь отцом."
 
 # dlc_fafwm/ch/claire/chat.rpy:428
 translate russian claire_love_4_male_8d9a5b2b:
@@ -1823,26 +1635,6 @@ translate russian claire_love_5_male_16df861a:
 # dlc_fafwm/ch/claire/chat.rpy:460
 translate russian claire_love_5_male_e37074f5:
     claire.say "И начну с того, что признаюсь вслух: я на все сто процентов в тебя влюблена!"
-
-# dlc_fafwm/ch/claire/chat.rpy:462
-translate russian claire_love_5_male_4e708970:
-    claire.say "Я никогда ещё не говорила этих слов так искренне. Я вся твоя, [hero.name]."
-
-# dlc_fafwm/ch/claire/chat.rpy:464
-translate russian claire_love_5_male_6b373822:
-    claire.say "Мне всё ещё немного страшно быть такой откровенной. Но лучше бояться с тобой, чем быть в безопасности без тебя."
-
-# dlc_fafwm/ch/claire/chat.rpy:466
-translate russian claire_love_5_male_1fc893b9:
-    claire.say "Вся я, телом и сердцем. Я твоя навсегда, господин."
-
-# dlc_fafwm/ch/claire/chat.rpy:468
-translate russian claire_love_5_male_a4b9d6bd:
-    claire.say "Вся я, телом и сердцем. Я твоя навсегда, [hero.name]."
-
-# dlc_fafwm/ch/claire/chat.rpy:470
-translate russian claire_love_5_male_ba460132:
-    claire.say "А теперь во мне растёт маленькая частичка этой любви. Как же мне так повезло?"
 
 # dlc_fafwm/ch/claire/chat.rpy:473
 translate russian claire_love_5_male_8b84af87:
@@ -2344,29 +2136,9 @@ translate russian claire_date_intro_valentine_male_eb35f8d7:
 translate russian claire_date_intro_valentine_male_176c5efc:
     claire.say "Ну что ты, [hero.name], не нужно меня благодарить..."
 
-# dlc_fafwm/ch/claire/date.rpy:12
-translate russian claire_date_intro_valentine_male_a0d412f5:
-    claire.say "Быть твоей валентинкой — величайший подарок, какой ты только мог мне сделать, господин."
-
-# dlc_fafwm/ch/claire/date.rpy:13
-translate russian claire_date_intro_valentine_male_07de296b:
-    claire.say "Я твоя сегодня и каждый день после него."
-
-# dlc_fafwm/ch/claire/date.rpy:15
-translate russian claire_date_intro_valentine_male_f1d4933b:
-    claire.say "Я всегда мечтала кому-то принадлежать так, как теперь принадлежу тебе."
-
-# dlc_fafwm/ch/claire/date.rpy:16
-translate russian claire_date_intro_valentine_male_f3e12694:
-    claire.say "Быть твоей валентинкой — это всё, чего я когда-либо по-настоящему хотела, [hero.name]."
-
 # dlc_fafwm/ch/claire/date.rpy:18
 translate russian claire_date_intro_valentine_male_168865ae:
     claire.say "Мне всегда было интересно, каково это — быть твоей валентинкой."
-
-# dlc_fafwm/ch/claire/date.rpy:19
-translate russian claire_date_intro_valentine_male_ca935e48:
-    claire.say "И теперь я знаю... такое чувство, что я свободна и наконец дома."
 
 # dlc_fafwm/ch/claire/date.rpy:21
 translate russian claire_date_intro_valentine_male_168865ae_1:
@@ -2524,10 +2296,6 @@ translate russian claire_date_intro_christmas_male_e99a0c7f:
 translate russian claire_date_intro_christmas_male_76c37020:
     "На этот раз она не оглядывается через плечо, проверяя, кто может на нас смотреть."
 
-# dlc_fafwm/ch/claire/date.rpy:89
-translate russian claire_date_intro_christmas_male_f4b77fb6:
-    claire.say "Мне уже всё равно, кто смотрит. Я лишь хочу, чтобы весь мир знал, что ты мой."
-
 # dlc_fafwm/ch/claire/date.rpy:91
 translate russian claire_date_intro_christmas_male_e9858a1c:
     mike.say "А я безумно горжусь, что меня видят с тобой, Клэр."
@@ -2559,10 +2327,6 @@ translate russian claire_date_intro_christmas_male_35ddd905:
 # dlc_fafwm/ch/claire/date.rpy:104
 translate russian claire_date_intro_christmas_male_d87e5067:
     claire.say "Просто... нам правда не стоит, понимаешь? Если до Гектора когда-нибудь дойдут слухи..."
-
-# dlc_fafwm/ch/claire/date.rpy:105
-translate russian claire_date_intro_christmas_male_5c92c16d:
-    claire.say "Но вот я стою здесь с тобой, и меня это почему-то совсем не тревожит."
 
 # dlc_fafwm/ch/claire/date.rpy:107
 translate russian claire_date_intro_christmas_male_76962b5b:
@@ -2696,10 +2460,6 @@ translate russian claire_date_intro_birthday_male_fb694ba5:
 translate russian claire_date_intro_birthday_male_ab6eaa17:
     claire.say "Честно говоря, это самый счастливый день рождения за столько лет, что и считать не хочется."
 
-# dlc_fafwm/ch/claire/date.rpy:160
-translate russian claire_date_intro_birthday_male_56d064e6:
-    claire.say "И всё потому, что я провожу его с тобой и наконец-то могу просто быть собой."
-
 # dlc_fafwm/ch/claire/date.rpy:162
 translate russian claire_date_intro_birthday_male_8d03df3b:
     claire.say "Не волнуйся, [hero.name], от меня это не ускользнуло!"
@@ -2811,10 +2571,6 @@ translate russian claire_date_eat_a_burger_b89b99c8:
 # dlc_fafwm/ch/claire/date.rpy:205
 translate russian claire_date_eat_a_burger_676fb84e:
     "Она ловит мой взгляд и смеётся, немного смущённо, но ничуть не виновато."
-
-# dlc_fafwm/ch/claire/date.rpy:206
-translate russian claire_date_eat_a_burger_c4b54437:
-    claire.say "Вини своего малыша, [hero.name]. Этот кроха вызывает у меня такую тягу к еде, что просто ужас!"
 
 # dlc_fafwm/ch/claire/date.rpy:207
 translate russian claire_date_eat_a_burger_6f23546e:
@@ -3144,10 +2900,6 @@ translate russian claire_date_play_arcade_lose_male_1e2d8349:
 translate russian claire_date_play_arcade_lose_male_e1da8dce:
     mike.say "Это что сейчас, чёрт возьми, было?"
 
-# dlc_fafwm/ch/claire/date.rpy:328
-translate russian claire_date_play_arcade_lose_male_7f0fd36e:
-    mike.say "Ты же вроде не играешь в видеоигры?!"
-
 # dlc_fafwm/ch/claire/date.rpy:329
 translate russian claire_date_play_arcade_lose_male_ec9cf956:
     claire.say "Я сказала, что они не по моей части, [hero.name]."
@@ -3327,14 +3079,6 @@ translate russian claire_date_amusement_park_male_c4613a63:
 # dlc_fafwm/ch/claire/date.rpy:402
 translate russian claire_date_amusement_park_male_745cece5:
     "Натянутая улыбка Клэр понемногу становится настоящей."
-
-# dlc_fafwm/ch/claire/date.rpy:403
-translate russian claire_date_amusement_park_male_f16bc154:
-    claire.say "Ты всегда знаешь, что сказать, [hero.name]."
-
-# dlc_fafwm/ch/claire/date.rpy:404
-translate russian claire_date_amusement_park_male_8e730951:
-    claire.say "Я и не думала, что когда-нибудь снова буду так счастлива."
 
 # dlc_fafwm/ch/claire/date.rpy:406
 translate russian claire_date_amusement_park_male_a9896c20_1:
@@ -3520,22 +3264,6 @@ translate russian claire_date_merry_go_round_male_fbdc1d53:
 translate russian claire_date_merry_go_round_male_7b8abb45:
     "Она откидывается назад и прижимается спиной к моей груди."
 
-# dlc_fafwm/ch/claire/date.rpy:466
-translate russian claire_date_merry_go_round_male_52f19322:
-    claire.say "М-м-м, да, господин... держи меня так крепко, как тебе хочется."
-
-# dlc_fafwm/ch/claire/date.rpy:467
-translate russian claire_date_merry_go_round_male_9443b80b:
-    claire.say "Нигде я не чувствую себя в такой безопасности, как в твоих объятиях."
-
-# dlc_fafwm/ch/claire/date.rpy:469
-translate russian claire_date_merry_go_round_male_b50ed937:
-    claire.say "Я не против... Обожаю, когда ты вот так берёшь всё в свои руки, [hero.name]."
-
-# dlc_fafwm/ch/claire/date.rpy:470
-translate russian claire_date_merry_go_round_male_6816b05f:
-    claire.say "Только скажи мне держаться крепче, и я послушаюсь."
-
 # dlc_fafwm/ch/claire/date.rpy:472
 translate russian claire_date_merry_go_round_male_29c89e9a:
     claire.say "Я не против, только держись крепче!"
@@ -3680,17 +3408,9 @@ translate russian claire_date_love_boat_male_c28fd8cd:
 translate russian claire_date_love_boat_male_68d75ee7:
     "И вскоре мы уже забираемся в лодку и уплываем в темноту тоннеля."
 
-# dlc_fafwm/ch/claire/date.rpy:523
-translate russian claire_date_love_boat_male_b27b3fbf:
-    claire.say "Теперь мы совсем одни, господин... Так скажи мне, что именно ты хочешь, чтобы я с тобой сделала."
-
 # dlc_fafwm/ch/claire/date.rpy:524
 translate russian claire_date_love_boat_male_d4fc67c4:
     "И в кромешной темноте она без малейших колебаний исполняет каждое моё приказание, сказанное шёпотом."
-
-# dlc_fafwm/ch/claire/date.rpy:526
-translate russian claire_date_love_boat_male_6094e209:
-    claire.say "Здесь только ты и я, [hero.name]... И я вся твоя, делай со мной что пожелаешь."
 
 # dlc_fafwm/ch/claire/date.rpy:527
 translate russian claire_date_love_boat_male_9ee43e85:
@@ -5776,14 +5496,6 @@ translate russian claire_birthday_sex_male_9249b926:
 translate russian claire_hottub_ceedd3d3:
     "Клэр залезает в воду совершенно голой и сама не может поверить, что решилась."
 
-# dlc_fafwm/ch/claire/date.rpy:1407
-translate russian claire_hottub_280c1177:
-    claire.say "Мне пятьдесят лет, а я сижу в саду без одежды."
-
-# dlc_fafwm/ch/claire/date.rpy:1408
-translate russian claire_hottub_f5855d70:
-    claire.say "Скажи мне такое год назад, я бы назвала тебя сумасшедшим, [hero.name]."
-
 # dlc_fafwm/ch/claire/date.rpy:1409
 translate russian claire_hottub_829ccf16:
     "Она смеётся над собой, и это чудесный звук, только слышу я его слишком редко."
@@ -5791,14 +5503,6 @@ translate russian claire_hottub_829ccf16:
 # dlc_fafwm/ch/claire/date.rpy:1410
 translate russian claire_hottub_ad08aebc:
     "Потом перестаёт смеяться, просто покачивается на воде и выглядит немного изумлённой всем этим."
-
-# dlc_fafwm/ch/claire/date.rpy:1411
-translate russian claire_hottub_c4915524:
-    claire.say "На меня так давно никто не смотрел. Ты знаешь об этом?"
-
-# dlc_fafwm/ch/claire/date.rpy:1412
-translate russian claire_hottub_365c8a77:
-    claire.say "А теперь вот я здесь, на меня смотрят, и мне впервые совсем не хочется прятаться."
 
 # dlc_fafwm/ch/claire/date.rpy:1413
 translate russian claire_hottub_af729938:
@@ -5816,25 +5520,9 @@ translate russian claire_hottub_74ef31a7:
 translate russian claire_hottub_2c1b137e:
     "Клэр опускается в воду и вздыхает так, будто сбросила с плеч что-то очень тяжёлое."
 
-# dlc_fafwm/ch/claire/date.rpy:1418
-translate russian claire_hottub_436664cb:
-    claire.say "О, это божественно."
-
-# dlc_fafwm/ch/claire/date.rpy:1419
-translate russian claire_hottub_5faec9d0:
-    claire.say "Честное слово, [hero.name], я сейчас расплачусь. Не дай мне расплакаться."
-
 # dlc_fafwm/ch/claire/date.rpy:1420
 translate russian claire_hottub_89cdad24:
     "Она пробирается вдоль бортика, пока не находит струю, и занимает её на весь вечер."
-
-# dlc_fafwm/ch/claire/date.rpy:1421
-translate russian claire_hottub_fab64c0b:
-    claire.say "Раньше я считала такие штуки ужасным баловством."
-
-# dlc_fafwm/ch/claire/date.rpy:1422
-translate russian claire_hottub_878ac264:
-    claire.say "А теперь решила, что заслужила всё баловство, какое только смогу получить."
 
 # dlc_fafwm/ch/claire/date.rpy:1423
 translate russian claire_hottub_7e751645:
@@ -5843,10 +5531,6 @@ translate russian claire_hottub_7e751645:
 # dlc_fafwm/ch/claire/date.rpy:1424
 translate russian claire_hottub_0b99a36c:
     "Спорить я и не думаю, о чём ей и сообщаю."
-
-# dlc_fafwm/ch/claire/date.rpy:1425
-translate russian claire_hottub_66de1c51:
-    claire.say "Хорошо. Это правильный ответ, и ты дал его очень быстро."
 
 # dlc_fafwm/ch/claire/date.rpy:1426
 translate russian claire_hottub_f2725e9b:
@@ -6276,18 +5960,6 @@ translate russian claire_halloween_sex_b78bd0e7:
 translate russian claire_halloween_sex_33fe7237:
     claire.say "Мне нужно кое в чём признаться, [hero.name]."
 
-# dlc_fafwm/ch/claire/date.rpy:1683
-translate russian claire_halloween_sex_887930a5:
-    claire.say "Я выбрала этот костюм не из-за сказки."
-
-# dlc_fafwm/ch/claire/date.rpy:1684
-translate russian claire_halloween_sex_c959142d:
-    claire.say "Я выбрала его, потому что под ним ничего нет. Совсем ничего."
-
-# dlc_fafwm/ch/claire/date.rpy:1685
-translate russian claire_halloween_sex_df861cf6:
-    claire.say "И с той минуты, как я застегнула молнию, всё думаю, как ты это обнаружишь."
-
 # dlc_fafwm/ch/claire/date.rpy:1687
 translate russian claire_halloween_sex_ed78ae9c:
     "Милая, набожная [claire.name], которая извиняется, если случайно заденет тебя в дверях."
@@ -6295,14 +5967,6 @@ translate russian claire_halloween_sex_ed78ae9c:
 # dlc_fafwm/ch/claire/date.rpy:1688
 translate russian claire_halloween_sex_b65f5208:
     "Весь вечер она расхаживала по моей вечеринке в одной тонкой лайкре и ждала этого."
-
-# dlc_fafwm/ch/claire/date.rpy:1691
-translate russian claire_halloween_sex_afbcd39c:
-    claire.say "Скажи, что мне делать, господин. Пожалуйста. Я так долго терпела."
-
-# dlc_fafwm/ch/claire/date.rpy:1693
-translate russian claire_halloween_sex_28281543:
-    claire.say "Покажи, чего ты хочешь, [hero.name]. Я сделаю что угодно, обещаю."
 
 # dlc_fafwm/ch/claire/date.rpy:1695
 translate russian claire_halloween_sex_b103be01:
@@ -6412,10 +6076,6 @@ translate russian claire_halloween_sex_cee423e7:
 translate russian claire_halloween_sex_d65dc902:
     claire.say "Ох... да. Да, хорошо."
 
-# dlc_fafwm/ch/claire/date.rpy:1742
-translate russian claire_halloween_sex_3b2db074:
-    claire.say "Какой командир! Мне нравится."
-
 # dlc_fafwm/ch/claire/date.rpy:1746
 translate russian claire_halloween_sex_816b0372:
     "Она встаёт на четвереньки на моей кровати, не снимая короны, чешуя переливается зелёным и золотым в свете лампы, а попка выставлена мне навстречу."
@@ -6476,14 +6136,6 @@ translate russian claire_halloween_sex_725f6f45:
 translate russian claire_halloween_sex_856dcb3e:
     "Её тяжёлый живот покачивается под ней, и я просовываю под него руку, чтобы бережно поддержать, даже когда беру её вот так."
 
-# dlc_fafwm/ch/claire/date.rpy:1783
-translate russian claire_halloween_sex_ea6d9fa6:
-    claire.say "Всё хорошо... ты нам не навредишь... мы оба твои..."
-
-# dlc_fafwm/ch/claire/date.rpy:1785
-translate russian claire_halloween_sex_2fb7fc1a:
-    claire.say "Да, господин... пользуйся мной... я такая послушная для тебя..."
-
 # dlc_fafwm/ch/claire/date.rpy:1787
 translate russian claire_halloween_sex_51f2739d:
     "Она совершенно тает и отдаётся мне без малейшего сопротивления."
@@ -6491,10 +6143,6 @@ translate russian claire_halloween_sex_51f2739d:
 # dlc_fafwm/ch/claire/date.rpy:1793
 translate russian claire_halloween_sex_a3ac38c2:
     "Без всякого предупреждения. Её руки подгибаются, и она утыкается лицом в подушку вместе с короной."
-
-# dlc_fafwm/ch/claire/date.rpy:1794
-translate russian claire_halloween_sex_d37bdf15:
-    claire.say "М-м-мф... [hero.name]... я пропала... совсем пропала..."
 
 # dlc_fafwm/ch/claire/date.rpy:1796
 translate russian claire_halloween_sex_5d646021:
@@ -6563,10 +6211,6 @@ translate russian claire_halloween_sex_848376ca:
 # dlc_fafwm/ch/claire/date.rpy:1855
 translate russian claire_halloween_sex_70e4892d:
     claire.say "Я больше никогда не смогу смотреть на этот костюм."
-
-# dlc_fafwm/ch/claire/date.rpy:1856
-translate russian claire_halloween_sex_cf3fb1a5:
-    claire.say "Буду надевать его каждый год."
 
 # dlc_fafwm/ch/claire/events.rpy:304
 translate russian claire_event_01_140830c1:
@@ -10492,14 +10136,6 @@ translate russian claire_event_05_14fd9537:
 translate russian claire_event_05_6e6130b7:
     "Но хотя бы сейчас поцелуя и объятий более чем достаточно."
 
-# dlc_fafwm/ch/claire/events.rpy:1805
-translate russian claire_event_05_99afd802:
-    claire.say "Мне больше не страшно, [hero.name]..."
-
-# dlc_fafwm/ch/claire/events.rpy:1806
-translate russian claire_event_05_77860def:
-    claire.say "Впервые за много лет я снова чувствую себя собой."
-
 # dlc_fafwm/ch/claire/events.rpy:1807
 translate russian claire_event_05_4032376b:
     "И голос у неё звучит так твёрдо, что я ей верю."
@@ -12220,26 +11856,6 @@ translate russian claire_event_08_d9716ed0:
 translate russian claire_event_08_4f562a48:
     "Я верю, что Клэр и так знает, что я чувствую и кому принадлежит моё сердце."
 
-# dlc_fafwm/ch/claire/events.rpy:2471
-translate russian claire_event_08_e32fc6a5:
-    claire.say "Что бы ни случилось дальше, [hero.name]... просто скажи, где мне стоять, и я там буду."
-
-# dlc_fafwm/ch/claire/events.rpy:2472
-translate russian claire_event_08_d5ae30ae:
-    claire.say "Мне спокойно, только когда я в твоём распоряжении."
-
-# dlc_fafwm/ch/claire/events.rpy:2475
-translate russian claire_event_08_d138636e:
-    claire.say "Мне ведь теперь не нужно быть сильной, правда?"
-
-# dlc_fafwm/ch/claire/events.rpy:2476
-translate russian claire_event_08_e5ca71fd:
-    claire.say "Я могу просто позволить тебе нести это и идти за тобой, куда бы ты ни повёл."
-
-# dlc_fafwm/ch/claire/events.rpy:2479
-translate russian claire_event_08_b0fee9a7:
-    claire.say "Это так странно, [hero.name]... хоть раз в жизни иметь того, на кого можно опереться."
-
 # dlc_fafwm/ch/claire/events.rpy:2480
 translate russian claire_event_08_600ca9ae:
     claire.say "Кажется, я могла бы привыкнуть к тому, что главный — ты."
@@ -12247,10 +11863,6 @@ translate russian claire_event_08_600ca9ae:
 # dlc_fafwm/ch/claire/events.rpy:2483
 translate russian claire_event_08_c2a587e7:
     claire.say "Что бы ни случилось дальше, мы встретим это вместе, [hero.name]..."
-
-# dlc_fafwm/ch/claire/events.rpy:2484
-translate russian claire_event_08_69a9da4d:
-    claire.say "Плечом к плечу, как и должно было быть всегда."
 
 # dlc_fafwm/ch/claire/events.rpy:2494
 translate russian claire_event_09_8940e467:
@@ -12960,29 +12572,9 @@ translate russian claire_male_ending_8abe0eee:
 translate russian claire_male_ending_996141d9:
     "Когда мы наконец отрываемся друг от друга, чтобы глотнуть воздуха, Клэр не отрывает лба от моего."
 
-# dlc_fafwm/ch/claire/events.rpy:2752
-translate russian claire_male_ending_152944e5:
-    claire.say "Теперь я твоя во всех смыслах, [hero.name]..."
-
-# dlc_fafwm/ch/claire/events.rpy:2753
-translate russian claire_male_ending_f151a280:
-    claire.say "Жена — и гораздо больше. Твоя, навсегда."
-
-# dlc_fafwm/ch/claire/events.rpy:2755
-translate russian claire_male_ending_f46df58d:
-    claire.say "Теперь я могу принадлежать тебе, [hero.name]..."
-
-# dlc_fafwm/ch/claire/events.rpy:2756
-translate russian claire_male_ending_8c0ec666:
-    claire.say "И ничего на всём белом свете я никогда не хотела сильнее."
-
 # dlc_fafwm/ch/claire/events.rpy:2758
 translate russian claire_male_ending_1206fad1:
     claire.say "Не могу поверить, что это теперь и правда моя жизнь, [hero.name]..."
-
-# dlc_fafwm/ch/claire/events.rpy:2759
-translate russian claire_male_ending_28297bcc:
-    claire.say "Мой муж. Мой, и больше ничей."
 
 # dlc_fafwm/ch/claire/events.rpy:2762
 translate russian claire_male_ending_5c0f39c2:
@@ -13283,14 +12875,6 @@ translate russian claire_male_ending_c7086352:
 # dlc_fafwm/ch/claire/events.rpy:2844
 translate russian claire_male_ending_d5be19fa:
     claire.say "А поздно вечером, когда в доме тихо и все дела переделаны..."
-
-# dlc_fafwm/ch/claire/events.rpy:2845
-translate russian claire_male_ending_5a8f88d9:
-    claire.say "Что ж, я всё ещё принадлежу ему и по-старому: ошейник ждёт в ящике у нашей кровати."
-
-# dlc_fafwm/ch/claire/events.rpy:2846
-translate russian claire_male_ending_5aa42d04:
-    claire.say "Для тех ночей, когда нам обоим хочется вспомнить, кто именно я для него."
 
 # dlc_fafwm/ch/claire/events.rpy:2862
 translate russian claire_preg_talk_7f092514:
@@ -14199,10 +13783,6 @@ translate russian claire_sub_event_01_d45bad57:
 # dlc_fafwm/ch/claire/events.rpy:3187
 translate russian claire_sub_event_01_0ad01977:
     claire.say "Я никогда никому не позволяла видеть меня такой."
-
-# dlc_fafwm/ch/claire/events.rpy:3188
-translate russian claire_sub_event_01_a21c1c64:
-    claire.say "Так что, прошу, обращайся бережно с тем, что я тебе доверяю."
 
 # dlc_fafwm/ch/claire/events.rpy:3204
 translate russian claire_sub_event_02_29171ecf:
@@ -15348,25 +14928,9 @@ translate russian claire_sub_event_03_a7fd6ef1:
 translate russian claire_sub_event_03_c40014cf:
     claire.say "Показывал мне путь!"
 
-# dlc_fafwm/ch/claire/events.rpy:3580
-translate russian claire_sub_event_03_cf8e95d6:
-    claire.say "Я так тебя люблю, что мне страшно, [hero.name]..."
-
-# dlc_fafwm/ch/claire/events.rpy:3581
-translate russian claire_sub_event_03_8226bbca:
-    claire.say "А когда я вот так отдаюсь тебе, этой любви уже ничего не грозит."
-
 # dlc_fafwm/ch/claire/events.rpy:3582
 translate russian claire_sub_event_03_9dab8419:
     "Она говорит это просто, без малейшего стыда."
-
-# dlc_fafwm/ch/claire/events.rpy:3584
-translate russian claire_sub_event_03_8bc43935:
-    claire.say "Я знаю, что не должна так сильно в этом нуждаться."
-
-# dlc_fafwm/ch/claire/events.rpy:3585
-translate russian claire_sub_event_03_5516bb37:
-    claire.say "Но когда я вот так принадлежу тебе, чувство вины наконец затихает."
 
 # dlc_fafwm/ch/claire/events.rpy:3586
 translate russian claire_sub_event_03_a0eaa999:
@@ -15808,34 +15372,6 @@ translate russian claire_hottub_sex_male_12b407e1:
 translate russian claire_hottub_sex_male_0c509edd:
     "И в следующую секунду мы сливаемся: губы встречаются, рты раскрываются."
 
-# dlc_fafwm/ch/claire/fuck.rpy:234
-translate russian claire_hottub_sex_male_7ef92ab8:
-    "Чёрт подери, такое чувство, будто я всё это время задерживал дыхание в ожидании этой самой минуты."
-
-# dlc_fafwm/ch/claire/fuck.rpy:235
-translate russian claire_hottub_sex_male_73256e5c:
-    "Потому что стоит мне обнять Клэр и начать её целовать, как я словно снова начинаю дышать."
-
-# dlc_fafwm/ch/claire/fuck.rpy:236
-translate russian claire_hottub_sex_male_9c9d37cf:
-    "Я не чувствовал себя таким живым уже целую вечность, будто я именно там, где должен быть."
-
-# dlc_fafwm/ch/claire/fuck.rpy:237
-translate russian claire_hottub_sex_male_2a6743e3:
-    "Целиком растворившись в поцелуе с Клэр, я не замечаю ничего вокруг."
-
-# dlc_fafwm/ch/claire/fuck.rpy:238
-translate russian claire_hottub_sex_male_5d767dd8:
-    "Поэтому, когда мгновение спустя она стягивает с меня плавки, это застаёт меня врасплох."
-
-# dlc_fafwm/ch/claire/fuck.rpy:239
-translate russian claire_hottub_sex_male_16282f26:
-    "Оторвавшись от её губ с судорожным вздохом, я едва успеваю заметить, как движется рука Клэр."
-
-# dlc_fafwm/ch/claire/fuck.rpy:240
-translate russian claire_hottub_sex_male_1bcbd569:
-    "А потом у меня вырывается стон: она крепко обхватывает ствол моего члена!"
-
 # dlc_fafwm/ch/claire/fuck.rpy:241
 translate russian claire_hottub_sex_male_4c988d81:
     claire.say "М-м-м..."
@@ -15935,10 +15471,6 @@ translate russian claire_hottub_sex_male_9801c8ab:
 # dlc_fafwm/ch/claire/fuck.rpy:269
 translate russian claire_hottub_sex_male_eb829709:
     "У неё уже округлился живот от моего ребёнка, а она всё равно притягивает меня к себе так, будто никак не может мной насытиться."
-
-# dlc_fafwm/ch/claire/fuck.rpy:271
-translate russian claire_hottub_sex_male_0a840e07:
-    claire.say "Я твоя, господин... делай со мной всё, что захочешь..."
 
 # dlc_fafwm/ch/claire/fuck.rpy:273
 translate russian claire_hottub_sex_male_0549c38e:
@@ -16135,10 +15667,6 @@ translate russian claire_hottub_sex_male_8c58d979:
 # dlc_fafwm/ch/claire/fuck.rpy:341
 translate russian claire_hottub_sex_male_a625cb15:
     "Её ноги обвивают меня точно по сигналу, спина выгибается точно по сигналу, и вся джакузи плещется в такт представлению, которое она явно давала уже не раз."
-
-# dlc_fafwm/ch/claire/fuck.rpy:342
-translate russian claire_hottub_sex_male_22dcd439:
-    claire.say "Это было чудесно. Правда. Только не останавливайся из-за меня."
 
 # dlc_fafwm/ch/claire/fuck.rpy:345
 translate russian claire_hottub_sex_male_e5b15d62:
@@ -16768,10 +16296,6 @@ translate russian claire_fuck_date_blowjob_db670edf:
 translate russian claire_fuck_date_blowjob_53a3ba13:
     claire.say "М-м-м, это всё для меня, господин?"
 
-# dlc_fafwm/ch/claire/fuck.rpy:703
-translate russian claire_fuck_date_blowjob_956ca1ee:
-    claire.say "Ты же знаешь, я ничего так не люблю, как заботиться о тебе."
-
 # dlc_fafwm/ch/claire/fuck.rpy:705
 translate russian claire_fuck_date_blowjob_711440c5:
     claire.say "Ох, [hero.name]..."
@@ -17020,10 +16544,6 @@ translate russian claire_fuck_date_blowjob_2d82bd4d:
 translate russian claire_fuck_date_blowjob_38d0389c:
     "И когда я наконец кончаю, она позволяет сперме забрызгать ей щёки и нос."
 
-# dlc_fafwm/ch/claire/fuck.rpy:814
-translate russian claire_fuck_date_blowjob_89d45c34:
-    claire.say "Спасибо, господин... Я буду носить это с той же гордостью, что и твой ошейник."
-
 # dlc_fafwm/ch/claire/fuck.rpy:816
 translate russian claire_fuck_date_blowjob_36cd557d:
     "Она замирает и позволяет мне пометить её, принимая всё, что я на неё излил, как драгоценность."
@@ -17099,14 +16619,6 @@ translate russian claire_fuck_date_cunnilingus_23b56aba:
 # dlc_fafwm/ch/claire/fuck.rpy:859
 translate russian claire_fuck_date_cunnilingus_db670edf:
     "Брови Клэр тоже ползут вверх, когда она замечает, что творится там, внизу."
-
-# dlc_fafwm/ch/claire/fuck.rpy:862
-translate russian claire_fuck_date_cunnilingus_53a3ba13:
-    claire.say "М-м-м, это всё для меня, господин?"
-
-# dlc_fafwm/ch/claire/fuck.rpy:863
-translate russian claire_fuck_date_cunnilingus_a5d43c67:
-    claire.say "Ты же знаешь, я ничего так не люблю, как доставлять тебе удовольствие."
 
 # dlc_fafwm/ch/claire/fuck.rpy:865
 translate russian claire_fuck_date_cunnilingus_711440c5:
@@ -17220,10 +16732,6 @@ translate russian claire_fuck_date_cunnilingus_4836c4c4:
 translate russian claire_fuck_date_cunnilingus_80f41ed5:
     claire.say "Ох, не нужно быть со мной нежным, [hero.name]..."
 
-# dlc_fafwm/ch/claire/fuck.rpy:905
-translate russian claire_fuck_date_cunnilingus_87d145e7:
-    claire.say "Я твоя, делай со мной что хочешь."
-
 # dlc_fafwm/ch/claire/fuck.rpy:907
 translate russian claire_fuck_date_cunnilingus_7f634c0e:
     claire.say "Боже мой... а ты и правда нетерпеливый, да?"
@@ -17291,10 +16799,6 @@ translate russian claire_fuck_date_cunnilingus_af1f822f:
 # dlc_fafwm/ch/claire/fuck.rpy:935
 translate russian claire_fuck_date_cunnilingus_34e9fbfc:
     claire.say "Да, господин... ох, вот здесь..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:937
-translate russian claire_fuck_date_cunnilingus_c19386d2:
-    claire.say "Пожалуйста, не останавливайся, [hero.name]... я вся твоя..."
 
 # dlc_fafwm/ch/claire/fuck.rpy:939
 translate russian claire_fuck_date_cunnilingus_6ec623f9:
@@ -17452,14 +16956,6 @@ translate russian claire_fuck_date_reverse_sixty_nine_23b56aba:
 translate russian claire_fuck_date_reverse_sixty_nine_db670edf:
     "Брови Клэр тоже ползут вверх, когда она замечает, что там внизу творится."
 
-# dlc_fafwm/ch/claire/fuck.rpy:999
-translate russian claire_fuck_date_reverse_sixty_nine_53a3ba13:
-    claire.say "М-м-м, это всё для меня, господин?"
-
-# dlc_fafwm/ch/claire/fuck.rpy:1000
-translate russian claire_fuck_date_reverse_sixty_nine_b2ed7490:
-    claire.say "Ты же знаешь, для меня нет ничего приятнее, чем заботиться о твоих нуждах."
-
 # dlc_fafwm/ch/claire/fuck.rpy:1002
 translate russian claire_fuck_date_reverse_sixty_nine_711440c5:
     claire.say "Ох, [hero.name]..."
@@ -17551,14 +17047,6 @@ translate russian claire_fuck_date_reverse_sixty_nine_e9878d8f:
 # dlc_fafwm/ch/claire/fuck.rpy:1034
 translate russian claire_fuck_date_reverse_sixty_nine_b75c61fb:
     "Она приглашающе разводит бёдра чуть шире — само воплощение сладкого нетерпения."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1036
-translate russian claire_fuck_date_reverse_sixty_nine_4c855c3b:
-    claire.say "Не заставляй меня ждать, господин... используй меня как пожелаешь."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1038
-translate russian claire_fuck_date_reverse_sixty_nine_5d57bd2c:
-    claire.say "Не заставляй меня ждать, [hero.name]... Наслаждайся мной."
 
 # dlc_fafwm/ch/claire/fuck.rpy:1042
 translate russian claire_fuck_date_reverse_sixty_nine_4120e9bf:
@@ -17724,10 +17212,6 @@ translate russian claire_fuck_date_reverse_sixty_nine_2d82bd4d:
 translate russian claire_fuck_date_reverse_sixty_nine_38d0389c:
     "И когда я наконец кончаю, она позволяет сперме забрызгать её щёки и нос."
 
-# dlc_fafwm/ch/claire/fuck.rpy:1100
-translate russian claire_fuck_date_reverse_sixty_nine_0cc35c44:
-    claire.say "Спасибо, господин... Я люблю носить твою метку."
-
 # dlc_fafwm/ch/claire/fuck.rpy:1102
 translate russian claire_fuck_date_reverse_sixty_nine_2d5acb3d:
     "Она замирает и принимает всё до капли, нося следы моего удовольствия, будто гордится ими."
@@ -17812,17 +17296,9 @@ translate russian claire_fuck_date_missionary_890c8cff:
 translate russian claire_fuck_date_missionary_8685698b:
     claire.say "[hero.name]..."
 
-# dlc_fafwm/ch/claire/fuck.rpy:1149
-translate russian claire_fuck_date_missionary_23746a45:
-    claire.say "Смотри на меня как пожелаешь, господин. Я вся твоя, любуйся."
-
 # dlc_fafwm/ch/claire/fuck.rpy:1151
 translate russian claire_fuck_date_missionary_6799b25e:
     claire.say "[hero.name], ты меня смущаешь..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1152
-translate russian claire_fuck_date_missionary_7508d1fb:
-    claire.say "Но, прошу, не останавливайся. Мне так нравится, как ты на меня смотришь."
 
 # dlc_fafwm/ch/claire/fuck.rpy:1154
 translate russian claire_fuck_date_missionary_cf790eb0:
@@ -17876,21 +17352,9 @@ translate russian claire_fuck_date_missionary_dd11d508:
 translate russian claire_fuck_date_missionary_23d6caf5:
     "Тот, что заставляет её раскрыться передо мной, словно бросая мне вызов."
 
-# dlc_fafwm/ch/claire/fuck.rpy:1171
-translate russian claire_fuck_date_missionary_2dce3234:
-    claire.say "Тебе не нужно меня очаровывать, господин..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1172
-translate russian claire_fuck_date_missionary_9d60ce13:
-    claire.say "Я и так принадлежу тебе, душой и телом."
-
 # dlc_fafwm/ch/claire/fuck.rpy:1174
 translate russian claire_fuck_date_missionary_7eb43589:
     claire.say "Ты так добр ко мне, [hero.name]..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1175
-translate russian claire_fuck_date_missionary_ce88ab53:
-    claire.say "Я бы отдала тебе всё, что ни попросишь, правда."
 
 # dlc_fafwm/ch/claire/fuck.rpy:1177
 translate russian claire_fuck_date_missionary_ea5b21a9:
@@ -18147,14 +17611,6 @@ translate russian claire_fuck_date_missionary_9a2eb784:
 # dlc_fafwm/ch/claire/fuck.rpy:1280
 translate russian claire_fuck_date_missionary_bab4ea93:
     claire.say "М-м-м, [hero.name]... ты ведь когда-нибудь подаришь мне ещё одного, правда?"
-
-# dlc_fafwm/ch/claire/fuck.rpy:1282
-translate russian claire_fuck_date_missionary_e3c80ae1:
-    claire.say "Я твоя, господин... каждый сантиметр меня принадлежит тебе..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1284
-translate russian claire_fuck_date_missionary_870e3b12:
-    claire.say "Используй меня как хочешь, [hero.name]... Я только хочу быть для тебя хорошей..."
 
 # dlc_fafwm/ch/claire/fuck.rpy:1286
 translate russian claire_fuck_date_missionary_6ef96957:
@@ -18680,18 +18136,6 @@ translate russian claire_fuck_date_doggy_890c8cff:
 translate russian claire_fuck_date_doggy_8685698b:
     claire.say "[hero.name]..."
 
-# dlc_fafwm/ch/claire/fuck.rpy:1572
-translate russian claire_fuck_date_doggy_23746a45:
-    claire.say "Смотри на меня как хочешь, господин. Я твоя, любуйся."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1574
-translate russian claire_fuck_date_doggy_6799b25e:
-    claire.say "[hero.name], ты меня смущаешь..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1575
-translate russian claire_fuck_date_doggy_7508d1fb:
-    claire.say "Но, пожалуйста, не останавливайся. Мне так нравится, как ты на меня смотришь."
-
 # dlc_fafwm/ch/claire/fuck.rpy:1577
 translate russian claire_fuck_date_doggy_cf790eb0:
     claire.say "[hero.name], почему ты так на меня смотришь?"
@@ -18743,22 +18187,6 @@ translate russian claire_fuck_date_doggy_dd11d508:
 # dlc_fafwm/ch/claire/fuck.rpy:1591
 translate russian claire_fuck_date_doggy_23d6caf5:
     "Тот самый, что заставляет её раскинуться передо мной, будто бросая мне вызов."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1594
-translate russian claire_fuck_date_doggy_2dce3234:
-    claire.say "Тебе не нужно меня очаровывать, господин..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1595
-translate russian claire_fuck_date_doggy_9d60ce13:
-    claire.say "Я и так твоя, телом и душой."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1597
-translate russian claire_fuck_date_doggy_7eb43589:
-    claire.say "Ты так добр ко мне, [hero.name]..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1598
-translate russian claire_fuck_date_doggy_ce88ab53:
-    claire.say "Я бы отдала тебе всё, что ни попросишь, правда."
 
 # dlc_fafwm/ch/claire/fuck.rpy:1600
 translate russian claire_fuck_date_doggy_ea5b21a9:
@@ -19007,14 +18435,6 @@ translate russian claire_fuck_date_doggy_d68da306:
 # dlc_fafwm/ch/claire/fuck.rpy:1699
 translate russian claire_fuck_date_doggy_287685e2:
     "Я подхватываю его снизу, осторожно, помня о ребёнке, которого она носит, даже когда беру её вот так."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1700
-translate russian claire_fuck_date_doggy_e1fe9c88:
-    claire.say "Всё хорошо, [hero.name]... Ты нам не навредишь, мы оба твои..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1702
-translate russian claire_fuck_date_doggy_3e11f4bd:
-    claire.say "Да, господин... Я буду для тебя такой хорошей, обещаю..."
 
 # dlc_fafwm/ch/claire/fuck.rpy:1704
 translate russian claire_fuck_date_doggy_8bd3a104:
@@ -19524,18 +18944,6 @@ translate russian claire_fuck_date_fullnelson_890c8cff:
 translate russian claire_fuck_date_fullnelson_8685698b:
     claire.say "[hero.name]..."
 
-# dlc_fafwm/ch/claire/fuck.rpy:1961
-translate russian claire_fuck_date_fullnelson_23746a45:
-    claire.say "Смотри на меня как пожелаешь, господин. Я твоя, любуйся."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1963
-translate russian claire_fuck_date_fullnelson_6799b25e:
-    claire.say "[hero.name], ты меня смущаешь..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1964
-translate russian claire_fuck_date_fullnelson_7508d1fb:
-    claire.say "Но, прошу, не останавливайся. Мне так нравится, как ты на меня смотришь."
-
 # dlc_fafwm/ch/claire/fuck.rpy:1966
 translate russian claire_fuck_date_fullnelson_cf790eb0:
     claire.say "[hero.name], почему ты так на меня смотришь?"
@@ -19587,22 +18995,6 @@ translate russian claire_fuck_date_fullnelson_dd11d508:
 # dlc_fafwm/ch/claire/fuck.rpy:1980
 translate russian claire_fuck_date_fullnelson_23d6caf5:
     "Он-то и заставляет её раскинуться передо мной, словно она бросает мне вызов."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1983
-translate russian claire_fuck_date_fullnelson_2dce3234:
-    claire.say "Тебе не нужно меня очаровывать, господин..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1984
-translate russian claire_fuck_date_fullnelson_9d60ce13:
-    claire.say "Я и так принадлежу тебе душой и телом."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1986
-translate russian claire_fuck_date_fullnelson_7eb43589:
-    claire.say "Ты так добр ко мне, [hero.name]..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:1987
-translate russian claire_fuck_date_fullnelson_ce88ab53:
-    claire.say "Я бы дала тебе всё, что ни попросишь, правда."
 
 # dlc_fafwm/ch/claire/fuck.rpy:1989
 translate russian claire_fuck_date_fullnelson_ea5b21a9:
@@ -19855,14 +19247,6 @@ translate russian claire_fuck_date_fullnelson_0aa33ab9:
 # dlc_fafwm/ch/claire/fuck.rpy:2092
 translate russian claire_fuck_date_fullnelson_0b50abfa:
     "Я убираю одну руку из-за её головы и поглаживаю его — нежно, даже когда вколачиваюсь в неё снизу."
-
-# dlc_fafwm/ch/claire/fuck.rpy:2093
-translate russian claire_fuck_date_fullnelson_06b5bd43:
-    claire.say "Осторожнее... нас в этой постели трое, [hero.name]..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:2095
-translate russian claire_fuck_date_fullnelson_dee703fd:
-    claire.say "Спасибо, господин... спасибо, что владеешь мной..."
 
 # dlc_fafwm/ch/claire/fuck.rpy:2097
 translate russian claire_fuck_date_fullnelson_1c5dfc8f:
@@ -20344,10 +19728,6 @@ translate russian claire_fuck_date_fullnelson_179ea8c7_1:
 translate russian claire_fuck_date_reverse_764fbe74:
     "Я ложусь на спину, а Клэр не спеша разглядывает меня."
 
-# dlc_fafwm/ch/claire/fuck.rpy:2346
-translate russian claire_fuck_date_reverse_398435cc:
-    claire.say "Скажи, как ты меня хочешь, [hero.name]. Я сделаю всё, что пожелаешь."
-
 # dlc_fafwm/ch/claire/fuck.rpy:2348
 translate russian claire_fuck_date_reverse_42127c83:
     "Когда я слышу, как Клэр рвётся мне угодить, мой член дёргается."
@@ -20447,10 +19827,6 @@ translate russian claire_fuck_date_reverse_0f853856:
 # dlc_fafwm/ch/claire/fuck.rpy:2389
 translate russian claire_fuck_date_reverse_38009eb0:
     claire.say "О да..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:2390
-translate russian claire_fuck_date_reverse_d24a9b08:
-    claire.say "Вот чего я хочу. Вот что мне нужно!"
 
 # dlc_fafwm/ch/claire/fuck.rpy:2391
 translate russian claire_fuck_date_reverse_759a944c:
@@ -20647,10 +20023,6 @@ translate russian claire_fuck_date_reverse_b1792e37:
 # dlc_fafwm/ch/claire/fuck.rpy:2504
 translate russian claire_fuck_date_reverse_6ca91d5e_2:
     "И наслаждаюсь тем, как она дрожит и трепещет."
-
-# dlc_fafwm/ch/claire/fuck.rpy:2506
-translate russian claire_fuck_date_reverse_b25051f1:
-    claire.say "Кончи в меня! Дважды ты меня не обрюхатишь!"
 
 # dlc_fafwm/ch/claire/fuck.rpy:2510
 translate russian claire_fuck_date_reverse_b1792e37_1:
@@ -21116,18 +20488,6 @@ translate russian claire_male_beach_date_event_01_bc75f11f:
 translate russian claire_male_beach_date_event_01_e23747d5:
     claire.say "Обожаю, когда ты берёшь всё в свои руки, [hero.name]."
 
-# dlc_fafwm/ch/claire/fuck.rpy:2751
-translate russian claire_male_beach_date_event_01_4382160e:
-    claire.say "Тебе всегда виднее, господин..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:2753
-translate russian claire_male_beach_date_event_01_9aa42bb9:
-    claire.say "Я всегда буду позволять тебе вести, [hero.name]..."
-
-# dlc_fafwm/ch/claire/fuck.rpy:2755
-translate russian claire_male_beach_date_event_01_45313876:
-    claire.say "С тобой мне так спокойно... будто мне больше никогда и ничего не придётся бояться."
-
 # dlc_fafwm/ch/claire/fuck.rpy:2756
 translate russian claire_male_beach_date_event_01_cc61dcff:
     "Левой рукой я подхватываю её под голову, а правой тянусь к ней спереди."
@@ -21279,10 +20639,6 @@ translate russian claire_male_beach_date_event_01_6ca91d5e:
 # dlc_fafwm/ch/claire/fuck.rpy:2826
 translate russian claire_male_beach_date_event_01_158d46a0:
     "Понятия не имею, как мне это удаётся, но я выхожу из Клэр."
-
-# dlc_fafwm/ch/claire/fuck.rpy:2827
-translate russian claire_male_beach_date_event_01_849bbb5a:
-    "Вырываю член из её киски, хотя она сжимается всё сильнее."
 
 # dlc_fafwm/ch/claire/fuck.rpy:2829
 translate russian claire_male_beach_date_event_01_8782777b:
@@ -22048,22 +21404,6 @@ translate russian claire_ice_cream_reaction_male_bd243d68:
 translate russian claire_ice_cream_reaction_male_843e4556:
     claire.say "Даже не помню, когда в последний раз ела мороженое на свидании!"
 
-# dlc_fafwm/ch/claire/reactions.rpy:15
-translate russian claire_ice_cream_reaction_male_f7c86d73:
-    claire.say "А эти мои беременные капризы, [hero.name]... Я бы съела три порции и захотела четвёртую!"
-
-# dlc_fafwm/ch/claire/reactions.rpy:17
-translate russian claire_ice_cream_reaction_male_a0252367:
-    claire.say "Выбери мне вкус сам, господин. Я лучше съем то, что выберешь ты."
-
-# dlc_fafwm/ch/claire/reactions.rpy:19
-translate russian claire_ice_cream_reaction_male_d2b52027:
-    claire.say "Выбери за меня, [hero.name]. Мне так нравится, когда ты решаешь такие вещи."
-
-# dlc_fafwm/ch/claire/reactions.rpy:21
-translate russian claire_ice_cream_reaction_male_dd01c888:
-    claire.say "Вот такие маленькие минутки с тобой — всё, чего я никогда не позволяла себе хотеть."
-
 # dlc_fafwm/ch/claire/reactions.rpy:23
 translate russian claire_ice_cream_reaction_male_82281de3:
     claire.say "Немножко неприлично, правда? Женщина моих лет гуляет вот так с тобой."
@@ -22352,18 +21692,6 @@ translate russian claire_offer_a_drink_male_d6c66c5e:
 translate russian claire_offer_a_drink_male_1bdb4776:
     claire.say "Мне то же самое, пожалуйста."
 
-# dlc_fafwm/ch/claire/reactions.rpy:140
-translate russian claire_offer_a_drink_male_07dfe8ef:
-    claire.say "Хотя я бы весь вечер пила одну воду, если бы ты этого захотел, господин."
-
-# dlc_fafwm/ch/claire/reactions.rpy:142
-translate russian claire_offer_a_drink_male_2b01b54c:
-    claire.say "Ты всегда будто знаешь, что мне нужно, раньше меня самой, [hero.name]."
-
-# dlc_fafwm/ch/claire/reactions.rpy:144
-translate russian claire_offer_a_drink_male_86b3cd5b:
-    claire.say "Ты меня балуешь, [hero.name], и я наслаждаюсь каждой секундой."
-
 # dlc_fafwm/ch/claire/reactions.rpy:146
 translate russian claire_offer_a_drink_male_cf1148a7:
     mike.say "Сейчас будет!"
@@ -22480,17 +21808,9 @@ translate russian claire_slap_ass_happy_male_1f58063b:
 translate russian claire_slap_ass_happy_male_70df4e4a:
     "Я киваю, любуясь смущением на лице Клэр и румянцем, заливающим её щёки."
 
-# dlc_fafwm/ch/claire/reactions.rpy:199
-translate russian claire_slap_ass_happy_male_a7e7c92a:
-    claire.say "По правде говоря, господин... ты можешь трогать меня как пожелаешь. Я твоя, пользуйся мной."
-
 # dlc_fafwm/ch/claire/reactions.rpy:201
 translate russian claire_slap_ass_happy_male_b8df6508:
     claire.say "Вообще-то, [hero.name]... мне даже понравилось. Можешь делать так когда захочешь."
-
-# dlc_fafwm/ch/claire/reactions.rpy:203
-translate russian claire_slap_ass_happy_male_3db1d748:
-    claire.say "Только тебе, [hero.name]. Больше никому я не позволю так со мной вольничать."
 
 # dlc_fafwm/ch/claire/reactions.rpy:208
 translate russian claire_slap_ass_angry_male_9edd4410:
@@ -22672,18 +21992,6 @@ translate russian claire_go_steady_yes_male_7cedb954:
 translate russian claire_go_steady_yes_male_80938951:
     claire.say "И как раз вовремя, ведь у нас скоро будет малыш!"
 
-# dlc_fafwm/ch/claire/reactions.rpy:275
-translate russian claire_go_steady_yes_male_da68fcb6:
-    claire.say "Теперь я твоя во всём, господин, и это официально."
-
-# dlc_fafwm/ch/claire/reactions.rpy:278
-translate russian claire_go_steady_yes_male_a10e84e4:
-    claire.say "Я так рада, [hero.name]. Я просто хочу по-настоящему принадлежать тебе."
-
-# dlc_fafwm/ch/claire/reactions.rpy:280
-translate russian claire_go_steady_yes_male_0fbfb965:
-    claire.say "Мне так давно хотелось вслух назвать тебя своим, [hero.name]."
-
 # dlc_fafwm/ch/claire/reactions.rpy:285
 translate russian claire_go_steady_no_male_296ecaf5:
     "Пока я излагаю свою мысль, Клэр хмурит брови и прищуривается."
@@ -22828,10 +22136,6 @@ translate russian claire_pet_happy_male_cc15095a:
 translate russian claire_pet_happy_male_3a4e255f:
     "Так что, возможно, мой поступок расстроил её не так сильно, как она пыталась изобразить."
 
-# dlc_fafwm/ch/claire/reactions.rpy:334
-translate russian claire_pet_happy_male_1ca03b42:
-    claire.say "Гладь меня сколько хочешь, господин. Я твоя хорошая девочка."
-
 # dlc_fafwm/ch/claire/reactions.rpy:337
 translate russian claire_pet_happy_male_081bfe94:
     claire.say "Сделай так ещё, если хочешь, [hero.name]. Я... тебе я разрешаю."
@@ -22944,18 +22248,6 @@ translate russian claire_massage_accept_male_c2cf82c2:
 translate russian claire_massage_accept_male_fd36bd04:
     claire.say "Чёрт! Звучит просто замечательно, [hero.name]!"
 
-# dlc_fafwm/ch/claire/reactions.rpy:382
-translate russian claire_massage_accept_male_2bcd5997:
-    claire.say "Из-за этой лишней тяжести у меня вся спина как каменная, [hero.name]."
-
-# dlc_fafwm/ch/claire/reactions.rpy:384
-translate russian claire_massage_accept_male_f44fc4e8:
-    claire.say "Твои руки на мне — подарок, которого я едва ли заслуживаю, господин."
-
-# dlc_fafwm/ch/claire/reactions.rpy:386
-translate russian claire_massage_accept_male_ab5d82a1:
-    claire.say "Я лягу, куда скажешь, [hero.name]. Я в твоих руках."
-
 # dlc_fafwm/ch/claire/reactions.rpy:389
 translate russian claire_massage_accept_male_ec31a7d9:
     mike.say "Давай-ка уложим тебя, а потом начнём массаж."
@@ -23023,10 +22315,6 @@ translate russian claire_piercing_nipples_reaction_male_04fd3f9f:
 # dlc_fafwm/ch/claire/reactions.rpy:415
 translate russian claire_piercing_nipples_reaction_male_603a6ad8:
     claire.say "Но мне не хватало смелости — пока я не встретила тебя!"
-
-# dlc_fafwm/ch/claire/reactions.rpy:417
-translate russian claire_piercing_nipples_reaction_male_79753fbe:
-    claire.say "Я сделала это для тебя, господин. Хотела, чтобы на моём теле была метка, что я твоя."
 
 # dlc_fafwm/ch/claire/reactions.rpy:419
 translate russian claire_piercing_nipples_reaction_male_0ca8223e:
@@ -23107,10 +22395,6 @@ translate russian claire_piercing_clit_reaction_male_2e63f63e:
 # dlc_fafwm/ch/claire/reactions.rpy:447
 translate russian claire_piercing_clit_reaction_male_603a6ad8:
     claire.say "Но мне не хватало смелости — пока я не встретила тебя!"
-
-# dlc_fafwm/ch/claire/reactions.rpy:449
-translate russian claire_piercing_clit_reaction_male_cf6a032f:
-    claire.say "Теперь каждая частичка меня принадлежит тебе, господин. И больше всего мне хотелось отметить именно это место."
 
 # dlc_fafwm/ch/claire/reactions.rpy:451
 translate russian claire_piercing_clit_reaction_male_0052f816:
@@ -23364,18 +22648,6 @@ translate russian claire_flash_ass_male_b5fd87cd:
 translate russian claire_flash_ass_male_c014650d:
     claire.say "В смысле, мы ведь не так уж далеко от твоего дома, правда?"
 
-# dlc_fafwm/ch/claire/reactions.rpy:568
-translate russian claire_act_refuse_male_fb226d75:
-    claire.say "Ох, нет, [hero.name]... только не это. Пока нет."
-
-# dlc_fafwm/ch/claire/reactions.rpy:569
-translate russian claire_act_refuse_male_ba8bef93:
-    claire.say "Сейчас мне хочется чего-нибудь попроще."
-
-# dlc_fafwm/ch/claire/reactions.rpy:570
-translate russian claire_act_refuse_male_46066e3e:
-    claire.say "Будь умницей, предложи что-нибудь другое, ладно?"
-
 # dlc_fafwm/ch/claire/reactions.rpy:576
 translate russian claire_act_refuse_hard_male_a12afa21:
     claire.say "Честное слово, я ушам своим не верю, [hero.name]."
@@ -23448,17 +22720,9 @@ translate russian claire_talk_love_male_3066a4cd:
 translate russian claire_talk_love_male_c8319b01:
     claire.say "Вот именно!"
 
-# dlc_fafwm/ch/claire/talk.rpy:13
-translate russian claire_talk_love_male_83de990c:
-    claire.say "А теперь посмотри на меня: ношу нашего малыша и всё равно остаюсь сама собой. Я и мечтать не смела, что у меня будет и то и другое."
-
 # dlc_fafwm/ch/claire/talk.rpy:15
 translate russian claire_talk_love_male_c8319b01_1:
     claire.say "Вот именно!"
-
-# dlc_fafwm/ch/claire/talk.rpy:16
-translate russian claire_talk_love_male_6ea81a5a:
-    claire.say "Ты увидел меня настоящую, когда никто другой не видел, [hero.name]. Ты меня освободил."
 
 # dlc_fafwm/ch/claire/talk.rpy:18
 translate russian claire_talk_love_male_c8319b01_2:
@@ -23491,10 +22755,6 @@ translate russian claire_talk_love_male_8c58ed3e:
 # dlc_fafwm/ch/claire/talk.rpy:33
 translate russian claire_talk_love_male_981f66c2:
     claire.say "Тогда займись, [hero.name], прошу тебя."
-
-# dlc_fafwm/ch/claire/talk.rpy:34
-translate russian claire_talk_love_male_97298716:
-    claire.say "Вылепи из меня то, что тебе понравится. Я хочу быть хорошей только для тебя."
 
 # dlc_fafwm/ch/claire/talk.rpy:36
 translate russian claire_talk_love_male_ebc74b7a:
@@ -23552,17 +22812,9 @@ translate russian claire_talk_sex_male_d4686430:
 translate russian claire_talk_sex_male_19686727:
     claire.say "Правда?"
 
-# dlc_fafwm/ch/claire/talk.rpy:59
-translate russian claire_talk_sex_male_b60442ae:
-    claire.say "Осторожнее, [hero.name]. Ты уже порядком наверстал упущенное. И доказательство прямо здесь."
-
 # dlc_fafwm/ch/claire/talk.rpy:61
 translate russian claire_talk_sex_male_19686727_1:
     claire.say "Правда?"
-
-# dlc_fafwm/ch/claire/talk.rpy:62
-translate russian claire_talk_sex_male_20841f3b:
-    claire.say "Ты уже помог, любимый. Каждая минута с тобой стоила ожидания."
 
 # dlc_fafwm/ch/claire/talk.rpy:64
 translate russian claire_talk_sex_male_19686727_2:
@@ -23595,14 +22847,6 @@ translate russian claire_talk_sex_male_5b2b15d7:
 # dlc_fafwm/ch/claire/talk.rpy:77
 translate russian claire_talk_sex_male_91a0e858:
     mike.say "Но не волнуйся, я буду твоим проводником."
-
-# dlc_fafwm/ch/claire/talk.rpy:79
-translate russian claire_talk_sex_male_c907de63:
-    claire.say "Да, прошу, веди меня."
-
-# dlc_fafwm/ch/claire/talk.rpy:80
-translate russian claire_talk_sex_male_d81ed8d9:
-    claire.say "Пусть каждый выбор за меня делаешь ты. Только скажи — и я всё сделаю."
 
 # dlc_fafwm/ch/claire/talk.rpy:82
 translate russian claire_talk_sex_male_66aecbba:
@@ -23708,10 +22952,6 @@ translate russian claire_talk_politics_male_0905c9b4:
 translate russian claire_talk_politics_male_e400c0e6:
     claire.say "Рада, что не одна я так думаю."
 
-# dlc_fafwm/ch/claire/talk.rpy:121
-translate russian claire_talk_politics_male_caded3f1:
-    claire.say "Забавно, [hero.name]. Теперь, когда ты рядом, мне снова хватает смелости иметь своё мнение."
-
 # dlc_fafwm/ch/claire/talk.rpy:123
 translate russian claire_talk_politics_male_e400c0e6_1:
     claire.say "Рада, что не одна я так думаю."
@@ -23780,10 +23020,6 @@ translate russian claire_talk_politics_male_9075b9ed:
 translate russian claire_talk_food_male_e7e418ce:
     claire.say "Мне всё равно, кто что скажет: я пойду и перепробую все кухни мира, какие только найду."
 
-# dlc_fafwm/ch/claire/talk.rpy:151
-translate russian claire_talk_food_male_aada022a:
-    claire.say "Вот что бывает, когда выходишь за мужика, для которого изысканный ужин — это чёртов хот-дог с чили."
-
 # dlc_fafwm/ch/claire/talk.rpy:152
 translate russian claire_talk_food_male_53dfc1f6:
     claire.say "И если в итоге у меня вырастет задница — пусть все её поцелуют!"
@@ -23804,17 +23040,9 @@ translate russian claire_talk_food_male_5778f018:
 translate russian claire_talk_food_male_ba35ef8b:
     claire.say "Отличная идея!"
 
-# dlc_fafwm/ch/claire/talk.rpy:160
-translate russian claire_talk_food_male_203fe35f:
-    claire.say "Только предупреждаю, [hero.name]: из-за малыша меня в последнее время тянет на самое странное. Ещё пожалеешь, что предложил!"
-
 # dlc_fafwm/ch/claire/talk.rpy:162
 translate russian claire_talk_food_male_ba35ef8b_1:
     claire.say "Отличная идея!"
-
-# dlc_fafwm/ch/claire/talk.rpy:163
-translate russian claire_talk_food_male_7ee53d67:
-    claire.say "Любая еда вкуснее теперь, когда я делю её с тобой, а не прячусь от Гектора по другую сторону стола."
 
 # dlc_fafwm/ch/claire/talk.rpy:165
 translate russian claire_talk_food_male_ba35ef8b_2:
@@ -23916,10 +23144,6 @@ translate russian claire_talk_travels_male_937a6e0e:
 translate russian claire_talk_travels_male_f181540b_1:
     claire.say "Не одна? А кто же будет..."
 
-# dlc_fafwm/ch/claire/talk.rpy:205
-translate russian claire_talk_travels_male_411564f3:
-    claire.say "Ох... ох, понятно. Куда угодно, лишь бы с тобой."
-
 # dlc_fafwm/ch/claire/talk.rpy:207
 translate russian claire_talk_travels_male_83d06057:
     claire.say "Не одна? А кто же будет..."
@@ -24008,10 +23232,6 @@ translate russian claire_talk_tv_male_7cd1093b:
 translate russian claire_talk_tv_male_cec49fcf:
     claire.say "Ты совершенно прав, [hero.name]."
 
-# dlc_fafwm/ch/claire/talk.rpy:244
-translate russian claire_talk_tv_male_6736b223:
-    claire.say "Ты никогда не позволял мне сливаться с мебелью, как он. Ты правда меня видишь."
-
 # dlc_fafwm/ch/claire/talk.rpy:246
 translate russian claire_talk_tv_male_cec49fcf_1:
     claire.say "Ты совершенно прав, [hero.name]."
@@ -24055,10 +23275,6 @@ translate russian claire_talk_tv_male_3d530169:
 # dlc_fafwm/ch/claire/talk.rpy:261
 translate russian claire_talk_tv_male_7b992652:
     claire.say "Ох, [hero.name]..."
-
-# dlc_fafwm/ch/claire/talk.rpy:262
-translate russian claire_talk_tv_male_b668245a:
-    claire.say "Тогда заполняй мои вечера чем пожелаешь. Я счастливее всего, когда ты не даёшь мне сидеть без дела."
 
 # dlc_fafwm/ch/claire/talk.rpy:264
 translate russian claire_talk_tv_male_de02107d:
@@ -24115,10 +23331,6 @@ translate russian claire_talk_sports_male_79c01105:
 # dlc_fafwm/ch/claire/talk.rpy:286
 translate russian claire_talk_sports_male_4f64908d:
     claire.say "Ох, у меня ТАК от сердца отлегло, когда ты это сказал!"
-
-# dlc_fafwm/ch/claire/talk.rpy:287
-translate russian claire_talk_sports_male_e2b5e32d:
-    claire.say "Ты совсем на него не похож, [hero.name]. С тобой я словно выныриваю глотнуть воздуха."
 
 # dlc_fafwm/ch/claire/talk.rpy:289
 translate russian claire_talk_sports_male_4f64908d_1:
@@ -24216,17 +23428,9 @@ translate russian claire_talk_fashion_male_8994df62:
 translate russian claire_talk_fashion_male_aa0a8981:
     claire.say "Ох, ты правда так думаешь?"
 
-# dlc_fafwm/ch/claire/talk.rpy:326
-translate russian claire_talk_fashion_male_ea9d52f2:
-    claire.say "Как мило, [hero.name], хотя на меня сейчас почти ничего не налезает! И всё же я никогда не чувствовала себя красивее, чем сейчас, когда ношу твоего ребёнка."
-
 # dlc_fafwm/ch/claire/talk.rpy:328
 translate russian claire_talk_fashion_male_aa0a8981_1:
     claire.say "Ох, ты правда так думаешь?"
-
-# dlc_fafwm/ch/claire/talk.rpy:329
-translate russian claire_talk_fashion_male_6040b9cd:
-    claire.say "Рядом с тобой я чувствую себя красивой, даже не стараясь. Никто и никогда не дарил мне такого."
 
 # dlc_fafwm/ch/claire/talk.rpy:331
 translate russian claire_talk_fashion_male_aa0a8981_2:
@@ -24324,10 +23528,6 @@ translate russian claire_talk_books_male_000c40a9:
 translate russian claire_talk_books_male_0c16a166:
     claire.say "Ты правда так думаешь?"
 
-# dlc_fafwm/ch/claire/talk.rpy:368
-translate russian claire_talk_books_male_a39f1e39:
-    claire.say "Было бы чудесно. С тобой мне будто наконец снова разрешили расти."
-
 # dlc_fafwm/ch/claire/talk.rpy:370
 translate russian claire_talk_books_male_0c16a166_1:
     claire.say "Ты правда так думаешь?"
@@ -24392,10 +23592,6 @@ translate russian claire_talk_books_male_dbf61171:
 translate russian claire_talk_books_male_2a3600e0:
     claire.say "А почему бы и нет, чёрт возьми?"
 
-# dlc_fafwm/ch/claire/talk.rpy:397
-translate russian claire_talk_people_male_1560135d:
-    claire.say "Многие говорят мне, что я прожила жизнь под колпаком и совсем не знаю света."
-
 # dlc_fafwm/ch/claire/talk.rpy:398
 translate russian claire_talk_people_male_9f2e8698:
     claire.say "Но, по-моему, это не мешает мне хорошо разбираться в людях, понимаешь?"
@@ -24419,10 +23615,6 @@ translate russian claire_talk_people_male_54e244c4:
 # dlc_fafwm/ch/claire/talk.rpy:406
 translate russian claire_talk_people_male_48e68c18:
     claire.say "Приятно это слышать, [hero.name]."
-
-# dlc_fafwm/ch/claire/talk.rpy:407
-translate russian claire_talk_people_male_4737f921:
-    claire.say "Ты единственный, в ком я по-настоящему не ошиблась. Теперь я буду доверять своему сердцу."
 
 # dlc_fafwm/ch/claire/talk.rpy:409
 translate russian claire_talk_people_male_48e68c18_1:
@@ -24455,10 +23647,6 @@ translate russian claire_talk_people_male_90af1730:
 # dlc_fafwm/ch/claire/talk.rpy:425
 translate russian claire_talk_people_male_4a3db1e0:
     claire.say "Тогда судить о людях я предоставлю тебе."
-
-# dlc_fafwm/ch/claire/talk.rpy:426
-translate russian claire_talk_people_male_5e4e714f:
-    claire.say "Честно говоря, у меня прямо камень с души. Мне спокойно, когда ты решаешь, кто стоит нашего времени."
 
 # dlc_fafwm/ch/claire/talk.rpy:428
 translate russian claire_talk_people_male_0c16a166:
@@ -24515,10 +23703,6 @@ translate russian claire_talk_computers_male_82a660e4:
 # dlc_fafwm/ch/claire/talk.rpy:450
 translate russian claire_talk_computers_male_0c16a166:
     claire.say "Ты правда так думаешь?"
-
-# dlc_fafwm/ch/claire/talk.rpy:451
-translate russian claire_talk_computers_male_572ef20c:
-    claire.say "Ты так терпелив со мной, [hero.name]. Гектор бы просто вздохнул и сделал всё сам. А рядом с тобой я никогда не чувствую себя глупой."
 
 # dlc_fafwm/ch/claire/talk.rpy:453
 translate russian claire_talk_computers_male_0c16a166_1:
@@ -24608,10 +23792,6 @@ translate russian claire_talk_music_male_558a81d9:
 translate russian claire_talk_music_male_7974a209:
     claire.say "Только не меня..."
 
-# dlc_fafwm/ch/claire/talk.rpy:490
-translate russian claire_talk_music_male_1c37b272:
-    claire.say "Ты напомнил мне, сколько радости ещё есть в мелочах, [hero.name]. Я уже перестала её замечать."
-
 # dlc_fafwm/ch/claire/talk.rpy:492
 translate russian claire_talk_music_male_7974a209_1:
     claire.say "Только не меня..."
@@ -24684,17 +23864,9 @@ translate russian claire_talk_birthday_male_9652f734:
 translate russian claire_talk_birthday_male_1a691349:
     claire.say "Как мило, что ты помнишь. И какой же это день рождения, когда у нас скоро будет малыш."
 
-# dlc_fafwm/ch/claire/talk.rpy:524
-translate russian claire_talk_birthday_male_f2535902:
-    claire.say "Полжизни я вела хозяйство для семьи Гектора и ни разу не почувствовала, что она моя. А эта будет моей. Другого подарка мне не нужно."
-
 # dlc_fafwm/ch/claire/talk.rpy:526
 translate russian claire_talk_birthday_male_24928492:
     claire.say "Как мило, что ты помнишь."
-
-# dlc_fafwm/ch/claire/talk.rpy:527
-translate russian claire_talk_birthday_male_94b3532e:
-    claire.say "Знаешь, это первый за много лет день рождения, которого я по-настоящему ждала. И всё благодаря тебе."
 
 # dlc_fafwm/ch/claire/talk.rpy:529
 translate russian claire_talk_birthday_male_24928492_1:
@@ -24744,14 +23916,6 @@ translate russian claire_friendly_texts_54a206c0:
 translate russian claire_friendly_texts_b6f91806:
     claire_nvl "Малыш всё утро толкается, [hero.name]. Кажется, он скучает по тебе так же, как и я."
 
-# dlc_fafwm/ch/claire/texts.rpy:30
-translate russian claire_friendly_texts_f42d69a1:
-    claire_nvl "Сегодня утром я прибрала весь дом и всё время думала о тебе. Мне так приятно представлять, что я тебе угождаю, господин."
-
-# dlc_fafwm/ch/claire/texts.rpy:32
-translate russian claire_friendly_texts_74f4ae9f:
-    claire_nvl "Сегодня утром я прибрала весь дом и всё время думала о тебе. Мне так приятно представлять, что я тебе угождаю, [hero.name]."
-
 # dlc_fafwm/ch/claire/texts.rpy:41
 translate russian claire_flirty_texts_36df234d:
     claire_nvl "Привет, [hero.name]! Я как раз одеваюсь."
@@ -24788,17 +23952,9 @@ translate russian claire_flirty_texts_307278c3:
 translate russian claire_flirty_texts_0b5f39a7:
     claire_nvl "Вот бы ты зашёл и развеял мою скуку..."
 
-# dlc_fafwm/ch/claire/texts.rpy:53
-translate russian claire_flirty_texts_a6ca156c:
-    claire_nvl "Я уже даже не краснею, когда пишу такое. Хочу, чтобы ты снял с меня всё, слой за слоем."
-
 # dlc_fafwm/ch/claire/texts.rpy:55
 translate russian claire_flirty_texts_4df0628c:
     claire_nvl "Боже мой, сама не верю, что я это написала. Сотри это из памяти, если это слишком дерзко с моей стороны."
-
-# dlc_fafwm/ch/claire/texts.rpy:57
-translate russian claire_flirty_texts_a3f94454:
-    claire_nvl "Хотя мне правда интересно, считаешь ли ты меня по-прежнему красивой, такую круглую и сияющую?"
 
 # dlc_fafwm/ch/claire/texts.rpy:66
 translate russian claire_dirty_texts_4cc39b41:
@@ -24835,22 +23991,6 @@ translate russian claire_dirty_texts_15ca3f59:
 # dlc_fafwm/ch/claire/texts.rpy:76
 translate russian claire_dirty_texts_4f0dbdaa:
     claire_nvl "И ты будешь скакать на мне, пока у меня всё не заболит!"
-
-# dlc_fafwm/ch/claire/texts.rpy:78
-translate russian claire_dirty_texts_03244cbc:
-    claire_nvl "О боже, ты только послушай меня. Порядочной домохозяйке и слов-то таких знать не положено. С тобой я совсем потеряла голову, [hero.name]."
-
-# dlc_fafwm/ch/claire/texts.rpy:80
-translate russian claire_dirty_texts_313b8918:
-    claire_nvl "Только скажи, и я буду ждать тебя на коленях, господин. Как ты захочешь."
-
-# dlc_fafwm/ch/claire/texts.rpy:82
-translate russian claire_dirty_texts_f6aebabd:
-    claire_nvl "Только скажи, и я буду ждать тебя на коленях, [hero.name]. Как ты захочешь."
-
-# dlc_fafwm/ch/claire/texts.rpy:84
-translate russian claire_dirty_texts_c72cebc7:
-    claire_nvl "На таком сроке я хочу тебя просто ужасно. Приходи и позаботься о своей девочке."
 
 # dlc_fafwm/ch/claire/texts.rpy:93
 translate russian claire_friendly_texts_male_ffa18363:
@@ -24907,10 +24047,6 @@ translate russian claire_friendly_texts_male_c0eb3b89:
 # dlc_fafwm/ch/claire/texts.rpy:114
 translate russian claire_friendly_texts_male_bc329e94:
     claire_nvl "Но я и так теперь полночи не сплю: твой малыш всё время кувыркается."
-
-# dlc_fafwm/ch/claire/texts.rpy:116
-translate russian claire_friendly_texts_male_0cc711b2:
-    claire_nvl "Не то чтобы я была против. Тебе я всегда отвечу, [hero.name]. В любой час, когда я тебе нужна."
 
 # dlc_fafwm/ch/claire/texts.rpy:131
 translate russian claire_flirty_texts_male_3875fb11:
@@ -24984,14 +24120,6 @@ translate russian claire_flirty_texts_male_e1c8ffb8:
 translate russian claire_flirty_texts_male_f6913996:
     claire_nvl "Беременность меня ни капли не остудила. Наоборот, я хочу тебя ещё сильнее, [hero.name]."
 
-# dlc_fafwm/ch/claire/texts.rpy:165
-translate russian claire_flirty_texts_male_0810b77b:
-    claire_nvl "Только прикажи, и я буду ждать тебя наготове. Я живу, чтобы тебе угождать, господин."
-
-# dlc_fafwm/ch/claire/texts.rpy:167
-translate russian claire_flirty_texts_male_d3637246:
-    claire_nvl "Только прикажи, и я буду ждать тебя наготове. Я живу, чтобы тебе угождать, [hero.name]."
-
 # dlc_fafwm/ch/claire/texts.rpy:182
 translate russian claire_dirty_texts_male_c7920f81:
     mchero_nvl "Мне нужно поскорее увидеть тебя, Клэр..."
@@ -25063,11 +24191,4 @@ translate russian claire_dirty_texts_male_80b134e2:
 # dlc_fafwm/ch/claire/texts.rpy:214
 translate russian claire_dirty_texts_male_0a40677f:
     claire_nvl "С тех пор как я ношу твоего малыша, моё тело стало таким чувствительным. Одно твоё прикосновение, и я растаю."
-
-# dlc_fafwm/ch/claire/texts.rpy:216
-translate russian claire_dirty_texts_male_a30b0ad6:
-    claire_nvl "Только скажи, и я всё брошу и встану на колени. Я твоя, пользуйся мной, господин."
-
-# dlc_fafwm/ch/claire/texts.rpy:218
-translate russian claire_dirty_texts_male_bd4102cb:
-    claire_nvl "Только скажи, и я всё брошу и встану на колени. Я твоя, пользуйся мной, [hero.name]."
+

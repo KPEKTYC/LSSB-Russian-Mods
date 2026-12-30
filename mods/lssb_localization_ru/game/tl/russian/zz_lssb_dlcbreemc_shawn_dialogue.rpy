@@ -936,10 +936,6 @@ translate russian shawn_propose_female_b3096b70:
 translate russian shawn_propose_female_8efed98c:
     "Но потом меня будто прорывает."
 
-# dlc_breemc/ch/shawn/base.rpy:437
-translate russian shawn_propose_female_c057b8d4:
-    "И я бросаюсь к Шону, широко раскинув руки."
-
 # dlc_breemc/ch/shawn/base.rpy:438
 translate russian shawn_propose_female_49560b4f:
     "Мой внезапный порыв застаёт его врасплох."
@@ -6044,10 +6040,6 @@ translate russian shawn_birthday_date_female_0694b345:
 translate russian shawn_birthday_date_female_4bdcd71a:
     "Неужели Шон этого не видит?"
 
-# dlc_breemc/ch/shawn/events.rpy:1258
-translate russian shawn_birthday_date_female_e5567dc8:
-    bree.say "Конечно, я собиралась прийти, Шон!"
-
 # dlc_breemc/ch/shawn/events.rpy:1259
 translate russian shawn_birthday_date_female_432bb4e8:
     bree.say "Мы же это сто лет планировали, разве нет?"
@@ -6475,10 +6467,6 @@ translate russian shawn_birthday_date_female_540e64a8:
 # dlc_breemc/ch/shawn/events.rpy:1399
 translate russian shawn_birthday_date_female_feafe811:
     "Woman" "А?"
-
-# dlc_breemc/ch/shawn/events.rpy:1400
-translate russian shawn_birthday_date_female_c2ff60eb:
-    bree.say "Где хумус и оливки?"
 
 # dlc_breemc/ch/shawn/events.rpy:1401
 translate russian shawn_birthday_date_female_651411fe:
@@ -7892,10 +7880,6 @@ translate russian shawn_female_event_03_d866e0f3:
 translate russian shawn_female_event_03_915a680b:
     "А вот и нет, потому что телефон не работает!"
 
-# dlc_breemc/ch/shawn/events.rpy:2002
-translate russian shawn_female_event_03_ce6bd875:
-    "Ладно, ладно... Я помню, что есть магазин электроники, где с таким хорошо справляются."
-
 # dlc_breemc/ch/shawn/events.rpy:2003
 translate russian shawn_female_event_03_ac793ccd:
     "Вызову такси и поеду прямо туда..."
@@ -7916,21 +7900,9 @@ translate russian shawn_female_event_03_a7f22c54:
 translate russian shawn_female_event_03_2fb11913:
     "И вот, чувствуя себя пришельцем из Средневековья, я со всех ног спешу в магазин электроники."
 
-# dlc_breemc/ch/shawn/events.rpy:2009
-translate russian shawn_female_event_03_3a9efbed:
-    "И только у самых дверей я вспоминаю кое-что важное."
-
-# dlc_breemc/ch/shawn/events.rpy:2010
-translate russian shawn_female_event_03_a9a46835:
-    "[mike.name] говорил мне, что как раз в этом магазине Шон работает управляющим."
-
 # dlc_breemc/ch/shawn/events.rpy:2011
 translate russian shawn_female_event_03_d79a247b:
     "От этой мысли ко мне возвращается частичка разбитой уверенности."
-
-# dlc_breemc/ch/shawn/events.rpy:2012
-translate russian shawn_female_event_03_1d00739d:
-    "Ведь это значит, что Шон должен здорово разбираться в технике, верно?"
 
 # dlc_breemc/ch/shawn/events.rpy:2014
 translate russian shawn_female_event_03_21ad28b0:
@@ -9944,10 +9916,6 @@ translate russian shawn_female_event_06_7b189172:
 translate russian shawn_female_event_06_f7b0c4f6:
     "Всё это время Шон продолжает колотить стаканом по стойке."
 
-# dlc_breemc/ch/shawn/events.rpy:2735
-translate russian shawn_female_event_06_eecb351a:
-    "Но я не отворачиваюсь от посетителя и стараюсь не обращать на Шона внимания."
-
 # dlc_breemc/ch/shawn/events.rpy:2738
 translate russian shawn_female_event_06_6178f676:
     "Пока не слышу знакомый звон бьющегося стекла."
@@ -10572,10 +10540,6 @@ translate russian shawn_female_event_07_780286ea:
 translate russian shawn_female_event_07_0eda49b7:
     shawn.say "Ты просто суёшь нос в мои дела!"
 
-# dlc_breemc/ch/shawn/events.rpy:2968
-translate russian shawn_female_event_07_c2d903bd:
-    "Я качаю головой, пытаясь его переубедить."
-
 # dlc_breemc/ch/shawn/events.rpy:2969
 translate russian shawn_female_event_07_270fdd81:
     bree.say "Всё не так, Шон."
@@ -10679,10 +10643,6 @@ translate russian shawn_female_event_08_a0c50768:
 # dlc_breemc/ch/shawn/events.rpy:3007
 translate russian shawn_female_event_08_2811552a:
     "Должна признать, я нервничаю перед новой встречей с Шоном."
-
-# dlc_breemc/ch/shawn/events.rpy:3008
-translate russian shawn_female_event_08_111eab5f:
-    "Часть меня всё ещё как бы обижена на то, как он себя вёл, пока не решил обратиться за помощью."
 
 # dlc_breemc/ch/shawn/events.rpy:3009
 translate russian shawn_female_event_08_a1e4c002:
@@ -11015,10 +10975,6 @@ translate russian shawn_female_event_08_2e5870f9:
 # dlc_breemc/ch/shawn/events.rpy:3121
 translate russian shawn_female_event_08_1e8f6f77:
     "Шон вечно с головой уходит в работу."
-
-# dlc_breemc/ch/shawn/events.rpy:3122
-translate russian shawn_female_event_08_b1bca421:
-    "Или запоем читает комиксы и режется в видеоигры."
 
 # dlc_breemc/ch/shawn/events.rpy:3123
 translate russian shawn_female_event_08_e3264898:
@@ -12624,10 +12580,6 @@ translate russian shawn_female_sub_01_917b976b:
 translate russian shawn_female_sub_01_66c4625e:
     "Я уступаю Шону и сажусь на стул."
 
-# dlc_breemc/ch/shawn/events.rpy:3750
-translate russian shawn_female_sub_01_3cb9dcd3:
-    "А потом позволяю ему придвинуть меня к столу."
-
 # dlc_breemc/ch/shawn/events.rpy:3751
 translate russian shawn_female_sub_01_56507ae3:
     "Потому что если ему сегодня хочется побыть джентльменом, пусть."
@@ -13860,10 +13812,6 @@ translate russian shawn_female_sub_03_59e9c88a:
 translate russian shawn_female_sub_03_206727bb:
     "Моя киска начинает гореть, а значит, я начинаю отчаянно его хотеть."
 
-# dlc_breemc/ch/shawn/events.rpy:4193
-translate russian shawn_female_sub_03_c9e16430:
-    "Но окончательно я это понимаю, когда вижу первую каплю смазки, блестящую на головке."
-
 # dlc_breemc/ch/shawn/events.rpy:4194
 translate russian shawn_female_sub_03_98b186aa:
     "Вот только я никак не могу просто взять и попросить Шона оттрахать меня до потери сознания."
@@ -14988,10 +14936,6 @@ translate russian shawn_female_yandere_02_9860d724:
 translate russian shawn_female_yandere_02_0a58d2ae:
     "Но в то же время это не может быть и что-то слишком опережающее моду."
 
-# dlc_breemc/ch/shawn/events.rpy:4600
-translate russian shawn_female_yandere_02_cd946f53:
-    "Иначе она решит, что я изо всех сил пытаюсь её затмить."
-
 # dlc_breemc/ch/shawn/events.rpy:4601
 translate russian shawn_female_yandere_02_f6683da1:
     palla.say "Неплохая попытка с нарядом, [hero.name]..."
@@ -15308,10 +15252,6 @@ translate russian shawn_female_yandere_02_4f424b53:
 translate russian shawn_female_yandere_02_a03accbe:
     "Но другая часть борется со всем, что ему всю жизнь твердили о том, как должен вести себя джентльмен."
 
-# dlc_breemc/ch/shawn/events.rpy:4728
-translate russian shawn_female_yandere_02_0426ae20:
-    "И в итоге побеждает именно она: он так и держит меня в объятиях, пока в паре шагов от нас умирает Палла."
-
 # dlc_breemc/ch/shawn/events.rpy:4729
 translate russian shawn_female_yandere_02_e0efb8ae:
     shawn.say "Я..."
@@ -15596,10 +15536,6 @@ translate russian shawn_hottub_sex_female_bba68314:
 translate russian shawn_hottub_sex_female_259059ec:
     "Девушки вечно жалуются, когда парни их разглядывают."
 
-# dlc_breemc/ch/shawn/fuck.rpy:137
-translate russian shawn_hottub_sex_female_4f2b7cf8:
-    "Но всё иначе, когда это тот самый парень, чьего внимания тебе хочется."
-
 # dlc_breemc/ch/shawn/fuck.rpy:138
 translate russian shawn_hottub_sex_female_bf729fff:
     "И поверьте, очень многое зависит и от того, что это за парень."
@@ -15847,10 +15783,6 @@ translate russian shawn_hottub_sex_female_2e80a225:
 # dlc_breemc/ch/shawn/fuck.rpy:214
 translate russian shawn_hottub_sex_female_69da2365:
     "Я начинаю не спеша: стягиваю купальник, превращая это в настоящее представление."
-
-# dlc_breemc/ch/shawn/fuck.rpy:215
-translate russian shawn_hottub_sex_female_0aa82db1:
-    "Всё это время я чувствую на себе взгляд Шона, следящий за каждым моим движением."
 
 # dlc_breemc/ch/shawn/fuck.rpy:216
 translate russian shawn_hottub_sex_female_cb667bb5:
@@ -18364,10 +18296,6 @@ translate russian shawn_fuck_date_female_cowgirl_2b3a800c_1:
 translate russian shawn_fuck_date_female_cowgirl_7418ed27_1:
     "И лежу так, не в силах пошевелить ни единым мускулом."
 
-# dlc_breemc/ch/shawn/fuck.rpy:1161
-translate russian shawn_fuck_date_female_cowgirl_07e84d83:
-    "Я молча благодарю судьбу за то, что беременна, и облегчение захлёстывает меня почти физически."
-
 # dlc_breemc/ch/shawn/fuck.rpy:1165
 translate russian shawn_fuck_date_female_cowgirl_7c274d30_2:
     "Но это сущий пустяк по сравнению с волной, которая накрывает меня, когда я кончаю."
@@ -18539,10 +18467,6 @@ translate russian shawn_fuck_date_female_cowgirl_69ec1726_1:
 # dlc_breemc/ch/shawn/fuck.rpy:1227
 translate russian shawn_fuck_date_female_cowgirl_77822f44_1:
     "Только там, где меня касается Шон, всё хоть сколько-то плотное и настоящее."
-
-# dlc_breemc/ch/shawn/fuck.rpy:1228
-translate russian shawn_fuck_date_female_cowgirl_c176bc04_1:
-    "Чем дальше от этого места какая-то часть меня, тем более смутной и нереальной она мне кажется."
 
 # dlc_breemc/ch/shawn/fuck.rpy:1230
 translate russian shawn_fuck_date_female_cowgirl_26627993_1:
@@ -21912,14 +21836,6 @@ translate russian shawn_fuck_date_beach_female_0a64d6d6:
 translate russian shawn_fuck_date_beach_female_309fca36:
     bree.say "Может, попозже, Шон."
 
-# dlc_breemc/ch/shawn/fuck.rpy:2807
-translate russian shawn_fuck_date_beach_female_0d679ac2:
-    bree.say "Сейчас мне хочется быть только здесь, рядом с тобой, подальше от ветра."
-
-# dlc_breemc/ch/shawn/fuck.rpy:2809
-translate russian shawn_fuck_date_beach_female_9b7e2bf8:
-    bree.say "Сейчас мне хочется быть только здесь, рядом с тобой, в тени."
-
 # dlc_breemc/ch/shawn/fuck.rpy:2811
 translate russian shawn_fuck_date_beach_female_fed11fdb:
     "Я дарю Шону самую милую улыбку и хлопаю ладонью по месту рядом с собой."
@@ -21928,14 +21844,6 @@ translate russian shawn_fuck_date_beach_female_fed11fdb:
 translate russian shawn_fuck_date_beach_female_309fca36_1:
     bree.say "Может, попозже, Шон."
 
-# dlc_breemc/ch/shawn/fuck.rpy:2814
-translate russian shawn_fuck_date_beach_female_eeed4e42:
-    bree.say "Сейчас я просто хочу, чтобы ты был рядом, здесь, где не дует."
-
-# dlc_breemc/ch/shawn/fuck.rpy:2816
-translate russian shawn_fuck_date_beach_female_5fe9e0a2:
-    bree.say "Сейчас я просто хочу, чтобы ты был рядом, здесь, в тени."
-
 # dlc_breemc/ch/shawn/fuck.rpy:2818
 translate russian shawn_fuck_date_beach_female_fed11fdb_1:
     "Я дарю Шону самую сладкую улыбку и хлопаю ладонью по песку рядом с собой."
@@ -21943,10 +21851,6 @@ translate russian shawn_fuck_date_beach_female_fed11fdb_1:
 # dlc_breemc/ch/shawn/fuck.rpy:2819
 translate russian shawn_fuck_date_beach_female_309fca36_2:
     bree.say "Может, попозже, Шон."
-
-# dlc_breemc/ch/shawn/fuck.rpy:2821
-translate russian shawn_fuck_date_beach_female_f878521e:
-    bree.say "Сейчас я хочу, чтобы ты сел со мной, здесь, где не дует."
 
 # dlc_breemc/ch/shawn/fuck.rpy:2823
 translate russian shawn_fuck_date_beach_female_5253879b:
@@ -24456,10 +24360,6 @@ translate russian shawn_give_female_bc161c8f:
 translate russian shawn_give_female_ca99e4fd:
     bree.say "Откуда ты узнал, что я люблю спатифиллумы?"
 
-# dlc_breemc/ch/shawn/gift.rpy:57
-translate russian shawn_give_female_8f093a9f:
-    shawn.say "А я и не знал. Просто когда-то я сам повсюду носил такой с собой. Подумал, вдруг и тебе захочется."
-
 # dlc_breemc/ch/shawn/gift.rpy:58
 translate russian shawn_give_female_2738ab90:
     bree.say "Странно, но всё равно спасибо!"
@@ -25647,10 +25547,6 @@ translate russian shawn_breakup_female_27ce34de:
 # dlc_breemc/ch/shawn/reactions.rpy:134
 translate russian shawn_breakup_female_76e89ebc:
     shawn.say "«Мы ведь можем остаться друзьями?»"
-
-# dlc_breemc/ch/shawn/reactions.rpy:135
-translate russian shawn_breakup_female_b0b10672:
-    shawn.say "Меня бросали столько раз, что я чую это ещё до того, как ты скажешь!"
 
 # dlc_breemc/ch/shawn/reactions.rpy:136
 translate russian shawn_breakup_female_4861e8be:

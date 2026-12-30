@@ -296,10 +296,6 @@ translate russian battle_of_the_bands_lose_948c394d:
 translate russian battle_of_the_bands_lose_c36bacc9:
     "Но, похоже, это отвечает на вопрос, что крепче: группа или наши отношения!"
 
-# ch/gen_full/battle_of_the_bands.rpy:242
-translate russian battle_of_the_bands_lose_2eb78833:
-    mike.say "Думаю, тебя просто выбило из колеи поражение, Саша."
-
 # ch/gen_full/battle_of_the_bands.rpy:243
 translate russian battle_of_the_bands_lose_d07d5486:
     mike.say "Поэтому всё кажется в десять раз хуже!"
@@ -700,10 +696,6 @@ translate russian battle_of_the_bands_lose_e97f8f3a:
 translate russian battle_of_the_bands_lose_58341398:
     "Но, как обычно, Клео раскалывает орех кувалдой."
 
-# ch/gen_full/battle_of_the_bands.rpy:389
-translate russian battle_of_the_bands_lose_fc4df432:
-    "Такими темпами она развалит группу и потеряет двух лучших подруг."
-
 # ch/gen_full/battle_of_the_bands.rpy:390
 translate russian battle_of_the_bands_lose_a1b53b46:
     "И всё это ещё до того, как мы допьём первую порцию!"
@@ -1007,10 +999,6 @@ translate russian battle_of_the_bands_win_restaurant_825fb9f9:
 # ch/gen_full/battle_of_the_bands.rpy:497
 translate russian battle_of_the_bands_win_restaurant_f626e87f:
     "Обычно я бы притормозил и поел, прежде чем столько пить."
-
-# ch/gen_full/battle_of_the_bands.rpy:498
-translate russian battle_of_the_bands_win_restaurant_17cd7eba:
-    "Но меня всё ещё несёт волна восторга."
 
 # ch/gen_full/battle_of_the_bands.rpy:499
 translate russian battle_of_the_bands_win_restaurant_6a5ec9c3:
@@ -2488,10 +2476,6 @@ translate russian battle_of_the_bands_win_nightclub_ab6b7dc2:
 translate russian battle_of_the_bands_win_nightclub_6a4b28a2:
     "На мгновение я боюсь, что остальные девушки всерьёз на нас разозлятся."
 
-# ch/gen_full/battle_of_the_bands.rpy:1009
-translate russian battle_of_the_bands_win_nightclub_c13d2ad1:
-    "Но Клео тоже пожимает плечами и уводит Анну танцевать вдвоём."
-
 # ch/gen_full/battle_of_the_bands.rpy:1010
 translate russian battle_of_the_bands_win_nightclub_29a6d863:
     "И я понимаю: обижаться на нас с Сашей им не за что."
@@ -2623,10 +2607,6 @@ translate russian battle_of_the_bands_win_nightclub_ab887554:
 # ch/gen_full/battle_of_the_bands.rpy:1049
 translate russian battle_of_the_bands_win_nightclub_6a4b28a2_1:
     "На мгновение я боюсь, что остальные девушки всерьёз на нас разозлятся."
-
-# ch/gen_full/battle_of_the_bands.rpy:1050
-translate russian battle_of_the_bands_win_nightclub_d1231a1b:
-    "Но Саша тоже пожимает плечами и уводит Клео танцевать вдвоём."
 
 # ch/gen_full/battle_of_the_bands.rpy:1051
 translate russian battle_of_the_bands_win_nightclub_df090b6a:
@@ -2767,10 +2747,6 @@ translate russian battle_of_the_bands_win_nightclub_448ce0ea:
 # ch/gen_full/battle_of_the_bands.rpy:1092
 translate russian battle_of_the_bands_win_nightclub_6a4b28a2_2:
     "На мгновение я боюсь, что остальные девушки всерьёз на нас разозлятся."
-
-# ch/gen_full/battle_of_the_bands.rpy:1093
-translate russian battle_of_the_bands_win_nightclub_e2235b53:
-    "Но Саша тоже пожимает плечами и уводит Анну танцевать вдвоём."
 
 # ch/gen_full/battle_of_the_bands.rpy:1094
 translate russian battle_of_the_bands_win_nightclub_37c9782d:
@@ -6472,10 +6448,6 @@ translate russian test_lavish_exps_18803ac0:
 translate russian test_lavish_exps_ea960daa:
     "Обычное выражение"
 
-# dlc_lively/ch/lavish/images.rpy:86
-translate russian test_lavish_exps_d8329d4f:
-    "Довольство"
-
 # dlc_lively/ch/lavish/images.rpy:90
 translate russian test_lavish_exps_437d8ca7:
     "Печаль"
@@ -6743,10 +6715,6 @@ translate russian test_minami_exps_2763fe6a:
 # dlc_lively/ch/minami/images.rpy:118
 translate russian test_minami_exps_816d44bd:
     "Хихиканье"
-
-# dlc_lively/ch/minami/images.rpy:122
-translate russian test_minami_exps_3a30c093:
-    "Ярость"
 
 # dlc_lively/ch/minami/images.rpy:126
 translate russian test_minami_exps_30c576f7:
@@ -7252,10 +7220,6 @@ translate russian office_party_e9448d92:
 translate russian office_party_1650c032:
     "Хорошо хоть не в офисе. Вряд ли я заставил бы себя вернуться туда после работы и изображать общительность, даже если [bree.name] запилила бы меня до смерти."
 
-# ev/general_events.rpy:510
-translate russian office_party_45d0ccdc:
-    "Глубоко вдыхаю и кладу ладонь на затейливую дверную ручку."
-
 # ev/general_events.rpy:511
 translate russian office_party_3a29b109:
     "Холодный металл кусает ладонь. После последней мучительной секунды нерешительности я тяну дверь и вхожу."
@@ -7720,10 +7684,6 @@ translate russian office_party_4929f230:
 translate russian office_party_2967ee75:
     aletta.say "Если я об этом не говорю, это не значит, что я не замечаю."
 
-# ev/general_events.rpy:656
-translate russian office_party_507fbb87:
-    "Я просто киваю и делаю глоток."
-
 # ev/general_events.rpy:659
 translate russian office_party_bbe15165:
     "Я едва не давлюсь напитком."
@@ -7843,10 +7803,6 @@ translate russian office_party_2b0eff95:
 # ev/general_events.rpy:697
 translate russian office_party_90a025cc:
     "Она могла узнать об этом только от Алетты."
-
-# ev/general_events.rpy:698
-translate russian office_party_b0e7020a:
-    "Поворачиваюсь, чтобы что-то ей сказать, но Алетты уже нигде нет."
 
 # ev/general_events.rpy:700
 translate russian office_party_873e3933:
@@ -8539,10 +8495,6 @@ translate russian kylie_event_01_3920c538:
 # ev/general_events.rpy:939
 translate russian kylie_event_01_b241c808:
     "Но теперь вместо предстоящего занятия думаю о Кайли и её старшей сестре."
-
-# ev/general_events.rpy:940
-translate russian kylie_event_01_80b3800c:
-    "Давно не вспоминал тот период своей жизни. И он сразу вызывает смешанные чувства."
 
 # ev/general_events.rpy:941
 translate russian kylie_event_01_4a5f04a9:
@@ -10004,10 +9956,6 @@ translate russian ayesha_teaser_c2218dc4:
 translate russian ayesha_teaser_2_7bbed7c6:
     "Плюсы, конечно, были: билеты бесплатные, а шоу проходит в том же зале, где я занимаюсь."
 
-# ev/general_events.rpy:1448
-translate russian ayesha_teaser_2_9b7a8520:
-    "С другой стороны, рестлинг я смотрел только ребёнком. Когда вырос и вроде бы стал ответственным взрослым, он перестал меня интересовать."
-
 # ev/general_events.rpy:1449
 translate russian ayesha_teaser_2_c672a20d:
     "Да и сама Айша меня всё ещё изрядно пугает."
@@ -10263,10 +10211,6 @@ translate russian ayesha_teaser_2_24eaee5e:
 # ev/general_events.rpy:1520
 translate russian ayesha_teaser_2_14e2ae0c:
     "Я киваю. Остаётся лишь согласиться с тем, как [bree.name] оценивает шансы в предстоящем бою."
-
-# ev/general_events.rpy:1523
-translate russian ayesha_teaser_2_66a83b60:
-    "Но с первым ударом гонга вспоминаю, о чём рестлинг заставил нас обоих забыть."
 
 # ev/general_events.rpy:1524
 translate russian ayesha_teaser_2_bdd24ff5:
@@ -11263,10 +11207,6 @@ translate russian bree_sasha_pet_request_227978c0:
 # ev/general_events.rpy:1965
 translate russian bree_sasha_pet_request_94eb35e1:
     sasha.say "Что ты имеешь против милого котика?!"
-
-# ev/general_events.rpy:1968
-translate russian bree_sasha_pet_request_2263a7b7:
-    "Словно меня спрашивают, зачем я дышу кислородом."
 
 # ev/general_events.rpy:1969
 translate russian bree_sasha_pet_request_38e39596:

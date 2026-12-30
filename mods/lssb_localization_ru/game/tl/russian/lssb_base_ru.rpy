@@ -4075,8 +4075,6 @@ translate russian beach_graduation_cfd2d6ae:
 
     master.say "Когда я сказал, что уроков больше не будет, я солгал."
 
-translate russian beach_graduation_d87ad941:
-
     master.say "Меня радует твой энтузиазм, мой мальчик."
 
 translate russian beach_graduation_dc60b9dc:
@@ -4143,8 +4141,6 @@ translate russian bear_chan_pet_07d06fe3:
 
     "Это может быть только медведь!"
 
-translate russian bear_chan_pet_09bf8005:
-
     "Теперь я хочу лишь добраться до безопасной машины."
 
 translate russian bear_chan_pet_0c3bb65c:
@@ -4174,8 +4170,6 @@ translate russian bear_chan_pet_11d734c1:
 translate russian bear_chan_pet_159890d7:
 
     "И как можно осторожнее глажу его по макушке."
-
-translate russian bear_chan_pet_1b4e31f9:
 
     "Почему бы не съездить в лес и хорошенько там прогуляться?"
 
@@ -4274,8 +4268,6 @@ translate russian bear_chan_pet_69ada0e9:
 translate russian bear_chan_pet_6b093aa0:
 
     "А значит, я могу спокойно наслаждаться этим местом в полном одиночестве."
-
-translate russian bear_chan_pet_6bb9ebdd:
 
     "После этого смогу уехать домой и никогда больше сюда не возвращаться."
 
@@ -5008,8 +5000,6 @@ translate russian bree_caught_peeping_male_7356db01:
 translate russian bree_caught_peeping_male_7b151b21:
 
     mike.say "Вдруг кто-то случайно оставил душ включённым? Клянусь!"
-
-translate russian bree_caught_peeping_male_7fc84c38:
 
     bree.say "С каких пор, чтобы закрыть дверь, нужно сначала заглянуть внутрь?"
 
@@ -5849,8 +5839,6 @@ translate russian cleaning_attic_fa5aff33:
 
     "Возможно, это дата или адрес, нацарапанные перманентным маркером."
 
-translate russian cleaning_attic_fcbe5c43:
-
     "В крайнем случае я могу сам загрузить коробки в машину и отвезти их в центр переработки."
 
 translate russian cleaning_attic_fd2b31bb:
@@ -6132,8 +6120,6 @@ translate russian dog_attack_male_edc0b486:
 translate russian dog_attack_male_f3764d14:
 
     "Я не упускаю шанс и, едва освободившись, тут же бросаюсь бежать."
-
-translate russian dog_attack_male_f7173f55:
 
     "Вместо этого она скалит зубы и бросается мне на лодыжку."
 
@@ -6884,8 +6870,6 @@ translate russian haircut_0a934246:
 translate russian haircut_4e633e47:
 
     "Мне нужны перемены. Я покрашу волосы."
-
-translate russian haircut_68d4f997:
 
     "Стало немного лучше, но жизнь это не изменило."
 
@@ -8192,8 +8176,6 @@ translate russian investigation_skill_book_c1a62ec0:
 translate russian investigation_skill_book_d47e4157:
 
     "{i}«Однажды у нас был парень, который, как и остальные, проходил подозреваемым...»{/i}"
-
-translate russian investigation_skill_book_df6b72e5:
 
     "{i}«Когда все подозреваемые рассказывают одну и ту же версию, отделить правду от лжи помогает сложная полицейская работа».{/i}"
 
@@ -11595,8 +11577,6 @@ translate russian sasha_caught_peeping_male_dc54c359:
 
     mike.say "Нет, Саша, кажется, нет."
 
-translate russian sasha_caught_peeping_male_ebef79ff:
-
     "А намеренный, которым дают понять, что тебя застукали!"
 
 translate russian sasha_caught_peeping_male_ec347765:
@@ -12683,8 +12663,6 @@ translate russian shiori_teaser_943773c3:
 
     mike.say "Наверное, я просто перепутал время!"
 
-translate russian shiori_teaser_94ead517:
-
     "Но, думаю, мы оба уже понимаем, что работу она не получит."
 
 translate russian shiori_teaser_a411bf2c:
@@ -13115,8 +13093,6 @@ translate russian smartphone_send_dirty_text_40f1ad8b:
 
     "Я отправляю [girl.name] сообщение."
 
-translate russian smartphone_send_dirty_text_574e3ae4:
-
     "Она не отвечает..."
 
 translate russian smartphone_send_dirty_text_a20cefa7:
@@ -13398,8 +13374,6 @@ translate russian train_beach_0dfcc48f:
 translate russian train_beach_0e82f257:
 
     "Он машет мне рукой, и я направляюсь к нему, ускоряя шаг, когда понимаю, что он торопит меня."
-
-translate russian train_beach_106c5b7d:
 
     "Я прищуриваюсь, подозревая, что здесь куда больше похоти, чем скрытности."
 
@@ -14101,8 +14075,6 @@ translate russian vacuum_bree_sleep_male_714e4328:
 
     mike.say "Не думал, что встречу тебя бодрствующей в такой час!"
 
-translate russian vacuum_bree_sleep_male_773fed17:
-
     "Она в пижаме, а волосы торчат во все стороны."
 
 translate russian vacuum_bree_sleep_male_77ae7c31:
@@ -14768,8 +14740,6 @@ translate russian vacuum_minami_sleep_male_9e177314:
 translate russian vacuum_minami_sleep_male_a15cea5e:
 
     "Но в этот раз отвертеться было невозможно, [bree.name] и Саша ясно это дали понять."
-
-translate russian vacuum_minami_sleep_male_a197aaa0:
 
     "Я ни разу не видел, чтобы Минами катала пылесос по дому."
 

@@ -513,9 +513,6 @@ translate russian cupid_angela_bruce_event_02_df6f1d93:
 translate russian cupid_angela_bruce_event_02_a4b21881:
     mike.say "Тогда не надо, она мне его уже показывала."
 
-translate russian cupid_angela_bruce_event_02_8d300c32:
-    "Папа кивает и прячет карты обратно в карман."
-
 translate russian cupid_angela_bruce_event_02_e310c4f6:
     "Пытаясь скрыть явное разочарование."
 
@@ -1524,9 +1521,6 @@ translate russian cupid_angela_bruce_event_03_326ee7d4:
 translate russian cupid_angela_bruce_event_03_a52af881:
     "Не успеваю опомниться, как он с визгом тормозит и мы снова вылезаем из машины."
 
-translate russian cupid_angela_bruce_event_03_45a66d53:
-    "Я бегу следом за ним к входной двери."
-
 translate russian cupid_angela_bruce_event_03_a8d8cdbc:
     breesdad "ТУК-ТУК, УБЛЮДОК!"
 
@@ -1860,9 +1854,6 @@ translate russian cupid_angela_bruce_event_04_2c5f71d7:
 translate russian cupid_angela_bruce_event_04_369a6d57:
     "Dylan" "Но как ты отличишь правду от иллюзии?"
 
-translate russian cupid_angela_bruce_event_04_8fb4fb0e:
-    "Dylan" "Как отделишь факты от вымысла?"
-
 translate russian cupid_angela_bruce_event_04_3f50814c:
     "Я собираюсь уверенно и дерзко ответить."
 
@@ -2063,9 +2054,6 @@ translate russian cupid_angela_bruce_event_04_bec78542:
 
 translate russian cupid_angela_bruce_event_04_6d917a09:
     angela.say "Ох, мой мальчик!"
-
-translate russian cupid_angela_bruce_event_04_b5aeaf87:
-    angela.say "Твоему отцу стало дурно."
 
 translate russian cupid_angela_bruce_event_04_bddf2dc4:
     "Я смотрю на них с искренним удивлением."

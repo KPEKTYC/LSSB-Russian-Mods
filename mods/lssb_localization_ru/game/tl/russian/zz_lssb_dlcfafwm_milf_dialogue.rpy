@@ -1720,10 +1720,6 @@ translate russian milf_harem_event_02_e8005f9d:
 translate russian milf_harem_event_02_936e17fc:
     mike.say "Он тут был большим боссом и обращался с ней как с дерьмом."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:872
-translate russian milf_harem_event_02_6e05d736:
-    mike.say "А когда он пропал, я помог ей взять компанию в свои руки."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:873
 translate russian milf_harem_event_02_7487ac6d:
     mike.say "И с тех пор мы становимся всё ближе."
@@ -2543,10 +2539,6 @@ translate russian milf_harem_event_03_fbd5e920:
 # dlc_fafwm/ch/harems/milf/events.rpy:1276
 translate russian milf_harem_event_03_1817cb2a:
     "Не обращая внимания на их колкости, я продолжаю."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:1277
-translate russian milf_harem_event_03_1d51e99b:
-    mike.say "Ваши слова говорят одно, а лица — совсем другое."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:1278
 translate russian milf_harem_event_03_d95a6782:
@@ -5052,17 +5044,9 @@ translate russian milf_fuck_b8834010:
 translate russian milf_fuck_9d501c43:
     "Крепко ухватив Клэр, я вколачиваюсь в неё так глубоко, как только могу."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:2473
-translate russian milf_fuck_cea705a9:
-    "И каждый толчок подводит нас обоих всё ближе к оргазму."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:2479
 translate russian milf_fuck_d4d7d585:
     "Первой сдаётся Клэр: она запрокидывает голову и протяжно вскрикивает."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:2480
-translate russian milf_fuck_a30e8d29:
-    "Но при этом я чувствую, как мышцы её тела сжимают меня сильнее, чем когда-либо."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:2484
 translate russian milf_fuck_770b4c4f:
@@ -5236,17 +5220,9 @@ translate russian milf_fuck_b8834010_1:
 translate russian milf_fuck_9d501c43_1:
     "Я и сам крепко хватаю Клэр и вхожу в неё так глубоко, как только могу."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:2561
-translate russian milf_fuck_cea705a9_1:
-    "И с каждым толчком мы оба всё ближе к оргазму."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:2567
 translate russian milf_fuck_d4d7d585_1:
     "Первой сдаётся Клэр: она запрокидывает голову и протяжно кричит."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:2568
-translate russian milf_fuck_a30e8d29_1:
-    "И в этот миг я чувствую, как мышцы её тела сжимают меня сильнее, чем когда-либо."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:2572
 translate russian milf_fuck_770b4c4f_1:
@@ -5488,10 +5464,6 @@ translate russian milf_fuck_6a0c2ac6:
 translate russian milf_fuck_d8320588:
     "Будто время и все силы вокруг сжимаются всё плотнее."
 
-# dlc_fafwm/ch/harems/milf/events.rpy:2676
-translate russian milf_fuck_0aac7f53:
-    "Так что неудивительно, что я чувствую, как вот-вот кончу."
-
 # dlc_fafwm/ch/harems/milf/events.rpy:2680
 translate russian milf_fuck_d78e79b7_2:
     "Не в силах больше сдерживаться, я сдаюсь неизбежному."
@@ -5671,10 +5643,6 @@ translate russian milf_fuck_6a0c2ac6_1:
 # dlc_fafwm/ch/harems/milf/events.rpy:2761
 translate russian milf_fuck_d8320588_1:
     "Словно время и все силы вокруг сжимаются всё плотнее."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:2762
-translate russian milf_fuck_0aac7f53_1:
-    "Так что я ничуть не удивляюсь, когда чувствую, что вот-вот кончу."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:2766
 translate russian milf_fuck_d78e79b7_3:
@@ -6067,10 +6035,6 @@ translate russian milf_fuck_e1e97b3c_1:
 # dlc_fafwm/ch/harems/milf/events.rpy:2941
 translate russian milf_fuck_6b3b17b9_1:
     "Она явно и сама отдаётся мне всем телом."
-
-# dlc_fafwm/ch/harems/milf/events.rpy:2942
-translate russian milf_fuck_31281061_1:
-    "Не то чтобы я собирался сидеть сложа руки и ждать, пока природа возьмёт своё."
 
 # dlc_fafwm/ch/harems/milf/events.rpy:2947
 translate russian milf_fuck_f04c0e1e_1:

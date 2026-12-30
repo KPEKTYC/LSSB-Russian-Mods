@@ -36,10 +36,6 @@ translate russian sasha_masturbation_female_08402774:
 translate russian sasha_masturbation_female_7d55e642:
     "Просто постучать я, конечно, не могу: вдруг с ней всё в полном порядке, и тогда будет неловко нам обеим."
 
-# dlc_breemc/ch/sasha/base.rpy:58
-translate russian sasha_masturbation_female_e88b5563:
-    "Нет, куда лучше сначала быстренько глянуть в скважину и убедиться, что ей и правда нужна моя помощь."
-
 # dlc_breemc/ch/sasha/base.rpy:60
 translate russian sasha_masturbation_female_18dd9ac3:
     "Поначалу я вижу только саму Сашу: она раскинулась на кровати, голая, в чём мать родила."
@@ -3851,10 +3847,6 @@ translate russian sasha_female_event_05_8c19b0c0:
 # dlc_breemc/ch/sasha/events.rpy:1040
 translate russian sasha_female_event_05_8981934c:
     "Не успеваю я ответить, как Саша уносится за алкоголем."
-
-# dlc_breemc/ch/sasha/events.rpy:1041
-translate russian sasha_female_event_05_07c2a31e:
-    "Чёрт. Ненавижу эту штуку. Пробовать как-то боязно, но посмотрим."
 
 # dlc_breemc/ch/sasha/events.rpy:1042
 translate russian sasha_female_event_05_2a9fc5b1:
@@ -7980,10 +7972,6 @@ translate russian sasha_female_ending_5bfd5a4e:
 translate russian sasha_female_ending_2b07aa78:
     "Priest" "Если вам известна законная причина..."
 
-# dlc_breemc/ch/sasha/events.rpy:2648
-translate russian sasha_female_ending_13565219:
-    "Priest" "По которой эти двое не могут быть соединены узами брака..."
-
 # dlc_breemc/ch/sasha/events.rpy:2649
 translate russian sasha_female_ending_713d080b:
     "Priest" "Скажите сейчас или молчите вечно!"
@@ -8023,10 +8011,6 @@ translate russian sasha_female_ending_242b33bb:
 # dlc_breemc/ch/sasha/events.rpy:2659
 translate russian sasha_female_ending_2afb6134:
     "Нас с Сашей не нужно уговаривать дважды."
-
-# dlc_breemc/ch/sasha/events.rpy:2660
-translate russian sasha_female_ending_b9e7d885:
-    "Через мгновение мы уже в объятиях друг друга."
 
 # dlc_breemc/ch/sasha/events.rpy:2664
 translate russian sasha_female_ending_55376943:
@@ -11412,10 +11396,6 @@ translate russian sasha_clothesshop_friend_01_d83fb39f:
 translate russian sasha_clothesshop_friend_01_71e9a764:
     bree.say "Саша..."
 
-# dlc_breemc/ch/sasha/events.rpy:4060
-translate russian sasha_clothesshop_friend_01_c92bf458:
-    bree.say "Как же я тебе рада!"
-
 # dlc_breemc/ch/sasha/events.rpy:4061
 translate russian sasha_clothesshop_friend_01_19b3a9c0:
     "Но едва она подходит достаточно близко, чтобы заговорить, я вижу: что-то не так."
@@ -11499,10 +11479,6 @@ translate russian sasha_clothesshop_friend_01_d224d7c0:
 # dlc_breemc/ch/sasha/events.rpy:4085
 translate russian sasha_clothesshop_friend_01_81f04b55:
     "Но сейчас всё это, похоже, неважно."
-
-# dlc_breemc/ch/sasha/events.rpy:4086
-translate russian sasha_clothesshop_friend_01_d78bf88d:
-    "Так что я просто киваю, чтобы Саша объяснила, в чём дело."
 
 # dlc_breemc/ch/sasha/events.rpy:4088
 translate russian sasha_clothesshop_friend_01_1093f6fd:
@@ -14668,10 +14644,6 @@ translate russian sasha_fuck_date_female_oral_intro_a2e4ff17:
 translate russian sasha_fuck_date_female_oral_intro_f3ac93aa:
     "И глаза сами собой закрываются, пока я сдаюсь ему целиком."
 
-# dlc_breemc/ch/sasha/fuck.rpy:434
-translate russian sasha_fuck_date_female_oral_intro_bdef9043:
-    "Не успеваю я понять, что происходит, а мы с Сашей уже в объятиях друг друга."
-
 # dlc_breemc/ch/sasha/fuck.rpy:435
 translate russian sasha_fuck_date_female_oral_intro_67cba638:
     "С каждой секундой поцелуй становится всё глубже и жарче."
@@ -15019,10 +14991,6 @@ translate russian sasha_fuck_date_female_oral_c586f7cc:
 # dlc_breemc/ch/sasha/fuck.rpy:549
 translate russian sasha_fuck_date_female_oral_177c08b7:
     "Да Саша и не смогла бы меня сейчас оттащить, даже если бы захотела!"
-
-# dlc_breemc/ch/sasha/fuck.rpy:551
-translate russian sasha_fuck_date_female_oral_0ad7ece6:
-    "Не то чтобы мой язык вдруг зажил своей жизнью."
 
 # dlc_breemc/ch/sasha/fuck.rpy:552
 translate russian sasha_fuck_date_female_oral_659e48cc:
@@ -17068,10 +17036,6 @@ translate russian sasha_belly_kiss_female_a8af31b2:
 translate russian sasha_belly_kiss_female_f9855c48:
     "А слон этот — мой беременный живот, который я сейчас таскаю с собой и который всё растёт и растёт."
 
-# dlc_breemc/ch/sasha/reactions.rpy:458
-translate russian sasha_belly_kiss_female_3f4d2958:
-    "И то, что ей до смерти хотелось его потрогать, но она не знала, как попросить."
-
 # dlc_breemc/ch/sasha/reactions.rpy:459
 translate russian sasha_belly_kiss_female_b1ab17e6:
     "Раз уж теперь ей разрешили его трогать, я думала, что дальше будет проще."
@@ -17176,10 +17140,6 @@ translate russian sasha_belly_kiss_female_c368501f:
 translate russian sasha_belly_kiss_female_4f58e21d:
     "Она наклоняется, совсем как в прошлый раз, и следит, не выкину ли я какой-нибудь фокус."
 
-# dlc_breemc/ch/sasha/reactions.rpy:498
-translate russian sasha_belly_kiss_female_78432f5b:
-    "Но я совершенно серьёзна и даже не шевелюсь, пока она придвигается ближе."
-
 # dlc_breemc/ch/sasha/reactions.rpy:500
 translate russian sasha_belly_kiss_female_f07aec39:
     "Наконец Саша оказывается так близко, что может закрыть глаза и вытянуть губы."
@@ -17243,10 +17203,6 @@ translate russian sasha_belly_listen_female_bfd86c6f:
 # dlc_breemc/ch/sasha/reactions.rpy:523
 translate russian sasha_belly_listen_female_bb3b1177:
     "Но мне ужасно нравится, с каким любопытством Саша сейчас смотрит."
-
-# dlc_breemc/ch/sasha/reactions.rpy:524
-translate russian sasha_belly_listen_female_56caa7fa:
-    "И меньше всего мне хочется остудить её пыл."
 
 # dlc_breemc/ch/sasha/reactions.rpy:525
 translate russian sasha_belly_listen_female_13507840:

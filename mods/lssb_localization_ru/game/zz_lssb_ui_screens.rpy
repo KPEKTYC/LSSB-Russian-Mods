@@ -479,8 +479,9 @@ screen smartphone(char=None, selected_screen="home"):
                             mousewheel True
                             maximum (270, 370)
                             has vbox spacing 5
+                            if mom_call_available() and (smartphone_screen == "call" or game.flags.angelaBlow):
+                                textbutton "Mom" action [ToggleScreen("smartphone"), Call("smartphone_call_mom")]
                             if game.flags.angelaBlow:
-                                textbutton "Mom" action [ToggleScreen("smartphone"), Call("angela_afterblow_call")]
                                 textbutton "Dad" action [ToggleScreen("smartphone"), Call("angela_afterblow_dad_call")]
                                 if game.flags.bruceNumber:
                                     textbutton "Bruce (Bree's dad)" action [ToggleScreen("smartphone"), Call("angela_afterblow_bruce_call")]
@@ -488,11 +489,12 @@ screen smartphone(char=None, selected_screen="home"):
                                 textbutton _lssb_phone_investigator() action [ToggleScreen("smartphone"), Call("call_hire_PI")]
                             $ call_jack = smartphone_screen == "call" and JackRpg.can_call()
                             $ listed = sorted(hero_contacts + ["jack"], key=lambda i: _lssb_person_name(Person.find(i).name).casefold()) if call_jack else hero_contacts
+                            $ present_here = Room.find(game.room).get_present_girls() if smartphone_screen == "call" else []
                             for i in listed:
                                 if call_jack and i == "jack":
                                     textbutton "Jack" action [ToggleScreen("smartphone"), Call("jack_rpg_call")]
                                 elif smartphone_screen == "call":
-                                    if i not in Room.find(game.room).get_present_girls() and Person.find(i):
+                                    if i not in present_here and Person.find(i):
                                         if (not Conditioned.done_today("smartphone_call_" + i)
                                             or not Conditioned.done_today("smartphone_booty_call_" + i)
                                             and Room.has_tag(game.room, 'home')):
@@ -591,6 +593,8 @@ screen smartphone(char=None, selected_screen="home"):
                                     $ hub_buttons.append("text")
                             for i in hub_buttons:
                                 textbutton i.capitalize() action [SetScreenVariable("smartphone_screen", i)]
+                            if hero.is_male and not bool(game.active_date) and RemoteVibe(selected_char).usable_by_phone:
+                                textbutton _lssb_ui_resize(_lssb_ui_translate("Buzz the vibrator"), 270, 20) action [ToggleScreen("smartphone"), Call("remote_vibe_phone", selected_char)]
                             if selected_char.flags.managecareer:
                                 textbutton "Manage" action [SetScreenVariable("smartphone_screen", "manage")]
                             textbutton "Back" action [SetScreenVariable("selected_char", None), SetScreenVariable("smartphone_screen", "contacts")] default_focus check_controller()
@@ -665,10 +669,7 @@ screen smartphone(char=None, selected_screen="home"):
                                                 spacing 4
                                                 text _lssb_card_text(likes_line) size 17 alt ""
                                                 for likes_i in range(abs(likes_weight)):
-                                                    if likes_weight > 0:
-                                                        text "⭕" size 10 yalign 0.5 alt ""
-                                                    else:
-                                                        text "❌" size 10 yalign 0.5 alt ""
+                                                    add Transform("gui/character_sheet/character_sheet_{}.png".format("O" if likes_weight > 0 else "X"), xysize=(16, 16)) yalign 0.5
                                         null height 6
                                 button:
                                     style "empty"
@@ -790,6 +791,7 @@ screen smartphone(char=None, selected_screen="home"):
 
 screen npc_info(girl, clear=False):
     variant "lssb_ui_ru_26_8_0d"
+    default npc_info_page = "sheet"
     $ text_color = "#FFFFFF" if clear else gui.text_color
     $ craving = Craving.of(girl)
     python:
@@ -837,10 +839,11 @@ screen npc_info(girl, clear=False):
         spacing 5
         button:
             style "empty"
-            action NullAction()
+            action ToggleLocalVariable("npc_info_page", true_value="details", false_value="sheet")
             keyboard_focus False
+            alt (f"Details about {girl.name}" if npc_info_page == "sheet" else f"Back to {girl.name}'s sheet")
             has frame
-            background Frame("gui/character_sheet_box.png", 20, 210, 20, 30)
+            background Frame("gui/character_sheet/character_sheet_box.png" if npc_info_page == "sheet" else "gui/character_sheet/character_sheet_box_details.png", 20, 210, 20, 30)
             padding (0, 0)
             xsize sheet_w
             yminimum 246
@@ -849,28 +852,56 @@ screen npc_info(girl, clear=False):
                     xsize sheet_w
                     ysize 40
                     text ("{b}" + _lssb_person_name(girl.name).upper() + "{/b}") align (0.5, 0.55) size 18 color text_color font "exo2_regular"
-                fixed:
-                    xsize sheet_w
-                    ysize 166
-                    if chibi_box:
-                        add Transform(chibi_path, crop=chibi_box, fit="contain", xysize=(78, 120)) xcenter 46 yalign 0.5
-                    add Solid("#4b9ebff3", xysize=(2, 142)) pos (line_x, 12)
-                    for column_x, column_w, name_w, column_facts in fact_columns:
-                        vbox:
-                            pos (column_x, 10)
-                            spacing fact_spacing
-                            for fact_name, fact_value in column_facts:
-                                hbox:
-                                    text f"{fact_name}:" style "npc_info_name" xsize name_w min_width name_w color text_color substitute False
-                                    text f"{fact_value}" style "npc_info_line" xsize column_w - name_w color text_color substitute False
-                            if craving_lines and column_facts is body_facts:
-                                null height 19
-                                for craving_line in craving_lines:
-                                    text craving_line style "npc_info_line" xsize column_w color text_color substitute False
-                null height 6
-                if traits:
-                    text ("{font=exo2_semibold}" + _lssb_card_text("Traits") + ":{/font} " + traits) style "npc_info_line" xpos 15 xsize sheet_w - 30 color text_color substitute False
-                null height 9
+                    text ("🔍" if npc_info_page == "sheet" else "◀") style "filter_title_select_text" size 18 align (0.95, 0.55)
+                if npc_info_page == "sheet":
+                    fixed:
+                        xsize sheet_w
+                        ysize 166
+                        if chibi_box:
+                            add Transform(chibi_path, crop=chibi_box, fit="contain", xysize=(78, 120)) xcenter 46 yalign 0.5
+                        add Solid("#4b9ebff3", xysize=(2, 142)) pos (line_x, 12)
+                        for column_x, column_w, name_w, column_facts in fact_columns:
+                            vbox:
+                                pos (column_x, 10)
+                                spacing fact_spacing
+                                for fact_name, fact_value in column_facts:
+                                    hbox:
+                                        text f"{fact_name}:" style "npc_info_name" xsize name_w min_width name_w color text_color substitute False
+                                        text f"{fact_value}" style "npc_info_line" xsize column_w - name_w color text_color substitute False
+                                if craving_lines and column_facts is body_facts:
+                                    null height 19
+                                    for craving_line in craving_lines:
+                                        text craving_line style "npc_info_line" xsize column_w color text_color substitute False
+                    null height 6
+                    if traits:
+                        text ("{font=exo2_semibold}" + _lssb_card_text("Traits") + ":{/font} " + traits) style "npc_info_line" xpos 15 xsize sheet_w - 30 color text_color substitute False
+                    null height 9
+                else:
+                    $ char_factors = girl.factor_profile()
+                    $ likes_w = (sheet_w - 30 - 15) // 2
+                    $ likes_columns = [
+                            [s for k in ("shared", "dates") for s in DesireFactors.sections if s[0] == k],
+                            [s for s in DesireFactors.sections if s[0] not in ("shared", "dates")],
+                        ]
+                    null height 6
+                    hbox:
+                        xpos 15
+                        spacing 15
+                        for likes_sections in likes_columns:
+                            vbox:
+                                xsize likes_w
+                                spacing 2
+                                for likes_key, likes_title in likes_sections:
+                                    if char_factors.get(likes_key):
+                                        text _lssb_card_text(likes_title) style "npc_info_name" color text_color substitute False
+                                        for likes_line, likes_weight in char_factors[likes_key]:
+                                            hbox:
+                                                spacing 4
+                                                text _lssb_card_text(likes_line) style "npc_info_line" color text_color substitute False
+                                                for likes_i in range(abs(likes_weight)):
+                                                    add Transform("gui/character_sheet/character_sheet_{}.png".format("O" if likes_weight > 0 else "X"), xysize=(14, 14)) yalign 0.5
+                                        null height 6
+                    null height 9
         $ shown_attrs = [a for a in girl.get_attributes() if a.visible()]
         for attr_index, attr in enumerate(shown_attrs):
             $ attr_bar_ui = attr.for_ui(girl)
@@ -1244,6 +1275,8 @@ screen inventory():
                                         $ insensitive_tooltip = ""
                                         if not is_valid_equip and isinstance(item, Equip):
                                             $ insensitive_tooltip += _lssb_ui_translate("{color=#ddddddcc}Can only be equipped in bedroom{/color}")
+                                        elif not is_valid_consum and isinstance(item, Consumable) and item.coffee and not item.gives_energy:
+                                            $ insensitive_tooltip += _lssb_ui_translate("{color=#ddddddcc}No energy to gain from it now{/color}")
                                         elif not is_valid_consum and isinstance(item, Consumable):
                                             $ insensitive_tooltip += _lssb_ui_translate("{color=#ddddddcc}Need to wait a ")
                                             if (item.frequency_limit):
@@ -1321,13 +1354,17 @@ screen choose_gift(exc=None):
                             $ t += " ({})".format(n)
                         hbox:
                             xsize 0.93
-                            button action Return(item):
+                            $ sizes_unknown = item.sizes_unknown(active_girl)
+                            button action (NullAction() if sizes_unknown else Return(item)):
                                 xfill True
                                 yalign 0.5
                                 hbox:
                                     xfill True
                                     yalign 0.5
-                                    text t yalign 0.5
+                                    if sizes_unknown:
+                                        text t yalign 0.5 color "#8a8a8a"
+                                    else:
+                                        text t yalign 0.5
                                     text item.icon align (1.0, 0.5) style "inventory_items_text_icon"
                                 tooltip item
                 vbar value YScrollValue("inventory_vp") left_bar "gui/inv/vertical_idle_bar.png" thumb "gui/inv/vertical_idle_thumb.png" right_bar "gui/inv/vertical_idle_bar.png" xmaximum 11 ymaximum 370 xalign 1.0 ypos 50 unscrollable "hide" alt "scroll "
@@ -1365,7 +1402,7 @@ screen get_birthday_screen():
     hbox:
         yalign 1.0
         textbutton _("BACK") action Rollback() tooltip "" style "game_menu_return_button"
-        textbutton _("CONTINUE") action Return tooltip "" style "game_menu_return_button"
+        textbutton _("CONTINUE") action Return() tooltip "" style "game_menu_return_button"
 
 screen get_start_date_screen():
     variant "lssb_ui_ru_26_8_0d"
@@ -1397,7 +1434,7 @@ screen get_start_date_screen():
     hbox:
         yalign 1.0
         textbutton _("BACK") action Rollback() tooltip "" style "game_menu_return_button"
-        textbutton _("DONE") action Return tooltip "" style "game_menu_return_button"
+        textbutton _("DONE") action Return() tooltip "" style "game_menu_return_button"
 
 screen story_tracker():
     variant "lssb_ui_ru_26_8_0d"
@@ -1664,8 +1701,7 @@ screen story_tracker():
                                     else:
 
                                         tooltip ""
-
-                                        action NullAction
+                                        action NullAction()
 
                                 if hasattr(current_story, 'wiki_link') and current_story.wiki_link:
 
@@ -1747,8 +1783,7 @@ screen story_tracker():
                                                 action [CaptureFocus("spoilers"), SetScreenVariable("spoilers_hints", hints)]
 
                                             else:
-
-                                                action NullAction
+                                                action NullAction()
 
                                                 tooltip ""
 
@@ -1933,7 +1968,7 @@ screen cheats_attr_change(owner):
 
                     textbutton "Switch MC haircut" action [ToggleVariable("hero.flags.haircut", True, False)] style "cheats_button" yalign 0
             else:
-                if tgt.is_female:
+                if isinstance(tgt, Girl):
                     if tgt.pregnant:
                         textbutton "Stop her pregnancy" action [Function(cheat_pregnancy, tgt, False)] style "cheats_button" yalign 0
                     else:
@@ -2033,6 +2068,19 @@ screen preferences():
                         use text_tooltip(_lssb_ui_resize("New UI", 215, 22), _("Enable new UI"), "lspref_label_text")
                         textbutton _("On") action SetField(persistent, 'new_ui', True)
                         textbutton _("Off") action SetField(persistent, 'new_ui', False)
+                    if renpy.variant("pc"):
+                        vbox:
+                            xysize (230, 60)
+                            use text_tooltip(_lssb_ui_resize(_("Shortcut hints"), 215, 22), _("Show the keyboard shortcuts on the action and location buttons"), "lspref_label_text")
+                            textbutton _("On") action SetField(persistent, 'keyboard_shortcuts_display', True)
+                            textbutton _("Off") action SetField(persistent, 'keyboard_shortcuts_display', False)
+                    if renpy.variant("pc"):
+                        vbox:
+                            xysize (230, 99)
+                            use text_tooltip(_lssb_ui_resize(_("Map scrolling"), 215, 22), _("Follow mouse: the city map scrolls toward the pointer.\nEdge scroll: the city map scrolls while the pointer is at an edge of the screen.\nClick and drag: the city map only moves when you drag it."), "lspref_label_text")
+                            textbutton _lssb_ui_resize(_("Follow mouse"), 215) action SetField(persistent, 'map_scrolling', None) selected persistent.map_scrolling not in ("edge", "drag")
+                            textbutton _lssb_ui_resize(_("Edge scroll"), 215) action SetField(persistent, 'map_scrolling', "edge")
+                            textbutton _lssb_ui_resize(_("Click and drag"), 215) action SetField(persistent, 'map_scrolling', "drag")
                     vbox:
                         xysize (230, 60)
                         use text_tooltip(_lssb_ui_resize(_("X-Ray"), 215, 22), _("Allow to see through body during some scenes"), "lspref_label_text")

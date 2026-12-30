@@ -36,10 +36,6 @@ translate russian camila_kylie_propose_male_6d7c338d:
 translate russian camila_kylie_propose_male_e82619d3:
     "А я не могу перестать думать о том, что мы могли бы сделать иначе."
 
-# ch/harems_full/jail/events.rpy:45
-translate russian camila_kylie_propose_male_b2876d2c:
-    "Может, стоило быть внимательнее к ней, чаще её слушать."
-
 # ch/harems_full/jail/events.rpy:46
 translate russian camila_kylie_propose_male_65bbed9a:
     "Тогда, возможно, мы бы заметили тревожные признаки и уберегли её от того, что она совершила."
@@ -452,10 +448,6 @@ translate russian camila_kylie_male_ending_8b353c32:
 translate russian camila_kylie_male_ending_3910ae4c:
     "И всерьёз обещаем провести остаток жизни вместе!"
 
-# ch/harems_full/jail/events.rpy:172
-translate russian camila_kylie_male_ending_70f99548:
-    "До сих пор не могу поверить, что сейчас стою у алтаря."
-
 # ch/harems_full/jail/events.rpy:173
 translate russian camila_kylie_male_ending_af95ec6f:
     "И жду, когда по проходу ко мне подойдут Камила и Кайли!"
@@ -583,10 +575,6 @@ translate russian camila_kylie_male_ending_c8700efd:
 # ch/harems_full/jail/events.rpy:215
 translate russian camila_kylie_male_ending_51910124:
     "Честно говоря, дальше я почти не слышу слов священника."
-
-# ch/harems_full/jail/events.rpy:216
-translate russian camila_kylie_male_ending_9b399ae4:
-    "Мы столько раз репетировали церемонию."
 
 # ch/harems_full/jail/events.rpy:217
 translate russian camila_kylie_male_ending_371c20ec:

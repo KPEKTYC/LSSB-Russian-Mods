@@ -1788,10 +1788,6 @@ translate russian thot_harem_event_04_37e911e3:
 translate russian thot_harem_event_04_c6acd21d:
     "И я уже чувствую, как их руки опускаются ниже."
 
-# dlc_fafow/ch/harems/thot/events.rpy:800
-translate russian thot_harem_event_04_2d2466dc:
-    alexis.say "О, в кучу весёлых игр."
-
 # dlc_fafow/ch/harems/thot/events.rpy:801
 translate russian thot_harem_event_04_234dacac:
     alexis.say "Столько веселья, что ты не выдержишь!"
@@ -2063,10 +2059,6 @@ translate russian thot_harem_event_05_0f6f1b15:
 # dlc_fafow/ch/harems/thot/events.rpy:914
 translate russian thot_harem_event_05_c4ce51e8:
     "Реона кивает: похоже, мои объяснения её успокоили."
-
-# dlc_fafow/ch/harems/thot/events.rpy:918
-translate russian thot_harem_event_05_fe2bb28b_1:
-    "Вопрос помогает мне немного очнуться."
 
 # dlc_fafow/ch/harems/thot/events.rpy:919
 translate russian thot_harem_event_05_c9971584_1:
@@ -4244,10 +4236,6 @@ translate russian thot_harem_pool_fuck_865edb58_1:
 translate russian thot_harem_pool_fuck_22b6ee7a_1:
     alexis.say "Как же хорошо!"
 
-# dlc_fafow/ch/harems/thot/events.rpy:1831
-translate russian thot_harem_pool_fuck_245e89a7_1:
-    "По собственным ощущениям я понимаю, что Алексис не притворяется."
-
 # dlc_fafow/ch/harems/thot/events.rpy:1832
 translate russian thot_harem_pool_fuck_345f651a:
     "Её попка уже скользкая и мокрая, и головка члена так и съезжает в сторону."
@@ -5724,10 +5712,6 @@ translate russian thot_harem_foursome_fuck_f19c69cd:
 translate russian thot_harem_foursome_fuck_c5c61567:
     "А пальцами свободной руки одновременно ласкает киску Реоны."
 
-# dlc_fafow/ch/harems/thot/events.rpy:2428
-translate russian thot_harem_foursome_fuck_31b7eb0a:
-    "И когда они соприкасаются, она начинает водить головкой вверх-вниз по губам Реоны."
-
 # dlc_fafow/ch/harems/thot/events.rpy:2429
 translate russian thot_harem_foursome_fuck_6476c5c7:
     "Подняв глаза, я вижу, что Алексис тоже присоединилась."
@@ -5935,10 +5919,6 @@ translate russian thot_harem_foursome_fuck_f19c69cd_1:
 # dlc_fafow/ch/harems/thot/events.rpy:2506
 translate russian thot_harem_foursome_fuck_0a4fc996:
     "Пальцами свободной руки она в это время играет с попкой Реоны."
-
-# dlc_fafow/ch/harems/thot/events.rpy:2507
-translate russian thot_harem_foursome_fuck_4e75cd01:
-    "А когда они встречаются, она начинает водить головкой вокруг дырочки Реоны."
 
 # dlc_fafow/ch/harems/thot/events.rpy:2508
 translate russian thot_harem_foursome_fuck_6476c5c7_1:
@@ -6383,10 +6363,6 @@ translate russian thot_harem_foursome_fuck_753587be:
 # dlc_fafow/ch/harems/thot/events.rpy:2669
 translate russian thot_harem_foursome_fuck_feeb75bf:
     "Целиком поглощённые тем, чем заняты мы с Одри."
-
-# dlc_fafow/ch/harems/thot/events.rpy:2670
-translate russian thot_harem_foursome_fuck_7e718cad:
-    "А значит, они не замечают, как я начинаю гладить их открытые киски."
 
 # dlc_fafow/ch/harems/thot/events.rpy:2672
 translate russian thot_harem_foursome_fuck_74192ff3:

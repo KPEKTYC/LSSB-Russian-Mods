@@ -252,10 +252,6 @@ translate russian sasha_threesome_confrontation_3f866188:
 translate russian sasha_threesome_confrontation_f1e3f35f:
     "Оба слишком заняты мыслями о последствиях разговора, чтобы продолжать болтать."
 
-# ch/harems_full/band/events.rpy:482
-translate russian sasha_threesome_confrontation_c3c10828:
-    "Что бы ни случилось дальше, кое-что наверняка изменится навсегда."
-
 # ch/harems_full/band/events.rpy:488
 translate russian kleioannafoursome_a5d66fbe:
     "Мы все в спальне Саши и с нетерпением снимаем одежду."
@@ -976,10 +972,6 @@ translate russian kleioannafoursome_f283c710:
 translate russian kleioannafoursome_0f4dad99:
     "Анна ахает и тяжело дышит, пока сперма стекает по щекам и губам."
 
-# ch/harems_full/band/events.rpy:807
-translate russian kleioannafoursome_7624e65b:
-    "Хотя кончили только мы с Сашей, все обессиленно падают на кровать, словно куклы, у которых разом обрезали нити."
-
 # ch/harems_full/band/events.rpy:808
 translate russian kleioannafoursome_f94878d3:
     "Никто не говорит, но все чувствуют: произошло нечто удивительное, изменившее нашу жизнь."
@@ -1087,10 +1079,6 @@ translate russian kleioannafoursome2_a4f5439f:
 # ch/harems_full/band/events.rpy:854
 translate russian kleioannafoursome2_15c1f4d1:
     "Я уже собираюсь наброситься на попку Анны, но Саша опирается на неё локтем и ловит мой взгляд."
-
-# ch/harems_full/band/events.rpy:855
-translate russian kleioannafoursome2_a19c4152:
-    "Медленно улыбаясь, она гладит мой член снизу, явно предлагая совсем другой вариант."
 
 # ch/harems_full/band/events.rpy:866
 translate russian kleioannafoursome2_d3b34dd3:
@@ -1751,10 +1739,6 @@ translate russian anna_kleio_propose_male_e3f0d6e1:
 # ch/harems_full/band/events.rpy:1127
 translate russian anna_kleio_propose_male_41b36bc2:
     anna.say "А как же ты?"
-
-# ch/harems_full/band/events.rpy:1128
-translate russian anna_kleio_propose_male_120ebd04:
-    anna.say "Тебе тоже купить?"
 
 # ch/harems_full/band/events.rpy:1130
 translate russian anna_kleio_propose_male_88319061:
@@ -4024,10 +4008,6 @@ translate russian anna_kleio_sasha_male_ending_f16bce99:
 translate russian anna_kleio_sasha_male_ending_d48b16ed:
     "Он неторопливо выходит на сцену, совершенно не похожий на священнослужителя какого бы то ни было вероисповедания."
 
-# ch/harems_full/band/events.rpy:2035
-translate russian anna_kleio_sasha_male_ending_7e3afbd0:
-    "Но я знал, что у него есть одно из тех свидетельств, которые можно оформить через интернет, чтобы проводить свадьбы."
-
 # ch/harems_full/band/events.rpy:2036
 translate russian anna_kleio_sasha_male_ending_03b8e93d:
     "Вот я и предложил его как идеального человека, готового поженить нас прямо на сцене."
@@ -6272,10 +6252,6 @@ translate russian anna_concert_naked_b19436e4:
 translate russian anna_concert_naked_770d4490:
     anna.say "Я так не смогу!"
 
-# ch/harems_full/band/events.rpy:3048
-translate russian anna_concert_naked_ee91b4b1:
-    anna.say "Такое годится только для художников и статуйщиков, как ты и сказал!"
-
 # ch/harems_full/band/events.rpy:3049
 translate russian anna_concert_naked_43f8ec26:
     mike.say "Скульпторов, Анна..."
@@ -6351,10 +6327,6 @@ translate russian kleio_concert_naked_e154fa4f:
 # ch/harems_full/band/events.rpy:3076
 translate russian kleio_concert_naked_c1d7eafa:
     "С ней нужен другой подход, который на первый взгляд кажется куда грубее."
-
-# ch/harems_full/band/events.rpy:3077
-translate russian kleio_concert_naked_3635e4f9:
-    "Хотя на самом деле под поверхностью скрываются собственные хитрости и тонкости."
 
 # ch/harems_full/band/events.rpy:3078
 translate russian kleio_concert_naked_8c8ab87e:
@@ -7411,30 +7383,6 @@ translate russian naked_gig_cfb0a9ff:
 # ch/harems_full/band/events.rpy:3481
 translate russian naked_gig_cf029428:
     "Но если я скоро ничего не предприму, у нас будут серьёзные неприятности."
-
-# ch/harems_full/band/events.rpy:3779
-translate russian naked_gig_089b134c:
-    "После концерта все уходят со сцены, всё ещё переполненные сексуальной энергией."
-
-# ch/harems_full/band/events.rpy:3780
-translate russian naked_gig_9611c5c8:
-    "Мы молча возвращаемся в гримёрную, где осталась наша одежда."
-
-# ch/harems_full/band/events.rpy:3781
-translate russian naked_gig_eab0d017:
-    "Начинаем одеваться всё в той же тишине, но очевидно: что-то изменилось."
-
-# ch/harems_full/band/events.rpy:3782
-translate russian naked_gig_3a49ca6f:
-    "Кажется, сегодня мы перешли какую-то черту, совершили нечто революционное."
-
-# ch/harems_full/band/events.rpy:3783
-translate russian naked_gig_ee576edc:
-    "И хотя я понятия не имею, к чему всё это в итоге приведёт..."
-
-# ch/harems_full/band/events.rpy:3784
-translate russian naked_gig_81f5f97a:
-    "Я чувствую: для Deathless Harpies всё уже никогда не будет по-прежнему."
 
 # ch/harems_full/band/events.rpy:3790
 translate russian kleio_anna_cheating_confrontation_41741014:

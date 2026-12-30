@@ -3920,10 +3920,6 @@ translate russian morgan_halloween_dance_8279cb60:
 translate russian morgan_halloween_dance_6a211a75:
     "Едва я произношу это, Морган расслабляется."
 
-# ch/morgan/date.rpy:704
-translate russian morgan_halloween_dance_344427cb:
-    "С явным облегчением вздыхает и чуть ли не обмякает рядом со мной."
-
 # ch/morgan/date.rpy:705
 translate russian morgan_halloween_dance_e4e4868a:
     morgan.say "Уф..."
@@ -13032,10 +13028,6 @@ translate russian morgan_birthday_date_tomboy_d963c192:
 translate russian morgan_birthday_date_tomboy_cfc340a3:
     "Я пролетаю мимо Морган и выхожу из поворота первым."
 
-# ch/morgan/events.rpy:3457
-translate russian morgan_birthday_date_tomboy_d2da8c61:
-    "После этого подходящие возможности становится проще замечать."
-
 # ch/morgan/events.rpy:3458
 translate russian morgan_birthday_date_tomboy_67911f3a:
     "Опыт виртуальных гонок совпадает с реальностью."
@@ -13907,10 +13899,6 @@ translate russian morgan_birthday_sex_tomboy_14d706de:
 # ch/morgan/events.rpy:3732
 translate russian morgan_birthday_sex_tomboy_767b46b8:
     "Но она уже улыбается и с трудом встречается со мной взглядом."
-
-# ch/morgan/events.rpy:3733
-translate russian morgan_birthday_sex_tomboy_db3b183c:
-    "Значит, мне удалось разрядить обстановку."
 
 # ch/morgan/events.rpy:3734
 translate russian morgan_birthday_sex_tomboy_db782c3b:

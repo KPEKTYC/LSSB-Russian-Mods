@@ -600,10 +600,6 @@ translate russian master_pregnancy_congratulations_72f06342:
 translate russian master_pregnancy_congratulations_9313f6e2:
     master.say "И отца твоего ребёнка тоже."
 
-# dlc_breemc/ch/master/base.rpy:339
-translate russian master_pregnancy_congratulations_5e6b255d:
-    master.say "Ведь его стараниям я искренне завидую!"
-
 # dlc_breemc/ch/master/base.rpy:340
 translate russian master_pregnancy_congratulations_202024be:
     bree.say "Эм..."
@@ -1516,10 +1512,6 @@ translate russian master_use_condom_5ff3b019:
 translate russian master_use_condom_ad28de8e:
     "И какая-то часть меня чувствует, что всё это — продолжение тренировок, через которые я прошла."
 
-# dlc_breemc/ch/master/condom.rpy:6
-translate russian master_use_condom_a54ac143:
-    "Но та же самая ясность мысли и взгляда вдруг делает одну вещь для меня кристально очевидной."
-
 # dlc_breemc/ch/master/condom.rpy:7
 translate russian master_use_condom_ffa34b92:
     "И я поднимаю руку, останавливая Мастера на полпути."
@@ -1808,10 +1800,6 @@ translate russian master_mad_nocondom_6ea3ba3a:
 translate russian master_mad_nocondom_c16f6909:
     bree.say "Ну и беги, вялый старый трус. Ты мне никогда и не был нужен."
 
-# dlc_breemc/ch/master/condom.rpy:120
-translate russian master_mad_nocondom_365963b4:
-    "Но что бы я ни говорила, на него это никак не действует."
-
 # dlc_breemc/ch/master/condom.rpy:121
 translate russian master_mad_nocondom_70221f92:
     "Старик просто одевается и уходит, бросив меня."
@@ -2036,10 +2024,6 @@ translate russian master_mad_condom_08c5e4bf:
 translate russian master_mad_condom_4f4e0e56:
     bree.say "Ну и проваливай, бесхребетный старый дурак. Умолять такого, как ты, я не стану."
 
-# dlc_breemc/ch/master/condom.rpy:203
-translate russian master_mad_condom_365963b4:
-    "Но что бы я ни говорила, на него это никак не действует."
-
 # dlc_breemc/ch/master/condom.rpy:204
 translate russian master_mad_condom_70221f92:
     "Старик просто одевается и уходит, бросив меня."
@@ -2091,10 +2075,6 @@ translate russian master_force_condom_9fb27d4b:
 # dlc_breemc/ch/master/condom.rpy:225
 translate russian master_force_condom_eabcca78:
     bree.say "Хотите остановиться сейчас?!"
-
-# dlc_breemc/ch/master/condom.rpy:227
-translate russian master_force_condom_244e376f:
-    bree.say "Надеюсь, у тебя веская причина жать на тормоза, старик."
 
 # dlc_breemc/ch/master/condom.rpy:228
 translate russian master_force_condom_3ebffd6e:
@@ -2171,10 +2151,6 @@ translate russian master_force_condom_f39a15f6_1:
 # dlc_breemc/ch/master/condom.rpy:256
 translate russian master_force_condom_d78ed40e:
     master.say "Нам нужно предохраниться!"
-
-# dlc_breemc/ch/master/condom.rpy:257
-translate russian master_force_condom_e978bc8f:
-    "Не успеваю я и слова сказать, как он показывает на свою одежду, сваленную в кучу у кровати."
 
 # dlc_breemc/ch/master/condom.rpy:258
 translate russian master_force_condom_5912dc55:
@@ -7508,10 +7484,6 @@ translate russian master_training_female_event_05_4fe61863:
 translate russian master_training_female_event_05_81f272cf:
     "Как только мы скрываемся от чужих глаз, я опускаюсь на колени."
 
-# dlc_breemc/ch/master/events.rpy:1690
-translate russian master_training_female_event_05_c2310f66:
-    "Он спускает шорты, и я могу облегчённо выдохнуть."
-
 # dlc_breemc/ch/master/events.rpy:1691
 translate russian master_training_female_event_05_6e6a30f7:
     "Да, тело у него тощее, стариковское, под стать морщинистому лицу."
@@ -8280,10 +8252,6 @@ translate russian master_training_female_event_06_b430de7d:
 translate russian master_training_female_event_06_b7aab6e2:
     "Я чувствую, как он начинает меня поднимать, и одним движением, подвластным лишь истинному мастеру, переворачивает мой мир вверх тормашками!"
 
-# dlc_breemc/ch/master/events.rpy:1974
-translate russian master_training_female_event_06_e826212b:
-    "Каким-то невероятным приёмом он прокручивает меня вокруг своего члена, и теперь его голова у меня между ног."
-
 # dlc_breemc/ch/master/events.rpy:1975
 translate russian master_training_female_event_06_540f7c59:
     "Он даже как-то умудрился задрать моё кимоно: я чувствую, как его язык ласкает мои складки."
@@ -8355,10 +8323,6 @@ translate russian master_training_female_event_06_9d1cc830:
 # dlc_breemc/ch/master/events.rpy:2004
 translate russian master_training_female_event_06_b4c9b5b2:
     "И даже тогда не двигаюсь, а она стекает к подбородку."
-
-# dlc_breemc/ch/master/events.rpy:2008
-translate russian master_training_female_event_06_4bed0615:
-    "Через несколько мгновений я снова на ногах."
 
 # dlc_breemc/ch/master/events.rpy:2009
 translate russian master_training_female_event_06_62273152:
@@ -8452,10 +8416,6 @@ translate russian master_training_female_event_06_81ce9405:
 translate russian master_training_female_event_06_66cb20af:
     "Мгновение спустя его лицо искажается гримасой невыносимой боли."
 
-# dlc_breemc/ch/master/events.rpy:2044
-translate russian master_training_female_event_06_a716f797:
-    "Я смотрю, как он складывается пополам, а потом опускается на колени."
-
 # dlc_breemc/ch/master/events.rpy:2046
 translate russian master_training_female_event_06_32040e60:
     "Наконец он сворачивается клубком на песке и тихо стонет."
@@ -8507,10 +8467,6 @@ translate russian master_preg_talk_d75af1fc:
 # dlc_breemc/ch/master/events.rpy:2067
 translate russian master_preg_talk_e33a64c6:
     bree.say "Эм... здравствуйте..."
-
-# dlc_breemc/ch/master/events.rpy:2068
-translate russian master_preg_talk_669038e5:
-    bree.say "Я тоже рада вас видеть... наверное!"
 
 # dlc_breemc/ch/master/events.rpy:2069
 translate russian master_preg_talk_4a4c52ce:
@@ -12852,10 +12808,6 @@ translate russian master_female_event_04_6ec605f1:
 translate russian master_female_event_04_e8543c10:
     "Я скрещиваю руки на груди и смотрю на него сверху."
 
-# dlc_breemc/ch/master/events.rpy:3837
-translate russian master_female_event_04_cf04428f:
-    "И стараюсь при этом сохранять на лице самое невозмутимое выражение."
-
 # dlc_breemc/ch/master/events.rpy:3838
 translate russian master_female_event_04_9ada12e8:
     bree.say "Хм..."
@@ -14396,10 +14348,6 @@ translate russian master_birthday_date_female_71fe60e6:
 translate russian master_birthday_date_female_53f8de92:
     master.say "Итак..."
 
-# dlc_breemc/ch/master/events.rpy:4463
-translate russian master_birthday_date_female_50fb0b9d:
-    master.say "Об чью ногу мне тут потереться, чтобы получить выпивку?!"
-
 # dlc_breemc/ch/master/events.rpy:4465
 translate russian master_birthday_date_female_53750d64:
     "Голос Мастера выводит меня из задумчивости."
@@ -14491,10 +14439,6 @@ translate russian master_birthday_date_female_ad006fa1:
 # dlc_breemc/ch/master/events.rpy:4492
 translate russian master_birthday_date_female_22fa4a17:
     "Если девушка это и замечает, то ничего не говорит."
-
-# dlc_breemc/ch/master/events.rpy:4493
-translate russian master_birthday_date_female_9f3ba350:
-    "Вместо этого она кивает, уже увереннее, чем прежде."
 
 # dlc_breemc/ch/master/events.rpy:4494
 translate russian master_birthday_date_female_726e0d53:
@@ -14639,10 +14583,6 @@ translate russian master_birthday_date_female_8f91a76b:
 # dlc_breemc/ch/master/events.rpy:4534
 translate russian master_birthday_date_female_38f9baf0:
     "Ведь я, можно сказать, только что предотвратила катастрофу."
-
-# dlc_breemc/ch/master/events.rpy:4537
-translate russian master_birthday_date_female_11f93e68:
-    "Я могла бы вмешаться и попытаться разрядить обстановку."
 
 # dlc_breemc/ch/master/events.rpy:4538
 translate russian master_birthday_date_female_460e4e0e:
@@ -19083,10 +19023,6 @@ translate russian master_talk_food_female_316a7106:
 # dlc_breemc/ch/master/talk.rpy:46
 translate russian master_talk_food_female_13bd76a9:
     master.say "Это твоё божественное молодое тело пытается тебе что-то сказать."
-
-# dlc_breemc/ch/master/talk.rpy:47
-translate russian master_talk_food_female_0f0566d7:
-    master.say "Оно взывает к утолению своих аппетитов!"
 
 # dlc_breemc/ch/master/talk.rpy:48
 translate russian master_talk_food_female_1616c0e6:

@@ -40,10 +40,6 @@ translate russian aletta_talk_work_female_d8a0de51:
 translate russian aletta_talk_work_female_15c668dd:
     aletta.say "И я не подчиняюсь приказам. Ни их, ни уж тем более твоим."
 
-# dlc_breemc/ch/aletta/talk.rpy:189
-translate russian aletta_talk_work_female_cb1de994:
-    aletta.say "Это изматывает — отвечать за всё. Иногда я бы что угодно отдала, лишь бы решал кто-то другой."
-
 # dlc_breemc/ch/aletta/talk.rpy:194
 translate russian aletta_talk_work_female_12f76003:
     bree.say "По-моему, ты потрясающая. Я бы к обеду уже пряталась в подсобке."
@@ -92,10 +88,6 @@ translate russian aletta_talk_work_female_cce52e5f:
 translate russian aletta_talk_work_female_2a5058d1:
     aletta.say "И сделаю вид, что мне это не понравилось."
 
-# dlc_breemc/ch/aletta/talk.rpy:235
-translate russian aletta_talk_dreams_female_17f4ee2c:
-    bree.say "Что тебе снится, [aletta.callname]? Я про ночные сны. Мне всегда было интересно, что снится таким людям, как ты."
-
 # dlc_breemc/ch/aletta/talk.rpy:237
 translate russian aletta_talk_dreams_female_b890158b:
     bree.say "А властным женщинам вообще что-то снится, [aletta.callname]? Или ты просто выключаешься и перезагружаешься в шесть?"
@@ -107,10 +99,6 @@ translate russian aletta_talk_dreams_female_71284d65:
 # dlc_breemc/ch/aletta/talk.rpy:241
 translate russian aletta_talk_dreams_female_673fe781:
     aletta.say "В основном квартальные отчёты. Я вхожу в зал заседаний и понимаю, что забыла слайды."
-
-# dlc_breemc/ch/aletta/talk.rpy:243
-translate russian aletta_talk_dreams_female_20bc174d:
-    aletta.say "В последнее время — ребёнок. Крошечная ручка сжимает мой палец. Я просыпаюсь с улыбкой, что на меня совсем не похоже."
 
 # dlc_breemc/ch/aletta/talk.rpy:246
 translate russian aletta_talk_dreams_female_5b1c8146:
@@ -131,10 +119,6 @@ translate russian aletta_talk_games_female_3c04b802:
 # dlc_breemc/ch/aletta/talk.rpy:260
 translate russian aletta_talk_games_female_1a184939:
     bree.say "Я устраиваю игровой вечер, [aletta.callname]. Пицца, кубики, умеренные вопли. Ты с нами?"
-
-# dlc_breemc/ch/aletta/talk.rpy:262
-translate russian aletta_talk_games_female_bcca1f1c:
-    bree.say "Игровой вечер у меня, [aletta.callname]. Покер на раздевание. Спорим, ты в жизни не проиграла ни одной раздачи."
 
 # dlc_breemc/ch/aletta/talk.rpy:264
 translate russian aletta_talk_games_female_c2f4d99c:
@@ -164,18 +148,6 @@ translate russian alexis_talk_work_female_c6e8a4d3:
 translate russian alexis_talk_work_female_0a6ca703:
     bree.say "Ты не похожа на девушку, которая отмечается на проходной, [alexis.callname]."
 
-# dlc_breemc/ch/alexis/talk.rpy:248
-translate russian alexis_talk_work_female_ff92e9ce:
-    alexis.say "С девяти до пяти? Умоляю, [hero.name]."
-
-# dlc_breemc/ch/alexis/talk.rpy:249
-translate russian alexis_talk_work_female_0694c2fd:
-    alexis.say "Я в поиске возможностей. Правильная придёт вместе с машиной и кредиткой."
-
-# dlc_breemc/ch/alexis/talk.rpy:251
-translate russian alexis_talk_work_female_c4e223df:
-    alexis.say "К тому же я выращиваю целого человека. Это работа на полный день, и мне за неё никто не платит."
-
 # dlc_breemc/ch/alexis/talk.rpy:256
 translate russian alexis_talk_work_female_5a07e24c:
     bree.say "У меня мало что есть, но я бы поделилась с тобой. С радостью."
@@ -187,18 +159,6 @@ translate russian alexis_talk_work_female_7f7b584a:
 # dlc_breemc/ch/alexis/talk.rpy:260
 translate russian alexis_talk_work_female_0bffd86e:
     bree.say "Держись меня, и у тебя всегда будут блестяшки, принцесса."
-
-# dlc_breemc/ch/alexis/talk.rpy:263
-translate russian alexis_talk_work_female_3b8c973f:
-    alexis.say "Рисунок на пенке. Ух ты. Ты и правда знаешь, как обращаться с девушкой."
-
-# dlc_breemc/ch/alexis/talk.rpy:264
-translate russian alexis_talk_work_female_761bb3b3:
-    alexis.say "...Но я согласна."
-
-# dlc_breemc/ch/alexis/talk.rpy:268
-translate russian alexis_talk_work_female_b20fac7f:
-    alexis.say "Мило. Позвони, когда к твоему кофе будет прилагаться бриллиант."
 
 # dlc_breemc/ch/alexis/talk.rpy:272
 translate russian alexis_talk_work_female_69d7fc68:
@@ -216,10 +176,6 @@ translate russian alexis_talk_work_female_83889517:
 translate russian alexis_talk_work_female_7b1c649c:
     alexis.say "Мне давно никто такого не говорил, [hero.name]."
 
-# dlc_breemc/ch/alexis/talk.rpy:282
-translate russian alexis_talk_work_female_18e14e2c:
-    alexis.say "Оставь свои напутствия. Я знаю себе цену."
-
 # dlc_breemc/ch/alexis/talk.rpy:286
 translate russian alexis_talk_work_female_22ace2af:
     bree.say "Или ты могла бы найти нормальную работу, как все мы, простые смертные."
@@ -228,33 +184,9 @@ translate russian alexis_talk_work_female_22ace2af:
 translate russian alexis_talk_work_female_738533ad:
     alexis.say "Твою ж мать, [hero.name]. Ты говоришь как моя мама."
 
-# dlc_breemc/ch/alexis/talk.rpy:298
-translate russian alexis_talk_dreams_female_92f04257:
-    bree.say "У тебя есть мечты, [alexis.callname]? Ну, большие? Что бы ты сделала со своей жизнью?"
-
 # dlc_breemc/ch/alexis/talk.rpy:300
 translate russian alexis_talk_dreams_female_a9aa8d81:
     bree.say "О чём мечтаешь, [alexis.callname]? Яхта? Пентхаус? Красавчик у бассейна?"
-
-# dlc_breemc/ch/alexis/talk.rpy:302
-translate russian alexis_talk_dreams_female_122abe76:
-    alexis.say "Большой дом с воротами, которые запираются."
-
-# dlc_breemc/ch/alexis/talk.rpy:303
-translate russian alexis_talk_dreams_female_c2c29366:
-    alexis.say "И никто не пройдёт за них без моего разрешения."
-
-# dlc_breemc/ch/alexis/talk.rpy:305
-translate russian alexis_talk_dreams_female_36998a24:
-    alexis.say "Детская на солнечной стороне. И на той двери тоже замок."
-
-# dlc_breemc/ch/alexis/talk.rpy:308
-translate russian alexis_talk_dreams_female_4125cfc9:
-    alexis.say "...Тебе, может, и дала бы ключ. Если будешь хорошо себя вести."
-
-# dlc_breemc/ch/alexis/talk.rpy:311
-translate russian alexis_talk_dreams_female_49362e7f:
-    alexis.say "Мои ночные сны тебя не касаются. Поверь, лучше тебе их не знать."
 
 # dlc_breemc/ch/alexis/talk.rpy:319
 translate russian alexis_talk_games_female_1433d1c0:
@@ -268,14 +200,6 @@ translate russian alexis_talk_games_female_b94dc40d:
 translate russian alexis_talk_games_female_b01facf4:
     bree.say "Правда или действие, [alexis.callname]. Прямо сейчас. Ты первая."
 
-# dlc_breemc/ch/alexis/talk.rpy:325
-translate russian alexis_talk_games_female_68c9ec2e:
-    alexis.say "Действие. Всегда действие."
-
-# dlc_breemc/ch/alexis/talk.rpy:326
-translate russian alexis_talk_games_female_6321cb2c:
-    alexis.say "Опаснее как раз правда."
-
 # dlc_breemc/ch/alexis/talk.rpy:331
 translate russian alexis_talk_games_female_8a46a013:
     bree.say "Тогда я наберусь храбрости и спрошу правду. Совсем маленькую. Что делает тебя счастливой?"
@@ -283,14 +207,6 @@ translate russian alexis_talk_games_female_8a46a013:
 # dlc_breemc/ch/alexis/talk.rpy:333
 translate russian alexis_talk_games_female_92937325:
     bree.say "Не-а. Правда. Чего ты на самом деле хочешь, [alexis.callname]?"
-
-# dlc_breemc/ch/alexis/talk.rpy:336
-translate russian alexis_talk_games_female_8523c36f:
-    alexis.say "Чтобы кто-то остался. Вот. Довольна?"
-
-# dlc_breemc/ch/alexis/talk.rpy:340
-translate russian alexis_talk_games_female_fdb92ee0:
-    alexis.say "Хочу, чтобы ты перестала спрашивать. Следующий вопрос."
 
 # dlc_breemc/ch/alexis/talk.rpy:345
 translate russian alexis_talk_games_female_db493114:
@@ -300,25 +216,13 @@ translate russian alexis_talk_games_female_db493114:
 translate russian alexis_talk_games_female_b5c8f014:
     bree.say "Твоё задание — поцеловать меня. По-настоящему, принцесса."
 
-# dlc_breemc/ch/alexis/talk.rpy:349
-translate russian alexis_talk_games_female_71cde44c:
-    alexis.say "Ха. Думаешь, я этого боюсь?"
-
 # dlc_breemc/ch/alexis/talk.rpy:351
 translate russian alexis_talk_games_female_daeaf908:
     "Она наклоняется и целует меня — медленно, а потом отстраняется, будто ничего и не было."
 
-# dlc_breemc/ch/alexis/talk.rpy:354
-translate russian alexis_talk_games_female_5ee8ad56:
-    alexis.say "Попроси ещё раз, когда заслужишь."
-
 # dlc_breemc/ch/alexis/talk.rpy:358
 translate russian alexis_talk_games_female_fb808285:
     bree.say "Давай сыграем во что-нибудь попроще. Например, в «Рыбалку»."
-
-# dlc_breemc/ch/alexis/talk.rpy:360
-translate russian alexis_talk_games_female_5ffa314f:
-    alexis.say "В «Рыбалку». Ты просто невозможная, [hero.name]."
 
 # dlc_breemc/ch/angela/base.rpy:162
 translate russian angela_kiss_me_female_882a2940:
@@ -400,10 +304,6 @@ translate russian angela_frustration_strong_female_3880dccb:
 translate russian angela_frustration_strong_female_2c697674:
     "По её шее ползёт розовый румянец. Она оттягивает вырез, чтобы впустить немного воздуха."
 
-# dlc_breemc/ch/angela/frustration_cues.rpy:28
-translate russian angela_frustration_strong_female_52fe2f5c:
-    angela.say "Боже. Тут так жарко натоплено, правда?"
-
 # dlc_breemc/ch/angela/frustration_cues.rpy:32
 translate russian angela_frustration_strong_female_83079d59:
     "Она смеётся над чем-то, что я сказала, и кладёт руку мне на талию. И не убирает."
@@ -412,25 +312,13 @@ translate russian angela_frustration_strong_female_83079d59:
 translate russian angela_frustration_desperate_female_4624b4e0:
     "Рука Анджелы ложится мне на поясницу и притягивает меня к себе, прежде чем я успеваю договорить «привет»."
 
-# dlc_breemc/ch/angela/frustration_cues.rpy:41
-translate russian angela_frustration_desperate_female_0b01d06f:
-    angela.say "Ты уже несколько дней не выходишь у меня из головы, [hero.name]. И ни одна из этих мыслей не была приличной."
-
 # dlc_breemc/ch/angela/frustration_cues.rpy:45
 translate russian angela_frustration_desperate_female_36914e3f:
     "Она дышит слишком часто и всё облизывает губы."
 
-# dlc_breemc/ch/angela/frustration_cues.rpy:47
-translate russian angela_frustration_desperate_female_98cba110:
-    angela.say "Пожалуйста, не улыбайся мне... Я изо всех сил стараюсь вести себя прилично."
-
 # dlc_breemc/ch/angela/frustration_cues.rpy:51
 translate russian angela_frustration_desperate_female_8dc0e569:
     "Её ногти медленно ведут линию вниз по моей руке, а сама она наклоняется, чтобы что-то прошептать."
-
-# dlc_breemc/ch/angela/frustration_cues.rpy:53
-translate russian angela_frustration_desperate_female_1a1fbfd8:
-    angela.say "Отведи меня куда-нибудь, где тихо, [hero.name]. Скорее. Пока я не забыла, что я приличная женщина."
 
 # dlc_breemc/ch/angela/gift.rpy:64
 translate russian angela_give_valentine_female_363b716f:
@@ -480,10 +368,6 @@ translate russian angela_flash_ass_female_15a40ced:
 translate russian angela_flash_ass_female_64137009:
     bree.say "Всё нравится. Замри вот так, [angela.callname]."
 
-# dlc_breemc/ch/angela/reactions.rpy:555
-translate russian angela_flash_ass_female_51b8e3cf:
-    angela.say "Даже такая? Ты бальзам для самолюбия старушки, [hero.name]."
-
 # dlc_breemc/ch/angela/reactions.rpy:557
 translate russian angela_flash_ass_female_269d790c:
     angela.say "Смотри сколько хочешь. Потом будешь делать то, что я скажу."
@@ -508,21 +392,9 @@ translate russian angela_talk_work_female_9312c1a8:
 translate russian angela_talk_work_female_54e03052:
     bree.say "А чем ты занималась до того, как стала самой горячей мамочкой в округе, [angela.callname]?"
 
-# dlc_breemc/ch/angela/talk.rpy:140
-translate russian angela_talk_work_female_aa7a89e7:
-    angela.say "Я училась на врача, [hero.name]. Подготовка к медицинскому."
-
-# dlc_breemc/ch/angela/talk.rpy:141
-translate russian angela_talk_work_female_14a8795c:
-    angela.say "Ночи напролёт сидела над учебниками анатомии. Я могла бы назвать каждую косточку в твоей руке."
-
 # dlc_breemc/ch/angela/talk.rpy:143
 translate russian angela_talk_work_female_394f60f8:
     angela.say "А потом я... бросила. Даже не помню почему. Странно, правда?"
-
-# dlc_breemc/ch/angela/talk.rpy:145
-translate russian angela_talk_work_female_97ba3553:
-    angela.say "Но женщина не может быть врачом и одновременно женой и матерью. Так говорит мой муж, и он прав."
 
 # dlc_breemc/ch/angela/talk.rpy:150
 translate russian angela_talk_work_female_4222eb17:
@@ -531,10 +403,6 @@ translate russian angela_talk_work_female_4222eb17:
 # dlc_breemc/ch/angela/talk.rpy:152
 translate russian angela_talk_work_female_b4c6a90a:
     bree.say "Ты была бы таким хорошим врачом. Спокойная, умная, немножко страшная. Идеальный подход к пациентам."
-
-# dlc_breemc/ch/angela/talk.rpy:154
-translate russian angela_talk_work_female_d974713d:
-    angela.say "Немножко страшная? Ты милая, [hero.name]."
 
 # dlc_breemc/ch/angela/talk.rpy:160
 translate russian angela_talk_work_female_ce6196e6:
@@ -548,25 +416,9 @@ translate russian angela_talk_work_female_a620a1df:
 translate russian angela_talk_work_female_82f92c10:
     "Она берёт меня за руку и проводит кончиком пальца по каждой костяшке, называя их одну за другой."
 
-# dlc_breemc/ch/angela/talk.rpy:166
-translate russian angela_talk_work_female_e1f6ff84:
-    angela.say "Ладьевидная. Полулунная. Трёхгранная. А ещё ты краснеешь, и это уже совсем не кость."
-
 # dlc_breemc/ch/angela/talk.rpy:174
 translate russian angela_talk_dreams_female_47e5d21e:
     bree.say "Тебе часто снятся сны, [angela.callname]? Мне снятся самые странные. Однажды дракон заполнял за меня налоговую декларацию."
-
-# dlc_breemc/ch/angela/talk.rpy:176
-translate russian angela_talk_dreams_female_1aec4c0c:
-    bree.say "Что тебе снится, [angela.callname]? Выкладывай. Взамен расскажу один свой."
-
-# dlc_breemc/ch/angela/talk.rpy:179
-translate russian angela_talk_dreams_female_b94b1de4:
-    angela.say "Иногда мне снится женщина. Она смеётся. Думаю, это я, очень давно."
-
-# dlc_breemc/ch/angela/talk.rpy:180
-translate russian angela_talk_dreams_female_fb72ef0a:
-    angela.say "Потом тикают часы, и я забываю её лицо."
 
 # dlc_breemc/ch/angela/talk.rpy:184
 translate russian angela_talk_dreams_female_2ad8eb7b:
@@ -583,26 +435,6 @@ translate russian angela_talk_games_female_ef642268:
 # dlc_breemc/ch/angela/talk.rpy:195
 translate russian angela_talk_games_female_6abfcbdd:
     bree.say "Не хочешь как-нибудь во что-нибудь сыграть, [angela.callname]? Карты, настолки, видеоигры. Я буду тебе поддаваться."
-
-# dlc_breemc/ch/angela/talk.rpy:197
-translate russian angela_talk_games_female_ee2ba377:
-    bree.say "Играла когда-нибудь в покер на раздевание, [angela.callname]? Я сдаю."
-
-# dlc_breemc/ch/angela/talk.rpy:199
-translate russian angela_talk_games_female_0065d958:
-    angela.say "Поддаваться мне? Ох, [hero.name]."
-
-# dlc_breemc/ch/angela/talk.rpy:200
-translate russian angela_talk_games_female_92385953:
-    angela.say "Я вырастила двоих детей, просидев с ними за настольными играми тысячу дождливых дней. Мимо меня ни один жулик не проскочит."
-
-# dlc_breemc/ch/angela/talk.rpy:202
-translate russian angela_talk_games_female_0ecd54c9:
-    angela.say "А если сыграем в твой покер, блузка останется на мне. А вот насчёт тебя я не уверена."
-
-# dlc_breemc/ch/angela/talk.rpy:205
-translate russian angela_talk_games_female_76f91ecd:
-    angela.say "Но я бы с удовольствием с тобой сыграла. Только не плачь, когда проиграешь."
 
 # dlc_breemc/ch/anna/base.rpy:67
 translate russian anna_kiss_me_female_2413ab9c:
@@ -648,10 +480,6 @@ translate russian anna_talk_work_female_156d8e55:
 translate russian anna_talk_work_female_dbc0e929:
     anna.say "Читаю в автобусе, а домашку делаю между саундчеками. Это грёбаный хаос, [hero.name], и я его обожаю."
 
-# dlc_breemc/ch/anna/talk.rpy:211
-translate russian anna_talk_work_female_2ea62d26:
-    anna.say "Ладно, теперь я дремлю. Как кошка. У малыша есть своё мнение насчёт поздних посиделок."
-
 # dlc_breemc/ch/anna/talk.rpy:213
 translate russian anna_talk_work_female_4ba20b6c:
     anna.say "Однажды группа начнёт оплачивать счета, и тогда я буду спать неделю без перерыва."
@@ -667,10 +495,6 @@ translate russian anna_talk_dreams_female_e309e173:
 # dlc_breemc/ch/anna/talk.rpy:225
 translate russian anna_talk_dreams_female_91fcfb8e:
     anna.say "О-о-о, и о тех, и о других? Ладно!"
-
-# dlc_breemc/ch/anna/talk.rpy:226
-translate russian anna_talk_dreams_female_3d661b86:
-    anna.say "Большая: Harpies на огромной сцене, и весь зал поёт нам нашу же песню."
 
 # dlc_breemc/ch/anna/talk.rpy:228
 translate russian anna_talk_dreams_female_2c6da0b4:
@@ -704,10 +528,6 @@ translate russian anna_talk_dreams_female_094f9358:
 translate russian anna_talk_dreams_female_a7f613f0:
     anna.say "Видела бы ты своё лицо! Ха! Может, однажды мы сделаем это по-настоящему."
 
-# dlc_breemc/ch/anna/talk.rpy:252
-translate russian anna_talk_dreams_female_27f06295:
-    anna.say "Попалась. Это было из фильма."
-
 # dlc_breemc/ch/anna/talk.rpy:261
 translate russian anna_talk_games_female_a9c02658:
     bree.say "Ты любишь игры для компании, [anna.callname]? Добрые, вроде шарад?"
@@ -731,10 +551,6 @@ translate russian anna_talk_games_female_1474f336:
 # dlc_breemc/ch/anna/talk.rpy:273
 translate russian anna_talk_games_female_10a26a07:
     anna.say "Ой. Это... как-то сложно."
-
-# dlc_breemc/ch/anna/talk.rpy:275
-translate russian anna_talk_games_female_aa42207e:
-    anna.say "Мне нравится, что я не сдаюсь. Даже когда всё плохо. Спасибо, [hero.name]."
 
 # dlc_breemc/ch/anna/talk.rpy:278
 translate russian anna_talk_games_female_240f0e80:
@@ -1056,10 +872,6 @@ translate russian ayesha_talk_work_female_bb07ca9a:
 translate russian ayesha_talk_work_female_0b74858e:
     ayesha.say "Не заставляй меня краснеть здесь, [hero.name]."
 
-# dlc_breemc/ch/ayesha/talk.rpy:210
-translate russian ayesha_talk_dreams_female_c23a43b4:
-    bree.say "У тебя есть мечты, [ayesha.callname]? Ну, чем ты хочешь заняться, когда закончишь с рестлингом?"
-
 # dlc_breemc/ch/ayesha/talk.rpy:212
 translate russian ayesha_talk_dreams_female_bf1289a1:
     bree.say "Что снится Амазонке по ночам, [ayesha.callname]? Как она крушит черепа?"
@@ -1067,14 +879,6 @@ translate russian ayesha_talk_dreams_female_bf1289a1:
 # dlc_breemc/ch/ayesha/talk.rpy:214
 translate russian ayesha_talk_dreams_female_5b538fd7:
     ayesha.say "Есть у меня один сон, где я обычного роста."
-
-# dlc_breemc/ch/ayesha/talk.rpy:215
-translate russian ayesha_talk_dreams_female_ba6e21de:
-    ayesha.say "Я захожу в комнату, и никому не приходится задирать голову. Это приятно. А потом я просыпаюсь и бьюсь головой о полку."
-
-# dlc_breemc/ch/ayesha/talk.rpy:217
-translate russian ayesha_talk_dreams_female_6e090559:
-    ayesha.say "В последнее время там есть ты. Ты тоже не задираешь голову. Ты просто берёшь меня за руку."
 
 # dlc_breemc/ch/ayesha/talk.rpy:220
 translate russian ayesha_talk_dreams_female_dbccfe5d:
@@ -1088,10 +892,6 @@ translate russian ayesha_talk_games_female_2f938fab:
 translate russian ayesha_talk_games_female_d28ea29b:
     bree.say "Покерный вечер, [ayesha.callname]. Ты в деле? У тебя лучший покерфейс, какой я только видела."
 
-# dlc_breemc/ch/ayesha/talk.rpy:232
-translate russian ayesha_talk_games_female_a7d3d89b:
-    bree.say "Покер на раздевание, [ayesha.callname]. Хочу посмотреть, как быстро треснет твой покерфейс."
-
 # dlc_breemc/ch/ayesha/talk.rpy:234
 translate russian ayesha_talk_games_female_b283e0fe:
     ayesha.say "Покерфейс у меня ужасный, [hero.name]. Я краснею, когда приходят хорошие карты."
@@ -1103,10 +903,6 @@ translate russian ayesha_talk_games_female_450030b9:
 # dlc_breemc/ch/ayesha/talk.rpy:238
 translate russian ayesha_talk_games_female_b10539eb:
     ayesha.say "...Если раздавать будешь ты, я останусь голой через три раздачи."
-
-# dlc_breemc/ch/ayesha/talk.rpy:241
-translate russian ayesha_talk_games_female_7c27a17b:
-    ayesha.say "Можешь научить меня блефовать. Я буду делать, как ты скажешь."
 
 # dlc_breemc/ch/ayesha/talk.rpy:244
 translate russian ayesha_talk_games_female_78f1ca56:
@@ -1120,14 +916,6 @@ translate russian camila_talk_work_female_9068c6fb:
 translate russian camila_talk_work_female_71560b76:
     bree.say "Поймала сегодня плохих парней, [camila.callname]? Или это они поймали тебя, пока ты дремала в патрульной машине?"
 
-# dlc_breemc/ch/camila/talk.rpy:168
-translate russian camila_talk_work_female_df788ce3:
-    camila.say "Три ночи подряд в засаде, [hero.name]. Живу на кофе с заправки и на злости."
-
-# dlc_breemc/ch/camila/talk.rpy:169
-translate russian camila_talk_work_female_6e4ea47d:
-    camila.say "Подозреваемый прошёл прямо мимо меня в четыре утра. Этот ублюдок ещё и помахал."
-
 # dlc_breemc/ch/camila/talk.rpy:175
 translate russian camila_talk_work_female_346eef4e:
     bree.say "Пожалуйста, иди домой и выспись. Даже детективам нужна кровать."
@@ -1139,10 +927,6 @@ translate russian camila_talk_work_female_93ed7009:
 # dlc_breemc/ch/camila/talk.rpy:179
 translate russian camila_talk_work_female_c239dd61:
     camila.say "Хватит строить из себя мамочку, [hero.name]!"
-
-# dlc_breemc/ch/camila/talk.rpy:181
-translate russian camila_talk_work_female_4332a350:
-    camila.say "...Может, пару часов. Только никому в участке не говори."
 
 # dlc_breemc/ch/camila/talk.rpy:186
 translate russian camila_talk_work_female_81817cc2:
@@ -1160,10 +944,6 @@ translate russian camila_talk_work_female_a0cec7e1:
 translate russian camila_talk_work_female_e22d38f3:
     bree.say "Похоже, тебе нужно кого-нибудь заковать. Или чтобы заковали тебя. Я гибкая."
 
-# dlc_breemc/ch/camila/talk.rpy:197
-translate russian camila_talk_work_female_a7f51ca8:
-    camila.say "Готова мотать срок, [hero.name]? Потому что предупреждений я не делаю."
-
 # dlc_breemc/ch/camila/talk.rpy:199
 translate russian camila_talk_work_female_602e5b3a:
     "Она фыркает от смеха, но её взгляд задерживается на моих запястьях на секунду дольше, чем нужно."
@@ -1171,26 +951,6 @@ translate russian camila_talk_work_female_602e5b3a:
 # dlc_breemc/ch/camila/talk.rpy:209
 translate russian camila_talk_dreams_female_48d57820:
     bree.say "Копам снится всякое копское, [camila.callname]? Ну там, погони и бумажки?"
-
-# dlc_breemc/ch/camila/talk.rpy:211
-translate russian camila_talk_dreams_female_40e654f8:
-    bree.say "Что тебе снится, [camila.callname]? Наручники? Спорим, наручники."
-
-# dlc_breemc/ch/camila/talk.rpy:213
-translate russian camila_talk_dreams_female_3e46c48b:
-    camila.say "Мне снятся дела, которые я не раскрыла."
-
-# dlc_breemc/ch/camila/talk.rpy:214
-translate russian camila_talk_dreams_female_d979593c:
-    camila.say "Тот же переулок, то же тело, и я всегда не успеваю. Потом просыпаюсь и иду обратно на работу."
-
-# dlc_breemc/ch/camila/talk.rpy:217
-translate russian camila_talk_dreams_female_9235d4af:
-    camila.say "Иногда снится сон получше. Я прихожу домой, а там кто-то не спит и ждёт меня."
-
-# dlc_breemc/ch/camila/talk.rpy:218
-translate russian camila_talk_dreams_female_9c8c7a4a:
-    camila.say "...Забудь, что я это сказала."
 
 # dlc_breemc/ch/camila/talk.rpy:228
 translate russian camila_talk_games_female_a83ab1df:
@@ -1203,18 +963,6 @@ translate russian camila_talk_games_female_e3ea8f9a:
 # dlc_breemc/ch/camila/talk.rpy:232
 translate russian camila_talk_games_female_6fca2fef:
     bree.say "Играла когда-нибудь в покер на раздевание с копом, [camila.callname]? Спрашиваю для себя."
-
-# dlc_breemc/ch/camila/talk.rpy:234
-translate russian camila_talk_games_female_53f41e08:
-    camila.say "По пятницам в участке. Пять детективов, один стол, и слово «работа» произносить запрещено."
-
-# dlc_breemc/ch/camila/talk.rpy:235
-translate russian camila_talk_games_female_f71a9721:
-    camila.say "Я каждую неделю обдираю их до нитки. Тренировка допросов. Блеф я чую носом."
-
-# dlc_breemc/ch/camila/talk.rpy:238
-translate russian camila_talk_games_female_9a104b13:
-    camila.say "А вот покер на раздевание... к полуночи ты бы сидела с голой задницей, салага."
 
 # dlc_breemc/ch/cassidy/talk.rpy:161
 translate russian cassidy_talk_work_female_6ad204b7:
@@ -1275,10 +1023,6 @@ translate russian cassidy_talk_work_female_0520226b:
 # dlc_breemc/ch/cassidy/talk.rpy:203
 translate russian cassidy_talk_work_female_d1332d25:
     cassidy.say "Прошу прощения? Ты вообще знаешь, с кем разговариваешь?"
-
-# dlc_breemc/ch/cassidy/talk.rpy:211
-translate russian cassidy_talk_dreams_female_90a3cfc9:
-    bree.say "О чём ты мечтаешь, [cassidy.callname]? Ну, когда станешь старше. Чем хочешь заниматься?"
 
 # dlc_breemc/ch/cassidy/talk.rpy:213
 translate russian cassidy_talk_dreams_female_db220c11:
@@ -1404,10 +1148,6 @@ translate russian cherie_talk_work_female_9b08ae17:
 translate russian cherie_talk_dreams_female_e36c4bb3:
     bree.say "О чём вы мечтаете, [cherie.callname]? Ну, если бы вы могли делать что угодно?"
 
-# dlc_breemc/ch/cherie/talk.rpy:191
-translate russian cherie_talk_dreams_female_912c9467:
-    bree.say "Что вам снится, [cherie.callname]? Надеюсь, что-нибудь скандальное."
-
 # dlc_breemc/ch/cherie/talk.rpy:193
 translate russian cherie_talk_dreams_female_665140ca:
     cherie.say "Я мечтаю о маленькой квартирке в Лионе, [hero.name]. Над булочной."
@@ -1427,10 +1167,6 @@ translate russian cherie_talk_games_female_c2c3328e:
 # dlc_breemc/ch/cherie/talk.rpy:206
 translate russian cherie_talk_games_female_ae2f5c33:
     bree.say "Спорим, в бридж вы играете убийственно, [cherie.callname]. Все эти шикарные вечера в клубе."
-
-# dlc_breemc/ch/cherie/talk.rpy:208
-translate russian cherie_talk_games_female_7991375c:
-    bree.say "Вы когда-нибудь играли в покер на раздевание, [cherie.callname]? Вы бы потрясающе смотрелись, проигрывая."
 
 # dlc_breemc/ch/cherie/talk.rpy:210
 translate russian cherie_talk_games_female_5895991c:
@@ -1596,10 +1332,6 @@ translate russian danny_talk_work_female_a9dcb764:
 translate russian danny_talk_work_female_7c391931:
     danny.say "Ха! Вот это разговор. Девушка со вкусом!"
 
-# dlc_breemc/ch/danny/talk.rpy:212
-translate russian danny_talk_dreams_female_56025700:
-    bree.say "У тебя есть мечты, [danny.callname]? Ну, планы на будущее?"
-
 # dlc_breemc/ch/danny/talk.rpy:214
 translate russian danny_talk_dreams_female_92cd5d08:
     bree.say "О чём ты мечтаешь по-крупному, [danny.callname]? Стать наркобароном всего города?"
@@ -1664,45 +1396,9 @@ translate russian dwayne_halloween_party_female_86e2590c:
 translate russian dwayne_female_event_09_ac8d66e4:
     mike.say "Я убеждал себя, что ты просто гуляешь с друзьями. Что у меня паранойя."
 
-# dlc_breemc/ch/dwayne/events.rpy:4882
-translate russian dwayne_female_event_09_56fccda4:
-    bree.say "Ты ревнуешь меня к своему же боссу? Серьёзно?"
-
-# dlc_breemc/ch/dwayne/events.rpy:4901
-translate russian dwayne_female_event_09_45c98cd0:
-    bree.say "Да, я его знаю. Он твой босс, и он хорошо ко мне относится."
-
-# dlc_breemc/ch/dwayne/events.rpy:4910
-translate russian dwayne_female_event_09_62c27067:
-    bree.say "Он обнимается при встрече так, будто сделку закрывает. Ты сам видел."
-
-# dlc_breemc/ch/dwayne/events.rpy:4915
-translate russian dwayne_female_event_09_a84f1058:
-    bree.say "А поздние вечера — моё личное время. Я не отмечаюсь у тебя, как на работе."
-
-# dlc_breemc/ch/dwayne/events.rpy:4921
-translate russian dwayne_female_event_09_35645cd5:
-    bree.say "Тебя не устраивает, что у меня есть своя жизнь? Меня вот всё устраивает."
-
-# dlc_breemc/ch/dwayne/events.rpy:4922
-translate russian dwayne_female_event_09_32e0c294:
-    bree.say "Мне что, вернуть цветы? У каждой женщины должен быть кто-то, кто её замечает."
-
-# dlc_breemc/ch/dwayne/events.rpy:4931
-translate russian dwayne_female_event_09_92a1cb8b:
-    bree.say "Он твой босс. А к кому я возвращаюсь домой? К тебе."
-
-# dlc_breemc/ch/dwayne/events.rpy:4946
-translate russian dwayne_female_event_09_70b73ee8:
-    bree.say "Мои правила велят подождать."
-
 # dlc_breemc/ch/dwayne/events.rpy:4980
 translate russian dwayne_female_event_09_46695d94:
     mike.say "Он мой босс. Рано или поздно это обернётся бардаком."
-
-# dlc_breemc/ch/dwayne/events.rpy:4993
-translate russian dwayne_female_event_09_0d0ac655:
-    bree.say "Здесь, если ты меня хочешь, ты меня получаешь. У него дома, если он меня хочет, меня получает он."
 
 # dlc_breemc/ch/dwayne/events.rpy:5027
 translate russian dwayne_female_event_09_4210dc03:
@@ -1796,21 +1492,9 @@ translate russian dwayne_female_event_09_54b06aa3:
 translate russian dwayne_female_event_09_9b8af43f_6:
     bree.say "Я не вынесу, что он каждый день стоит рядом с тобой, зная, что я [lssb_dlc.text(ev09_them)]."
 
-# dlc_breemc/ch/dwayne/events.rpy:5681
-translate russian dwayne_female_event_09_4814c0ab:
-    bree.say "Запертые двери и молчащие телефоны. И, кстати, номер твоей жены у меня в телефоне."
-
 # dlc_breemc/ch/dwayne/events.rpy:5704
 translate russian dwayne_female_event_09_9b8af43f_7:
     bree.say "Я не вынесу, что он каждый день стоит рядом с тобой, зная, что я [lssb_dlc.text(ev09_them)]."
-
-# dlc_breemc/ch/dwayne/events.rpy:5722
-translate russian dwayne_female_event_09_01f7cd41:
-    bree.say "Переведи его, или между нами всё кончено. Каждую ночь твоя постель будет холодной."
-
-# dlc_breemc/ch/dwayne/events.rpy:5723
-translate russian dwayne_female_event_09_b55ed4c2:
-    bree.say "А моя — нет."
 
 # dlc_breemc/ch/dwayne/events.rpy:5734
 translate russian dwayne_female_event_09_aa7d664e:
@@ -1843,10 +1527,6 @@ translate russian dwayne_female_event_09_093ed91c:
 # dlc_breemc/ch/dwayne/events.rpy:5809
 translate russian dwayne_female_event_09_9b8af43f_9:
     bree.say "Я не вынесу, что он каждый день стоит рядом с тобой, зная, что я [lssb_dlc.text(ev09_them)]."
-
-# dlc_breemc/ch/dwayne/events.rpy:5823
-translate russian dwayne_female_event_09_4bde6d9c:
-    bree.say "Ты хочешь, чтобы он был в этом здании, а я — в твоей постели. Что ж, как-нибудь привыкнем."
 
 # dlc_breemc/ch/dwayne/events.rpy:5925
 translate russian dwayne_female_job_event_01_8506a4fd:
@@ -1903,30 +1583,6 @@ translate russian dwayne_female_job_event_06_8a0c75c7:
 # dlc_breemc/ch/dwayne/events.rpy:7607
 translate russian dwayne_female_job_event_06_8ff822a9:
     "Слово, которое он упорно не произносит, — то самое, что я сказала в пятницу."
-
-# dlc_breemc/ch/dwayne/events.rpy:7658
-translate russian dwayne_female_job_event_06_c6cbbc7a:
-    bree.say "Ты сам это начал в этом кабинете, [dwayne.callname]. Нельзя открыть для себя профессионализм наутро после того, как его открыла я."
-
-# dlc_breemc/ch/dwayne/events.rpy:7664
-translate russian dwayne_female_job_event_06_d1b0eaa7:
-    bree.say "Ты сам это начал, ты наслаждался каждой минутой, а теперь одно моё «нет», и ты пишешь регламенты."
-
-# dlc_breemc/ch/dwayne/events.rpy:7665
-translate russian dwayne_female_job_event_06_c86738bb:
-    bree.say "Скажи как есть. Тебе уже много лет никто не говорил «нет»."
-
-# dlc_breemc/ch/dwayne/events.rpy:7667
-translate russian dwayne_female_job_event_06_8a78f163:
-    bree.say "Ты сам это начал, ты наслаждался каждой минутой, а теперь один визит Шери, и ты пишешь регламенты."
-
-# dlc_breemc/ch/dwayne/events.rpy:7668
-translate russian dwayne_female_job_event_06_8aaf30c1:
-    bree.say "Скажи как есть. Тебя чуть не застукали."
-
-# dlc_breemc/ch/dwayne/events.rpy:7675
-translate russian dwayne_female_job_event_06_5bdb2964:
-    bree.say "Пятница была вовсе не моей идеей. А вот уйти — моей."
 
 # dlc_breemc/ch/dwayne/events.rpy:7786
 translate russian dwayne_female_job_event_06_a75b3005:
@@ -2044,10 +1700,6 @@ translate russian dwayne_talk_work_female_bb0dd837:
 translate russian dwayne_talk_work_female_ce2b7486:
     dwayne.say "Ха! Мне нравится этот огонь. Но не испытывай удачу."
 
-# dlc_breemc/ch/dwayne/talk.rpy:211
-translate russian dwayne_talk_dreams_female_eee57f49:
-    bree.say "О чём ты мечтаешь, [dwayne.callname]? Когда у тебя уже всё есть?"
-
 # dlc_breemc/ch/dwayne/talk.rpy:213
 translate russian dwayne_talk_dreams_female_9ea2dfe1:
     bree.say "О чём ещё остаётся мечтать такому, как ты, [dwayne.callname]? Купить Луну?"
@@ -2075,10 +1727,6 @@ translate russian dwayne_talk_games_female_548adcf7:
 # dlc_breemc/ch/dwayne/talk.rpy:232
 translate russian dwayne_talk_games_female_3d68e73b:
     bree.say "Ты похож на любителя покера, [dwayne.callname]. Большие сигары, ставки ещё крупнее?"
-
-# dlc_breemc/ch/dwayne/talk.rpy:234
-translate russian dwayne_talk_games_female_3faf354b:
-    bree.say "Покер на раздевание, [dwayne.callname]. Проигравший снимает всё, прямо здесь."
 
 # dlc_breemc/ch/dwayne/talk.rpy:236
 translate russian dwayne_talk_games_female_95fcd1d2:
@@ -2115,10 +1763,6 @@ translate russian emma_talk_work_female_c69cee73:
 # dlc_breemc/ch/emma/talk.rpy:157
 translate russian emma_talk_dreams_female_a06c85a2:
     bree.say "Тебе снятся хорошие сны, [emma.callname]? Ты похожа на человека, которому снятся хорошие сны."
-
-# dlc_breemc/ch/emma/talk.rpy:159
-translate russian emma_talk_dreams_female_f6e38e21:
-    bree.say "Что тебе снится, [emma.callname]? Аниме-парни? Аниме-девушки? Я не осуждаю."
 
 # dlc_breemc/ch/emma/talk.rpy:161
 translate russian emma_talk_dreams_female_722c6d43:
@@ -2248,10 +1892,6 @@ translate russian hanna_talk_work_female_858750dd:
 translate russian hanna_talk_dreams_female_5d10af15:
     bree.say "У тебя есть большая мечта, [hanna.callname]? Ну, где ты видишь себя через десять лет?"
 
-# dlc_breemc/ch/hanna/talk.rpy:420
-translate russian hanna_talk_dreams_female_9c378f0a:
-    bree.say "Что тебе снится по ночам, [hanna.callname]? Протеиновые коктейли?"
-
 # dlc_breemc/ch/hanna/talk.rpy:422
 translate russian hanna_talk_dreams_female_7734807c:
     hanna.say "Ха! Иногда да. Мне снится, что я делаю становую, а штанга всё никак не становится тяжелее."
@@ -2271,10 +1911,6 @@ translate russian hanna_talk_games_female_b824a16a:
 # dlc_breemc/ch/hanna/talk.rpy:437
 translate russian hanna_talk_games_female_0967fef4:
     bree.say "Ты вообще играешь, [hanna.callname]? Или для тебя это слишком много сидеть?"
-
-# dlc_breemc/ch/hanna/talk.rpy:439
-translate russian hanna_talk_games_female_3868d9dc:
-    bree.say "Играла когда-нибудь в покер на раздевание, [hanna.callname]? С твоей фигурой только и проигрывать."
 
 # dlc_breemc/ch/hanna/talk.rpy:441
 translate russian hanna_talk_games_female_78f43ad9:
@@ -2323,14 +1959,6 @@ translate russian harmony_talk_work_female_b0377432:
 # dlc_breemc/ch/harmony/talk.rpy:196
 translate russian harmony_talk_work_female_555d59f8:
     harmony.say "Платят в основном благословениями. Но благословения ведь тоже считаются, правда?"
-
-# dlc_breemc/ch/harmony/talk.rpy:204
-translate russian harmony_talk_dreams_female_57d29868:
-    bree.say "У тебя есть мечты, [harmony.callname]? Ну, на что ты надеешься?"
-
-# dlc_breemc/ch/harmony/talk.rpy:206
-translate russian harmony_talk_dreams_female_51f9725f:
-    bree.say "Что тебе снится, [harmony.callname]? Только честно. Бог всё равно слышит."
 
 # dlc_breemc/ch/harmony/talk.rpy:209
 translate russian harmony_talk_dreams_female_8c29afc0:
@@ -2432,17 +2060,9 @@ translate russian jack_frustration_mild_female_99a497fc:
 translate russian jack_frustration_mild_female_37a8180d:
     "Он теребит край рубашки, натягивает её на живот, отпускает и снова натягивает."
 
-# dlc_breemc/ch/jack/frustration_cues.rpy:14
-translate russian jack_frustration_mild_female_b6b3e7f2:
-    jack.say "Ты пахнешь... э-э, приятно. Ну, нормально приятно. Не странно приятно."
-
 # dlc_breemc/ch/jack/frustration_cues.rpy:22
 translate russian jack_frustration_strong_female_9898c382:
     "Когда я подхожу ближе, уши Джека розовеют. Он не двигается с места, надеясь, что я подойду ещё."
-
-# dlc_breemc/ch/jack/frustration_cues.rpy:25
-translate russian jack_frustration_strong_female_9f42353c:
-    jack.say "В общем, я, эм, думал о тебе. Много. Ну, наверное, нездорово много."
 
 # dlc_breemc/ch/jack/frustration_cues.rpy:27
 translate russian jack_frustration_strong_female_a9a74f4c:
@@ -2460,25 +2080,13 @@ translate russian jack_frustration_strong_female_1d5ab7fe:
 translate russian jack_frustration_desperate_female_59c921ee:
     "Джек смотрит на меня огромными щенячьими глазами, и дышит он совсем не так, как надо."
 
-# dlc_breemc/ch/jack/frustration_cues.rpy:42
-translate russian jack_frustration_desperate_female_8c6b356a:
-    jack.say "[hero.name], сегодня я сделаю всё, что захочешь. Буквально всё. Просто скажи, что делать."
-
 # dlc_breemc/ch/jack/frustration_cues.rpy:45
 translate russian jack_frustration_desperate_female_ca289e53:
     "Он обнимает меня при встрече и не отпускает. Я чувствую сквозь рубашку, как колотится его сердце."
 
-# dlc_breemc/ch/jack/frustration_cues.rpy:47
-translate russian jack_frustration_desperate_female_4a7f7309:
-    jack.say "Прости! Прости. Я просто... соскучился. Ну, очень. Физически."
-
 # dlc_breemc/ch/jack/frustration_cues.rpy:51
 translate russian jack_frustration_desperate_female_43b25068:
     "Джек всё открывает рот и снова закрывает, щёки у него пылают."
-
-# dlc_breemc/ch/jack/frustration_cues.rpy:53
-translate russian jack_frustration_desperate_female_3eb631e9:
-    jack.say "А можно... можно нам куда-нибудь пойти? Ну, скоро? Ну, прямо сейчас?"
 
 # dlc_breemc/ch/jack/gift.rpy:70
 translate russian jack_give_valentine_female_992428a8:
@@ -2496,14 +2104,6 @@ translate russian jack_talk_work_female_b2c36666:
 translate russian jack_talk_work_female_3959b354:
     bree.say "Тяжёлый денёк на каторге, [jack.callname]?"
 
-# dlc_breemc/ch/jack/talk.rpy:423
-translate russian jack_talk_work_female_f697a6ba:
-    jack.say "Ой, э-э, всё нормально! Совершенно нормально. Просто начальник опять назвал меня Джейком. В четвёртый раз."
-
-# dlc_breemc/ch/jack/talk.rpy:425
-translate russian jack_talk_work_female_f7a96be9:
-    jack.say "Я ему всю базу данных починил, а он до сих пор не знает, как меня зовут. Можешь в это поверить?!"
-
 # dlc_breemc/ch/jack/talk.rpy:431
 translate russian jack_talk_work_female_a15679f6:
     bree.say "Это совсем нечестно. Ты так стараешься. Кто-то должен это замечать."
@@ -2511,10 +2111,6 @@ translate russian jack_talk_work_female_a15679f6:
 # dlc_breemc/ch/jack/talk.rpy:433
 translate russian jack_talk_work_female_e8c514ac:
     bree.say "Так, это уже преступление. Ты самый умный парень во всём здании."
-
-# dlc_breemc/ch/jack/talk.rpy:435
-translate russian jack_talk_work_female_c1979ad2:
-    jack.say "Ты правда так думаешь? Ого. Вот это да. Ладно."
 
 # dlc_breemc/ch/jack/talk.rpy:441
 translate russian jack_talk_work_female_c210dca8:
@@ -2524,25 +2120,9 @@ translate russian jack_talk_work_female_c210dca8:
 translate russian jack_talk_work_female_c532fece:
     bree.say "Завтра зайди к нему и скажи, как тебя зовут. Громко. Я напишу тебе текст."
 
-# dlc_breemc/ch/jack/talk.rpy:445
-translate russian jack_talk_work_female_5053bc86:
-    jack.say "С... сказать ему? Типа вслух? Ртом?"
-
-# dlc_breemc/ch/jack/talk.rpy:447
-translate russian jack_talk_work_female_a3977d3b:
-    jack.say "Раз ты так говоришь, [hero.name]. Попробую."
-
 # dlc_breemc/ch/jack/talk.rpy:451
 translate russian jack_talk_work_female_3a375114:
     bree.say "Увольняйся. Иди в инди. Сделай ту игру, о которой всё время рассказываешь."
-
-# dlc_breemc/ch/jack/talk.rpy:453
-translate russian jack_talk_work_female_dc643388:
-    jack.say "Я... не смогу. Я с голоду помру. Но приятно, что ты думаешь, будто смог бы."
-
-# dlc_breemc/ch/jack/talk.rpy:461
-translate russian jack_talk_dreams_female_a23f486c:
-    bree.say "Что тебе снится, [jack.callname]? Спорим, у тебя во снах бывают битвы с боссами."
 
 # dlc_breemc/ch/jack/talk.rpy:463
 translate russian jack_talk_dreams_female_ca0010ec:
@@ -2556,17 +2136,9 @@ translate russian jack_talk_dreams_female_876e0630:
 translate russian jack_talk_dreams_female_66bc258e:
     jack.say "Никто ничего не покупает. Я просто стою там всю игру."
 
-# dlc_breemc/ch/jack/talk.rpy:470
-translate russian jack_talk_dreams_female_e483b45c:
-    jack.say "А потом иногда в лавку заходишь ты. И покупаешь всё. И остаёшься."
-
 # dlc_breemc/ch/jack/talk.rpy:471
 translate russian jack_talk_dreams_female_80b16970:
     jack.say "Это мой любимый."
-
-# dlc_breemc/ch/jack/talk.rpy:474
-translate russian jack_talk_dreams_female_bbbf9c5f:
-    jack.say "Грустно, да? Даже во снах я какой-то NPC."
 
 # dlc_breemc/ch/jack/talk.rpy:482
 translate russian jack_talk_games_female_39b7ad5a:
@@ -2580,21 +2152,9 @@ translate russian jack_talk_games_female_5c18dfcd:
 translate russian jack_talk_games_female_19a57af5:
     bree.say "Давай во что-нибудь сыграем, [jack.callname]. Проигравший делает всё, что захочет победитель."
 
-# dlc_breemc/ch/jack/talk.rpy:488
-translate russian jack_talk_games_female_9cf97c2f:
-    jack.say "Вот чёрт. Вот ЧЁРТ. Так. У меня есть новый файтинг, или та фермерская, или..."
-
-# dlc_breemc/ch/jack/talk.rpy:490
-translate russian jack_talk_games_female_56e7aebd:
-    jack.say "Стоп. Ты сказала «всё, что захочет победитель»?"
-
 # dlc_breemc/ch/jack/talk.rpy:495
 translate russian jack_talk_games_female_154bc21a:
     bree.say "Кооператив. Мы команда. Режим на двоих, без вариантов."
-
-# dlc_breemc/ch/jack/talk.rpy:497
-translate russian jack_talk_games_female_e05a025a:
-    jack.say "Режим на двоих. Согласен. Согласен на это навсегда."
 
 # dlc_breemc/ch/jack/talk.rpy:503
 translate russian jack_talk_games_female_fc854295:
@@ -2603,10 +2163,6 @@ translate russian jack_talk_games_female_fc854295:
 # dlc_breemc/ch/jack/talk.rpy:505
 translate russian jack_talk_games_female_049c1166:
     bree.say "Друг против друга. И когда я выиграю, на всю ночь ты мой."
-
-# dlc_breemc/ch/jack/talk.rpy:507
-translate russian jack_talk_games_female_5c0d62ab:
-    jack.say "П... пф-ф. Давай. Я же с треском продую."
 
 # dlc_breemc/ch/kiara/talk.rpy:172
 translate russian kiara_talk_work_female_c6053038:
@@ -2632,10 +2188,6 @@ translate russian kiara_talk_work_female_68136395:
 translate russian kiara_talk_work_female_073360bc:
     bree.say "Ладно. Круто. Я забуду, как ты сказала «законных»."
 
-# dlc_breemc/ch/kiara/talk.rpy:187
-translate russian kiara_talk_work_female_6c02f6cd:
-    kiara.say "Мудрая девушка. Ты далеко пойдёшь, [hero.name]."
-
 # dlc_breemc/ch/kiara/talk.rpy:193
 translate russian kiara_talk_work_female_03563f13:
     bree.say "Так, теперь мне любопытно. Что нужно, чтобы работать на менее красивую сторону?"
@@ -2644,41 +2196,13 @@ translate russian kiara_talk_work_female_03563f13:
 translate russian kiara_talk_work_female_eabc0aab:
     bree.say "Возьми меня в настоящий штат, босс. Я не боюсь немного испачкаться."
 
-# dlc_breemc/ch/kiara/talk.rpy:197
-translate russian kiara_talk_work_female_029f2fba:
-    kiara.say "Ха! Амбиции. Мне это очень нравится."
-
-# dlc_breemc/ch/kiara/talk.rpy:198
-translate russian kiara_talk_work_female_9f47a990:
-    kiara.say "Но начинаешь ты с самого низа, как все. На коленях, драишь полы."
-
 # dlc_breemc/ch/kiara/talk.rpy:204
 translate russian kiara_talk_work_female_7946db26:
     bree.say "Ты просто невероятная. Никто тобой не помыкает."
 
-# dlc_breemc/ch/kiara/talk.rpy:206
-translate russian kiara_talk_work_female_e696a550:
-    kiara.say "Никто не пытается дважды, дорогая."
-
-# dlc_breemc/ch/kiara/talk.rpy:214
-translate russian kiara_talk_dreams_female_39a03445:
-    bree.say "У тебя есть мечты, [kiara.callname]? Кажется, у тебя уже всё есть."
-
 # dlc_breemc/ch/kiara/talk.rpy:216
 translate russian kiara_talk_dreams_female_1b5ab762:
     bree.say "О чём мечтает такая женщина, как ты, [kiara.callname]? О мировом господстве?"
-
-# dlc_breemc/ch/kiara/talk.rpy:218
-translate russian kiara_talk_dreams_female_a76b2b16:
-    kiara.say "У меня на родине говорят, что сон — это письмо от самой себя, которое ты забыла прочитать."
-
-# dlc_breemc/ch/kiara/talk.rpy:219
-translate russian kiara_talk_dreams_female_8a600a2d:
-    kiara.say "Мне всегда снится море. Тёплая вода, горячий песок, и все почти без одежды."
-
-# dlc_breemc/ch/kiara/talk.rpy:220
-translate russian kiara_talk_dreams_female_5e65ebed:
-    kiara.say "А здесь всем снятся серые сны. Это очень грустно."
 
 # dlc_breemc/ch/kiara/talk.rpy:228
 translate russian kiara_talk_games_female_9dcb2353:
@@ -2688,26 +2212,6 @@ translate russian kiara_talk_games_female_9dcb2353:
 translate russian kiara_talk_games_female_ed2168e3:
     bree.say "Спорим, ты карточная акула, [kiara.callname]."
 
-# dlc_breemc/ch/kiara/talk.rpy:232
-translate russian kiara_talk_games_female_14490900:
-    bree.say "Покер на раздевание, [kiara.callname]. Ты и я. Хочу посмотреть, как ты что-нибудь проиграешь."
-
-# dlc_breemc/ch/kiara/talk.rpy:234
-translate russian kiara_talk_games_female_f9176d4e:
-    kiara.say "Я играю только в один вид игр, [hero.name]. В тот, где другая сторона не знает правил."
-
-# dlc_breemc/ch/kiara/talk.rpy:236
-translate russian kiara_talk_games_female_2f118e05:
-    kiara.say "Но для тебя я могу сделать исключение. Я никогда не теряю одежду. Её теряют другие."
-
-# dlc_breemc/ch/kiara/talk.rpy:239
-translate russian kiara_talk_games_female_a12f4923:
-    kiara.say "Без денег? Ох, мон шер. Тогда в чём смысл?"
-
-# dlc_breemc/ch/kiara/talk.rpy:242
-translate russian kiara_talk_games_female_21dc3afb:
-    kiara.say "Карточная акула? Нет. Мне принадлежит стол, дорогая. А казино всегда выигрывает."
-
 # dlc_breemc/ch/kleio/chat.rpy:65
 translate russian kleio_love_2_female_a06571a5:
     kleio.say "Ну что, в Realm of Warcraft играешь или как?"
@@ -2715,10 +2219,6 @@ translate russian kleio_love_2_female_a06571a5:
 # dlc_breemc/ch/kleio/frustration_cues.rpy:7
 translate russian kleio_frustration_mild_female_c7afbb8d:
     "Клео разглядывает мои ноги. Совсем не украдкой."
-
-# dlc_breemc/ch/kleio/frustration_cues.rpy:9
-translate russian kleio_frustration_mild_female_8752ede3:
-    kleio.say "Классный прикид. Только не делай из этого событие."
 
 # dlc_breemc/ch/kleio/frustration_cues.rpy:12
 translate russian kleio_frustration_mild_female_52461714:
@@ -2740,17 +2240,9 @@ translate russian kleio_frustration_strong_female_86d7d115:
 translate russian kleio_frustration_strong_female_2a381848:
     "Клео стоит так близко, что наши плечи прижаты друг к другу. Большие пальцы у неё зацеплены за карманы, челюсть сжата."
 
-# dlc_breemc/ch/kleio/frustration_cues.rpy:29
-translate russian kleio_frustration_strong_female_130505aa:
-    kleio.say "Паршивая неделя. Долгая история. Если коротко — я на стенку лезу."
-
 # dlc_breemc/ch/kleio/frustration_cues.rpy:33
 translate russian kleio_frustration_strong_female_868731e2:
     "Она замечает, что я вижу, как она пялится на мои губы, и хмурится так, будто это я виновата."
-
-# dlc_breemc/ch/kleio/frustration_cues.rpy:40
-translate russian kleio_frustration_desperate_female_56ad96c8:
-    kleio.say "Всё, хватит притворяться. Найди нам комнату. Пять минут назад."
 
 # dlc_breemc/ch/kleio/frustration_cues.rpy:44
 translate russian kleio_frustration_desperate_female_0ca52ba9:
@@ -2764,10 +2256,6 @@ translate russian kleio_frustration_desperate_female_8c1ed961:
 translate russian kleio_frustration_desperate_female_a68dd3a3:
     "Она хватает меня за запястье и сильно вдавливает большой палец туда, где бьётся пульс."
 
-# dlc_breemc/ch/kleio/frustration_cues.rpy:52
-translate russian kleio_frustration_desperate_female_f7badc20:
-    kleio.say "Скажи, что ты не занята. Соври, если придётся."
-
 # dlc_breemc/ch/kleio/talk.rpy:86
 translate russian kleio_talk_tv_female_3cd8e341:
     bree.say "Сегодня вечером мне надо держаться подальше от видеоигр."
@@ -2780,14 +2268,6 @@ translate russian kleio_talk_work_female_f8d903d9:
 translate russian kleio_talk_work_female_66f77a60:
     bree.say "От тебя пахнет мотором, [kleio.callname]. Долгая смена в гараже?"
 
-# dlc_breemc/ch/kleio/talk.rpy:200
-translate russian kleio_talk_work_female_df13626b:
-    kleio.say "Меняла сцепление на одном корыте. Мужик расплатился наличкой и пакетом апельсинов."
-
-# dlc_breemc/ch/kleio/talk.rpy:201
-translate russian kleio_talk_work_female_cddac4ed:
-    kleio.say "За аренду апельсины не берут, [hero.name]. Но с голоду не помираю, так что пофиг."
-
 # dlc_breemc/ch/kleio/talk.rpy:207
 translate russian kleio_talk_work_female_985c3e66:
     bree.say "Ну, зато ты умеешь чинить машины. Своими руками. Это так круто."
@@ -2796,49 +2276,17 @@ translate russian kleio_talk_work_female_985c3e66:
 translate russian kleio_talk_work_female_59b4dda3:
     bree.say "Девушка, которая может разобрать мотор? Это так сексуально."
 
-# dlc_breemc/ch/kleio/talk.rpy:213
-translate russian kleio_talk_work_female_74b8f913:
-    kleio.say "...Заткнись. Но спасибо."
-
-# dlc_breemc/ch/kleio/talk.rpy:217
-translate russian kleio_talk_work_female_e39807f4:
-    kleio.say "Это работа. Не делай из этого целое событие."
-
 # dlc_breemc/ch/kleio/talk.rpy:221
 translate russian kleio_talk_work_female_919c7eb6:
     bree.say "Ты слишком хороша, чтобы тебе платили фруктами. Бери больше."
-
-# dlc_breemc/ch/kleio/talk.rpy:223
-translate russian kleio_talk_work_female_9f300087:
-    kleio.say "Тогда те, кому это нужно, не потянут. Жизнь несправедлива. Я просто стараюсь не делать её ещё хуже."
 
 # dlc_breemc/ch/kleio/talk.rpy:228
 translate russian kleio_talk_work_female_06ecbf7f:
     bree.say "Тебе надо устроиться на нормальную работу в настоящий автосервис. Соцпакет, зарплата, всё такое."
 
-# dlc_breemc/ch/kleio/talk.rpy:230
-translate russian kleio_talk_work_female_4669d2df:
-    kleio.say "И работать на какого-нибудь босса, который зовёт меня «милочка»? Не-а."
-
-# dlc_breemc/ch/kleio/talk.rpy:238
-translate russian kleio_talk_dreams_female_c54fce76:
-    bree.say "У тебя есть мечты, [kleio.callname]? Ну, большие?"
-
 # dlc_breemc/ch/kleio/talk.rpy:240
 translate russian kleio_talk_dreams_female_10343126:
     bree.say "Да ладно, [kleio.callname]. Все о чём-то мечтают. Даже ты."
-
-# dlc_breemc/ch/kleio/talk.rpy:242
-translate russian kleio_talk_dreams_female_a5df2cd0:
-    kleio.say "Раньше были. Гонки. Своя команда, своя машина."
-
-# dlc_breemc/ch/kleio/talk.rpy:244
-translate russian kleio_talk_dreams_female_ae3cf577:
-    kleio.say "Надежда — это развод, [hero.name]. От неё только больнее падать."
-
-# dlc_breemc/ch/kleio/talk.rpy:247
-translate russian kleio_talk_dreams_female_f1c6e910:
-    kleio.say "...Мне до сих пор иногда снится трасса. Только теперь на трибуне кто-то есть. Не спрашивай кто."
 
 # dlc_breemc/ch/kleio/talk.rpy:257
 translate russian kleio_talk_games_female_774cd701:
@@ -2852,18 +2300,6 @@ translate russian kleio_talk_games_female_8e47523a:
 translate russian kleio_talk_games_female_6903563e:
     bree.say "Гонки, [kleio.callname]. Проигравшая снимает по одной вещи за каждый круг."
 
-# dlc_breemc/ch/kleio/talk.rpy:263
-translate russian kleio_talk_games_female_c5da878c:
-    kleio.say "Гоночные игры — фальшивка. Ни сцепления, ни запаха, ни риска сдохнуть."
-
-# dlc_breemc/ch/kleio/talk.rpy:265
-translate russian kleio_talk_games_female_4b88a559:
-    kleio.say "...Но я тебя всё равно сделаю."
-
-# dlc_breemc/ch/kleio/talk.rpy:268
-translate russian kleio_talk_games_female_379f0caf:
-    kleio.say "И к третьему кругу ты замёрзнешь."
-
 # dlc_breemc/ch/kylie/base.rpy:156
 translate russian kylie_kiss_me_female_7e0c5fbf:
     "Я отстраняюсь, и то, что я собиралась прошептать, так и остаётся несказанным. Кайли лишь улыбается, будто может и подождать."
@@ -2876,29 +2312,13 @@ translate russian kylie_frustration_mild_female_932c673a:
 translate russian kylie_frustration_mild_female_cd37258a:
     "Пока я говорю, она рассеянно перебирает кончики моих волос, будто забыла, что они растут у меня на голове."
 
-# dlc_breemc/ch/kylie/frustration_cues.rpy:13
-translate russian kylie_frustration_mild_female_2047d821:
-    kylie.say "У тебя вот тут веснушка. Я заметила её на прошлой неделе. Иногда я о ней думаю."
-
 # dlc_breemc/ch/kylie/frustration_cues.rpy:21
 translate russian kylie_frustration_strong_female_d575ff4f:
     "Кайли стоит так близко, что я чувствую её дыхание. Она почти не моргает."
 
-# dlc_breemc/ch/kylie/frustration_cues.rpy:23
-translate russian kylie_frustration_strong_female_224216d8:
-    kylie.say "Ты мне снилась. Ты была в моей постели. Было тепло. Так тепло."
-
 # dlc_breemc/ch/kylie/frustration_cues.rpy:27
 translate russian kylie_frustration_strong_female_74952d81:
     "Она берёт мою руку и на секунду прижимает ладонью к своему животу, а потом отпускает, будто ничего и не было."
-
-# dlc_breemc/ch/kylie/frustration_cues.rpy:30
-translate russian kylie_frustration_strong_female_a4b1d119:
-    kylie.say "Мой врач говорит, что мне нужно найти здоровую отдушину."
-
-# dlc_breemc/ch/kylie/frustration_cues.rpy:32
-translate russian kylie_frustration_strong_female_655b90cd:
-    kylie.say "Думаю, ты была бы здоровой отдушиной, [hero.name]."
 
 # dlc_breemc/ch/kylie/frustration_cues.rpy:40
 translate russian kylie_frustration_desperate_female_3b61fb3d:
@@ -2912,10 +2332,6 @@ translate russian kylie_frustration_desperate_female_e14b82bd:
 translate russian kylie_frustration_desperate_female_7d32f54b:
     "Она прижимается ко мне, раскрасневшаяся до самых ключиц."
 
-# dlc_breemc/ch/kylie/frustration_cues.rpy:48
-translate russian kylie_frustration_desperate_female_c3870182:
-    kylie.say "Не разговаривай сегодня ни с кем другим. Только со мной. Пожалуйста, [hero.name]."
-
 # dlc_breemc/ch/kylie/frustration_cues.rpy:52
 translate russian kylie_frustration_desperate_female_4f3016da:
     kylie.say "Голоса сегодня ТАКИЕ громкие. И все хотят одного и того же."
@@ -2923,10 +2339,6 @@ translate russian kylie_frustration_desperate_female_4f3016da:
 # dlc_breemc/ch/kylie/frustration_cues.rpy:54
 translate russian kylie_frustration_desperate_female_246d1cb5:
     "Она наклоняется и выдыхает остальное мне в ухо."
-
-# dlc_breemc/ch/kylie/frustration_cues.rpy:56
-translate russian kylie_frustration_desperate_female_7523f7d5:
-    kylie.say "Тебя."
 
 # dlc_breemc/ch/kylie/reactions.rpy:300
 translate russian kylie_flash_ass_female_91895f8f:
@@ -2992,26 +2404,6 @@ translate russian kylie_flash_ass_female_3d11fec2:
 translate russian kylie_flash_ass_female_aaa471b5:
     "К моему удивлению, [kylie.name] встречает это широкой улыбкой."
 
-# dlc_breemc/ch/kylie/reactions.rpy:335
-translate russian kylie_flash_ass_female_4abdf962:
-    kylie.say "Хорошо. Можешь смотреть на нас обоих."
-
-# dlc_breemc/ch/kylie/reactions.rpy:337
-translate russian kylie_flash_ass_female_f7bfc65b:
-    kylie.say "Я ведь считаю, сколько ты смотришь."
-
-# dlc_breemc/ch/kylie/reactions.rpy:338
-translate russian kylie_flash_ass_female_15f14203:
-    kylie.say "И считаю, на кого ещё ты смотришь. Пусть этот список остаётся коротким."
-
-# dlc_breemc/ch/kylie/reactions.rpy:340
-translate russian kylie_flash_ass_female_5801b585:
-    kylie.say "Только на мою, ладно? Я узнаю, если ты посмотришь на чью-нибудь ещё."
-
-# dlc_breemc/ch/kylie/reactions.rpy:342
-translate russian kylie_flash_ass_female_0d8e0da4:
-    kylie.say "Смотри сколько хочешь. Я уже решила, что я твоя."
-
 # dlc_breemc/ch/kylie/reactions.rpy:344
 translate russian kylie_flash_ass_female_9f03f826:
     kylie.say "Ну, надеюсь, что смотришь."
@@ -3035,14 +2427,6 @@ translate russian kylie_talk_work_female_34d43d07:
 # dlc_breemc/ch/kylie/talk.rpy:166
 translate russian kylie_talk_work_female_b52acdda:
     kylie.say "Хожу на все! Сижу на последнем ряду. С последнего ряда всех видно."
-
-# dlc_breemc/ch/kylie/talk.rpy:169
-translate russian kylie_talk_work_female_29218e4e:
-    kylie.say "Кто опаздывает, кто с кем сидит. Я всё записываю. Это очень важное исследование."
-
-# dlc_breemc/ch/kylie/talk.rpy:172
-translate russian kylie_talk_work_female_f60e339c:
-    kylie.say "Я конспектирую людей больше, чем лекции. Люди интереснее."
 
 # dlc_breemc/ch/kylie/talk.rpy:175
 translate russian kylie_talk_work_female_e61a16e9:
@@ -3096,25 +2480,9 @@ translate russian kylie_talk_dreams_female_200e0ce1:
 translate russian kylie_talk_dreams_female_f1431660:
     kylie.say "Мне снятся свадьбы! Много-много свадеб."
 
-# dlc_breemc/ch/kylie/talk.rpy:217
-translate russian kylie_talk_dreams_female_451c1c29:
-    kylie.say "Жених всегда один и тот же. Иногда невеста меняется, а потом её больше нет."
-
-# dlc_breemc/ch/kylie/talk.rpy:218
-translate russian kylie_talk_dreams_female_95633970:
-    kylie.say "Не знаю, куда она девается. Это неважно."
-
 # dlc_breemc/ch/kylie/talk.rpy:221
 translate russian kylie_talk_dreams_female_22eb22e3:
     kylie.say "В последнее время всё по-другому. Никакой свадьбы. Только ты и я, едим хлопья на полу."
-
-# dlc_breemc/ch/kylie/talk.rpy:222
-translate russian kylie_talk_dreams_female_c60d31c8:
-    kylie.say "Это самый лучший сон в моей жизни, [hero.name]."
-
-# dlc_breemc/ch/kylie/talk.rpy:226
-translate russian kylie_talk_dreams_female_40c34e18:
-    kylie.say "Там торт и цветы, и все остаются навсегда, и никто никогда не уходит."
 
 # dlc_breemc/ch/kylie/talk.rpy:234
 translate russian kylie_talk_games_female_4a6900f5:
@@ -3132,14 +2500,6 @@ translate russian kylie_talk_games_female_6bb4a2ed:
 translate russian kylie_talk_games_female_22c5b12a:
     kylie.say "Обожаю прятки! Я очень-очень хорошо в них играю."
 
-# dlc_breemc/ch/kylie/talk.rpy:241
-translate russian kylie_talk_games_female_3fa7c7c3:
-    kylie.say "Меня никто никогда не находит. А я всегда нахожу всех."
-
-# dlc_breemc/ch/kylie/talk.rpy:244
-translate russian kylie_talk_games_female_8b0046db:
-    kylie.say "Всегда."
-
 # dlc_breemc/ch/kylie/talk.rpy:246
 translate russian kylie_talk_games_female_661c211c:
     "От того, как она это говорит, у меня волоски на руках встают дыбом."
@@ -3152,10 +2512,6 @@ translate russian kylie_talk_games_female_212902a2:
 translate russian kylie_talk_games_female_e0a0050f:
     kylie.say "Хорошо! Лишь бы с тобой."
 
-# dlc_breemc/ch/kylie/talk.rpy:256
-translate russian kylie_talk_games_female_fcf6f50f:
-    kylie.say "Давай сыграем! Ты прячешься первой. Я посчитаю до ста. Подглядывать не буду. Почти."
-
 # dlc_breemc/ch/lavish/frustration_cues.rpy:8
 translate russian lavish_frustration_mild_female_eddfe8a4:
     "Лавиш хвалит мой наряд, потом мою причёску, потом опять наряд."
@@ -3163,14 +2519,6 @@ translate russian lavish_frustration_mild_female_eddfe8a4:
 # dlc_breemc/ch/lavish/frustration_cues.rpy:10
 translate russian lavish_frustration_mild_female_ee08b4b5:
     "Она стоит, сцепив руки перед собой, вся такая деловая, но её взгляд то и дело сползает с моего лица ниже."
-
-# dlc_breemc/ch/lavish/frustration_cues.rpy:17
-translate russian lavish_frustration_strong_female_2876116b:
-    lavish.say "Вы всегда так безупречно выглядите, [hero.name]. Интересно, как вы выглядите... не так безупречно."
-
-# dlc_breemc/ch/lavish/frustration_cues.rpy:19
-translate russian lavish_frustration_strong_female_3216f21a:
-    lavish.say "Я не собиралась говорить это вслух."
 
 # dlc_breemc/ch/lavish/frustration_cues.rpy:22
 translate russian lavish_frustration_strong_female_7ddd928e:
@@ -3180,10 +2528,6 @@ translate russian lavish_frustration_strong_female_7ddd928e:
 translate russian lavish_frustration_desperate_female_64879eef:
     "Щёки у Лавиш пылают, и она всё время меня трогает, будто проверяет, настоящая ли я."
 
-# dlc_breemc/ch/lavish/frustration_cues.rpy:31
-translate russian lavish_frustration_desperate_female_d4ca8c94:
-    lavish.say "Может, уйдём? Мне нужно... Я не знаю, что мне нужно. Но нужно прямо сейчас."
-
 # dlc_breemc/ch/lavish/frustration_cues.rpy:35
 translate russian lavish_frustration_desperate_female_2d53ccdb:
     lavish.say "Я уже который день нормально не сплю, [hero.name]. Мне всё снятся эти сны."
@@ -3191,10 +2535,6 @@ translate russian lavish_frustration_desperate_female_2d53ccdb:
 # dlc_breemc/ch/lavish/frustration_cues.rpy:37
 translate russian lavish_frustration_desperate_female_f5430b6e:
     "Она с трудом сглатывает и отводит взгляд."
-
-# dlc_breemc/ch/lavish/frustration_cues.rpy:39
-translate russian lavish_frustration_desperate_female_24ccffa6:
-    lavish.say "И в каждом из них вы."
 
 # dlc_breemc/ch/lavish/talk.rpy:151
 translate russian lavish_talk_work_female_7a6cdf95:
@@ -3204,26 +2544,6 @@ translate russian lavish_talk_work_female_7a6cdf95:
 translate russian lavish_talk_work_female_f76abefa:
     bree.say "Всё ещё офисная стажёрка, [lavish.callname]? Или тебя уже сделали королевой?"
 
-# dlc_breemc/ch/lavish/talk.rpy:156
-translate russian lavish_talk_work_female_363432ca:
-    lavish.say "Мне дали собственных клиентов, [hero.name]. Настоящих. И отчёты с моим именем."
-
-# dlc_breemc/ch/lavish/talk.rpy:157
-translate russian lavish_talk_work_female_8c540b80:
-    lavish.say "Я всё ещё самая молодая на каждом совещании. Но теперь меня слушают."
-
-# dlc_breemc/ch/lavish/talk.rpy:160
-translate russian lavish_talk_work_female_c2a5497b:
-    lavish.say "Меня начинают замечать. Руководитель спросил моё мнение на совещании. Вслух."
-
-# dlc_breemc/ch/lavish/talk.rpy:163
-translate russian lavish_talk_work_female_466dd0b6:
-    lavish.say "Я всего лишь стажёрка. Чаще всего такое не моего уровня."
-
-# dlc_breemc/ch/lavish/talk.rpy:164
-translate russian lavish_talk_work_female_5e82bcb5:
-    lavish.say "Но я задерживаюсь допоздна, всегда тщательно готовлюсь, и однажды им придётся меня повысить."
-
 # dlc_breemc/ch/lavish/talk.rpy:170
 translate russian lavish_talk_work_female_22c37eb0:
     bree.say "Ты всего добьёшься и заслужишь всё до последней капли."
@@ -3231,10 +2551,6 @@ translate russian lavish_talk_work_female_22c37eb0:
 # dlc_breemc/ch/lavish/talk.rpy:172
 translate russian lavish_talk_work_female_836b76ed:
     bree.say "Ты своего добьёшься. Ты работаешь больше всех, кого я знаю."
-
-# dlc_breemc/ch/lavish/talk.rpy:174
-translate russian lavish_talk_work_female_f873577a:
-    lavish.say "Спасибо, [hero.name]. Мне нужно было это услышать."
 
 # dlc_breemc/ch/lavish/talk.rpy:181
 translate russian lavish_talk_work_female_29cd034d:
@@ -3248,10 +2564,6 @@ translate russian lavish_talk_work_female_9ba4391a:
 translate russian lavish_talk_work_female_7570b8d6:
     lavish.say "Это не... То есть люди так делают. Я знаю, что делают."
 
-# dlc_breemc/ch/lavish/talk.rpy:187
-translate russian lavish_talk_work_female_0187e3ba:
-    lavish.say "Я даже никогда об этом не думала. До этой минуты."
-
 # dlc_breemc/ch/lavish/talk.rpy:196
 translate russian lavish_talk_dreams_female_fc9edc48:
     bree.say "О чём ты мечтаешь, [lavish.callname]? Ну, по большому счёту?"
@@ -3260,21 +2572,9 @@ translate russian lavish_talk_dreams_female_fc9edc48:
 translate russian lavish_talk_dreams_female_15dc3949:
     bree.say "Расскажи о своей мечте, [lavish.callname]. Угловой кабинет? Частный самолёт?"
 
-# dlc_breemc/ch/lavish/talk.rpy:200
-translate russian lavish_talk_dreams_female_1bc4c6b8:
-    lavish.say "О Европе, [hero.name]. Париж, Рим, маленькая квартирка с высокими окнами."
-
 # dlc_breemc/ch/lavish/talk.rpy:201
 translate russian lavish_talk_dreams_female_d2ce652c:
     lavish.say "Я бы всегда выглядела элегантно и каждый вечер ужинала в хорошем ресторане."
-
-# dlc_breemc/ch/lavish/talk.rpy:203
-translate russian lavish_talk_dreams_female_a87d3d26:
-    lavish.say "Впервые это не кажется таким уж далёким."
-
-# dlc_breemc/ch/lavish/talk.rpy:207
-translate russian lavish_talk_dreams_female_2c996226:
-    lavish.say "А по ночам мне снится, что я опаздываю на совещание в одном белье. Каждый раз."
 
 # dlc_breemc/ch/lavish/talk.rpy:214
 translate russian lavish_talk_games_female_0fff8316:
@@ -3287,18 +2587,6 @@ translate russian lavish_talk_games_female_d3c5074b:
 # dlc_breemc/ch/lavish/talk.rpy:218
 translate russian lavish_talk_games_female_5206091e:
     bree.say "Вечер игр, [lavish.callname]. «Правда или действие». Тебя явно пора развращать."
-
-# dlc_breemc/ch/lavish/talk.rpy:220
-translate russian lavish_talk_games_female_e4fe7492:
-    lavish.say "Я играю в шахматы на телефоне в автобусе. Это развивает стратегическое мышление."
-
-# dlc_breemc/ch/lavish/talk.rpy:221
-translate russian lavish_talk_games_female_b07c6f37:
-    lavish.say "Мой руководитель играет в гольф, так что я тоже учусь. Ради полезных связей."
-
-# dlc_breemc/ch/lavish/talk.rpy:224
-translate russian lavish_talk_games_female_c5da094c:
-    lavish.say "«Правда или действие» звучит... непрофессионально. Когда?"
 
 # dlc_breemc/ch/lexi/base.rpy:83
 translate russian lexi_kiss_me_female_5fbc306f:
@@ -3560,10 +2848,6 @@ translate russian lexi_talk_work_female_6cb6467e:
 translate russian lexi_talk_work_female_f1749bcb:
     lexi.say "Самые лёгкие деньги в моей жизни, сладкая."
 
-# dlc_breemc/ch/lexi/talk.rpy:230
-translate russian lexi_talk_dreams_female_9db6a018:
-    bree.say "У тебя есть мечты, [lexi.callname]? Ну, то, чего тебе хочется?"
-
 # dlc_breemc/ch/lexi/talk.rpy:232
 translate russian lexi_talk_dreams_female_6fb006e4:
     bree.say "О чём мечтаешь, [lexi.callname]? Выиграть в лотерею и послать [danny.name] куда подальше?"
@@ -3591,10 +2875,6 @@ translate russian lexi_talk_games_female_9635b213:
 # dlc_breemc/ch/lexi/talk.rpy:252
 translate russian lexi_talk_games_female_9262ba3e:
     bree.say "Ты хорошо играешь в карты, [lexi.callname]?"
-
-# dlc_breemc/ch/lexi/talk.rpy:254
-translate russian lexi_talk_games_female_1b3e673b:
-    bree.say "Покер на раздевание, [lexi.callname]? Спорим, ты в нём профи."
 
 # dlc_breemc/ch/lexi/talk.rpy:256
 translate russian lexi_talk_games_female_5f3453e5:
@@ -3720,10 +3000,6 @@ translate russian master_talk_work_female_cc325e6a:
 translate russian master_talk_work_female_3ac54b53:
     master.say "Платой за этот урок будет то, что ты сядешь ближе. Гораздо ближе."
 
-# dlc_breemc/ch/master/talk.rpy:202
-translate russian master_talk_dreams_female_8873fafe:
-    bree.say "Что вам снится, Мастер? Горы? Водопады? Древние свитки?"
-
 # dlc_breemc/ch/master/talk.rpy:204
 translate russian master_talk_dreams_female_e6bc1a31:
     bree.say "Я догадываюсь, что вам снится, Мастер, и не хочу этого слышать."
@@ -3747,10 +3023,6 @@ translate russian master_talk_games_female_6ab1904e:
 # dlc_breemc/ch/master/talk.rpy:220
 translate russian master_talk_games_female_505236a1:
     bree.say "Вы играете в игры, Мастер? Или это против священного кодекса?"
-
-# dlc_breemc/ch/master/talk.rpy:222
-translate russian master_talk_games_female_de0e758a:
-    bree.say "Покер на раздевание, Мастер. Спорим, вы всю жизнь ждали, когда кто-нибудь это скажет."
 
 # dlc_breemc/ch/master/talk.rpy:224
 translate russian master_talk_games_female_cc24c839:
@@ -3920,10 +3192,6 @@ translate russian mike_talk_work_female_cded6b7e:
 translate russian mike_talk_work_female_76fe7df3:
     mike.say "ЧЕГО?! Я... э-э... ладно! Да! То есть да, пожалуйста!"
 
-# dlc_breemc/ch/mike/talk.rpy:278
-translate russian mike_talk_dreams_female_a850de0b:
-    bree.say "Что тебе снится, [mike.callname]? Мне интересно."
-
 # dlc_breemc/ch/mike/talk.rpy:280
 translate russian mike_talk_dreams_female_28ce9f28:
     bree.say "Расскажи какой-нибудь сон, [mike.callname]. Странный. Там был дракон?"
@@ -4052,10 +3320,6 @@ translate russian minami_talk_work_female_817b69b8:
 translate russian minami_talk_dreams_female_d46fb12b:
     bree.say "Какая у тебя самая большая мечта, [minami.callname]? Чем ты хочешь заниматься?"
 
-# dlc_breemc/ch/minami/talk.rpy:171
-translate russian minami_talk_dreams_female_4adc77f9:
-    bree.say "О чём ты мечтаешь, [minami.callname]? Стать девушкой-волшебницей?"
-
 # dlc_breemc/ch/minami/talk.rpy:173
 translate russian minami_talk_dreams_female_c0b46751:
     minami.say "ВСЁ СРАЗУ! Токио, косплей-фестиваль, горячие источники, целая ночь в зале игровых автоматов!"
@@ -4100,10 +3364,6 @@ translate russian morgan_frustration_mild_female_aa58f7dd:
 translate russian morgan_frustration_mild_female_d1a4d638:
     "Её взгляд то и дело падает на мои губы, а потом убегает в пол."
 
-# dlc_breemc/ch/morgan/frustration_cues.rpy:17
-translate russian morgan_frustration_strong_female_f0d276e4:
-    morgan.say "Классно выглядишь сегодня, [hero.name]. Прямо до неприличия классно. Наглость какая."
-
 # dlc_breemc/ch/morgan/frustration_cues.rpy:21
 translate russian morgan_frustration_strong_female_bc5e352f:
     "Колено у Морган всё время подпрыгивает, а сама она жуёт щёку изнутри, будто собирается с духом."
@@ -4120,10 +3380,6 @@ translate russian morgan_frustration_desperate_female_7d6b6a2e:
 translate russian morgan_frustration_desperate_female_8d8b11b6:
     "Она молча теснит меня, так близко, что я чувствую, как бьётся её сердце."
 
-# dlc_breemc/ch/morgan/frustration_cues.rpy:35
-translate russian morgan_frustration_desperate_female_f218ca8f:
-    morgan.say "Скажи, чтобы я отвалила. Давай. Слабо?"
-
 # dlc_breemc/ch/morgan/talk.rpy:520
 translate russian morgan_talk_work_female_77ea4537:
     bree.say "Кем ты работаешь, [morgan.callname]? Кажется, я ни разу не спрашивала."
@@ -4132,21 +3388,9 @@ translate russian morgan_talk_work_female_77ea4537:
 translate russian morgan_talk_work_female_307a13a3:
     bree.say "Так на что ты живёшь, [morgan.callname]? Вышибала? Роуди? Боец в клетке?"
 
-# dlc_breemc/ch/morgan/talk.rpy:524
-translate russian morgan_talk_work_female_ae3aa4df:
-    morgan.say "Всего понемногу. Тут смены, там подработки. Всё, где не надо носить галстук."
-
 # dlc_breemc/ch/morgan/talk.rpy:527
 translate russian morgan_talk_work_female_3dd47bbd:
     morgan.say "И нет, я не собираюсь надевать юбку на собеседование, только чтобы какому-то мужику было комфортно."
-
-# dlc_breemc/ch/morgan/talk.rpy:529
-translate russian morgan_talk_work_female_70dcd400:
-    morgan.say "Я не привередливая. Меньше суеты, больше денег."
-
-# dlc_breemc/ch/morgan/talk.rpy:532
-translate russian morgan_talk_work_female_87594ef4:
-    morgan.say "Хотя подумываю о чём-то постоянном. О том, чем можно было бы гордиться."
 
 # dlc_breemc/ch/morgan/talk.rpy:537
 translate russian morgan_talk_work_female_98d6d667:
@@ -4168,29 +3412,9 @@ translate russian morgan_talk_work_female_ab1f0d19:
 translate russian morgan_talk_work_female_62ca55fc:
     morgan.say "Не наглей."
 
-# dlc_breemc/ch/morgan/talk.rpy:553
-translate russian morgan_talk_work_female_86aea74f:
-    morgan.say "...Может быть. Если будешь хорошо себя вести."
-
 # dlc_breemc/ch/morgan/talk.rpy:560
 translate russian morgan_talk_dreams_female_167fe394:
     bree.say "Тебе часто снятся сны, [morgan.callname]? Мне снится такая дичь."
-
-# dlc_breemc/ch/morgan/talk.rpy:562
-translate russian morgan_talk_dreams_female_9edc44a7:
-    bree.say "Самый странный сон в жизни, [morgan.callname]. Давай."
-
-# dlc_breemc/ch/morgan/talk.rpy:564
-translate russian morgan_talk_dreams_female_5ecde78a:
-    morgan.say "Я на сцене с гитарой, и струны превращаются в спагетти. Каждый раз."
-
-# dlc_breemc/ch/morgan/talk.rpy:565
-translate russian morgan_talk_dreams_female_2658eb49:
-    morgan.say "Большие мечты? Легко. Фургон, группа, тур, и никто не указывает, какой мне быть."
-
-# dlc_breemc/ch/morgan/talk.rpy:568
-translate russian morgan_talk_dreams_female_d4c51908:
-    morgan.say "Может, в фургоне найдётся место ещё для одной."
 
 # dlc_breemc/ch/morgan/talk.rpy:577
 translate russian morgan_talk_games_female_6ca92cdc:
@@ -4199,10 +3423,6 @@ translate russian morgan_talk_games_female_6ca92cdc:
 # dlc_breemc/ch/morgan/talk.rpy:579
 translate russian morgan_talk_games_female_d86eb8eb:
     bree.say "Гонки, [morgan.callname]. Проигравший покупает пиццу."
-
-# dlc_breemc/ch/morgan/talk.rpy:581
-translate russian morgan_talk_games_female_1228da9d:
-    bree.say "Покер на раздевание, [morgan.callname]. Спорим, ты не сможешь сохранить каменное лицо."
 
 # dlc_breemc/ch/morgan/talk.rpy:583
 translate russian morgan_talk_games_female_54ee46a4:
@@ -4251,14 +3471,6 @@ translate russian natalie_talk_work_female_0b638616:
 # dlc_breemc/ch/natalie/talk.rpy:176
 translate russian natalie_talk_work_female_08305d86:
     natalie.say "Любовью за квартиру не заплатишь, [hero.name]. Некоторым достаётся и то и другое. Я не из их числа."
-
-# dlc_breemc/ch/natalie/talk.rpy:183
-translate russian natalie_talk_dreams_female_a701d207:
-    bree.say "О чём ты мечтаешь, [natalie.callname]? Если бы ты могла получить что угодно?"
-
-# dlc_breemc/ch/natalie/talk.rpy:185
-translate russian natalie_talk_dreams_female_901935c2:
-    bree.say "Ладно, [natalie.callname], жизнь мечты. Давай. Деньги не вопрос."
 
 # dlc_breemc/ch/natalie/talk.rpy:187
 translate russian natalie_talk_dreams_female_f10720b8:
@@ -4432,10 +3644,6 @@ translate russian palla_talk_games_female_b660bcb8:
 translate russian palla_talk_games_female_a105f748:
     bree.say "Ты вообще геймерша, [palla.callname]? Только не говори, что в «три в ряд» с конфетками."
 
-# dlc_breemc/ch/palla/talk.rpy:233
-translate russian palla_talk_games_female_9e47f657:
-    bree.say "Покер на раздевание, [palla.callname]. Хочу хоть раз посмотреть, как модель проигрывает."
-
 # dlc_breemc/ch/palla/talk.rpy:235
 translate russian palla_talk_games_female_9f9f255a:
     palla.say "Игры — для ботаников."
@@ -4488,17 +3696,9 @@ translate russian ryan_frustration_strong_female_ef6bfe50:
 translate russian ryan_frustration_desperate_female_ef0481b1:
     "Райан обнимает меня за талию, прямо у всех на виду."
 
-# dlc_breemc/ch/ryan/frustration_cues.rpy:31
-translate russian ryan_frustration_desperate_female_06edb9dd:
-    ryan.say "Последнее время я думаю только о тебе, [hero.name]. Серьёзно."
-
 # dlc_breemc/ch/ryan/frustration_cues.rpy:35
 translate russian ryan_frustration_desperate_female_2541fc4b:
     "Челюсти у него сжаты, а под обаянием проглядывает что-то диковатое."
-
-# dlc_breemc/ch/ryan/frustration_cues.rpy:37
-translate russian ryan_frustration_desperate_female_1fcdac5c:
-    ryan.say "Только мы. Никто не узнает. Ну же, ты ведь тоже этого хочешь."
 
 # dlc_breemc/ch/ryan/talk.rpy:1031
 translate russian ryan_talk_work_female_6aeb66c9:
@@ -4508,10 +3708,6 @@ translate russian ryan_talk_work_female_6aeb66c9:
 translate russian ryan_talk_work_female_b516cdd4:
     bree.say "Так чем ты занимаешься целыми днями, [ryan.callname]? Кроме того, что смотришься в зеркала?"
 
-# dlc_breemc/ch/ryan/talk.rpy:1036
-translate russian ryan_talk_work_female_298a63e2:
-    ryan.say "Тяжело было, [hero.name]. Начальник меня не ценит. Никто не ценит, кроме тебя."
-
 # dlc_breemc/ch/ryan/talk.rpy:1039
 translate russian ryan_talk_work_female_79623cfc:
     ryan.say "Я на себе весь офис тащу, детка. Без меня они бы за день развалились."
@@ -4520,29 +3716,9 @@ translate russian ryan_talk_work_female_79623cfc:
 translate russian ryan_talk_work_female_3297d76b:
     ryan.say "На работе нормально. Я лучший в команде, так что в основном приходится разбираться с чужой завистью."
 
-# dlc_breemc/ch/ryan/talk.rpy:1044
-translate russian ryan_talk_work_female_dbd64a08:
-    ryan.say "Только никто никогда не спрашивает, как я себя при этом чувствую. Никто не ценит мои старания, понимаешь?"
-
 # dlc_breemc/ch/ryan/talk.rpy:1050
 translate russian ryan_talk_work_female_58dc61e7:
     bree.say "Я спрашиваю, [ryan.callname]. Как ты на самом деле себя чувствуешь?"
-
-# dlc_breemc/ch/ryan/talk.rpy:1052
-translate russian ryan_talk_work_female_68fdb93f:
-    bree.say "Ну, вот я спрашиваю. Как ты себя при этом чувствуешь?"
-
-# dlc_breemc/ch/ryan/talk.rpy:1054
-translate russian ryan_talk_work_female_73c0df1a:
-    bree.say "Ладно, спрашиваю. Расскажи мне о своих чувствах. Я буду кивать в нужных местах."
-
-# dlc_breemc/ch/ryan/talk.rpy:1056
-translate russian ryan_talk_work_female_f322321f:
-    bree.say "Я спрашиваю. Расскажи мне всё, а потом я сделаю так, что тебе станет гораздо лучше."
-
-# dlc_breemc/ch/ryan/talk.rpy:1058
-translate russian ryan_talk_work_female_c39f0266:
-    ryan.say "Ого. Видишь? Вот поэтому я разговариваю с тобой, а не с ней. [samantha.name] так не умеет."
 
 # dlc_breemc/ch/ryan/talk.rpy:1063
 translate russian ryan_talk_work_female_285428d4:
@@ -4556,33 +3732,13 @@ translate russian ryan_talk_work_female_323eb2c0:
 translate russian ryan_talk_work_female_c58abe83:
     bree.say "Не зазнавайся. Хочешь признания? Заслужи его, красавчик."
 
-# dlc_breemc/ch/ryan/talk.rpy:1069
-translate russian ryan_talk_work_female_60c37d84:
-    ryan.say "Ого. Ладно. Это... жёстко."
-
 # dlc_breemc/ch/ryan/talk.rpy:1071
 translate russian ryan_talk_work_female_bca49622:
     "На секунду его лицо кривится. Потом гладкая улыбка тут же возвращается на место."
 
-# dlc_breemc/ch/ryan/talk.rpy:1080
-translate russian ryan_talk_dreams_female_3a8c5845:
-    bree.say "О чём ты мечтаешь, [ryan.callname]? Большие планы?"
-
 # dlc_breemc/ch/ryan/talk.rpy:1082
 translate russian ryan_talk_dreams_female_1e829362:
     bree.say "Дай угадаю твою мечту, [ryan.callname]. Зеркало, которое отвечает и говорит, что ты красивый."
-
-# dlc_breemc/ch/ryan/talk.rpy:1084
-translate russian ryan_talk_dreams_female_6ad38502:
-    ryan.say "Ха. Смешно. Я мечтаю о свободе, [hero.name]."
-
-# dlc_breemc/ch/ryan/talk.rpy:1086
-translate russian ryan_talk_dreams_female_4b23dbbc:
-    ryan.say "Ни кольца, ни расписания, никто не проверяет мой телефон. Только дорога и тот, кого я захочу видеть рядом."
-
-# dlc_breemc/ch/ryan/talk.rpy:1088
-translate russian ryan_talk_dreams_female_1ab8d08c:
-    ryan.say "Последнее время это ты. Каждый раз."
 
 # dlc_breemc/ch/ryan/talk.rpy:1097
 translate russian ryan_talk_games_female_b0c915ce:
@@ -4596,10 +3752,6 @@ translate russian ryan_talk_games_female_769acbd7:
 translate russian ryan_talk_games_female_46ec2047:
     bree.say "«Правда или действие», [ryan.callname]. Я и так знаю, что ты выберешь действие."
 
-# dlc_breemc/ch/ryan/talk.rpy:1103
-translate russian ryan_talk_games_female_fd1f307c:
-    ryan.say "Я не проигрываю, [hero.name]. Я просто позволяю другим какое-то время думать, что они выигрывают."
-
 # dlc_breemc/ch/ryan/talk.rpy:1109
 translate russian ryan_talk_games_female_8cbc8c97:
     bree.say "Тогда докажи. Одна партия в карты. Проигравший покупает кофе."
@@ -4608,18 +3760,6 @@ translate russian ryan_talk_games_female_8cbc8c97:
 translate russian ryan_talk_games_female_30ef7541:
     bree.say "Громкие слова. Давай сыграем прямо сейчас и посмотрим, кто потом будет плакать."
 
-# dlc_breemc/ch/ryan/talk.rpy:1113
-translate russian ryan_talk_games_female_a75bfcb9:
-    bree.say "Докажи. Покер на раздевание, и когда проиграешь, твоя рубашка останется у меня."
-
-# dlc_breemc/ch/ryan/talk.rpy:1116
-translate russian ryan_talk_games_female_eb201171:
-    ryan.say "Идёт. Потом не говори, что я не предупреждал."
-
-# dlc_breemc/ch/ryan/talk.rpy:1120
-translate russian ryan_talk_games_female_adbcfdce:
-    ryan.say "Ха. Ладно. Смелости тебе не занимать, это я признаю."
-
 # dlc_breemc/ch/ryan/talk.rpy:1127
 translate russian ryan_talk_games_female_6700a450:
     bree.say "Не думаю, что хочу играть с тем, кто обманывает, [ryan.callname]."
@@ -4627,10 +3767,6 @@ translate russian ryan_talk_games_female_6700a450:
 # dlc_breemc/ch/ryan/talk.rpy:1129
 translate russian ryan_talk_games_female_0f630940:
     bree.say "Я не играю с парнем, который во всём обманывает. Даже в картах."
-
-# dlc_breemc/ch/ryan/talk.rpy:1131
-translate russian ryan_talk_games_female_16d9d282:
-    ryan.say "Ого. Удар ниже пояса, [hero.name]."
 
 # dlc_breemc/ch/sasha/base.rpy:235
 translate russian sasha_kiss_me_female_498f1883:
@@ -4880,10 +4016,6 @@ translate russian sasha_talk_games_female_63f0c063:
 translate russian sasha_talk_games_female_c7c943b8:
     bree.say "Видеоигры вечером, [sasha.callname]? У меня два джойстика и ноль пощады."
 
-# dlc_breemc/ch/sasha/talk.rpy:231
-translate russian sasha_talk_games_female_38073d4c:
-    bree.say "Покер на раздевание вечером, [sasha.callname]. В гостиной. Надень своё самое страшное бельё."
-
 # dlc_breemc/ch/sasha/talk.rpy:233
 translate russian sasha_talk_games_female_03ba5819:
     sasha.say "Я в деле. Но предупреждаю: я играю грязно."
@@ -4992,10 +4124,6 @@ translate russian scottie_talk_work_female_e855d87a:
 translate russian scottie_talk_work_female_58cf3e41:
     scottie.say "Да нормально. Можно ходить в майке."
 
-# dlc_breemc/ch/scottie/talk.rpy:445
-translate russian scottie_talk_dreams_female_d89fcfed:
-    bree.say "У тебя есть мечты, [scottie.callname]? Ну, чего тебе хочется?"
-
 # dlc_breemc/ch/scottie/talk.rpy:447
 translate russian scottie_talk_dreams_female_f3e28320:
     bree.say "Ладно, [scottie.callname]. Что творится у тебя в голове по ночам? Хоть что-нибудь?"
@@ -5055,10 +4183,6 @@ translate russian scottie_talk_games_female_9617a58f:
 # dlc_breemc/ch/scottie/talk.rpy:493
 translate russian scottie_talk_games_female_63da31f3:
     bree.say "Ты геймер, [scottie.callname]? Или ты путаешься в кнопках?"
-
-# dlc_breemc/ch/scottie/talk.rpy:495
-translate russian scottie_talk_games_female_3773ff71:
-    bree.say "Покер на раздевание, [scottie.callname]. И каждый раз, когда проигрываешь, делаешь, что я скажу."
 
 # dlc_breemc/ch/scottie/talk.rpy:497
 translate russian scottie_talk_games_female_a1f19404:
@@ -5183,14 +4307,6 @@ translate russian shawn_talk_work_female_556b1c9d:
 # dlc_breemc/ch/shawn/talk.rpy:135
 translate russian shawn_talk_work_female_b6ae5a5c:
     shawn.say "Платят так себе, но день распаковки бесценен."
-
-# dlc_breemc/ch/shawn/talk.rpy:142
-translate russian shawn_talk_dreams_female_6069ffb7:
-    bree.say "Что тебе снится, [shawn.callname]? Ты, кажется, большой мечтатель."
-
-# dlc_breemc/ch/shawn/talk.rpy:144
-translate russian shawn_talk_dreams_female_67a49b39:
-    bree.say "Самый странный сон в твоей жизни, [shawn.callname]. Давай."
 
 # dlc_breemc/ch/shawn/talk.rpy:146
 translate russian shawn_talk_dreams_female_dd0513b0:
@@ -5352,10 +4468,6 @@ translate russian shiori_talk_work_female_9d32ec17:
 translate russian shiori_talk_dreams_female_1c53a184:
     bree.say "Тебе снится что-нибудь хорошее, [shiori.callname]?"
 
-# dlc_breemc/ch/shiori/talk.rpy:198
-translate russian shiori_talk_dreams_female_748840fb:
-    bree.say "О чём ты мечтаешь, [shiori.callname]? Надеюсь, о чём-то только для себя."
-
 # dlc_breemc/ch/shiori/talk.rpy:200
 translate russian shiori_talk_dreams_female_d9997287:
     shiori.say "Я мечтаю о сне, [hero.name]. Глупо, правда?"
@@ -5375,10 +4487,6 @@ translate russian shiori_talk_games_female_a85cb26e:
 # dlc_breemc/ch/shiori/talk.rpy:215
 translate russian shiori_talk_games_female_d6d57a31:
     bree.say "Ты вообще во что-нибудь играешь, [shiori.callname]? Просто для себя?"
-
-# dlc_breemc/ch/shiori/talk.rpy:217
-translate russian shiori_talk_games_female_d82fd366:
-    bree.say "Играла когда-нибудь в покер на раздевание, [shiori.callname]? По-моему, ты бы ужасно в него играла. В хорошем смысле."
 
 # dlc_breemc/ch/shiori/talk.rpy:219
 translate russian shiori_talk_games_female_da74b5e6:
@@ -5420,10 +4528,6 @@ translate russian victor_frustration_mild_female_6f5db471:
 translate russian victor_frustration_strong_female_2ce43ec0:
     "Взгляд Виктора опускается на мои губы, и он откашливается."
 
-# dlc_breemc/ch/victor/frustration_cues.rpy:18
-translate russian victor_frustration_strong_female_95790be6:
-    victor.say "А... ты хорошо выглядишь. Очень... хорошо."
-
 # dlc_breemc/ch/victor/frustration_cues.rpy:21
 translate russian victor_frustration_strong_female_c2ebe69b:
     "Когда я прохожу мимо, его пальцы легко смыкаются на моём запястье. А потом разжимаются, будто рука двинулась без его разрешения."
@@ -5432,25 +4536,13 @@ translate russian victor_frustration_strong_female_c2ebe69b:
 translate russian victor_frustration_desperate_female_a8e61314:
     "Виктор подходит вплотную и кладёт ладонь мне на затылок."
 
-# dlc_breemc/ch/victor/frustration_cues.rpy:30
-translate russian victor_frustration_desperate_female_03896572:
-    victor.say "Э-э... я терпеливый человек, [hero.name]. Но, оказывается, и у терпения есть предел."
-
 # dlc_breemc/ch/victor/frustration_cues.rpy:34
 translate russian victor_frustration_desperate_female_21c20385:
     "Челюсти сжаты, костяшки опущенных рук побелели. Он похож на человека, который держит дверь, а за ней что-то ломится."
 
-# dlc_breemc/ch/victor/frustration_cues.rpy:36
-translate russian victor_frustration_desperate_female_69d0740b:
-    victor.say "Не смотри на меня так. Если только не всерьёз."
-
 # dlc_breemc/ch/victor/talk.rpy:731
 translate russian victor_talk_work_female_7e72ddaa:
     victor.say "Э-э... ты хочешь знать о моей работе, [hero.name]?"
-
-# dlc_breemc/ch/victor/talk.rpy:732
-translate russian victor_talk_work_female_05fad7e5:
-    victor.say "Тебе опасно знать слишком много. Люди моей профессии не уходят на пенсию. Их просто не становится."
 
 # dlc_breemc/ch/victor/talk.rpy:738
 translate russian victor_talk_work_female_08431778:
@@ -5488,17 +4580,9 @@ translate russian victor_talk_work_female_51f1724f:
 translate russian victor_talk_work_female_bb343794:
     bree.say "Одну историю. Самую кровавую. Хочу точно знать, на что способны эти руки."
 
-# dlc_breemc/ch/victor/talk.rpy:760
-translate russian victor_talk_work_female_c04112ed:
-    victor.say "Историю? Тогда мне придётся тебя застрелить, [hero.name]. Профессиональные правила."
-
 # dlc_breemc/ch/victor/talk.rpy:762
 translate russian victor_talk_work_female_0ad45da6:
     "Его лицо остаётся совершенно непроницаемым. А потом он смеётся."
-
-# dlc_breemc/ch/victor/talk.rpy:764
-translate russian victor_talk_work_female_adb1b889:
-    victor.say "Ха! Видела бы ты своё лицо. Я шучу. Почти."
 
 # dlc_breemc/ch/victor/talk.rpy:770
 translate russian victor_talk_work_female_9a7e1fd2:
@@ -5508,14 +4592,6 @@ translate russian victor_talk_work_female_9a7e1fd2:
 translate russian victor_talk_work_female_30488859:
     bree.say "А если ты уйдёшь? Просто всё бросишь? Я бы ушла с тобой."
 
-# dlc_breemc/ch/victor/talk.rpy:775
-translate russian victor_talk_work_female_48dbbe88:
-    victor.say "...Ради тебя я бы об этом подумал. Я уже думаю."
-
-# dlc_breemc/ch/victor/talk.rpy:778
-translate russian victor_talk_work_female_ed261047:
-    victor.say "Так это не работает. Не для таких, как я."
-
 # dlc_breemc/ch/victor/talk.rpy:785
 translate russian victor_talk_dreams_female_a28af759:
     bree.say "Тебе снятся сны, [victor.callname]? Надеюсь, не только плохие."
@@ -5524,22 +4600,6 @@ translate russian victor_talk_dreams_female_a28af759:
 translate russian victor_talk_dreams_female_5c87453d:
     bree.say "Что снится наёмному убийце, [victor.callname]? Цели? Машины для побега?"
 
-# dlc_breemc/ch/victor/talk.rpy:789
-translate russian victor_talk_dreams_female_78dbc931:
-    victor.say "Чаще всего я их не помню. Так лучше."
-
-# dlc_breemc/ch/victor/talk.rpy:791
-translate russian victor_talk_dreams_female_e6eaab82:
-    victor.say "Иногда снится кухня. Светлана готовит и сердится, что я путаюсь под ногами."
-
-# dlc_breemc/ch/victor/talk.rpy:794
-translate russian victor_talk_dreams_female_3b7ec252:
-    victor.say "В последнее время там бываешь и ты. Она, кажется, не против. Думаю, ты бы ей понравилась."
-
-# dlc_breemc/ch/victor/talk.rpy:798
-translate russian victor_talk_dreams_female_b6504e05:
-    victor.say "Потом я просыпаюсь и проверяю замки."
-
 # dlc_breemc/ch/victor/talk.rpy:805
 translate russian victor_talk_games_female_39b93eef:
     bree.say "Ты во что-нибудь играешь, [victor.callname]? В шахматы, например? Ты похож на любителя шахмат."
@@ -5547,22 +4607,6 @@ translate russian victor_talk_games_female_39b93eef:
 # dlc_breemc/ch/victor/talk.rpy:807
 translate russian victor_talk_games_female_e5c35ca0:
     bree.say "Видеоигры, [victor.callname]. Ты когда-нибудь в них играл? Хоть раз?"
-
-# dlc_breemc/ch/victor/talk.rpy:809
-translate russian victor_talk_games_female_314adf43:
-    bree.say "Играл когда-нибудь в покер на раздевание, [victor.callname]? Хочу посмотреть, как даст трещину твоё каменное лицо."
-
-# dlc_breemc/ch/victor/talk.rpy:811
-translate russian victor_talk_games_female_f3bfbc35:
-    victor.say "Э-э... шахматы. Меня научил мой куратор. Он говорил, что это единственная честная игра."
-
-# dlc_breemc/ch/victor/talk.rpy:812
-translate russian victor_talk_games_female_a625ab89:
-    victor.say "Во всём остальном люди лгут. А в шахматах все фигуры на доске."
-
-# dlc_breemc/ch/victor/talk.rpy:814
-translate russian victor_talk_games_female_31d3f640:
-    victor.say "В покер я не играю. За столом все вооружены."
 
 # dlc_breemc/ch/victor/talk.rpy:816
 translate russian victor_talk_games_female_4bcb7c41:
@@ -5575,10 +4619,6 @@ translate russian victor_talk_games_female_fff64730:
 # dlc_breemc/ch/victor/talk.rpy:820
 translate russian victor_talk_games_female_0867a161:
     "Он слегка розовеет, и это самое очаровательное, что когда-либо делал профессиональный убийца."
-
-# dlc_breemc/ch/victor/talk.rpy:824
-translate russian victor_talk_games_female_219b961b:
-    victor.say "Я мог бы тебя научить. Ты бы проигрывала. Много раз. А потом однажды — нет."
 
 # dlc_breemc/ev/halloween_female_event.rpy:315
 translate russian halloween_event_female_3152a19f:

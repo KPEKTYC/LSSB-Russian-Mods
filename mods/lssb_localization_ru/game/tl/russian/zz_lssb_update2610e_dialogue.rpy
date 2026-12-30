@@ -4,10 +4,6 @@
 translate russian aletta_fuck_date_missionary_52d40607:
     mike.say "[aletta.callname]... прости, я не смог остановиться."
 
-# ch/anna/fuck.rpy:1412
-translate russian anna_fuck_date_missionary_dfeff789:
-    "Голос у неё разочарованный, но она не знает об импланте. А мне в любом случае хотелось увидеть, как всё окажется на ней."
-
 # ch/anna/fuck.rpy:1749
 translate russian anna_fuck_date_doggy_659282ea:
     "С презервативом и имплантом мне вообще не о чем беспокоиться."
@@ -23,10 +19,6 @@ translate russian audrey_fuck_date_missionary_fdef7d5f:
 # ch/audrey/fuck.rpy:3011
 translate russian audrey_fuck_date_reverse_cowgirl_04b8a520:
     "В последний момент я собираюсь выйти, чтобы кончить не в неё, а на неё."
-
-# ch/audrey/fuck.rpy:3069
-translate russian audrey_fuck_date_reverse_cowgirl_87940c77:
-    "Она понятия не имеет об импланте, и говорить ей об этом сейчас я не собираюсь."
 
 # ch/audrey/fuck.rpy:3893
 translate russian audrey_fuck_office_doggy_ad7c2ec4:
@@ -47,10 +39,6 @@ translate russian ayesha_fuck_date_reversecowgirl_d8eca13a:
 # ch/ayesha/fuck.rpy:2526
 translate russian ayesha_fuck_date_reversecowgirl_773ecdc9:
     "И благодаря импланту мне не нужно паниковать."
-
-# ch/ayesha/fuck.rpy:3225
-translate russian ayesha_fuck_date_missionary_dd7f280f:
-    "И пока [ayesha.name] переживает последние мгновения моего оргазма, я радуюсь импланту, о котором она не знает."
 
 # ch/bree/fuck.rpy:802
 translate russian bree_fuck_date_intro_male_69da6795:
@@ -108,10 +96,6 @@ translate russian emma_hottub_sex_male_7cc7a70d:
 translate russian hanna_event_10_cd808082:
     "С имплантом вытаскивать не обязательно, но я всё равно собираюсь, чтобы кончить ей на спину."
 
-# ch/hanna/events.rpy:3238
-translate russian hanna_event_10_f0d8e353:
-    "И я рад, что поставил имплант, пусть [hanna.name] о нём и не знает."
-
 # ch/harems_full/band/events.rpy:472
 translate russian sasha_threesome_confrontation_65ff51eb:
     mike.say "Я рассказал обеим правду, и они как-то решили делиться."
@@ -160,17 +144,9 @@ translate russian kleio_fuck_date_cowgirl_d165ca00:
 translate russian kleio_fuck_date_cowgirl_2bec9f8a:
     "Я хочу кончить на неё, поэтому пытаюсь вытащить."
 
-# ch/kleio/fuck.rpy:1730
-translate russian kleio_fuck_date_cowgirl_a86695ec:
-    "Я удивлённо смотрю на неё. Про имплант она не знает, так что это целиком её решение."
-
 # ch/kleio/fuck.rpy:1821
 translate russian kleio_fuck_date_cowgirl_2bec9f8a_1:
     "Я хочу кончить на неё, поэтому пытаюсь вытащить."
-
-# ch/kleio/fuck.rpy:1827
-translate russian kleio_fuck_date_cowgirl_a86695ec_1:
-    "Я удивлённо смотрю на неё. Про имплант она не знает, так что это целиком её решение."
 
 # ch/kleio/fuck.rpy:1861
 translate russian kleio_fuck_date_cowgirl_5080e435:

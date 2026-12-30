@@ -348,10 +348,6 @@ translate russian mike_kiss_female_f80356f6:
 translate russian mike_ask_date_alone_female_64b473b4:
     bree.say "Мы ведь неплохо ладим, правда?"
 
-# dlc_breemc/ch/mike/base.rpy:304
-translate russian mike_ask_date_alone_female_1baa2d36:
-    bree.say "Ну, вместе тусуемся дома, играем в видеоигры и всё такое."
-
 # dlc_breemc/ch/mike/base.rpy:305
 translate russian mike_ask_date_alone_female_8927468f:
     bree.say "И когда мы вместе ходим в паб, нам всегда весело."
@@ -772,10 +768,6 @@ translate russian mike_livingroom_masturbation_8cabfa45:
 translate russian mike_livingroom_masturbation_3256cfd9:
     "Стоит ей промелькнуть, как у меня тут же становится мокро между ног!"
 
-# dlc_breemc/ch/mike/base.rpy:440
-translate russian mike_livingroom_masturbation_e37dd809:
-    "Не знаю, то ли дело в том, как твердеет его член."
-
 # dlc_breemc/ch/mike/base.rpy:441
 translate russian mike_livingroom_masturbation_13aadaf8:
     "То ли в мыслях о том, что он мог бы им сделать."
@@ -1023,10 +1015,6 @@ translate russian mike_livingroom_masturbation_de9d385e:
 # dlc_breemc/ch/mike/base.rpy:517
 translate russian mike_livingroom_masturbation_8f70613b:
     "Когда я начинаю лизать головку, [mike.name] перестаёт сопротивляться."
-
-# dlc_breemc/ch/mike/base.rpy:518
-translate russian mike_livingroom_masturbation_02af5968:
-    "И уже через несколько секунд его член твёрже, чем когда-либо."
 
 # dlc_breemc/ch/mike/base.rpy:519
 translate russian mike_livingroom_masturbation_00604e3a:
@@ -7940,10 +7928,6 @@ translate russian mike_female_event_05d_366ed49f:
 translate russian mike_female_event_05d_2366bd46:
     "Я улыбаюсь и даже выдавливаю тихий смешок."
 
-# dlc_breemc/ch/mike/events.rpy:1729
-translate russian mike_female_event_05d_ec7f33fc:
-    "Но всё равно чувствую себя ужасно глупо."
-
 # dlc_breemc/ch/mike/events.rpy:1732
 translate russian mike_female_event_05d_98c65439_2:
     "Нет смысла ходить вокруг да около."
@@ -14852,10 +14836,6 @@ translate russian mike_female_livingroom_bj_3637fc26:
 translate russian mike_female_livingroom_bj_5d5af7e1:
     "Я не закрываю рот, пока последние капли, смешанные со слюной, не соскальзывают с языка."
 
-# dlc_breemc/ch/mike/events.rpy:4085
-translate russian mike_female_livingroom_bj_eb9be094:
-    "А потом смотрю, как она стекает по его стволу, и он становится похож на сувенирную свечку из фетиш-шопа."
-
 # dlc_breemc/ch/mike/events.rpy:4086
 translate russian mike_female_livingroom_bj_845af105:
     "Облизнув губы, я показываю на его уже обмякающий член."
@@ -17056,10 +17036,6 @@ translate russian mike_job_offer_female_e0c562a0:
 translate russian mike_job_offer_female_f6d45d05:
     "Я хочу проводить с ним как можно больше времени."
 
-# dlc_breemc/ch/mike/events.rpy:4835
-translate russian mike_job_offer_female_61875de4:
-    "Остаётся только надеяться, что я выбрала для этого верный путь."
-
 # dlc_breemc/ch/mike/events.rpy:4837
 translate russian mike_job_offer_female_0fd62a85_1:
     "Едва [mike.name] выкладывает своё предложение, я уже знаю, что отвечу."
@@ -18900,10 +18876,6 @@ translate russian mike_birthday_sex_52dd2e9f:
 translate russian mike_birthday_sex_73f47a63:
     "А под конец [mike.name] пытается утянуть меня к себе в спальню."
 
-# dlc_breemc/ch/mike/events.rpy:5427
-translate russian mike_birthday_sex_5f4dcf66:
-    "Но я упираюсь и не даю ему себя увести."
-
 # dlc_breemc/ch/mike/events.rpy:5428
 translate russian mike_birthday_sex_c7a924f3:
     mike.say "Что такое, [hero.name]?"
@@ -19991,10 +19963,6 @@ translate russian mike_hottub_sex_female_a636d445:
 # dlc_breemc/ch/mike/fuck.rpy:240
 translate russian mike_hottub_sex_female_3e21723a:
     "Мне остаётся только кивать, чтобы он не останавливался."
-
-# dlc_breemc/ch/mike/fuck.rpy:241
-translate russian mike_hottub_sex_female_ed3349f5:
-    "И вскоре эти кивки превращаются просто в движения в такт ему."
 
 # dlc_breemc/ch/mike/fuck.rpy:242
 translate russian mike_hottub_sex_female_ff257dc4:
@@ -21456,10 +21424,6 @@ translate russian mike_fuck_date_intro_female_cffae4a5:
 translate russian mike_fuck_date_intro_female_c98085ff:
     "И улыбка становится всё шире, когда я слышу, чем он занят."
 
-# dlc_breemc/ch/mike/fuck.rpy:781
-translate russian mike_fuck_date_intro_female_292c0804:
-    "[mike.name] шумно стаскивает с себя одежду и швыряет её в сторону."
-
 # dlc_breemc/ch/mike/fuck.rpy:782
 translate russian mike_fuck_date_intro_female_030ae1a6:
     "Потом я слышу, как он плюхается на кровать и юркает под одеяло."
@@ -22115,10 +22079,6 @@ translate russian mike_fuck_date_missionary_0815bdac:
 # dlc_breemc/ch/mike/fuck.rpy:994
 translate russian mike_fuck_date_missionary_ddc5b9f7:
     "Хотя его движения уж точно не назовёшь едва заметными."
-
-# dlc_breemc/ch/mike/fuck.rpy:995
-translate russian mike_fuck_date_missionary_70b88f49:
-    "Я с трудом могу выговорить его имя: тело как будто перестало меня слушаться и само по себе подаётся бёдрами навстречу толчкам, которыми [mike.name] вбивается в меня."
 
 # dlc_breemc/ch/mike/fuck.rpy:996
 translate russian mike_fuck_date_missionary_c89ee598:
@@ -24972,10 +24932,6 @@ translate russian mike_fuck_date_doggy_rough_a927231e:
 translate russian mike_fuck_date_doggy_rough_d88ac8e0:
     "Но потом до них, похоже, доходит, что я очень этого хочу."
 
-# dlc_breemc/ch/mike/fuck.rpy:2059
-translate russian mike_fuck_date_doggy_rough_feee2ffe:
-    "Они покоряются неизбежному, и ему больше ничто не мешает погрузиться в меня."
-
 # dlc_breemc/ch/mike/fuck.rpy:2060
 translate russian mike_fuck_date_doggy_rough_1b8f2ad7_1:
     "Достаточно, чтобы [mike.name] ещё раз рванулся вперёд..."
@@ -25651,10 +25607,6 @@ translate russian mike_fuck_date_cowgirl_b56350ce_1:
 # dlc_breemc/ch/mike/fuck.rpy:2286
 translate russian mike_fuck_date_cowgirl_45674218_1:
     "Мне нужно больше, чтобы утолить голод внутри."
-
-# dlc_breemc/ch/mike/fuck.rpy:2287
-translate russian mike_fuck_date_cowgirl_9ad632c0_1:
-    "Инстинктивно я выбрасываю руки вперёд, и [mike.name] чувствует мои ладони на своих плечах."
 
 # dlc_breemc/ch/mike/fuck.rpy:2288
 translate russian mike_fuck_date_cowgirl_78c72bef_1:
@@ -27351,10 +27303,6 @@ translate russian mike_gift_bigger_staff_pill_female_b2628d01:
 # dlc_breemc/ch/mike/gift.rpy:236
 translate russian mike_gift_bigger_staff_pill_female_758bb1f2:
     mike.say "Ради тебя я на всё готов, но, по-моему, на трёх ногах ходить труднее, чем на двух..."
-
-# dlc_breemc/ch/mike/gift.rpy:239
-translate russian mike_gift_bigger_staff_pill_female_b1cd8bab:
-    mike.say "Если тебе от этого станет лучше, то да, выпью."
 
 # dlc_breemc/ch/mike/gift.rpy:247
 translate russian mike_gift_bigger_staff_pill_female_7dfeb79c:

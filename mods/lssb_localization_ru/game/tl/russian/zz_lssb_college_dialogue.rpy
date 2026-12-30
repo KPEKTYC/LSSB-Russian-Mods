@@ -152,10 +152,6 @@ translate russian science_project_01_26d5db01:
 translate russian science_project_01_bac17c02:
     bree.say "Знаешь университетский клуб любителей фантастики?"
 
-# ch/harems_full/college/events.rpy:144
-translate russian science_project_01_9ed0ced3:
-    bree.say "Они устраивают конкурс под названием «Съезд безумных учёных»."
-
 # ch/harems_full/college/events.rpy:145
 translate russian science_project_01_87456875:
     mike.say "Хм... Звучит интересно!"
@@ -724,10 +720,6 @@ translate russian science_project_02_d8fca0d8:
 translate russian science_project_02_4c5d6374:
     "К счастью, тут я вспоминаю, что меня всё это вообще не касается!"
 
-# ch/harems_full/college/events.rpy:326
-translate russian science_project_02_c10e0f17:
-    mike.say "Ладно, дамы..."
-
 # ch/harems_full/college/events.rpy:327
 translate russian science_project_02_9039bd67:
     mike.say "Похоже, вы уже вовсю строите планы захвата мира."
@@ -779,10 +771,6 @@ translate russian science_project_02_0ecbf563:
 # ch/harems_full/college/events.rpy:344
 translate russian science_project_03_270b20da:
     "Прошло немного времени с тех пор, как [bree.name] с моей помощью начала работать над своим научным проектом вместе с Анной."
-
-# ch/harems_full/college/events.rpy:345
-translate russian science_project_03_614fcc32:
-    "И, должен признать, с тех пор я почти не вижу ни одну из них."
 
 # ch/harems_full/college/events.rpy:346
 translate russian science_project_03_d389e392:
@@ -1156,10 +1144,6 @@ translate russian science_project_03_489bc5af:
 translate russian science_project_03_f89882ed:
     anna.say "Ты станешь первопроходцем науки!"
 
-# ch/harems_full/college/events.rpy:490
-translate russian science_project_03_99ff0a24:
-    "Анна улыбается мне снизу вверх, и я смотрю в её огромные невинные глаза."
-
 # ch/harems_full/college/events.rpy:491
 translate russian science_project_03_51d9e6e8:
     "Чёрт, ну почему она такая неотразимо милая?"
@@ -1296,10 +1280,6 @@ translate russian science_project_03_376e3304:
 translate russian science_project_03_c20d3d0d:
     bree.say "Но..."
 
-# ch/harems_full/college/events.rpy:553
-translate russian science_project_03_7c55d512:
-    "[bree.name] обходит меня спереди, замечает, в чём дело, и умолкает."
-
 # ch/harems_full/college/events.rpy:555
 translate russian science_project_03_d487af81:
     "Она наклоняется к Анне с задумчивым видом."
@@ -1363,10 +1343,6 @@ translate russian science_project_03_aa5cfd31:
 # ch/harems_full/college/events.rpy:583
 translate russian science_project_03_a5b257c3:
     bree.say "Мы уже прикрепили к тебе электроды."
-
-# ch/harems_full/college/events.rpy:585
-translate russian science_project_03_69f88710:
-    anna.say "И придумали, как решить твою маленькую проблему!"
 
 # ch/harems_full/college/events.rpy:586
 translate russian science_project_03_71f317c5:
@@ -1528,10 +1504,6 @@ translate russian science_project_03_a525cdd1:
 translate russian science_project_03_fb14979e:
     "[bree.name] и Анна переглядываются и хихикают над моей нервозностью."
 
-# ch/harems_full/college/events.rpy:651
-translate russian science_project_03_4fe34035:
-    "Позволяю Анне отвести меня к кровати и уложить поверх покрывала."
-
 # ch/harems_full/college/events.rpy:652
 translate russian science_project_03_9391e17a:
     "А позади слышно, как [bree.name] возится с регуляторами и переключателями."
@@ -1596,10 +1568,6 @@ translate russian science_project_03_191c07e3:
 translate russian science_project_03_c23aedaf:
     anna.say "Ну... меня будто током прошибло... там, внизу!"
 
-# ch/harems_full/college/events.rpy:677
-translate russian science_project_03_4fe34035_1:
-    "Позволяю Анне отвести меня к кровати и уложить поверх покрывала."
-
 # ch/harems_full/college/events.rpy:679
 translate russian science_project_03_9391e17a_1:
     "А позади слышно, как [bree.name] возится с регуляторами и переключателями."
@@ -1631,10 +1599,6 @@ translate russian science_project_03_4242661f:
 # ch/harems_full/college/events.rpy:692
 translate russian science_project_03_aa0958fa:
     "Как только [bree.name] включает оборудование, моё тело перестаёт мне подчиняться!"
-
-# ch/harems_full/college/events.rpy:693
-translate russian science_project_03_69b21d6f:
-    "Приходится беспомощно лежать на кровати, где спит [bree.name], во власти их прихотей."
 
 # ch/harems_full/college/events.rpy:694
 translate russian science_project_03_9f685eb8:
@@ -2100,10 +2064,6 @@ translate russian college_oral_sex_5cee2f44:
 translate russian college_oral_sex_4702d16f:
     "Она щекочет и дразнит, добавляя тонкие оттенки ощущений."
 
-# ch/harems_full/college/events.rpy:853
-translate russian college_oral_sex_ad3193ac:
-    "А вот сам член особенно усердно ласкает Анна."
-
 # ch/harems_full/college/events.rpy:854
 translate russian college_oral_sex_8cc1ad02:
     "Её рука непрерывно движется вверх-вниз, не замирая ни на миг."
@@ -2303,10 +2263,6 @@ translate russian science_project_04_61dabb52:
 # ch/harems_full/college/events.rpy:944
 translate russian science_project_04_27171fa1:
     "Но я стараюсь забыть об этом и дружелюбно им улыбаюсь."
-
-# ch/harems_full/college/events.rpy:948
-translate russian science_project_04_3ee80070:
-    "Судя по тому, как они спешат поговорить со мной, настроение у них отличное."
 
 # ch/harems_full/college/events.rpy:950
 translate russian science_project_04_cca4323b:
@@ -2796,14 +2752,6 @@ translate russian anna_bree_propose_male_2903c5bd:
 translate russian anna_bree_propose_male_29556249:
     mike.say "Это правда происходит!"
 
-# ch/harems_full/college/events.rpy:1122
-translate russian anna_bree_propose_male_5e650e41:
-    mike.say "Мы женимся!"
-
-# ch/harems_full/college/events.rpy:1123
-translate russian anna_bree_propose_male_9e599c51:
-    anna.say "И всё будет замечательно, [lssb_common.hero_name()]!"
-
 # ch/harems_full/college/events.rpy:1124
 translate russian anna_bree_propose_male_21262cf4:
     bree.say "Вот именно, Анна!"
@@ -3144,10 +3092,6 @@ translate russian anna_bree_male_ending_0322d6d9:
 translate russian anna_bree_male_ending_4a68308d:
     "К тому же она играет в одной группе с Анной, и они хорошие подруги."
 
-# ch/harems_full/college/events.rpy:1253
-translate russian anna_bree_male_ending_cb8685ec:
-    "Рядом с ней сидит Клео, та самая колючая вокалистка группы."
-
 # ch/harems_full/college/events.rpy:1254
 translate russian anna_bree_male_ending_a5f8c74e:
     "Когда я обвожу взглядом зал, наши глаза встречаются."
@@ -3215,10 +3159,6 @@ translate russian anna_bree_male_ending_c1aa0c87:
 # ch/harems_full/college/events.rpy:1277
 translate russian anna_bree_male_ending_cf227a87:
     "И мне так нравится видеть, как Анна носит нашего ребёнка."
-
-# ch/harems_full/college/events.rpy:1278
-translate russian anna_bree_male_ending_405f3e77:
-    "Это добавляет зрелой женственности её обычно девичьему нраву."
 
 # ch/harems_full/college/events.rpy:1281
 translate russian anna_bree_male_ending_190b9471:
@@ -3491,10 +3431,6 @@ translate russian anna_bree_male_ending_b6604ab3:
 # ch/harems_full/college/events.rpy:1378
 translate russian anna_bree_male_ending_54eadd4a:
     bree.say "Мне нравится, как ты это сказала, Анна."
-
-# ch/harems_full/college/events.rpy:1379
-translate russian anna_bree_male_ending_913f822c:
-    bree.say "Будто собрала полный комплект!"
 
 # ch/harems_full/college/events.rpy:1381
 translate russian anna_bree_male_ending_4d9b792a:

@@ -836,10 +836,6 @@ translate russian best_customer_service_3e9ba34f:
 translate russian best_customer_service_d52837ad:
     "Саша стонет от удовольствия и ласкает собственные соски."
 
-# ch/harems_full/fashion/events.rpy:294
-translate russian best_customer_service_531c00aa:
-    "Несмотря на все взаимные оскорбления, обе, похоже, получают немалое удовольствие."
-
 # ch/harems_full/fashion/events.rpy:296
 translate russian best_customer_service_fd26ebc9:
     "Саша тяжело дышит, словно течная сука, а Палла вылизывает её так, будто изголодалась!"
@@ -1804,10 +1800,6 @@ translate russian palla_sasha_male_ending_c77cf927:
 translate russian palla_sasha_male_ending_dda0ad34:
     "А вот друзья Саши, металлисты, все в рваных джинсах и чёрной коже."
 
-# ch/harems_full/fashion/events.rpy:668
-translate russian palla_sasha_male_ending_dd413673:
-    "Господи, у некоторых даже ругательства на футболках!"
-
 # ch/harems_full/fashion/events.rpy:669
 translate russian palla_sasha_male_ending_56c2c63e:
     "И да, они пришли на свадьбу в футболках!"
@@ -2131,10 +2123,6 @@ translate russian palla_sasha_male_ending_ee1f105c:
 # ch/harems_full/fashion/events.rpy:789
 translate russian palla_sasha_male_ending_0988632d:
     palla.say "Вы двое хотите жить как варвары!"
-
-# ch/harems_full/fashion/events.rpy:790
-translate russian palla_sasha_male_ending_43decfec:
-    palla.say "Таких нерях я в жизни не встречала!"
 
 # ch/harems_full/fashion/events.rpy:791
 translate russian palla_sasha_male_ending_90422610:

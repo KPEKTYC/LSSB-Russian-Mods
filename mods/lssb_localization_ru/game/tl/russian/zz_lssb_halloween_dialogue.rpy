@@ -148,10 +148,6 @@ translate russian halloween_intro_6eb315fe:
 translate russian halloween_intro_0f80c321:
     "Но, наверное, стоит быть благодарным, что они решили спросить, а не устроить всё, не считаясь со мной."
 
-# ch/harems/home/events/home_harem_halloween_event.rpy:222
-translate russian halloween_intro_5d48ab85:
-    mike.say "Спасибо, что предупредили, девушки. Очень заботливо с вашей стороны."
-
 # ch/harems/home/events/home_harem_halloween_event.rpy:223
 translate russian halloween_intro_a0f00da5:
     mike.say "Но Хэллоуин мне никогда особенно не нравился, понимаете?"
@@ -935,10 +931,6 @@ translate russian nodate_halloween_party_4b8ebc86:
 # ch/harems/home/events/home_harem_halloween_event.rpy:634
 translate russian nodate_halloween_party_f0fb0bbb:
     "Пунш, миски с конфетами и прочее угощение."
-
-# ch/harems/home/events/home_harem_halloween_event.rpy:635
-translate russian nodate_halloween_party_cc39de2b:
-    "Конечно, никакого грандиозного пира."
 
 # ch/harems/home/events/home_harem_halloween_event.rpy:636
 translate russian nodate_halloween_party_82fba777:

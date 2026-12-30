@@ -1056,9 +1056,6 @@ translate russian cupid_sasha_scottie_event_02_4ef54478:
 translate russian cupid_sasha_scottie_event_02_ecbf8e2d:
     sasha.say "Минуточку..."
 
-translate russian cupid_sasha_scottie_event_02_a157e057:
-    sasha.say "Откуда ты знал, что я здесь пойду?"
-
 translate russian cupid_sasha_scottie_event_02_d7e9b939:
     "Не надо объяснять, что означает выражение лица Скотти."
 
@@ -1608,9 +1605,6 @@ translate russian cupid_sasha_scottie_event_03_758363b2:
 translate russian cupid_sasha_scottie_event_03_70a8f2b2:
     "Priest" "Достаточно простого «да»."
 
-translate russian cupid_sasha_scottie_event_03_d571e133:
-    "Priest" "А ты, Саша..."
-
 translate russian cupid_sasha_scottie_event_03_8ad20850:
     "Priest" "Согласна ли взять Скотти..."
 
@@ -1637,9 +1631,6 @@ translate russian cupid_sasha_scottie_event_03_5a311142:
 
 translate russian cupid_sasha_scottie_event_03_2b07aa78:
     "Priest" "Если вам известны законные причины..."
-
-translate russian cupid_sasha_scottie_event_03_d11bd92a:
-    "Priest" "По которым эти двое не могут соединиться узами священного брака..."
 
 translate russian cupid_sasha_scottie_event_03_713d080b:
     "Priest" "Говорите сейчас или храните молчание вечно!"
@@ -1676,9 +1667,6 @@ translate russian cupid_sasha_scottie_event_03_deef2913:
 
 translate russian cupid_sasha_scottie_event_03_f04770b0:
     "Он совершенно не готов и ничего не может сделать."
-
-translate russian cupid_sasha_scottie_event_03_7d4996fa:
-    "Я невольно улыбаюсь при виде ошарашенного лица Скотти."
 
 translate russian cupid_sasha_scottie_event_03_df5971ef:
     "А щелчки камер обещают сохранить этот момент для потомков."
@@ -1862,9 +1850,6 @@ translate russian cupid_sasha_scottie_event_04_c7cc7fa7:
 
 translate russian cupid_sasha_scottie_event_04_805b63c0:
     "Она улыбается, но я вижу, что её захлёстывают чувства."
-
-translate russian cupid_sasha_scottie_event_04_f89ccc38:
-    sasha.say "Да ладно вам, ребята..."
 
 translate russian cupid_sasha_scottie_event_04_3ac07f90:
     sasha.say "Мы не подписывались жить вместе всю жизнь."

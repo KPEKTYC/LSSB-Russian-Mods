@@ -944,10 +944,6 @@ translate russian date_park_random_events_dialogues_4_male_4916f578:
 translate russian date_park_random_events_dialogues_5_male_e359322e:
     mike.say "Прости, просто у меня слабость к обтягивающей одежде на подтянутом теле!"
 
-# ch/mc/generic_dialogues/dates_dialogues.rpy:157
-translate russian date_park_random_events_dialogues_6_male_bd90695c:
-    mike.say "Для такого наряда нужна упругая задница, а не вот этот мешок киселя!"
-
 # ch/mc/generic_dialogues/dates_dialogues.rpy:161
 translate russian date_park_random_events_dialogues_7_male_93c4110e:
     mike.say "Фу... Ну и мерзкий бездельник!"
@@ -1847,10 +1843,6 @@ translate russian date_nightclub_random_events_6f1052ea:
 # da/date_nightclub.rpy:93
 translate russian date_nightclub_random_events_679b4dea:
     "[date_girl.name] чуть ли не в отчаянии цепляется за меня, пока я даю понять, что она со мной, и оттесняю другого парня."
-
-# da/date_nightclub.rpy:96
-translate russian date_nightclub_random_events_3087f3e3:
-    "[date_girl.name] презрительно смотрит на меня."
 
 # da/date_nightclub.rpy:98
 translate russian date_nightclub_random_events_983f33a2:

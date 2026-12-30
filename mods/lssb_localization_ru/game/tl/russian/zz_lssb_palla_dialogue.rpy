@@ -20412,10 +20412,6 @@ translate russian palla_mall_date_fuck_02_b1cd322c:
 translate russian palla_mall_date_fuck_02_b26762a5:
     "Звучало бы угрожающе, если бы она уже не тёрлась об меня, отчаянно желая продолжения."
 
-# ch/palla/events.rpy:4549
-translate russian palla_mall_date_fuck_02_c3b46580:
-    "Прижимаю головку к её ждущему анусу. Но он настолько тугой, что войти не получается."
-
 # ch/palla/events.rpy:4551
 translate russian palla_mall_date_fuck_02_f5108269:
     "Прижимаю головку к её ждущему анусу. Первые пять сантиметров входят свободно, потом теснота останавливает. Лицо Паллы искажается, и я выхожу."
@@ -32100,10 +32096,6 @@ translate russian palla_gift_slutty_dress_male_4879021c:
 translate russian palla_gift_slutty_dress_male_426d83b1:
     "Она ловко скользит влево и оказывается у меня за спиной."
 
-# ch/palla/gift.rpy:120
-translate russian palla_gift_slutty_dress_male_734f5857:
-    "Не успеваю опомниться, как она выхватывает коробку."
-
 # ch/palla/gift.rpy:121
 translate russian palla_gift_slutty_dress_male_4c05f4e0:
     mike.say "Чт..."
@@ -33567,186 +33559,6 @@ translate russian palla_career_event_01_cfa20c4d:
 # ch/palla/jobs.rpy:839
 translate russian palla_career_event_01_6fb27558:
     palla.say "Люблю тебя!"
-
-# ch/palla/jobs.rpy:847
-translate russian palla_career_event_02_32ac3e39:
-    "Три коротких стука, словно у стоящего за дверью уже лопнуло терпение."
-
-# ch/palla/jobs.rpy:848
-translate russian palla_career_event_02_ecde04b1:
-    "Открываю дверь: на пороге Палла с магазинным пакетом. Увидев меня, тут же прячет его за ногу."
-
-# ch/palla/jobs.rpy:850
-translate russian palla_career_event_02_b35ec037:
-    mike.say "Палла? У нас что-то было запланировано?"
-
-# ch/palla/jobs.rpy:853
-translate russian palla_career_event_02_ef6b191d:
-    palla.say "Нет. Надо было сначала написать. Можно войти?"
-
-# ch/palla/jobs.rpy:854
-translate russian palla_career_event_02_6104d1bc:
-    "Она ждёт на пороге моего кивка. Всю дорогу внутрь держит пакет за спиной."
-
-# ch/palla/jobs.rpy:856
-translate russian palla_career_event_02_f4282b68:
-    palla.say "Нет. Мимо проходила."
-
-# ch/palla/jobs.rpy:857
-translate russian palla_career_event_02_758f0a88:
-    mike.say "По этой улице никто мимо не проходит. Она никуда не ведёт."
-
-# ch/palla/jobs.rpy:859
-translate russian palla_career_event_02_8096648e:
-    palla.say "Значит, заблудилась. Впустишь или нет, [lssb_palla.hero_name()]?"
-
-# ch/palla/jobs.rpy:860
-translate russian palla_career_event_02_d0c18dae:
-    "Не дождавшись ответа, она проходит мимо. Пакет всё время держит сзади."
-
-# ch/palla/jobs.rpy:862
-translate russian palla_career_event_02_303470e6:
-    palla.say "Сегодня клиент заплатил. Полностью, в срок. Никто ничего не вычел за «известность»."
-
-# ch/palla/jobs.rpy:863
-translate russian palla_career_event_02_7f934448:
-    palla.say "Впервые с тех пор, как ты за меня взялся. Впервые года за два, если считать."
-
-# ch/palla/jobs.rpy:865
-translate russian palla_career_event_02_b95856f3:
-    palla.say "Я пошла за покупками, что мне свойственно. А вышла вот с этим, что уже нет."
-
-# ch/palla/jobs.rpy:866
-translate russian palla_career_event_02_c491799f:
-    "Она протягивает пакет на вытянутой руке, словно он может взорваться."
-
-# ch/palla/jobs.rpy:868
-translate russian palla_career_event_02_bb0b76a3:
-    palla.say "Это тебе. Я даже не злюсь, что гораздо хуже."
-
-# ch/palla/jobs.rpy:870
-translate russian palla_career_event_02_b83436e0:
-    palla.say "Это тебе. Надеюсь, можно. Забери, пока не вернула."
-
-# ch/palla/jobs.rpy:873
-translate russian palla_career_event_02_8eb1cd85:
-    palla.say "Это тебе, [lssb_palla.hero_name()]. Не радуйся, я опьянела от оплаченных счетов. Забери, пока не вернула."
-
-# ch/palla/jobs.rpy:875
-translate russian palla_career_event_02_f6331e9d:
-    palla.say "Это тебе. Я в ярости. Забери, пока не вернула."
-
-# ch/palla/jobs.rpy:876
-translate russian palla_career_event_02_69bf392c:
-    mike.say "Ты мне что-то купила?"
-
-# ch/palla/jobs.rpy:877
-translate russian palla_career_event_02_914a412d:
-    palla.say "Не говори таким тоном, [lssb_palla.hero_name()]."
-
-# ch/palla/jobs.rpy:878
-translate russian palla_career_event_02_6ce66deb:
-    "Под тремя слоями тонкой упаковочной бумаги — рубашка. Плотный хлопок, марка, знакомая только по витринам магазинов, куда я не захожу."
-
-# ch/palla/jobs.rpy:879
-translate russian palla_career_event_02_0602b67e:
-    "Точно моего размера. Не представляю, откуда она его знает."
-
-# ch/palla/jobs.rpy:880
-translate russian palla_career_event_02_df473289:
-    mike.say "Палла, это ведь стоило..."
-
-# ch/palla/jobs.rpy:882
-translate russian palla_career_event_02_b68f9a51:
-    palla.say "Была распродажа. Не было распродажи. Неважно."
-
-# ch/palla/jobs.rpy:883
-translate russian palla_career_event_02_0a922e33:
-    palla.say "Ты одеваешься как человек, который махнул на себя рукой. Мне с тобой на кастингах появляться. Это самозащита."
-
-# ch/palla/jobs.rpy:885
-translate russian palla_career_event_02_564e754f:
-    palla.say "Это значит... ладно. Что-то значит. Не раздувай."
-
-# ch/palla/jobs.rpy:887
-translate russian palla_career_event_02_76dbf29b:
-    palla.say "Это ничего не значит. Не раздувай."
-
-# ch/palla/jobs.rpy:889
-translate russian palla_career_event_02_afc71cac:
-    palla.say "И да, в машине ещё пакет с чем-то очень маленьким. Это мы тоже не обсуждаем."
-
-# ch/palla/jobs.rpy:890
-translate russian palla_career_event_02_ee67cf65:
-    "Потом она садится на подлокотник дивана, словно никуда не собирается."
-
-# ch/palla/jobs.rpy:899
-translate russian palla_career_event_02_2d63ab3b:
-    "Тут входит [witness.name], бросает взгляд на упаковочную бумагу и замирает."
-
-# ch/palla/jobs.rpy:901
-translate russian palla_career_event_02_1e7f1d5b:
-    sasha.say "Боже мой. Палла купила тебе подарок?"
-
-# ch/palla/jobs.rpy:902
-translate russian palla_career_event_02_9c45b195:
-    sasha.say "Как девушка своему парню? Вот прямо как девушка парню?"
-
-# ch/palla/jobs.rpy:904
-translate russian palla_career_event_02_e3889fe4:
-    bree.say "О-о. Палла, ты ходила за покупками для него?"
-
-# ch/palla/jobs.rpy:905
-translate russian palla_career_event_02_32a9a1c5:
-    bree.say "Даже размер угадала. Как мило."
-
-# ch/palla/jobs.rpy:907
-translate russian palla_career_event_02_53c272fd:
-    palla.say "Ещё слово — узнаю, где спишь. И прикончу."
-
-# ch/palla/jobs.rpy:908
-translate russian palla_career_event_02_3c8a9d66:
-    "Всё это она говорит, продолжая сжимать пустой пакет."
-
-# ch/palla/jobs.rpy:909
-translate russian palla_career_event_02_1c8fb3d9:
-    palla.say "Вон. Сейчас же."
-
-# ch/palla/jobs.rpy:910
-translate russian palla_career_event_02_f917c9c7:
-    "[witness.name] уходит, улыбаясь. Смех раздаётся, едва за ней закрывается дверь."
-
-# ch/palla/jobs.rpy:913
-translate russian palla_career_event_02_230a9c20:
-    palla.say "Деньги ещё остались. Больше, чем я знаю куда потратить. Никогда раньше такого не говорила."
-
-# ch/palla/jobs.rpy:914
-translate russian palla_career_event_02_3c98c658:
-    palla.say "Реши ты, куда они пойдут. Серьёзно. Иначе к пятнице превратятся в туфли."
-
-# ch/palla/jobs.rpy:915
-translate russian palla_career_event_02_ba15e25f:
-    mike.say "Половину — в сбережения. Остальное — на погашение той кредитки, которую ты от меня скрывала."
-
-# ch/palla/jobs.rpy:916
-translate russian palla_career_event_02_f7eb9e82:
-    palla.say "...Ладно. Сбережения. Кредитка."
-
-# ch/palla/jobs.rpy:919
-translate russian palla_career_event_02_34fb03bc:
-    palla.say "Спасибо. Мне нравится, когда ты решаешь. Я перестала притворяться, что нет."
-
-# ch/palla/jobs.rpy:921
-translate russian palla_career_event_02_5ca83bd0:
-    palla.say "Мне понравилось. Что ты указал. Не смотри так, я ненавижу, что мне понравилось."
-
-# ch/palla/jobs.rpy:924
-translate russian palla_career_event_02_40ad78a5:
-    palla.say "Деньги ещё остались. Потрачу их, сразу говорю. Но расскажу на что. Наверное."
-
-# ch/palla/jobs.rpy:926
-translate russian palla_career_event_02_e02a7b96:
-    palla.say "...Люблю тебя. Заткнись. Примерь рубашку."
 
 # ch/palla/jobs.rpy:937
 translate russian palla_career_event_03_1f253a92:

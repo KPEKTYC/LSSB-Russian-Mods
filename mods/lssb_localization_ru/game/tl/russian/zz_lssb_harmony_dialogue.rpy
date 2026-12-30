@@ -10736,10 +10736,6 @@ translate russian harmony_event_07_vanilla_e835af12:
 translate russian harmony_event_07_vanilla_aeb5fb7c:
     "Как ещё насладиться такой погодой, если не прогуляться?"
 
-# ch/harmony/events.rpy:2969
-translate russian harmony_event_07_vanilla_286f9e9a:
-    "Конечно же, на природе!"
-
 # ch/harmony/events.rpy:2970
 translate russian harmony_event_07_vanilla_77a47c09:
     "Признаюсь, вокруг очень красиво и приятно."
@@ -13284,10 +13280,6 @@ translate russian harmony_event_04_slutty_baa7fa16:
 translate russian harmony_event_04_slutty_2ff5a466:
     "Под громкую музыку Хармони уверенно выходит на середину сцены."
 
-# ch/harmony/events.rpy:3892
-translate russian harmony_event_04_slutty_5d92d111:
-    "Она держится так, словно владеет этим местом, как королева на приёме."
-
 # ch/harmony/events.rpy:3893
 translate russian harmony_event_04_slutty_8b6ac53f:
     "Зрители сразу замечают что-то особенное в её улыбке."
@@ -13464,10 +13456,6 @@ translate russian harmony_event_05_slutty_a228961b:
 translate russian harmony_event_05_slutty_f26d1c7d:
     harmony.say "Да, [lssb_harmony.hero_name()], хочу!"
 
-# ch/harmony/events.rpy:3951
-translate russian harmony_event_05_slutty_d46f5c13:
-    harmony.say "Мне так понравился наш прошлый поход в стриптиз-клуб."
-
 # ch/harmony/events.rpy:3952
 translate russian harmony_event_05_slutty_7a196bdb:
     harmony.say "Давай сходим туда ещё!"
@@ -13551,10 +13539,6 @@ translate russian harmony_event_06_slutty_51725155:
 # ch/harmony/events.rpy:3994
 translate russian harmony_event_06_slutty_ef5772e8:
     "Я киваю, надеясь немного успокоить Хармони."
-
-# ch/harmony/events.rpy:3995
-translate russian harmony_event_06_slutty_1112c0b5:
-    "И едва не пропускаю, что она сказала «мы», а не «я»."
 
 # ch/harmony/events.rpy:3996
 translate russian harmony_event_06_slutty_dafab471:
@@ -20468,10 +20452,6 @@ translate russian harmony_birthday_date_impure_male_825e8055:
 translate russian harmony_birthday_date_impure_male_63bbb4dc:
     "От моих слов улыбка сразу исчезает с её лица."
 
-# ch/harmony/events.rpy:6378
-translate russian harmony_birthday_date_impure_male_26ac6782:
-    "На смену приходит настороженное выражение."
-
 # ch/harmony/events.rpy:6380
 translate russian harmony_birthday_date_impure_male_5f08bf0f:
     harmony.say "Ну..."
@@ -20603,10 +20583,6 @@ translate russian harmony_birthday_date_impure_male_95746bfb:
 # ch/harmony/events.rpy:6434
 translate russian harmony_birthday_date_impure_male_3df73dfc:
     "Внутри она поворачивается на месте, оглядывая всё вокруг."
-
-# ch/harmony/events.rpy:6435
-translate russian harmony_birthday_date_impure_male_9d8517d6:
-    "И поверьте, сейчас она и правда как ребёнок в кондитерской."
 
 # ch/harmony/events.rpy:6437
 translate russian harmony_birthday_date_impure_male_c146ab0c:
@@ -25260,10 +25236,6 @@ translate russian harmony_fuck_missionary_990dfecf:
 translate russian harmony_fuck_missionary_5929c805:
     "Остаётся надеяться, что она получила всё, чего хотела."
 
-# ch/harmony/fuck.rpy:1187
-translate russian harmony_fuck_missionary_8f3f875b:
-    "Потому что я — совершенно точно."
-
 # ch/harmony/fuck.rpy:1189
 translate russian harmony_fuck_missionary_f4b30f88:
     "Есть только одна вещь, которая кажется мне приятнее, чем кончить в попку Хармони."
@@ -28463,10 +28435,6 @@ translate russian get_harmony_lapdance_bac48af9:
 # ch/harmony/fuck.rpy:2513
 translate russian get_harmony_lapdance_eb53fec6:
     "Однако двигаться Хармони и не думает прекращать."
-
-# ch/harmony/fuck.rpy:2514
-translate russian get_harmony_lapdance_79a7beec:
-    "Продолжает извиваться и вертеться у меня на коленях."
 
 # ch/harmony/fuck.rpy:2515
 translate russian get_harmony_lapdance_01ff0c8f:

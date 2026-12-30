@@ -58,6 +58,7 @@ init 1002 python:
                 return local[value]
         return renpy.translation.translate_string(value)
 
+    import re
     # Card text of 26.11.0: body data, the Info page, the desire of the day. The game builds
     # these lines in Python, so Ren'Py does not translate them on its own.
     _lssb_card_ru = {
@@ -74,11 +75,20 @@ init 1002 python:
         "Nudist beach": "Нудистский пляж", "Restaurant": "Ресторан", "Sex toys": "Секс-игрушки", "Small dick": "Маленький член",
     }
 
+    _lssb_card_acts = [(re.compile(pattern), russian) for pattern, russian in (
+        (r"Slap .+'s ass", "Шлепки по попе"), (r"Pet .+'s head", "Поглаживания по голове"), (r"Compliment .+", "Комплименты"),
+        (r"Kiss .+", "Поцелуи"), (r"Cop a feel on .+", "Лапанье"))]
+
     def _lssb_card_text(value):
         if not isinstance(value, str):
             return value
         if _preferences.language == "russian" and value in _lssb_card_ru:
             return _lssb_card_ru[value]
+        # 26.12.0: "Slap Bree's ass" among the things a person likes; whose page it is, is written above.
+        if _preferences.language == "russian":
+            for pattern, russian in _lssb_card_acts:
+                if pattern.fullmatch(value):
+                    return russian
         if hasattr(store, "_lssb_ui_translate"):
             return _lssb_ui_translate(value)
         return renpy.translation.translate_string(value)
@@ -635,8 +645,9 @@ screen smartphone(char=None, selected_screen="home"):
                             mousewheel True
                             xysize (350, 398)
                             has vbox spacing 5
+                            if mom_call_available() and (smartphone_screen == "call" or game.flags.angelaBlow):
+                                textbutton "Mom" action [ToggleScreen("smartphone"), Call("smartphone_call_mom")]
                             if game.flags.angelaBlow:
-                                textbutton "Mom" action [ToggleScreen("smartphone"), Call("angela_afterblow_call")]
                                 textbutton "Dad" action [ToggleScreen("smartphone"), Call("angela_afterblow_dad_call")]
                                 if game.flags.bruceNumber:
                                     textbutton "Bruce (Bree's dad)" action [ToggleScreen("smartphone"), Call("angela_afterblow_bruce_call")]
@@ -644,11 +655,12 @@ screen smartphone(char=None, selected_screen="home"):
                                 textbutton getattr(store, "_lssb_phone_investigator", lambda: "Investigator")() action [ToggleScreen("smartphone"), Call("call_hire_PI")]
                             $ call_jack = smartphone_screen == "call" and JackRpg.can_call()
                             $ listed = sorted(hero_contacts + ["jack"], key=lambda i: _lssb_person_name(Person.find(i).name).casefold()) if call_jack else hero_contacts
+                            $ present_here = Room.find(game.room).get_present_girls() if smartphone_screen == "call" else []
                             for i in listed:
                                 if call_jack and i == "jack":
                                     textbutton _lssb_person_name("Jack") action [ToggleScreen("smartphone"), Call("jack_rpg_call")]
                                 elif smartphone_screen == "call":
-                                    if i not in Room.find(game.room).get_present_girls() and Person.find(i):
+                                    if i not in present_here and Person.find(i):
                                         if (not Conditioned.done_today("smartphone_call_" + i)
                                             or not Conditioned.done_today("smartphone_booty_call_" + i)
                                             and Room.has_tag(game.room, 'home')):
@@ -767,6 +779,8 @@ screen smartphone(char=None, selected_screen="home"):
                                 $ hub_buttons.append("text")
                         for i in hub_buttons:
                             textbutton _lssb_phone_translate(i.capitalize()) action [SetScreenVariable("smartphone_screen", i)]
+                        if hero.is_male and not bool(game.active_date) and RemoteVibe(selected_char).usable_by_phone:
+                            textbutton _lssb_phone_resize("Buzz the vibrator", 270) action [ToggleScreen("smartphone"), Call("remote_vibe_phone", selected_char)]
                         if selected_char.flags.managecareer:
                             textbutton "Manage" action [SetScreenVariable("smartphone_screen", "manage")]
                         textbutton "Back" action [SetScreenVariable("selected_char", None), SetScreenVariable("smartphone_screen", "contacts")] default_focus check_controller()
@@ -841,10 +855,7 @@ screen smartphone(char=None, selected_screen="home"):
                                                 spacing 4
                                                 text _lssb_card_text(likes_line) size 17 alt ""
                                                 for likes_i in range(abs(likes_weight)):
-                                                    if likes_weight > 0:
-                                                        text "⭕" size 10 yalign 0.5 alt ""
-                                                    else:
-                                                        text "❌" size 10 yalign 0.5 alt ""
+                                                    add Transform("gui/character_sheet/character_sheet_{}.png".format("O" if likes_weight > 0 else "X"), xysize=(16, 16)) yalign 0.5
                                         null height 6
                                 button:
                                     style "empty"

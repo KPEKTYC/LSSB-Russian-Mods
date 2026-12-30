@@ -524,10 +524,6 @@ translate russian angela_propose_female_404b1299:
 translate russian angela_propose_female_f37be510:
     "Она так потрясена, что я довольно долго стою перед ней на одном колене!"
 
-# dlc_breemc/ch/angela/base.rpy:277
-translate russian angela_propose_female_ad18794b:
-    "И к тому моменту, когда она наконец отвечает, у меня уже начинает ныть колено."
-
 # dlc_breemc/ch/angela/base.rpy:280
 translate russian angela_propose_female_6dc71279:
     angela.say "[hero.name]..."
@@ -891,10 +887,6 @@ translate russian angela_pregnancy_congratulations_7511d705:
 # dlc_breemc/ch/angela/base.rpy:442
 translate russian angela_pregnancy_congratulations_79428bc8:
     angela.say "Ну конечно..."
-
-# dlc_breemc/ch/angela/chat.rpy:2
-translate russian angela_desire_0_female_90a644d1:
-    angela.say "Я знаю, мне положено быть старше и мудрее вас."
 
 # dlc_breemc/ch/angela/chat.rpy:3
 translate russian angela_desire_0_female_36bfddf7:
@@ -6332,10 +6324,6 @@ translate russian angela_female_event_04_be0b47a2:
 translate russian angela_female_event_04_93af5e75:
     "Раз [mike.name] и его мама такие классные, я как бы решила, что и он такой же."
 
-# dlc_breemc/ch/angela/events.rpy:1917
-translate russian angela_female_event_04_c3f8b4be:
-    "Но если он какой-нибудь тайный психопат, я могу подставить Анджелу."
-
 # dlc_breemc/ch/angela/events.rpy:1918
 translate russian angela_female_event_04_b4899c37:
     bree.say "Может, в этот раз тебе лучше не ходить."
@@ -6715,10 +6703,6 @@ translate russian angela_female_event_05_20368aed:
 # dlc_breemc/ch/angela/events.rpy:2063
 translate russian angela_female_event_05_2f988c47:
     "Анджела моргает и качает головой."
-
-# dlc_breemc/ch/angela/events.rpy:2065
-translate russian angela_female_event_05_3a61a5de:
-    "На миг в её глазах будто мелькает искра узнавания."
 
 # dlc_breemc/ch/angela/events.rpy:2067
 translate russian angela_female_event_05_b891d763:
@@ -11316,10 +11300,6 @@ translate russian angela_female_event_09_9da56b4f:
 translate russian angela_female_event_09_14b8cc27:
     "И я знаю только одно: я хочу её сильнее всего на свете."
 
-# dlc_breemc/ch/angela/events.rpy:3671
-translate russian angela_female_event_09_9b62ac4f:
-    "Теперь наши руки стаскивают друг с друга одежду."
-
 # dlc_breemc/ch/angela/events.rpy:3674
 translate russian angela_female_event_09_886bd2b1:
     "Но раздеваться выходит неуклюже, ведь ни одна из нас не хочет отступить ни на шаг."
@@ -13848,10 +13828,6 @@ translate russian angela_female_event_13a_83431b49:
 translate russian angela_female_event_13a_ba12000f:
     "Я жажду её прикосновений, даже когда он вколачивается в меня."
 
-# dlc_breemc/ch/angela/events.rpy:4557
-translate russian angela_female_event_13a_85b801b5:
-    "И, честно говоря, мне кажется, будто мой разум отделяется от тела."
-
 # dlc_breemc/ch/angela/events.rpy:4558
 translate russian angela_female_event_13a_609bd35a:
     "Пока Дилан отчаянно выбивается на мне из сил, я уплываю куда-то далеко."
@@ -14019,10 +13995,6 @@ translate russian angela_female_event_14a_1b3f215f:
 # dlc_breemc/ch/angela/events.rpy:4611
 translate russian angela_female_event_14a_25c3dfab:
     "Пока Анджела это говорит, я уже стою у стойки и пытаюсь объясниться с дежурным."
-
-# dlc_breemc/ch/angela/events.rpy:4612
-translate russian angela_female_event_14a_c5a654ac:
-    "Так что моё внимание неравномерно делится между ней и попытками попасть к детективу."
 
 # dlc_breemc/ch/angela/events.rpy:4613
 translate russian angela_female_event_14a_6d8b6d5c:
@@ -14912,10 +14884,6 @@ translate russian angela_female_event_13b_8f217811:
 translate russian angela_female_event_13b_04c204e0:
     "Ноги сами собой начинают двигаться, и я иду за ним."
 
-# dlc_breemc/ch/angela/events.rpy:4920
-translate russian angela_female_event_13b_9199b757:
-    "Но даже если бы я могла управлять своим телом, вряд ли у меня бы получилось."
-
 # dlc_breemc/ch/angela/events.rpy:4922
 translate russian angela_female_event_13b_9ed27194:
     "Потому что от его слов мой разум затянуло в безнадёжную воронку паники."
@@ -15155,10 +15123,6 @@ translate russian angela_female_event_13c_272e9a6b:
 # dlc_breemc/ch/angela/events.rpy:5031
 translate russian angela_female_event_13c_bfbaafea:
     "Чёрт, края у них острые, как бритвы!"
-
-# dlc_breemc/ch/angela/events.rpy:5032
-translate russian angela_female_event_13c_eea74566:
-    "Прикрываясь, я пробиваюсь сквозь смертоносный вихрь карт."
 
 # dlc_breemc/ch/angela/events.rpy:5033
 translate russian angela_female_event_13c_151aaeb1:
@@ -15759,10 +15723,6 @@ translate russian angela_female_event_12b_97dfa281:
 # dlc_breemc/ch/angela/events.rpy:5252
 translate russian angela_female_event_12b_8979e6c2:
     mike.say "Ещё бы, [hero.name]!"
-
-# dlc_breemc/ch/angela/events.rpy:5253
-translate russian angela_female_event_12b_d53a4854:
-    mike.say "По отдельности всё, что ты мне рассказала, звучит безумно."
 
 # dlc_breemc/ch/angela/events.rpy:5255
 translate russian angela_female_event_12b_9be6cfc8:
@@ -16743,10 +16703,6 @@ translate russian angela_female_event_12c_ce23b0b1:
 # dlc_breemc/ch/angela/events.rpy:5609
 translate russian angela_female_event_12c_b285a0be:
     "Обычно я легко устояла бы перед этой его альфа-самцовой чушью."
-
-# dlc_breemc/ch/angela/events.rpy:5610
-translate russian angela_female_event_12c_1bd84518:
-    "И его аура гигачада скатывалась бы с меня как с гуся вода."
 
 # dlc_breemc/ch/angela/events.rpy:5611
 translate russian angela_female_event_12c_bd029e21:
@@ -19216,10 +19172,6 @@ translate russian angela_female_event_14c_d0907b45:
 translate russian angela_female_event_14c_dd20faf4:
     "На этот раз я прикладываю палец к губам Виктора."
 
-# dlc_breemc/ch/angela/events.rpy:6502
-translate russian angela_female_event_14c_d465107e:
-    "А когда убираю его, на его место прижимаются мои губы."
-
 # dlc_breemc/ch/angela/events.rpy:6507
 translate russian angela_female_event_14c_6fa23f8e:
     "Пока мы целуемся, удивление Виктора тает."
@@ -20036,10 +19988,6 @@ translate russian angela_female_event_12e_c3e7e5fc:
 translate russian angela_female_event_12e_c295c034:
     danny.say "Мне хватает мозгов понять, что всё это звучит хреново."
 
-# dlc_breemc/ch/angela/events.rpy:6854
-translate russian angela_female_event_12e_2af34899:
-    danny.say "Я с фокусниками не связываюсь, хоть с бывшими, хоть с какими!"
-
 # dlc_breemc/ch/angela/events.rpy:6856
 translate russian angela_female_event_12e_3283ccd1:
     "Дэнни поворачивается, собираясь уйти."
@@ -20696,10 +20644,6 @@ translate russian angela_female_event_14d_a863e857:
 translate russian angela_female_event_14d_5f5353ea:
     "А значит, жёсткий толчок за толчком, и он продвигается дюйм за дюймом."
 
-# dlc_breemc/ch/angela/events.rpy:7082
-translate russian angela_female_event_14d_aa21c73c:
-    "И когда глубже уже некуда, вот тогда он начинает двигаться по-настоящему."
-
 # dlc_breemc/ch/angela/events.rpy:7086
 translate russian angela_female_event_14d_2c906929:
     "Рука Дэнни перебирается с моего плеча на затылок."
@@ -21168,10 +21112,6 @@ translate russian angela_birthday_date_female_7b3081f0:
 translate russian angela_birthday_date_female_2709724f:
     "Не могу поверить, что она так болезненно на это реагирует."
 
-# dlc_breemc/ch/angela/events.rpy:7261
-translate russian angela_birthday_date_female_3b0f5a93:
-    "Но есть и другое объяснение."
-
 # dlc_breemc/ch/angela/events.rpy:7262
 translate russian angela_birthday_date_female_bc13e21c:
     "Что это я сама повела себя бестактно."
@@ -21211,10 +21151,6 @@ translate russian angela_birthday_date_female_5ff8f626:
 # dlc_breemc/ch/angela/events.rpy:7275
 translate russian angela_birthday_date_female_c512459b:
     angela.say "Сейчас все считают, что ты в таких вещах прекрасно разбираешься."
-
-# dlc_breemc/ch/angela/events.rpy:7276
-translate russian angela_birthday_date_female_e47d17f4:
-    angela.say "Но некоторые из нас росли без интернета и всего такого."
 
 # dlc_breemc/ch/angela/events.rpy:7277
 translate russian angela_birthday_date_female_96ebd4f5:
@@ -21303,10 +21239,6 @@ translate russian angela_birthday_date_female_4d2af2d4_1:
 # dlc_breemc/ch/angela/events.rpy:7305
 translate russian angela_birthday_date_female_a5d79a5c:
     angela.say "Университетскую команду по регби я тоже помню!"
-
-# dlc_breemc/ch/angela/events.rpy:7306
-translate russian angela_birthday_date_female_4d026f1e:
-    angela.say "Хоть что-то не меняется."
 
 # dlc_breemc/ch/angela/events.rpy:7307
 translate russian angela_birthday_date_female_dfec9210:
@@ -22983,10 +22915,6 @@ translate russian angela_birthday_sex_female_8102a7cb:
 # dlc_breemc/ch/angela/events.rpy:7853
 translate russian angela_birthday_sex_female_e9039b25:
     "А наши руки стаскивают друг с друга одежду."
-
-# dlc_breemc/ch/angela/events.rpy:7855
-translate russian angela_birthday_sex_female_18983cd3:
-    "Каждая снятая вещь летит в сторону."
 
 # dlc_breemc/ch/angela/events.rpy:7857
 translate russian angela_birthday_sex_female_6d5b033f:
@@ -24764,10 +24692,6 @@ translate russian angela_female_dom_02_1936639b:
 translate russian angela_female_dom_02_59d41a9e:
     "Анджела краснеет, когда я напоминаю ей, что сегодня главной должна быть она."
 
-# dlc_breemc/ch/angela/events.rpy:8443
-translate russian angela_female_dom_02_eb7e33f5:
-    "Не очень-то подходящая реакция для доминантки, которая собирается мной командовать."
-
 # dlc_breemc/ch/angela/events.rpy:8445
 translate russian angela_female_dom_02_9ebcc6d7:
     angela.say "Да, да..."
@@ -24815,10 +24739,6 @@ translate russian angela_female_dom_02_545c5469:
 # dlc_breemc/ch/angela/events.rpy:8465
 translate russian angela_female_dom_02_3195b711:
     "И в то же время её взгляд будто немного отсутствующий."
-
-# dlc_breemc/ch/angela/events.rpy:8467
-translate russian angela_female_dom_02_91031b3e:
-    "Как будто она одновременно в двух местах."
 
 # dlc_breemc/ch/angela/events.rpy:8471
 translate russian angela_female_dom_02_673e5b5b:
@@ -25071,10 +24991,6 @@ translate russian angela_female_dom_02_aa567b97:
 # dlc_breemc/ch/angela/events.rpy:8577
 translate russian angela_female_dom_02_ab423768:
     "Но ещё и потому, что, кажется, она начинает входить во вкус."
-
-# dlc_breemc/ch/angela/events.rpy:8578
-translate russian angela_female_dom_02_dc4c08dd:
-    "Так что я позволяю ей взять меня за руку и увести на танцпол."
 
 # dlc_breemc/ch/angela/events.rpy:8582
 translate russian angela_female_dom_02_310824ee:
@@ -28288,10 +28204,6 @@ translate russian angela_fuck_date_angela_missionary_cdcfb5af:
 translate russian angela_fuck_date_angela_missionary_23928631:
     angela.say "Я... я не знаю, что на меня нашло."
 
-# dlc_breemc/ch/angela/fuck.rpy:1039
-translate russian angela_fuck_date_angela_missionary_4a3046d5:
-    angela.say "Это всё эта штука у меня между ног, она живёт своей жизнью!"
-
 # dlc_breemc/ch/angela/fuck.rpy:1041
 translate russian angela_fuck_date_angela_missionary_7be0ec2c:
     "Все эти слова она произносит в перерывах между страстными поцелуями в шею."
@@ -29107,10 +29019,6 @@ translate russian angela_ask_phone_female_2d02e64d:
 # dlc_breemc/ch/angela/reactions.rpy:47
 translate russian angela_ask_phone_female_6faecec6:
     angela.say "Конечно, [hero.name]!"
-
-# dlc_breemc/ch/angela/reactions.rpy:48
-translate russian angela_ask_phone_female_a9ad15df:
-    angela.say "Я как раз хотела попросить твой."
 
 # dlc_breemc/ch/angela/reactions.rpy:51
 translate russian angela_ask_phone_female_8b7d331c:

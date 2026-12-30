@@ -4800,14 +4800,6 @@ translate russian cupid_kleio_morgan_pixie_offer_cb1d2a95:
 translate russian cupid_kleio_morgan_pixie_offer_1a05bd2e:
     morgan.say "Просто... ты, каждую неделю, в нашей собственной постели."
 
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1057
-translate russian cupid_kleio_morgan_pixie_offer_53623bc0:
-    kleio.say "Ага. Сегодня — это одно. А каждую неделю — совсем другое."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1058
-translate russian cupid_kleio_morgan_pixie_offer_b617da92:
-    kleio.say "Что сказала, то сказала, а уже хочу забрать свои слова назад."
-
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1062
 translate russian cupid_kleio_morgan_pixie_offer_f8b04956:
     mike.say "О! Ясно! Хорошо! Я сказал «конечно» только потому, что, ну, это было очевидно! А оно не было!"
@@ -4823,10 +4815,6 @@ translate russian cupid_kleio_morgan_pixie_offer_aa1bad90:
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1068
 translate russian cupid_kleio_morgan_pixie_offer_3354a32d:
     morgan.say "Но спасибо за сегодня. Правда."
-
-# dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1071
-translate russian cupid_kleio_morgan_pixie_offer_bbdf8730:
-    kleio.say "И речь из этого не устраивай."
 
 # dlc_cupid/ch/cupid/kleio_morgan/wedding.rpy:1073
 translate russian cupid_kleio_morgan_pixie_offer_1f9f7c76:

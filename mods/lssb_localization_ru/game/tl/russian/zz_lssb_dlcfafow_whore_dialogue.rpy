@@ -1228,10 +1228,6 @@ translate russian whore_harem_event_04_20669c8d:
 translate russian whore_harem_event_04_e638b509:
     "Теперь, когда я сижу со стаканом в руке, я могу получше разглядеть Реону."
 
-# dlc_fafow/ch/harems/whore/events.rpy:686
-translate russian whore_harem_event_04_7b8b2196_1:
-    "И сразу вижу, что она не шутит: она уже изрядно пьяна!"
-
 # dlc_fafow/ch/harems/whore/events.rpy:687
 translate russian whore_harem_event_04_887ef136_1:
     "Раз уж притормозить её я не могу, видимо, лучше всего мне самому ускориться."
@@ -1452,10 +1448,6 @@ translate russian whore_harem_event_04_51e9ea13:
 translate russian whore_harem_event_04_267ce4f9:
     "Мы с Реоной быстро переглядываемся и пожимаем плечами."
 
-# dlc_fafow/ch/harems/whore/events.rpy:786
-translate russian whore_harem_event_04_e1783452:
-    "И пристраиваемся за Лекси, когда она разворачивается и уходит."
-
 # dlc_fafow/ch/harems/whore/events.rpy:787
 translate russian whore_harem_event_04_bf298c9b:
     "Мы с Реоной следуем за ней по пятам, сгорая от любопытства, куда она нас ведёт."
@@ -1463,10 +1455,6 @@ translate russian whore_harem_event_04_bf298c9b:
 # dlc_fafow/ch/harems/whore/events.rpy:788
 translate russian whore_harem_event_04_ff6366ec:
     "Уверен, я бы догадался, если бы столько не выпил."
-
-# dlc_fafow/ch/harems/whore/events.rpy:789
-translate russian whore_harem_event_04_2c0ec95a:
-    "А так мне кажется, что нас ведут в какое-то волшебное таинственное путешествие."
 
 # dlc_fafow/ch/harems/whore/events.rpy:790
 translate russian whore_harem_event_04_3e1cb4e4:
@@ -2003,10 +1991,6 @@ translate russian whore_harem_event_04_fc0a6b79:
 # dlc_fafow/ch/harems/whore/events.rpy:992
 translate russian whore_harem_event_04_75de56c3:
     "Но так или иначе, обе обвиваются вокруг пилона — и друг вокруг друга!"
-
-# dlc_fafow/ch/harems/whore/events.rpy:993
-translate russian whore_harem_event_04_98f7c7d1:
-    "Толпа тоже в восторге, ей нравится, как слаженно они двигаются."
 
 # dlc_fafow/ch/harems/whore/events.rpy:994
 translate russian whore_harem_event_04_0b6efae1:
@@ -4396,10 +4380,6 @@ translate russian whore_harem_event_08_ce44497a:
 translate russian whore_harem_event_08_d1508a1f:
     mike.say "Для меня это всё китайская грамота!"
 
-# dlc_fafow/ch/harems/whore/events.rpy:1984
-translate russian whore_harem_event_08_ffb6bb69:
-    "Официант приподнимает бровь и насмешливо фыркает."
-
 # dlc_fafow/ch/harems/whore/events.rpy:1985
 translate russian whore_harem_event_08_0f2ecce3:
     "Waiter" "Вообще-то, сэр, это французская!"
@@ -4843,10 +4823,6 @@ translate russian whore_harem_event_08_976b2984:
 # dlc_fafow/ch/harems/whore/events.rpy:2143
 translate russian whore_harem_event_08_0c659e8e:
     "А та закатывает глаза и качает головой."
-
-# dlc_fafow/ch/harems/whore/events.rpy:2145
-translate russian whore_harem_event_08_300014c1:
-    reona.say "Ну молодец, Лекси..."
 
 # dlc_fafow/ch/harems/whore/events.rpy:2146
 translate russian whore_harem_event_08_9e461556:
@@ -6531,10 +6507,6 @@ translate russian lexi_reona_male_ending_43e73a13:
 # dlc_fafow/ch/harems/whore/events.rpy:2900
 translate russian lexi_reona_male_ending_7354b349:
     "И много раз мне казалось, что меня вот-вот занесёт с дороги прямо в массовую аварию."
-
-# dlc_fafow/ch/harems/whore/events.rpy:2901
-translate russian lexi_reona_male_ending_fc59cfc6:
-    "Но каким-то образом нам удалось пройти все повороты и изгибы на этом пути."
 
 # dlc_fafow/ch/harems/whore/events.rpy:2902
 translate russian lexi_reona_male_ending_f746393a:

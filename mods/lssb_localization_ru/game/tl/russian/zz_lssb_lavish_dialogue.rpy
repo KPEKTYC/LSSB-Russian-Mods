@@ -724,10 +724,6 @@ translate russian lavish_love_1_male_d33d9b20:
 translate russian lavish_love_1_male_032c135f:
     lavish.say "О! Я... я об этом как-то не думала."
 
-# ch/lavish/chat.rpy:74
-translate russian lavish_love_1_male_b97c5107:
-    lavish.say "Хотя глаза у неё прекрасные. Глупо, что я это заметила?"
-
 # ch/lavish/chat.rpy:77
 translate russian lavish_love_1_male_a367ebbf:
     mike.say "Не самый подходящий разговор для офиса, правда?"
@@ -2627,14 +2623,6 @@ translate russian lavish_halloween_sex_9e6a1780:
 # ch/lavish/date.rpy:607
 translate russian lavish_halloween_sex_b4d2f900:
     "Пока не остаётся одно лишь желание."
-
-# ch/lavish/date.rpy:609
-translate russian lavish_halloween_sex_5d4cc8c8:
-    lavish.say "Используй меня, [lssb_lavish.hero_name()]."
-
-# ch/lavish/date.rpy:610
-translate russian lavish_halloween_sex_e061de67:
-    lavish.say "Сегодня я вся твоя. Делай со мной что хочешь."
 
 # ch/lavish/date.rpy:611
 translate russian lavish_halloween_sex_1b929dd3:
@@ -8460,14 +8448,6 @@ translate russian lavish_office_bj_b7c43622:
 translate russian lavish_office_bj_2080993f:
     lavish.say "Но не о том, чего ВЫ не сделали!"
 
-# ch/lavish/events.rpy:2625
-translate russian lavish_office_bj_2c22c735:
-    "Я охотно киваю и откатываю кресло ещё дальше от стола."
-
-# ch/lavish/events.rpy:2629
-translate russian lavish_office_bj_bd3162d0:
-    "Лавиш без промедления опускается передо мной на колени."
-
 # ch/lavish/events.rpy:2630
 translate russian lavish_office_bj_df7600e1:
     "Не поднимая глаз, расстёгивает мне брюки."
@@ -8551,10 +8531,6 @@ translate russian lavish_office_bj_1e8e4c10:
 # ch/lavish/events.rpy:2653
 translate russian lavish_office_bj_db2f5943:
     "К этому моменту от её стараний я уже тяжело дышу."
-
-# ch/lavish/events.rpy:2655
-translate russian lavish_office_bj_682b57bf:
-    "Руки сжимают подлокотники кресла."
 
 # ch/lavish/events.rpy:2656
 translate russian lavish_office_bj_32646c3f:
@@ -8711,10 +8687,6 @@ translate russian lavish_office_bj_db0e900b:
 # ch/lavish/events.rpy:2714
 translate russian lavish_office_bj_ca0290f9:
     "Верная себе, Лавиш приходит в себя первой."
-
-# ch/lavish/events.rpy:2715
-translate russian lavish_office_bj_48a01080:
-    "Она приводит себя в порядок, пока я беспомощно сижу в кресле."
 
 # ch/lavish/events.rpy:2716
 translate russian lavish_office_bj_4ab0a674:
@@ -10212,10 +10184,6 @@ translate russian lavish_sub_03_d6a7d5da:
 translate russian lavish_sub_03_93c27bce:
     "А значит, видит в моём удовольствии способ продвинуться."
 
-# ch/lavish/events.rpy:3233
-translate russian lavish_sub_03_902c3752:
-    "Я молчу и лишь отодвигаю кресло от стола."
-
 # ch/lavish/events.rpy:3234
 translate russian lavish_sub_03_fa7a2097:
     "Кажется, именно это что-то переламывает в Лавиш."
@@ -10223,14 +10191,6 @@ translate russian lavish_sub_03_fa7a2097:
 # ch/lavish/events.rpy:3236
 translate russian lavish_sub_03_2d69a8b1:
     "Она вдруг отбрасывает все попытки сопротивляться."
-
-# ch/lavish/events.rpy:3238
-translate russian lavish_sub_03_0dcd3a43:
-    "Буквально бросается туда, где я сижу."
-
-# ch/lavish/events.rpy:3240
-translate russian lavish_sub_03_568aa51c:
-    "Опускается на колени и принимается за мою ширинку."
 
 # ch/lavish/events.rpy:3241
 translate russian lavish_sub_03_f1d10e60:
@@ -10415,10 +10375,6 @@ translate russian lavish_sub_03_e2bdb5ff:
 # ch/lavish/events.rpy:3316
 translate russian lavish_sub_03_9113933f:
     "Я оставляю Лавиш на коленях приводить себя в порядок, пока поправляю одежду."
-
-# ch/lavish/events.rpy:3321
-translate russian lavish_sub_03_721997c8:
-    "Вставая, многозначительно улыбаюсь Одри и Сиори."
 
 # ch/lavish/events.rpy:3322
 translate russian lavish_sub_03_6b508e87:
@@ -12760,10 +12716,6 @@ translate russian lavish_fuck_date_cunnilingus_5f9034a8:
 translate russian lavish_fuck_date_cunnilingus_5f31a5a6:
     "Язык извивается, как змея, стараясь охватить каждый сантиметр её киски."
 
-# ch/lavish/fuck.rpy:456
-translate russian lavish_fuck_date_cunnilingus_55ea41c0:
-    "Я поворачиваю голову то в одну, то в другую сторону, следуя за языком."
-
 # ch/lavish/fuck.rpy:468
 translate russian lavish_fuck_date_cunnilingus_b40e99d6:
     "Лавиш, кажется, перестаёт стонать."
@@ -13220,25 +13172,13 @@ translate russian lavish_fuck_date_blowjob_952a6fb4:
 translate russian lavish_fuck_date_blowjob_c6ceab2f:
     "Время от времени она останавливается, чтобы оценить мою реакцию. Видя результат, гордо улыбается уголком губ."
 
-# ch/lavish/fuck.rpy:847
-translate russian lavish_fuck_date_blowjob_87220f9a:
-    lavish.say "Я всё делаю правильно? Хочу быть для тебя идеальной и в этом."
-
 # ch/lavish/fuck.rpy:848
 translate russian lavish_fuck_date_blowjob_4708e0c7:
     "Одно рвение в её голосе почти лишает меня выдержки. Как и во всём, она относится к этому как к задаче, которую должна выполнить на отлично."
 
-# ch/lavish/fuck.rpy:850
-translate russian lavish_fuck_date_blowjob_c34e9402:
-    lavish.say "Скажи, что я хорошая девочка... мне нужно это услышать."
-
 # ch/lavish/fuck.rpy:851
 translate russian lavish_fuck_date_blowjob_d2db1efa:
     mike.say "Ты лучшая маленькая минетчица во всём офисе, Лавиш."
-
-# ch/lavish/fuck.rpy:852
-translate russian lavish_fuck_date_blowjob_8df09761:
-    lavish.say "М-м-м... да, я твоя. Можешь использовать меня так, когда захочешь."
 
 # ch/lavish/fuck.rpy:853
 translate russian lavish_fuck_date_blowjob_62d65058:
@@ -13460,14 +13400,6 @@ translate russian lavish_fuck_date_missionary_fd176454:
 translate russian lavish_fuck_date_missionary_986e246f:
     "Дыхание замирает, когда моя ладонь спускается по изгибу талии. Она выгибается навстречу, словно годами ждала прикосновения."
 
-# ch/lavish/fuck.rpy:941
-translate russian lavish_fuck_date_missionary_aee2885b:
-    lavish.say "Я столько об этом думала..."
-
-# ch/lavish/fuck.rpy:942
-translate russian lavish_fuck_date_missionary_eb38ca82:
-    lavish.say "За столом, на совещаниях — не могла сосредоточиться ни на чём, кроме тебя."
-
 # ch/lavish/fuck.rpy:943
 translate russian lavish_fuck_date_missionary_aced0a5e:
     "Я ещё не видел её такой открытой. Собранная профессионалка исчезла, оставив дрожащую девушку."
@@ -13480,17 +13412,9 @@ translate russian lavish_fuck_date_missionary_ba615b77:
 translate russian lavish_fuck_date_missionary_7b6de797:
     "Она неловко и торопливо возится с моим ремнём, выдавая, насколько всё это для неё ещё внове."
 
-# ch/lavish/fuck.rpy:947
-translate russian lavish_fuck_date_missionary_cc121659:
-    lavish.say "Скажи, что делать, [lssb_lavish.hero_name()]... я хочу быть для тебя хорошей."
-
 # ch/lavish/fuck.rpy:948
 translate russian lavish_fuck_date_missionary_72adf475:
     "В голосе снова та жадная, зависимая нотка, которую она никому в офисе не позволила бы услышать."
-
-# ch/lavish/fuck.rpy:949
-translate russian lavish_fuck_date_missionary_543ec004:
-    lavish.say "Я твоя. Делай со мной что хочешь."
 
 # ch/lavish/fuck.rpy:953
 translate russian lavish_fuck_date_missionary_99a23d43:
@@ -13544,10 +13468,6 @@ translate russian lavish_fuck_date_missionary_6651a486:
 translate russian lavish_fuck_date_missionary_899ae922:
     "Наклоняюсь и беру твёрдый сосок в рот. Она ахает и вздрагивает всем телом, словно никогда не чувствовала ничего столь острого и сладкого одновременно."
 
-# ch/lavish/fuck.rpy:977
-translate russian lavish_fuck_date_missionary_4f4743c1:
-    lavish.say "О... о, это... я не знала, что бывает так."
-
 # ch/lavish/fuck.rpy:978
 translate russian lavish_fuck_date_missionary_7a6dc920:
     "Её неопытность почти осязаема, каждое новое ощущение ясно отражается на лице."
@@ -13555,10 +13475,6 @@ translate russian lavish_fuck_date_missionary_7a6dc920:
 # ch/lavish/fuck.rpy:979
 translate russian lavish_fuck_date_missionary_d25067d4:
     "Я обвожу клитор большим пальцем, пока бёдра не начинают следовать за рукой, а сдержанная стажёрка подо мной не превращается в извивающуюся, умоляющую девушку."
-
-# ch/lavish/fuck.rpy:980
-translate russian lavish_fuck_date_missionary_1b2534ae:
-    lavish.say "Пожалуйста, [lssb_lavish.hero_name()]... больше не могу ждать. Хочу тебя внутри."
 
 # ch/lavish/fuck.rpy:981
 translate russian lavish_fuck_date_missionary_ca357b97:
@@ -13616,25 +13532,13 @@ translate russian lavish_fuck_date_missionary_b80edb9d:
 translate russian lavish_fuck_date_missionary_64894108:
     "Подхватываю обе ноги и складываю её почти пополам, проникая невероятно глубоко. Она издаёт звук между всхлипом и смехом."
 
-# ch/lavish/fuck.rpy:1000
-translate russian lavish_fuck_date_missionary_f39a0b2d:
-    lavish.say "Я никогда... никто ещё... о боже, не останавливайся, пожалуйста!"
-
 # ch/lavish/fuck.rpy:1001
 translate russian lavish_fuck_date_missionary_8b6ee834:
     "Она хватается за мои предплечья, оставляя ухоженными ногтями полукруглые следы, словно иначе её унесёт."
 
-# ch/lavish/fuck.rpy:1003
-translate russian lavish_fuck_date_missionary_0ee8c4f8:
-    lavish.say "Я такая похотливая малышка с тобой... скажи это, скажи, кто я!"
-
 # ch/lavish/fuck.rpy:1004
 translate russian lavish_fuck_date_missionary_8e0f5615:
     mike.say "Ты моя развратная маленькая стажёрка, правда?"
-
-# ch/lavish/fuck.rpy:1005
-translate russian lavish_fuck_date_missionary_582b3fe6:
-    lavish.say "Да... да, и мне это нравится! Обожаю быть твоей!"
 
 # ch/lavish/fuck.rpy:1009
 translate russian lavish_fuck_date_missionary_cbc45874:
@@ -13651,10 +13555,6 @@ translate russian lavish_fuck_date_missionary_a2d828e6:
 # ch/lavish/fuck.rpy:1012
 translate russian lavish_fuck_date_missionary_a68f684a:
     "Я намеренно замедляюсь, глубоко прижимаюсь и задерживаюсь. Она недовольно скулит, подаваясь бёдрами в поисках движения, которого я её лишил."
-
-# ch/lavish/fuck.rpy:1013
-translate russian lavish_fuck_date_missionary_c195a5f6:
-    lavish.say "Нет, не дразни, я не выдержу... пожалуйста, [lssb_lavish.hero_name()], мне нужно быстрее!"
 
 # ch/lavish/fuck.rpy:1014
 translate russian lavish_fuck_date_missionary_a2edd15c:
@@ -13760,14 +13660,6 @@ translate russian lavish_fuck_date_cowgirl_ec558e6b:
 translate russian lavish_fuck_date_cowgirl_f68af082:
     "Она упирается ладонями мне в грудь и смотрит сверху вниз. Волосы свободно обрамляют лицо, которое я до сих пор видел лишь сдержанным."
 
-# ch/lavish/fuck.rpy:1062
-translate russian lavish_fuck_date_cowgirl_cc280440:
-    lavish.say "Я всё твержу себе, что не должна хотеть этого так сильно..."
-
-# ch/lavish/fuck.rpy:1063
-translate russian lavish_fuck_date_cowgirl_deac7bf4:
-    lavish.say "Но хочу. Больше повышения, больше всего на свете."
-
 # ch/lavish/fuck.rpy:1064
 translate russian lavish_fuck_date_cowgirl_faaf76b9:
     "В её устах это настоящее признание. Амбиции всегда ею двигали, а теперь она отодвигает их ради меня."
@@ -13779,10 +13671,6 @@ translate russian lavish_fuck_date_cowgirl_13219913:
 # ch/lavish/fuck.rpy:1066
 translate russian lavish_fuck_date_cowgirl_3584c694:
     "Каждый раз, когда её влажный жар скользит по члену, дыхание сбивается, а наивное изумление в глазах становится сильнее."
-
-# ch/lavish/fuck.rpy:1068
-translate russian lavish_fuck_date_cowgirl_83e6ecd8:
-    lavish.say "Устрой меня как хочешь, [lssb_lavish.hero_name()]. Скажи, как двигаться."
 
 # ch/lavish/fuck.rpy:1069
 translate russian lavish_fuck_date_cowgirl_608682ef:
@@ -14084,17 +13972,9 @@ translate russian lavish_fuck_date_cowgirl_5870975d:
 translate russian lavish_fuck_date_cowgirl_2e8f3832:
     "Ей даже не нужно кивать, чтобы я понял: ей нравится."
 
-# ch/lavish/fuck.rpy:1176
-translate russian lavish_fuck_date_cowgirl_3a9754ec:
-    lavish.say "О... чувствую тебя целиком. Ты так глубоко."
-
 # ch/lavish/fuck.rpy:1177
 translate russian lavish_fuck_date_cowgirl_d5eb441a:
     "Бёдра дрожат по обе стороны от меня, пока она принимает последние сантиметры. Привыкая к наполненности, она тихо, неуверенно и изумлённо смеётся."
-
-# ch/lavish/fuck.rpy:1178
-translate russian lavish_fuck_date_cowgirl_4e92fbbc:
-    lavish.say "Как может быть настолько хорошо? Я не знала, правда не знала."
 
 # ch/lavish/fuck.rpy:1179
 translate russian lavish_fuck_date_cowgirl_76a0b4ab:
@@ -14124,10 +14004,6 @@ translate russian lavish_fuck_date_cowgirl_e43202f2:
 translate russian lavish_fuck_date_cowgirl_6db484a3:
     "Беру её за запястья и направляю ладони себе на грудь, давая опору, пока снизу задаю темп."
 
-# ch/lavish/fuck.rpy:1186
-translate russian lavish_fuck_date_cowgirl_d79adcef:
-    lavish.say "Ты нарочно... заставляешь меня ждать."
-
 # ch/lavish/fuck.rpy:1187
 translate russian lavish_fuck_date_cowgirl_ad477f48:
     mike.say "Быстро схватываешь. Всегда знал, что ты сообразительная."
@@ -14156,10 +14032,6 @@ translate russian lavish_fuck_date_cowgirl_f11ebb0a:
 translate russian lavish_fuck_date_cowgirl_843fb94f:
     "Я удерживаю её бёдра, не позволяя спешить. Её досадливый всхлип — самый сладкий звук на свете."
 
-# ch/lavish/fuck.rpy:1194
-translate russian lavish_fuck_date_cowgirl_b2051017:
-    lavish.say "Нечестно... ты нарочно не даёшь мне кончить!"
-
 # ch/lavish/fuck.rpy:1195
 translate russian lavish_fuck_date_cowgirl_ea58214d:
     "Поэтому всё, что я ей даю, она ощущает особенно остро."
@@ -14175,14 +14047,6 @@ translate russian lavish_fuck_date_cowgirl_108e83a0:
 # ch/lavish/fuck.rpy:1198
 translate russian lavish_fuck_date_cowgirl_2d2ebae3:
     "Наклоняется и целует меня неловко, сбиваясь с ритма: слишком увлеклась, чтобы сохранять изящество."
-
-# ch/lavish/fuck.rpy:1199
-translate russian lavish_fuck_date_cowgirl_c110b1c7:
-    lavish.say "Не давай мне остановиться... даже если буду умолять, не позволяй."
-
-# ch/lavish/fuck.rpy:1201
-translate russian lavish_fuck_date_cowgirl_f930fa68:
-    lavish.say "Я зависима от этого. От тебя. Думаю об этом за рабочим столом и изнываю."
 
 # ch/lavish/fuck.rpy:1202
 translate russian lavish_fuck_date_cowgirl_53c32d1e:
@@ -14203,10 +14067,6 @@ translate russian lavish_fuck_date_cowgirl_23ba7eb7:
 # ch/lavish/fuck.rpy:1206
 translate russian lavish_fuck_date_cowgirl_aa7babd3:
     "Теперь я могу толкаться вверх, пока она опускается. От перемены она ахает мне в ухо."
-
-# ch/lavish/fuck.rpy:1207
-translate russian lavish_fuck_date_cowgirl_aa1f4fd5:
-    lavish.say "Вот так... о, вот так, ничего не меняй, пожалуйста!"
 
 # ch/lavish/fuck.rpy:1208
 translate russian lavish_fuck_date_cowgirl_4ee70835:
@@ -14452,14 +14312,6 @@ translate russian lavish_fuck_date_doggy_2539c17d:
 translate russian lavish_fuck_date_doggy_805391c9:
     "Я веду руками по изгибу бёдер и ниже по задней стороне ног. Она дрожит от прикосновений и выгибается им навстречу."
 
-# ch/lavish/fuck.rpy:1318
-translate russian lavish_fuck_date_doggy_a68c91a2:
-    lavish.say "Никому ещё не позволяла видеть меня такой..."
-
-# ch/lavish/fuck.rpy:1319
-translate russian lavish_fuck_date_doggy_7c781f90:
-    lavish.say "На коленях, в ожидании. Это должно быть унизительно, но с тобой кажется правильным."
-
 # ch/lavish/fuck.rpy:1320
 translate russian lavish_fuck_date_doggy_2e06a295:
     "Для девушки, которая так же ревностно бережёт достоинство, как карьеру, это немалое признание."
@@ -14467,14 +14319,6 @@ translate russian lavish_fuck_date_doggy_2e06a295:
 # ch/lavish/fuck.rpy:1321
 translate russian lavish_fuck_date_doggy_9c96ce3a:
     "Я медленно веду пальцем вдоль позвоночника, наблюдая за бегущими следом мурашками. Она тихо скулит и подаётся ко мне."
-
-# ch/lavish/fuck.rpy:1322
-translate russian lavish_fuck_date_doggy_66ed7fd7:
-    lavish.say "Пожалуйста, хватит дразнить. Я весь день об этом думала."
-
-# ch/lavish/fuck.rpy:1324
-translate russian lavish_fuck_date_doggy_55a7c0f1:
-    lavish.say "Делай со мной что хочешь. Я не хочу ничего решать. Хочу, чтобы меня использовали."
 
 # ch/lavish/fuck.rpy:1325
 translate russian lavish_fuck_date_doggy_a3ac53f2:
@@ -14780,10 +14624,6 @@ translate russian lavish_fuck_date_doggy_33527d82:
 translate russian lavish_fuck_date_doggy_7ad2720b:
     mike.say "Ты ведь именно такая, правда? Под этой чинной улыбкой — маленькая развратница."
 
-# ch/lavish/fuck.rpy:1432
-translate russian lavish_fuck_date_doggy_a283a2e9:
-    lavish.say "Да... да! Скажи ещё, я не могу без этих слов!"
-
 # ch/lavish/fuck.rpy:1433
 translate russian lavish_fuck_date_doggy_3dc48e5e:
     "Слова льются без малейшего следа офисной сдержанности. Меня сводит с ума мысль, что только мне дано видеть её такой."
@@ -14851,10 +14691,6 @@ translate russian lavish_fuck_date_doggy_69c193f4:
 # ch/lavish/fuck.rpy:1450
 translate russian lavish_fuck_date_doggy_5a283279:
     "Добавившееся ощущение словно перебрасывает её через грань. Она вскрикивает и всем телом плотно сжимается вокруг меня."
-
-# ch/lavish/fuck.rpy:1451
-translate russian lavish_fuck_date_doggy_62070d43:
-    lavish.say "О боже, не останавливайся, я так близко, пожалуйста, пожалуйста!"
 
 # ch/lavish/fuck.rpy:1452
 translate russian lavish_fuck_date_doggy_01595a98:
@@ -15184,10 +15020,6 @@ translate russian lavish_fuck_date_doggy_220dcbea:
 translate russian lavish_fuck_date_doggy_3d54ebdb:
     "Я не спешу, медленно трусь о неё, давая почувствовать свою готовность, пока она извивается и скулит от желания."
 
-# ch/lavish/fuck.rpy:1577
-translate russian lavish_fuck_date_doggy_1e291dc2:
-    lavish.say "Ты нарочно заставляешь меня умолять..."
-
 # ch/lavish/fuck.rpy:1578
 translate russian lavish_fuck_date_doggy_3f97aa48:
     mike.say "Ты умная девушка, Лавиш. Знаешь, как это заслужить."
@@ -15195,14 +15027,6 @@ translate russian lavish_fuck_date_doggy_3f97aa48:
 # ch/lavish/fuck.rpy:1579
 translate russian lavish_fuck_date_doggy_36ab07b8:
     "Она низко, прерывисто смеётся и бесстыдно прижимается ко мне. Вся выдержка растворилась в чистом желании."
-
-# ch/lavish/fuck.rpy:1580
-translate russian lavish_fuck_date_doggy_351ef063:
-    lavish.say "Тогда позволь заслужить. Скажи, что я была хорошей, и дай мне то, что нужно."
-
-# ch/lavish/fuck.rpy:1582
-translate russian lavish_fuck_date_doggy_ad366a9d:
-    lavish.say "Буду твоей хорошей девочкой. Идеальной маленькой сотрудницей. Только, пожалуйста, [lssb_lavish.hero_name()]..."
 
 # ch/lavish/fuck.rpy:1583
 translate russian lavish_fuck_date_doggy_4bfe15c4:
@@ -15456,10 +15280,6 @@ translate russian lavish_fuck_date_doggy_33527d82_1:
 translate russian lavish_fuck_date_doggy_762d066d:
     mike.say "Ты моя развратная маленькая стажёрка. Весь офис отдал бы что угодно, чтобы об этом узнать."
 
-# ch/lavish/fuck.rpy:1676
-translate russian lavish_fuck_date_doggy_df3b02f9:
-    lavish.say "Знаешь только ты... только ты. Обожаю, что это наш секрет!"
-
 # ch/lavish/fuck.rpy:1677
 translate russian lavish_fuck_date_doggy_4bc3c30d:
     "Она прижимается горячей щекой к простыне и стонет. В голосе новая зависимая нотка: она перестала бороться со своим желанием."
@@ -15519,10 +15339,6 @@ translate russian lavish_fuck_date_doggy_3cdcfd69:
 # ch/lavish/fuck.rpy:1692
 translate russian lavish_fuck_date_doggy_f2391847:
     "Она протяжно вскрикивает и утыкается лбом в матрас, захлёстнутая двумя ощущениями сразу."
-
-# ch/lavish/fuck.rpy:1693
-translate russian lavish_fuck_date_doggy_c1a19425:
-    lavish.say "Слишком сильно, слишком... но не останавливайся!"
 
 # ch/lavish/fuck.rpy:1694
 translate russian lavish_fuck_date_doggy_8bfedcb4:
@@ -16076,10 +15892,6 @@ translate russian lavish_hottub_sex_male_bff38357:
 translate russian lavish_hottub_sex_male_59fdb6a7:
     "Но когда я чувствую, как он упирается в её половые губы, выражение её лица меняется."
 
-# ch/lavish/fuck.rpy:1887
-translate russian lavish_hottub_sex_male_ff473816:
-    "Теперь она дышит тяжелее и почти поскуливает, когда он входит внутрь."
-
 # ch/lavish/fuck.rpy:1888
 translate russian lavish_hottub_sex_male_34f878e9:
     "Этот звук невероятно возбуждает, как и взгляд её огромных оленьих глаз."
@@ -16272,14 +16084,6 @@ translate russian lavish_office_spank_7372448f:
 translate russian lavish_office_spank_4a4b97f8:
     "Она ёрзает бёдрами, устраиваясь поудобнее, и я замечаю, что теперь она уже никуда не торопится."
 
-# ch/lavish/fuck.rpy:1978
-translate russian lavish_office_spank_76c1c971:
-    lavish.say "И... не жалейте меня."
-
-# ch/lavish/fuck.rpy:1979
-translate russian lavish_office_spank_8d18b5d8:
-    lavish.say "Я плохо себя вела. Я это заслужила."
-
 # ch/lavish/fuck.rpy:1980
 translate russian lavish_office_spank_c9ee8e0f:
     "Вот оно. Она сама произносит слово, которое якобы не хочет слышать."
@@ -16288,10 +16092,6 @@ translate russian lavish_office_spank_c9ee8e0f:
 translate russian lavish_office_spank_0c20cf96:
     "Эта невозмутимая стажёрка, которая поучает младших стажёров профессиональному поведению, подставляет мне голый зад и просит её наказать."
 
-# ch/lavish/fuck.rpy:1982
-translate russian lavish_office_spank_df882a47:
-    lavish.say "Знаете, я весь день об этом думаю. За столом. В лифте."
-
 # ch/lavish/fuck.rpy:1983
 translate russian lavish_office_spank_27189716:
     lavish.say "Кажется, я уже жить не могу без порки, [lssb_lavish.hero_name()]."
@@ -16299,10 +16099,6 @@ translate russian lavish_office_spank_27189716:
 # ch/lavish/fuck.rpy:1984
 translate russian lavish_office_spank_939c0721:
     mike.say "Тогда тебе стоит принять наказание как хорошей девочке, верно?"
-
-# ch/lavish/fuck.rpy:1985
-translate russian lavish_office_spank_df03e6b2:
-    lavish.say "Да... да, я так и сделаю. Обещаю."
 
 # ch/lavish/fuck.rpy:1987
 translate russian lavish_office_spank_326a4d81:
@@ -16380,14 +16176,6 @@ translate russian lavish_office_spank_c85a374d:
 translate russian lavish_office_spank_b66224f9:
     "От этих слов она открыто стонет, уже даже не пытаясь изображать смущение."
 
-# ch/lavish/fuck.rpy:2038
-translate russian lavish_office_spank_a444d2d1:
-    lavish.say "Да... я такая, и мне это нравится!"
-
-# ch/lavish/fuck.rpy:2039
-translate russian lavish_office_spank_87259cd0:
-    lavish.say "Я ваша плохая девочка. Наказывайте меня, пока я не усвою урок."
-
 # ch/lavish/fuck.rpy:2041
 translate russian lavish_office_spank_83c6cd62:
     "Словесные унижения, кажется, действуют на неё ещё сильнее, чем сама порка."
@@ -16415,10 +16203,6 @@ translate russian lavish_office_spank_39214fb4:
 # ch/lavish/fuck.rpy:2056
 translate russian lavish_office_spank_3b9ee612:
     mike.say "Вот и умница. Видишь, насколько лучше ты себя ведёшь с красной попой?"
-
-# ch/lavish/fuck.rpy:2057
-translate russian lavish_office_spank_2bb6e6d2:
-    lavish.say "Да... спасибо, [lssb_lavish.hero_name()]. Спасибо, что наставили меня на путь истинный."
 
 # ch/lavish/fuck.rpy:2058
 translate russian lavish_office_spank_5677b283:
@@ -17387,10 +17171,6 @@ translate russian lavish_gift_slutty_dress_male_f07200cb:
 # ch/lavish/gift.rpy:371
 translate russian lavish_gift_slutty_dress_male_484187ba:
     "Её глаза расширяются, когда она достаёт то, что всё это время скрывалось внутри."
-
-# ch/lavish/gift.rpy:373
-translate russian lavish_gift_slutty_dress_male_347a9e83:
-    "Это платье, которое разворачивается во всю длину у неё в руках."
 
 # ch/lavish/gift.rpy:374
 translate russian lavish_gift_slutty_dress_male_329ac375:
@@ -18680,10 +18460,6 @@ translate russian lavish_talk_people_male_02e35b48:
 translate russian lavish_talk_people_male_917ae62b:
     mike.say "В этом офисе все женщины, кажется, очень приятные."
 
-# ch/lavish/talk.rpy:87
-translate russian lavish_talk_people_male_d632173a:
-    lavish.say "Так и есть! Некоторые из них... ну, если честно, очень красивые."
-
 # ch/lavish/talk.rpy:88
 translate russian lavish_talk_people_male_60e43a50:
     lavish.say "Странно, что я это замечаю? Наверное, я ими немного восхищаюсь."
@@ -19175,14 +18951,6 @@ translate russian lavish_dirty_texts_male_abbb6ff2:
 # ch/lavish/texts.rpy:207
 translate russian lavish_dirty_texts_male_fc1e79d2:
     lavish_nvl "Чтобы твой член сразу встал по стойке смирно!"
-
-# ch/lavish/texts.rpy:210
-translate russian lavish_dirty_texts_male_24401b73:
-    lavish_nvl "Чулки с поясом, а под ними больше ничего."
-
-# ch/lavish/texts.rpy:211
-translate russian lavish_dirty_texts_male_04b8d042:
-    lavish_nvl "Всё для тебя, [lssb_lavish.hero_name()]. Делай со мной что захочешь..."
 
 # ch/lavish/texts.rpy:220
 translate russian lavish_dirty_texts_male_e62d6a9d:

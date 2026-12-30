@@ -5012,10 +5012,6 @@ translate russian audrey_date_at_home_b8c6bb3b:
 translate russian audrey_date_at_home_0d55aed0:
     mike.say "Просто хотел поблагодарить тебя за то, что ты так понимаешь, Одри."
 
-# ch/audrey/events.rpy:695
-translate russian audrey_date_at_home_3df7d6c9:
-    mike.say "Не думаю, что я смог бы сегодня вечером находиться в толпе людей."
-
 # ch/audrey/events.rpy:696
 translate russian audrey_date_at_home_90048463:
     mike.say "И я знаю, что здесь довольно тихо..."
@@ -6391,10 +6387,6 @@ translate russian audrey_spanking_1_83cbcf2f:
 # ch/audrey/events.rpy:1198
 translate russian audrey_spanking_1_1b5d5dcb:
     mike.say "И, как я уверен, ты знаешь, что вопросы дисциплины являются строго конфиденциальными."
-
-# ch/audrey/events.rpy:1199
-translate russian audrey_spanking_1_569a36ec:
-    "Я вижу по выражению лица Алетты, что она не хочет уступать, но я имею на это право."
 
 # ch/audrey/events.rpy:1200
 translate russian audrey_spanking_1_2aa13b97:
@@ -9256,10 +9248,6 @@ translate russian audrey_event_08_591f81f7:
 translate russian audrey_event_08_10aab31f:
     "Как только она подходит к другой груде бумаг, она делает то же самое."
 
-# ch/audrey/events.rpy:2181
-translate russian audrey_event_08_96c483cb:
-    "И она, несомненно, привлекла бы моё внимание, когда она бросает каждую стопку на пол."
-
 # ch/audrey/events.rpy:2183
 translate russian audrey_event_08_3ff7a2d3:
     mike.say "Одри!"
@@ -10119,10 +10107,6 @@ translate russian audrey_event_07_ec383c43:
 # ch/audrey/events.rpy:2464
 translate russian audrey_event_07_a16f5f33:
     "Это точно Одри!"
-
-# ch/audrey/events.rpy:2465
-translate russian audrey_event_07_aadb1ae4:
-    "Расспросы в офисе показывают, что её последний раз видели направляющейся к шкафчику с канцелярскими товарами."
 
 # ch/audrey/events.rpy:2466
 translate russian audrey_event_07_aa6a677b:
@@ -12183,10 +12167,6 @@ translate russian audrey_event_02_e6e2ec28:
 # ch/audrey/events.rpy:3255
 translate russian audrey_event_02_cbde0061:
     "Она холодно проходит мимо меня, и я совершенно растерян."
-
-# ch/audrey/events.rpy:3256
-translate russian audrey_event_02_9ccd3063:
-    "Это та самая Одри, которая каждый день флиртовала со мной на работе?"
 
 # ch/audrey/events.rpy:3257
 translate russian audrey_event_02_ee52b884:
@@ -14747,10 +14727,6 @@ translate russian audrey_birthday_date_male_07af52ca:
 # ch/audrey/events.rpy:4213
 translate russian audrey_birthday_date_male_2b2f374d:
     mike.say "У меня и так хватает стресса."
-
-# ch/audrey/events.rpy:4214
-translate russian audrey_birthday_date_male_8cd6bf79:
-    mike.say "И я боюсь, что ты мне инфаркт вызовешь!"
 
 # ch/audrey/events.rpy:4217
 translate russian audrey_birthday_date_male_123e9719:
@@ -17704,10 +17680,6 @@ translate russian audrey_fuck_date_intro_male_e350f277:
 translate russian audrey_fuck_date_intro_male_44f6da88:
     "Но по тому, как она ходит в этих высоких каблуках..."
 
-# ch/audrey/fuck.rpy:555
-translate russian audrey_fuck_date_intro_male_cb16ecdd:
-    "Я абсолютно уверен, что она знает, какой эффект они оказывают на её движения."
-
 # ch/audrey/fuck.rpy:556
 translate russian audrey_fuck_date_intro_male_9a446420:
     "Как они подчёркивают форму её ног и изгиб её ягодиц!"
@@ -17874,7 +17846,7 @@ translate russian audrey_sleep_date_fuck_32318b76:
 
 # ch/audrey/fuck.rpy:651
 translate russian audrey_sleep_date_fuck_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # ch/audrey/fuck.rpy:653
 translate russian audrey_sleep_date_fuck_d5db756a:
@@ -20199,10 +20171,6 @@ translate russian audrey_fuck_date_doggy_0e1d51df:
 # ch/audrey/fuck.rpy:1622
 translate russian audrey_fuck_date_doggy_d9a727ec:
     "Я наблюдаю с восторгом, как обычно вызывающее выражение на её лице, кажется, исчезает."
-
-# ch/audrey/fuck.rpy:1623
-translate russian audrey_fuck_date_doggy_c0984122:
-    "Вместо этого появляется выражение полного подчинения, словно то, что я делаю, лишило её возможности сопротивляться."
 
 # ch/audrey/fuck.rpy:1624
 translate russian audrey_fuck_date_doggy_454c97a8:
@@ -27956,10 +27924,6 @@ translate russian audrey_fuck_audreybedroom_fuck_a7e35547:
 translate russian audrey_fuck_audreybedroom_fuck_777943e9:
     "Поскольку ноги Одри подняты довольно высоко, я уже отчётливо вижу свою цель."
 
-# ch/audrey/fuck.rpy:4898
-translate russian audrey_fuck_audreybedroom_fuck_de6a6be0:
-    "И каждый проблеск её аккуратной маленькой влагалища убеждает меня ещё больше в том, что я хочу этого."
-
 # ch/audrey/fuck.rpy:4899
 translate russian audrey_fuck_audreybedroom_fuck_0353f1d1:
     "Итак, приняв решение, я приступил к тому, чтобы заполучить это."
@@ -28243,10 +28207,6 @@ translate russian audrey_fuck_audreybedroom_fuck_3a3ac3a5_1:
 # ch/audrey/fuck.rpy:5048
 translate russian audrey_fuck_audreybedroom_fuck_777943e9_1:
     "Поскольку ноги Одри подняты довольно высоко, я уже отчётливо вижу свою цель."
-
-# ch/audrey/fuck.rpy:5049
-translate russian audrey_fuck_audreybedroom_fuck_a547657d:
-    "Каждый раз, когда я вижу её аккуратную маленькую задницу, я становлюсь ещё более уверенным в том, что хочу её."
 
 # ch/audrey/fuck.rpy:5050
 translate russian audrey_fuck_audreybedroom_fuck_0353f1d1_1:

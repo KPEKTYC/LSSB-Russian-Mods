@@ -352,10 +352,6 @@ translate russian xmas_party_turkey_254c2a4c:
 translate russian xmas_party_turkey_ced138f3:
     minami.say "Никогда не понимала, как вообще можно приготовить индейку."
 
-# ch/harems/home/events/home_harem_xmas_party.rpy:237
-translate russian xmas_party_turkey_f074f835:
-    minami.say "Из неё же вроде надо вытащить кишки или что-то такое?!"
-
 # ch/harems/home/events/home_harem_xmas_party.rpy:239
 translate russian xmas_party_turkey_41eea14e:
     samantha.say "Я бы ни за что не справилась с такой огромной птицей!"

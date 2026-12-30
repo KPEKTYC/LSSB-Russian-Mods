@@ -216,10 +216,6 @@ translate russian dwayne_beats_danny_female_f6c1ab3b:
 translate russian dwayne_beats_danny_female_1bbb12ff:
     "Потому что бой выходит совершенно односторонним."
 
-# dlc_breemc/ch/dwayne/base.rpy:149
-translate russian dwayne_beats_danny_female_3acb0b11:
-    "Дуэйн бьёт кулаками, ногами, головой и быстро одерживает победу."
-
 # dlc_breemc/ch/dwayne/base.rpy:150
 translate russian dwayne_beats_danny_female_7b8182fe:
     "А потом [active_girl.name] взлетает в воздух в руках Дуэйна и с размаху впечатывается в землю."
@@ -2012,10 +2008,6 @@ translate russian dwayne_halloween_invitation_female_e7db496e:
 translate russian dwayne_halloween_invitation_female_bd237ff1:
     "Теперь он говорит, что берёт с собой жену."
 
-# dlc_breemc/ch/dwayne/date.rpy:127
-translate russian dwayne_halloween_invitation_female_0a3c4243:
-    "Ту самую, за спиной которой встречается со мной."
-
 # dlc_breemc/ch/dwayne/date.rpy:128
 translate russian dwayne_halloween_invitation_female_e66fe874:
     "До этого у меня, может, и хватило бы сил или желания поспорить."
@@ -2535,10 +2527,6 @@ translate russian dwayne_halloween_party_female_6abe187a:
 # dlc_breemc/ch/dwayne/date.rpy:323
 translate russian dwayne_halloween_dance_female_0b8947d9:
     "Руки Дуэйна на своих бёдрах я чувствую раньше, чем слышу его голос."
-
-# dlc_breemc/ch/dwayne/date.rpy:324
-translate russian dwayne_halloween_dance_female_ba6c3341:
-    "Но когда он заговаривает, то гремит прямо у меня над ухом."
 
 # dlc_breemc/ch/dwayne/date.rpy:325
 translate russian dwayne_halloween_dance_female_874013ad:
@@ -9968,10 +9956,6 @@ translate russian dwayne_female_event_05_alt_32da532c:
 translate russian dwayne_female_event_05_alt_3a556d99:
     "Едва я начинаю расстёгивать ширинку Дуэйна, как уже чувствую там его член."
 
-# dlc_breemc/ch/dwayne/events.rpy:3117
-translate russian dwayne_female_event_05_alt_f5338132:
-    "Будто эта штука живёт своей жизнью и пытается вырваться из его штанов."
-
 # dlc_breemc/ch/dwayne/events.rpy:3121
 translate russian dwayne_female_event_05_alt_9d2387f2:
     "Член Дуэйна выпрыгивает наружу и чуть не бьёт меня по лицу, будто он на пружине или вроде того."
@@ -11375,10 +11359,6 @@ translate russian dwayne_female_event_06_66bd0e39:
 # dlc_breemc/ch/dwayne/events.rpy:3782
 translate russian dwayne_female_event_06_403b5eea:
     bree.say "Он просто отошёл поговорить с кем-то важным, вот и всё."
-
-# dlc_breemc/ch/dwayne/events.rpy:3783
-translate russian dwayne_female_event_06_abf39e55:
-    "Этот тип, похоже, никак не поймёт, что он мне неинтересен."
 
 # dlc_breemc/ch/dwayne/events.rpy:3784
 translate russian dwayne_female_event_06_88c31edc:
@@ -16864,10 +16844,6 @@ translate russian dwayne_female_job_event_02_97eeb20a:
 translate russian dwayne_female_job_event_02_347b774a:
     "Поэтому я не поднимаю головы и продолжаю, пока не случается неизбежное."
 
-# dlc_breemc/ch/dwayne/events.rpy:6214
-translate russian dwayne_female_job_event_02_1b29d6ff:
-    "Благодаря этой подготовке я без труда справляюсь, когда он кончает."
-
 # dlc_breemc/ch/dwayne/events.rpy:6217
 translate russian dwayne_female_job_event_02_dd0e74e2:
     "Я проглатываю всё до капли, глоток за глотком."
@@ -16947,10 +16923,6 @@ translate russian dwayne_female_job_event_02_0bb9bbe7_1:
 # dlc_breemc/ch/dwayne/events.rpy:6275
 translate russian dwayne_female_job_event_02_b3056dbb_1:
     "Ясно, что Дуэйн делает это, чтобы покрасоваться перед ним."
-
-# dlc_breemc/ch/dwayne/events.rpy:6276
-translate russian dwayne_female_job_event_02_f9b939a0:
-    "Показать, какой верности и покорности он требует от своих подчинённых."
 
 # dlc_breemc/ch/dwayne/events.rpy:6277
 translate russian dwayne_female_job_event_02_42d8f827:
@@ -17263,10 +17235,6 @@ translate russian dwayne_female_job_event_03_a01c00fb:
 # dlc_breemc/ch/dwayne/events.rpy:6374
 translate russian dwayne_female_job_event_03_4d70fe2b:
     "Но при этом не произносит ни слова и ни на миг не сводит с меня глаз."
-
-# dlc_breemc/ch/dwayne/events.rpy:6376
-translate russian dwayne_female_job_event_03_63090b10:
-    dwayne.say "[hero.name], я тут рассказывал своему другу, как здорово у тебя получается... снимать стресс."
 
 # dlc_breemc/ch/dwayne/events.rpy:6377
 translate russian dwayne_female_job_event_03_f7083262:
@@ -20372,10 +20340,6 @@ translate russian dwayne_birthday_date_female_fe5f7cc9:
 translate russian dwayne_birthday_date_female_d9e2ce6b:
     dwayne.say "Понятия не имею, [hero.name]..."
 
-# dlc_breemc/ch/dwayne/events.rpy:7674
-translate russian dwayne_birthday_date_female_2024c96b:
-    dwayne.say "Меня всегда и везде возит шофёр."
-
 # dlc_breemc/ch/dwayne/events.rpy:7676
 translate russian dwayne_birthday_date_female_dbabd7f5:
     "Не знаю, нарочно Дуэйн это или нет."
@@ -20672,10 +20636,6 @@ translate russian dwayne_birthday_date_female_92729d60:
 translate russian dwayne_birthday_date_female_3e91fc5f:
     "Что бы я ни делала, всё срабатывает."
 
-# dlc_breemc/ch/dwayne/events.rpy:7776
-translate russian dwayne_birthday_date_female_9b8ff6e8:
-    "Не раз мне кажется, что Дуэйн вот-вот отыграется."
-
 # dlc_breemc/ch/dwayne/events.rpy:7777
 translate russian dwayne_birthday_date_female_957edb05:
     "Я почти чувствую, как удача поворачивается к нему."
@@ -20711,10 +20671,6 @@ translate russian dwayne_birthday_date_female_732e00dc:
 # dlc_breemc/ch/dwayne/events.rpy:7790
 translate russian dwayne_birthday_date_female_36acca23:
     bree.say "Эм... а ты поддался?"
-
-# dlc_breemc/ch/dwayne/events.rpy:7792
-translate russian dwayne_birthday_date_female_18b1f81e:
-    dwayne.say "Ха-ха... а вот это секрет!"
 
 # dlc_breemc/ch/dwayne/events.rpy:7796
 translate russian dwayne_birthday_date_female_25c07405_1:
@@ -21288,10 +21244,6 @@ translate russian dwayne_birthday_date_female_785225f0:
 translate russian dwayne_birthday_date_female_198a3cde:
     "Но не настолько, чтобы от такого отказываться."
 
-# dlc_breemc/ch/dwayne/events.rpy:7992
-translate russian dwayne_birthday_date_female_98384c45:
-    "Так что я откидываюсь на спинку и жду, когда рука Дуэйна доберётся до цели."
-
 # dlc_breemc/ch/dwayne/events.rpy:7993
 translate russian dwayne_birthday_date_female_927ca56a:
     "А когда она понемногу пробирается мне под юбку, приходится закусить губу."
@@ -21731,10 +21683,6 @@ translate russian dwayne_birthday_date_female_e5220107:
 # dlc_breemc/ch/dwayne/events.rpy:8167
 translate russian dwayne_birthday_date_female_d87bd7c2:
     "Но меня берут сомнения, правда ли он принадлежит дочери Дуэйна."
-
-# dlc_breemc/ch/dwayne/events.rpy:8168
-translate russian dwayne_birthday_date_female_4d91bce1:
-    "Потому что он куда откровеннее всего, что я носила в юности."
 
 # dlc_breemc/ch/dwayne/events.rpy:8169
 translate russian dwayne_birthday_date_female_d88ce642:
@@ -22404,10 +22352,6 @@ translate russian dwayne_birthday_sex_d6279bef:
 translate russian dwayne_birthday_sex_6e513295:
     "Мышцы, до этого не желавшие слушаться, начинают дёргаться и сокращаться."
 
-# dlc_breemc/ch/dwayne/events.rpy:8457
-translate russian dwayne_birthday_sex_d148e826:
-    "И не в последнюю очередь мышцы киски, которые сжимают Дуэйна сильнее, чем когда-либо."
-
 # dlc_breemc/ch/dwayne/events.rpy:8458
 translate russian dwayne_birthday_sex_2b32a115:
     "Я вовсе не собиралась этого делать."
@@ -22795,10 +22739,6 @@ translate russian dwayne_hottub_sex_female_04e85a3b:
 # dlc_breemc/ch/dwayne/fuck.rpy:143
 translate russian dwayne_hottub_sex_female_458bbf10:
     "Но в ту же секунду чувствую, что у меня кружится голова."
-
-# dlc_breemc/ch/dwayne/fuck.rpy:144
-translate russian dwayne_hottub_sex_female_a373103b:
-    "Такое ощущение, что вино сразу ударило в голову."
 
 # dlc_breemc/ch/dwayne/fuck.rpy:145
 translate russian dwayne_hottub_sex_female_6379149c:
@@ -24828,10 +24768,6 @@ translate russian dwayne_fuck_date_kiss_foreplay_42faa52b:
 translate russian dwayne_fuck_date_kiss_foreplay_25243c69:
     "Голос звучит странно: в его хватке мои губы как бы сложились бантиком."
 
-# dlc_breemc/ch/dwayne/fuck.rpy:936
-translate russian dwayne_fuck_date_kiss_foreplay_d39c427c:
-    "Но я всё равно стараюсь растянуть их во что-то, что, надеюсь, хоть немного похоже на улыбку."
-
 # dlc_breemc/ch/dwayne/fuck.rpy:937
 translate russian dwayne_fuck_date_kiss_foreplay_e5f49d80:
     dwayne.say "Я просто любуюсь своей девочкой, [hero.name]..."
@@ -24927,10 +24863,6 @@ translate russian dwayne_fuck_date_kiss_foreplay_917f123f:
 # dlc_breemc/ch/dwayne/fuck.rpy:964
 translate russian dwayne_fuck_date_kiss_foreplay_a659e631:
     "Значит, Дуэйн хочет облизать мне всё лицо."
-
-# dlc_breemc/ch/dwayne/fuck.rpy:965
-translate russian dwayne_fuck_date_kiss_foreplay_1d5e5014:
-    "Наверное, это не страннее того, что он делал до этого."
 
 # dlc_breemc/ch/dwayne/fuck.rpy:966
 translate russian dwayne_fuck_date_kiss_foreplay_0921a45e:
@@ -25484,10 +25416,6 @@ translate russian dwayne_fuck_date_stand_25a35f01:
 translate russian dwayne_fuck_date_stand_8e03700a:
     "А когда чувствую, как самый кончик касается меня там, внизу, зажмуриваюсь изо всех сил."
 
-# dlc_breemc/ch/dwayne/fuck.rpy:1184
-translate russian dwayne_fuck_date_stand_c53aae32:
-    "Дуэйн, конечно, ничего этого не видит, и вряд ли он остановился бы, даже если бы видел."
-
 # dlc_breemc/ch/dwayne/fuck.rpy:1186
 translate russian dwayne_fuck_date_stand_41ff6d09:
     "Я чувствую только, как головка давит снизу на губки моей киски."
@@ -25791,10 +25719,6 @@ translate russian dwayne_fuck_date_stand_25a35f01_1:
 # dlc_breemc/ch/dwayne/fuck.rpy:1291
 translate russian dwayne_fuck_date_stand_8e03700a_1:
     "А когда чувствую, как самый кончик касается меня там, внизу, зажмуриваюсь изо всех сил."
-
-# dlc_breemc/ch/dwayne/fuck.rpy:1292
-translate russian dwayne_fuck_date_stand_c53aae32_1:
-    "Дуэйн, конечно, ничего этого не видит, и вряд ли он остановился бы, даже если бы видел."
 
 # dlc_breemc/ch/dwayne/fuck.rpy:1294
 translate russian dwayne_fuck_date_stand_e948d3cd:
@@ -27443,10 +27367,6 @@ translate russian dwayne_fuck_date_ceo_female_3b0ddaf8_1:
 # dlc_breemc/ch/dwayne/fuck.rpy:1938
 translate russian dwayne_fuck_date_ceo_female_2c362f3d_1:
     "Его ладони проскальзывают мне под бёдра, и он поворачивает меня лицом к окну."
-
-# dlc_breemc/ch/dwayne/fuck.rpy:1939
-translate russian dwayne_fuck_date_ceo_female_cf83a01a_1:
-    "Дуэйн прижимает меня спиной к своему животу, ноги у меня широко разведены."
 
 # dlc_breemc/ch/dwayne/fuck.rpy:1940
 translate russian dwayne_fuck_date_ceo_female_db60867e_1:

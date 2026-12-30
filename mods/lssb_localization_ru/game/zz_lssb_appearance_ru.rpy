@@ -805,22 +805,33 @@ screen appearance(npc=None):
                         textbutton lssb_appearance.text('Stripper outfit'):
                             action [
                                     ToggleScreenVariable("submenu", "stripclub", None),
-                                    SetScreenVariable("shown_attributes", {shown_npc.flags.stripper_outfit if shown_npc.flags.stripper_outfit else "stripper"}),
+                                    SetScreenVariable("shown_attributes", {club_outfit(shown_npc) or "stripper"}),
                                     ]
                             hovered [
-                                    If(not submenu, SetScreenVariable("shown_attributes", {shown_npc.flags.stripper_outfit if shown_npc.flags.stripper_outfit else "stripper"})),
+                                    If(not submenu, SetScreenVariable("shown_attributes", {club_outfit(shown_npc) or "stripper"})),
                                     ]
                     if submenu == "stripclub":
                         vbox:
                             style_prefix "lssb_appearance_submenu_items"
                             xfill True
+                            if hero.flags.clubmanager:
+                                textbutton lssb_appearance.text("Through the night"):
+                                    xpos 0
+                                    action [
+                                            SetField(shown_npc, "flags.stripper_outfit", None),
+                                            SetScreenVariable("shown_attributes", {club_shift_outfit(shown_npc) or "stripper"}),
+                                            ]
+                                    selected not shown_npc.flags.stripper_outfit
+                                    hovered [
+                                            SetScreenVariable("shown_attributes", {club_shift_outfit(shown_npc) or "stripper"}),
+                                            ]
                             textbutton lssb_appearance.text('Stripper'):
                                 xpos 0
                                 action [
                                         SetField(shown_npc, "flags.stripper_outfit", "stripper"),
                                         SetScreenVariable("shown_attributes", {"stripper",}),
                                         ]
-                                selected shown_npc.flags.stripper_outfit == "stripper" or not shown_npc.flags.stripper_outfit
+                                selected shown_npc.flags.stripper_outfit == "stripper" or not (shown_npc.flags.stripper_outfit or hero.flags.clubmanager)
                                 hovered [
                                         SetScreenVariable("shown_attributes", {"stripper"}),
                                         ]

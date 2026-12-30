@@ -72,10 +72,6 @@ translate russian morgan_kleio_event_01_def10dc0:
 translate russian morgan_kleio_event_01_200bd742:
     mike.say "Слушай, если её присутствие так тебя тревожит, может, просто пойдём куда-нибудь ещё?"
 
-# ch/harems_full/pixie/events.rpy:281
-translate russian morgan_kleio_event_01_f6a33995:
-    "Морган кивает, но стоит мне начать вставать, как она хватает меня за запястье."
-
 # ch/harems_full/pixie/events.rpy:282
 translate russian morgan_kleio_event_01_3f76fbbc:
     mike.say "Теперь-то что?"
@@ -235,10 +231,6 @@ translate russian morgan_kleio_event_01_9a4b7aff:
 # ch/harems_full/pixie/events.rpy:346
 translate russian morgan_kleio_event_01_eed7856d:
     "Она указывает на Морган с неприкрытой ненавистью в глазах."
-
-# ch/harems_full/pixie/events.rpy:347
-translate russian morgan_kleio_event_01_7c7abca8:
-    kleio.say "Она лгунья! И если ты хочешь встать на её сторону, значит, ты ничем не лучше!"
 
 # ch/harems_full/pixie/events.rpy:349
 translate russian morgan_kleio_event_01_aff19617:
@@ -4824,10 +4816,6 @@ translate russian pixie_second_threesome_b4113d29:
 translate russian pixie_second_threesome_6f0167a4:
     "А сила того, что мы с ней делаем!"
 
-# ch/harems_full/pixie/events.rpy:2175
-translate russian pixie_second_threesome_db4409f4:
-    "С каждой секундой я трахаю её всё сильнее."
-
 # ch/harems_full/pixie/events.rpy:2176
 translate russian pixie_second_threesome_defb8eb0:
     "И одновременно Морган тоже её ласкает."
@@ -5043,10 +5031,6 @@ translate russian pixie_second_threesome_b4113d29_1:
 # ch/harems_full/pixie/events.rpy:2261
 translate russian pixie_second_threesome_6f0167a4_1:
     "А сила того, что мы с ней делаем!"
-
-# ch/harems_full/pixie/events.rpy:2262
-translate russian pixie_second_threesome_db4409f4_1:
-    "С каждой секундой я трахаю её всё сильнее."
 
 # ch/harems_full/pixie/events.rpy:2263
 translate russian pixie_second_threesome_defb8eb0_1:
@@ -5359,10 +5343,6 @@ translate russian kleio_morgan_propose_male_1911846f:
 # ch/harems_full/pixie/events.rpy:2396
 translate russian kleio_morgan_propose_male_3daa03f8:
     morgan.say "Да, но мы обе рады, что ты решился."
-
-# ch/harems_full/pixie/events.rpy:2397
-translate russian kleio_morgan_propose_male_81873e72:
-    morgan.say "Пусть тебе и понадобилось время, чтобы набраться смелости!"
 
 # ch/harems_full/pixie/events.rpy:2399
 translate russian kleio_morgan_propose_male_8189b82f:

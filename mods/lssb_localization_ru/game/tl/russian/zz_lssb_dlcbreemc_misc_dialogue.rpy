@@ -2072,10 +2072,6 @@ translate russian masturbate_female_3c9c1149:
 translate russian study_classroom_female_fa4f5bf2:
     "Значит, если верить этому, чтобы получать хорошие оценки, мне надо ходить на занятия каждый день и каждую неделю делать домашку."
 
-# dlc_breemc/bg/classroom.rpy:29
-translate russian study_classroom_female_cea43011:
-    "А ещё в конце каждой недели экзамены..."
-
 # dlc_breemc/bg/classroom.rpy:30
 translate russian study_classroom_female_04af2a87:
     "Да уж, студенческая жизнь — штука нелёгкая."
@@ -2591,10 +2587,6 @@ translate russian contraceptive_implant_remove_female_5cd39cde:
 # dlc_breemc/bg/hospital.rpy:172
 translate russian breemc_appointment_clinic_insemination_864f507a:
     "В регистратуре кипит жизнь."
-
-# dlc_breemc/bg/hospital.rpy:173
-translate russian breemc_appointment_clinic_insemination_48cda8bd:
-    "Люди стоят в очереди к администратору. Когда я подхожу к стойке, меня охватывает волнение."
 
 # dlc_breemc/bg/hospital.rpy:174
 translate russian breemc_appointment_clinic_insemination_1f5fa032:
@@ -6592,10 +6584,6 @@ translate russian anna_talk_travels_female_4391940e:
 translate russian anna_talk_travels_female_648d7efe:
     anna.say "Тут я тебе не помощница!"
 
-# dlc_breemc/ch/anna/talk.rpy:71
-translate russian anna_talk_travels_female_b1ee9463:
-    anna.say "С таким огромным пузом мне куда угодно выбраться — целое мучение!"
-
 # dlc_breemc/ch/anna/talk.rpy:73
 translate russian anna_talk_travels_female_ef1c95b7:
     anna.say "Ну-у..."
@@ -10372,10 +10360,6 @@ translate russian postfight_female_d155bb8a:
 translate russian postfight_female_47f1e781:
     dwayne.say "Кажется, ты неправильно поняла ситуацию, [hero.name]."
 
-# dlc_breemc/ch/gen/guy_beats_guy.rpy:134
-translate russian postfight_female_6f6c9447:
-    dwayne.say "Победитель — вот этот парень, твой покорный слуга!"
-
 # dlc_breemc/ch/gen/guy_beats_guy.rpy:137
 translate russian postfight_female_651bddee:
     victor.say "Эм...[hero.name]?"
@@ -10495,10 +10479,6 @@ translate russian postfight_female_d155bb8a_1:
 # dlc_breemc/ch/gen/guy_beats_guy.rpy:182
 translate russian postfight_female_47f1e781_1:
     dwayne.say "Кажется, ты неправильно поняла ситуацию, [hero.name]."
-
-# dlc_breemc/ch/gen/guy_beats_guy.rpy:183
-translate russian postfight_female_6f6c9447_1:
-    dwayne.say "Победитель — вот этот парень, твой покорный слуга!"
 
 # dlc_breemc/ch/gen/guy_beats_guy.rpy:186
 translate russian postfight_female_651bddee_1:
@@ -15112,10 +15092,6 @@ translate russian metal_harem_event_06_8dcff112:
 translate russian metal_harem_event_06_6d89d9b2:
     bree.say "Саша... иди садись."
 
-# dlc_breemc/ch/harems/metal/events.rpy:1207
-translate russian metal_harem_event_06_20eb0055:
-    "Саша выгибает бровь, глядя на меня."
-
 # dlc_breemc/ch/harems/metal/events.rpy:1209
 translate russian metal_harem_event_06_fdfd1f30:
     sasha.say "Ладно, подыграю, [hero.name]. Будет забавно."
@@ -16819,10 +16795,6 @@ translate russian harmony_talk_travels_female_3c2070cb:
 # dlc_breemc/ch/harmony/talk.rpy:76
 translate russian harmony_talk_travels_female_a2d12f31:
     harmony.say "Ты права, [hero.name], я бы с радостью попутешествовала."
-
-# dlc_breemc/ch/harmony/talk.rpy:77
-translate russian harmony_talk_travels_female_61b8ae20:
-    harmony.say "Я хочу поехать в Европу и увидеть всю тамошнюю историю."
 
 # dlc_breemc/ch/harmony/talk.rpy:78
 translate russian harmony_talk_travels_female_7a6d192e:
@@ -22432,10 +22404,6 @@ translate russian minami_talk_music_female_656f323e:
 translate russian minami_talk_music_female_cdffe824:
     bree.say "Я думала, что оставила его где-то здесь!"
 
-# dlc_breemc/ch/minami/talk.rpy:121
-translate russian minami_talk_music_female_2667b68e:
-    minami.say "Эта штука твоя, [hero.name]?!"
-
 # dlc_breemc/ch/minami/talk.rpy:122
 translate russian minami_talk_music_female_d727c4be:
     minami.say "Я думала, ты её в саду откопала!"
@@ -24632,10 +24600,6 @@ translate russian palla_chat_sexy_female_810a5d1d:
 translate russian palla_chat_love_female_b1be35be:
     bree.say "Что думаешь о любви?"
 
-# dlc_breemc/ch/palla/chat.rpy:311
-translate russian palla_chat_love_female_2bc852ad:
-    palla.say "Любовь для лохов. Не верю я в неё. Только сердце разобьют."
-
 # dlc_breemc/ch/palla/chat.rpy:312
 translate russian palla_chat_love_female_de3f3af7:
     "Палла грустнеет. Похоже, за этим стоит своя история."
@@ -25063,10 +25027,6 @@ translate russian palla_chat_gf_talk_female_0f55b963:
 # dlc_breemc/ch/palla/chat.rpy:452
 translate russian palla_chat_gf_talk_female_56443b18:
     bree.say "Зачем ты врёшь?"
-
-# dlc_breemc/ch/palla/chat.rpy:453
-translate russian palla_chat_gf_talk_female_9fbe9cf8:
-    palla.say "Да твою ж мать, [hero.name], тебе-то какое дело?"
 
 # dlc_breemc/ch/palla/chat.rpy:454
 translate russian palla_chat_gf_talk_female_bbd11ed3:
@@ -27259,10 +27219,6 @@ translate russian halloween_event_female_9cefc167:
 # dlc_breemc/ev/halloween_female_event.rpy:293
 translate russian halloween_event_female_51ff79c2:
     "Но тут я вижу, что он смотрит на нас с явным ожиданием."
-
-# dlc_breemc/ev/halloween_female_event.rpy:294
-translate russian halloween_event_female_2f236278:
-    "И понимаю, что он ждёт ответных комплиментов."
 
 # dlc_breemc/ev/halloween_female_event.rpy:295
 translate russian halloween_event_female_f99c7265:
@@ -31743,10 +31699,6 @@ translate russian female_intro_6fada3ed:
 # dlc_breemc/intro.rpy:273
 translate russian female_intro_b9ded734:
     bree.say "Люблю бегать и тренироваться."
-
-# dlc_breemc/intro.rpy:276
-translate russian female_intro_5bd490b7:
-    mike.say "Я мог бы догадаться."
 
 # dlc_breemc/intro.rpy:277
 translate russian female_intro_85d1ec5f:

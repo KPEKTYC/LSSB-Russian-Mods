@@ -513,9 +513,6 @@ translate russian cupid_lexi_danny_event_01_025f03c1:
 translate russian cupid_lexi_danny_event_01_90ad340b:
     "Мужчина протягивает Дэнни небольшую пачку купюр."
 
-translate russian cupid_lexi_danny_event_01_9224ce65:
-    "Но тот, к моему удивлению, отталкивает деньги."
-
 translate russian cupid_lexi_danny_event_01_7b3b1346:
     danny.say "Эй..."
 
@@ -1119,9 +1116,6 @@ translate russian cupid_lexi_danny_event_02_5bf69f40:
 translate russian cupid_lexi_danny_event_02_d293bf27:
     "Девушка-гот с почти белой кожей и чёрными как смоль волосами."
 
-translate russian cupid_lexi_danny_event_02_20a0e3c5:
-    "И я сразу узнаю Виолен."
-
 translate russian cupid_lexi_danny_event_02_de174299:
     violaine.say "О, здравствуйте..."
 
@@ -1346,9 +1340,6 @@ translate russian cupid_lexi_danny_event_02_a822cffc:
 
 translate russian cupid_lexi_danny_event_02_9a80ccd2:
     "Всё ещё ругаясь и качая головой, я залезаю в катафалк."
-
-translate russian cupid_lexi_danny_event_02_b18f503a:
-    "Дэнни и Виолен молча смотрят, как я просовываю ломик под крышку гроба."
 
 translate russian cupid_lexi_danny_event_02_732ea3d7:
     "Достаточно как следует нажать, и она открывается."
@@ -1785,9 +1776,6 @@ translate russian cupid_lexi_danny_ending_8bac3c7c:
 translate russian cupid_lexi_danny_ending_01e336d6:
     mike.say "Чего тебе ещё?"
 
-translate russian cupid_lexi_danny_ending_e965b268:
-    "Пока я отчитываю Дэнни, он хотя бы делает немного виноватый вид."
-
 translate russian cupid_lexi_danny_ending_4e756df7:
     "И пытается скрыть, что одновременно поигрывает мышцами рук."
 
@@ -1841,9 +1829,6 @@ translate russian cupid_lexi_danny_ending_3fe92f02:
 
 translate russian cupid_lexi_danny_ending_1de9ced7:
     "Ну, по крайней мере, не настолько дешёвым и вульгарным, как я ожидал."
-
-translate russian cupid_lexi_danny_ending_170b7aba:
-    "На самом деле она выглядит так хорошо, что, пока идёт к алтарю, я даже немного ревную."
 
 translate russian cupid_lexi_danny_ending_50c4d111:
     "Но это чувство проходит почти сразу же."
@@ -2154,9 +2139,6 @@ translate russian cupid_lexi_danny_ending_b69c3ade:
 translate russian cupid_lexi_danny_ending_2214b450_1:
     danny.say "Ага..."
 
-translate russian cupid_lexi_danny_ending_766b4579:
-    danny.say "Я понятия не имел, что все машины краденые!"
-
 translate russian cupid_lexi_danny_ending_6a20a80d:
     "Я качаю головой."
 
@@ -2315,9 +2297,6 @@ translate russian cupid_lexi_danny_ending_62d14e9c:
 
 translate russian cupid_lexi_danny_ending_727bd141:
     "Лекси успевает послать мне воздушный поцелуй, прежде чем Дэнни жмёт на газ."
-
-translate russian cupid_lexi_danny_ending_a1ac151d:
-    "И они снова исчезают в дыму и визге шин."
 
 translate russian cupid_lexi_danny_ending_5722d24e:
     "Кашляя от выхлопных газов, я отступаю от обочины."

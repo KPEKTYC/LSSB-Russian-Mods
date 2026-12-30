@@ -2,8 +2,8 @@
 # Capture contracts before Ren'Py prepares and caches the screen trees.
 init 971 python:
     _lssb_phone_expected = {
-        "smartphone_choice": "7eac9ae6ea75a458dcdb1361d4503cf95f768a3271f90cab4a2850c0177efe00",
-        "smartphone_calling": "2563d0b361016c46cf70911a13df68626cafb982875d311f00891818493fa24e",
+        "smartphone_choice": "90a3d762d408c719d69ad5a5d9d85cac2df1d2e12592151504aabc3eed2afc46",
+        "smartphone_calling": "aecb9c102682cbcd57bb87621b52a9f1d7e6590f6f736cacf4b691b580034f42",
     }
     for _lssb_phone_screen, _lssb_phone_hash in _lssb_phone_expected.items():
         _lssb_phone_native = renpy.display.screen.screens.get((_lssb_phone_screen, None))
@@ -38,7 +38,7 @@ screen smartphone_choice(girl="UNKNOWN", info="", show_mc=True, accept_only=Fals
         $ self_voicing_name = "Звонок от: " + _lssb_phone_name(girl)
         frame:
             style "empty"
-            if girlname and renpy.has_image(f"{girlname} smartphone"):
+            if girlname and renpy.has_image(f"{girlname}_smartphone", exact=True):
                 add "[girlname]_smartphone" align (0.5, 0.15)
             else:
                 add "gui/phone/unknown_smartphone.png" alpha 0.25 align (0.5, 0.15)
@@ -93,7 +93,7 @@ screen smartphone_calling(npc="Unknown"):
             vbox:
                 xysize (0.65, 0.65)
                 ypos 0.15
-                if npcname and renpy.has_image(f"{npcname} smartphone"):
+                if npcname and renpy.has_image(f"{npcname}_smartphone", exact=True):
                     add Frame(f"{npcname}_smartphone")
                 else:
                     add Frame("gui/phone/unknown_smartphone.png") alpha 0.25

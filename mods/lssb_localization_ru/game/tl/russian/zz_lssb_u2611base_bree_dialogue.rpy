@@ -992,10 +992,6 @@ translate russian bree_male_ending_442f89a4:
 translate russian bree_event_01_d298db69:
     "Только когда я коснулся её плеча, я получил реакцию, причём довольно бурную."
 
-# ch/bree/events/events.rpy:2277
-translate russian bree_event_01_93ed3f95:
-    "Однако эта внезапная, несколько преувеличенная реакция заставила меня вздрогнуть, и я инстинктивно отшатнулся назад."
-
 # ch/bree/events/events.rpy:2402
 translate russian bree_event_01_08737f22:
     "Это довольно детский взгляд на то, что обычно является безобидным хобби."
@@ -1439,10 +1435,6 @@ translate russian bree_event_04o_281385db:
 # ch/bree/events/events_office.rpy:578
 translate russian bree_event_04o_8215ac34:
     mike.say "Что, на меня ты можешь всё это свалить, а Сашу отпускаешь просто так?!"
-
-# ch/bree/events/events_office.rpy:580
-translate russian bree_event_04o_f0be2cfa:
-    bree.say "Ой, да ладно тебе, [hero.name], она играет на гитаре в гаражной группе, а ты — чёртов гендиректор."
 
 # ch/bree/events/events_office.rpy:581
 translate russian bree_event_04o_14f08d4c:
@@ -7540,10 +7532,6 @@ translate russian bree_event_10o_af8e70a8:
 translate russian bree_event_10o_95f98d51:
     bree.say "Но ты понятия не имеешь, каково быть женщиной в таком положении."
 
-# ch/bree/events/events_office.rpy:3717
-translate russian bree_event_10o_e5a19949:
-    bree.say "Даже если какой-то части меня нравится, что ты решаешь за меня."
-
 # ch/bree/events/events_office.rpy:3720
 translate russian bree_event_10o_dae39c94:
     mike.say "Я понимаю! Ну, я никогда не был девушкой, так что, может, не до конца понимаю."
@@ -8111,10 +8099,6 @@ translate russian bree_event_11o_14814290:
 # ch/bree/events/events_office.rpy:4059
 translate russian bree_event_11o_7d4ebc98:
     bree.say "Потому что скоро весь этаж заметит живот, и я хочу, чтобы во мне сначала видели сотрудницу."
-
-# ch/bree/events/events_office.rpy:4061
-translate russian bree_event_11o_30ae81c8:
-    bree.say "Потому что дома я как бы просто делаю всё, что ты скажешь, а на работе мне нужно думать своей головой."
 
 # ch/bree/events/events_office.rpy:4063
 translate russian bree_event_11o_33bde118:
@@ -9256,265 +9240,9 @@ translate russian bree_event_12o_87f1cf86:
 translate russian bree_event_12o_faf3f034:
     mike.say "Что за... о... о, понятно!"
 
-# ch/bree/events/events_office.rpy:4643
-translate russian bree_event_12o_46b5e01c:
-    "Я отодвигаю кресло от стола, а [bree.name] проскальзывает ко мне сбоку."
-
-# ch/bree/events/events_office.rpy:4644
-translate russian bree_event_12o_e405fcbe:
-    "Я встаю, а она опускается передо мной на колени на ковёр."
-
-# ch/bree/events/events_office.rpy:4645
-translate russian bree_event_12o_64cbc965:
-    "[bree.name] упирается ладонями в ковёр и отставляет попку."
-
-# ch/bree/events/events_office.rpy:4646
-translate russian bree_event_12o_bb629468:
-    "Ни одному из нас больше не нужно ничего говорить."
-
-# ch/bree/events/events_office.rpy:4651
-translate russian bree_event_12o_cbd6c29a:
-    "[bree.name] поднимается, поправляет юбку и выскальзывает обратно в офис."
-
 # ch/bree/events/events_office.rpy:4652
 translate russian bree_event_12o_5197039b:
     "А я остаюсь за столом один, и поводов для благодарности у меня заметно поубавилось."
-
-# ch/bree/events/events_office.rpy:4659
-translate russian bree_event_12o_578d88da:
-    "Юбки нет, мешают только тонкие чёрные стринги, и я, не раздумывая, поддеваю их пальцем и отвожу в сторону."
-
-# ch/bree/events/events_office.rpy:4661
-translate russian bree_event_12o_ac4c600e:
-    "И я, не раздумывая, задираю ей юбку и стягиваю трусики."
-
-# ch/bree/events/events_office.rpy:4665
-translate russian bree_event_12o_4b792e9c:
-    "Я вижу, что [bree.name] уже в настроении: её киска влажно блестит на свету."
-
-# ch/bree/events/events_office.rpy:4667
-translate russian bree_event_12o_7c9dd148:
-    "Мой член тоже стоит ещё до того, как я успеваю расстегнуть ширинку и вытащить его."
-
-# ch/bree/events/events_office.rpy:4674
-translate russian bree_event_12o_8685728f:
-    "Пока я занимаю позицию, я чуть не задыхаюсь от волнения, а [bree.name] оглядывается через плечо и кивает, чтобы я поторопился."
-
-# ch/bree/events/events_office.rpy:4675
-translate russian bree_event_12o_0b3593e5:
-    "Я дёргаюсь вперёд и промахиваюсь начисто, потом пробую снова, на этот раз прицелившись как следует."
-
-# ch/bree/events/events_office.rpy:4677
-translate russian bree_event_12o_4acd0073:
-    "Я не спеша занимаю позицию, а [bree.name] оглядывается через плечо, и её глаза торопят меня."
-
-# ch/bree/events/events_office.rpy:4678
-translate russian bree_event_12o_6a28d796:
-    "Заставляю её подождать ещё секунду и только потом пристраиваюсь."
-
-# ch/bree/events/events_office.rpy:4680
-translate russian bree_event_12o_98ea1fe5:
-    "Пока я занимаю позицию, у меня уже сбивается дыхание, а [bree.name] оглядывается через плечо."
-
-# ch/bree/events/events_office.rpy:4681
-translate russian bree_event_12o_7da0db29:
-    "Кивает, надеясь подстегнуть меня и ускорить дело."
-
-# ch/bree/events/events_office.rpy:4682
-translate russian bree_event_12o_1bc00293:
-    "Мне хочется того же, и я подаюсь вперёд, целясь куда надо."
-
-# ch/bree/events/events_office.rpy:4683
-translate russian bree_event_12o_9efbd69b:
-    "И со стоном чувствую, как головка скользит вдоль её губок."
-
-# ch/bree/events/events_office.rpy:4684
-translate russian bree_event_12o_45a618e9:
-    "Хватает пары движений, чтобы природа там внизу взяла своё."
-
-# ch/bree/events/events_office.rpy:4687
-translate russian bree_event_12o_f2584ef9:
-    "Киска [bree.name] поддаётся и впускает меня в себя сантиметр за сантиметром."
-
-# ch/bree/events/events_office.rpy:4689
-translate russian bree_event_12o_4d56b6df:
-    "Я внутри неё. Я правда внутри девушки, и это лучше всего, о чём я когда-либо читал."
-
-# ch/bree/events/events_office.rpy:4691
-translate russian bree_event_12o_a033e68c:
-    "Мой первый раз, и он случился на ковре в моём собственном кабинете."
-
-# ch/bree/events/events_office.rpy:4694
-translate russian bree_event_12o_329c8179:
-    "Но стоит мне войти, как спешка и опасность ситуации будто накрывают меня с головой."
-
-# ch/bree/events/events_office.rpy:4698
-translate russian bree_event_12o_b1034e89:
-    "И вместо того чтобы двигаться медленно, я с каждой секундой ускоряюсь."
-
-# ch/bree/events/events_office.rpy:4701
-translate russian bree_event_12o_ae08b507:
-    "Вскоре я уже чуть ли не вколачиваюсь в [bree.name], толкая её вперёд по ковру." with hpunch
-
-# ch/bree/events/events_office.rpy:4703
-translate russian bree_event_12o_0f8096ec:
-    "Её голова оттянута назад, а она всё это время подгоняет меня."
-
-# ch/bree/events/events_office.rpy:4705
-translate russian bree_event_12o_91229e8f:
-    "Другую руку я держу у неё на бедре и даже сейчас берегу животик."
-
-# ch/bree/events/events_office.rpy:4707
-translate russian bree_event_12o_be10fe11:
-    "Каждый рывок за волосы вырывает у неё стонущее «папочка», которое она пытается проглотить, пока оно не долетело до двери."
-
-# ch/bree/events/events_office.rpy:4709
-translate russian bree_event_12o_5605b13f:
-    "Каждый рывок за волосы вырывает у неё стонущее «да, босс», которое она пытается проглотить, пока оно не долетело до двери."
-
-# ch/bree/events/events_office.rpy:4710
-translate russian bree_event_12o_dfeaa665:
-    "Это не какое-то медленное, изящное слияние, говорящее о глубокой связи."
-
-# ch/bree/events/events_office.rpy:4711
-translate russian bree_event_12o_aa5785bd:
-    "Нет, это грубый, почти отчаянный трах, втиснутый в несколько случайных минут."
-
-# ch/bree/events/events_office.rpy:4713
-translate russian bree_event_12o_82377273:
-    "Но как же это приятно, и как колотится сердце у меня в груди!"
-
-# ch/bree/events/events_office.rpy:4715
-translate russian bree_event_12o_f3bc136a:
-    "Я не смог бы сдержаться, даже если бы попытался. Меня хватает примерно на столько же, сколько греется буррито в микроволновке, а потом я срываюсь за край."
-
-# ch/bree/events/events_office.rpy:4717
-translate russian bree_event_12o_df4170a7:
-    "Растягивать удовольствие я не собираюсь: этот раз и должен быть быстрым."
-
-# ch/bree/events/events_office.rpy:4718
-translate russian bree_event_12o_ec1e8bb3:
-    "А когда я отпускаю себя, то увлекаю её за край вместе с собой."
-
-# ch/bree/events/events_office.rpy:4720
-translate russian bree_event_12o_7df65763:
-    "И сдерживаться или растягивать удовольствие у меня тоже никак не выходит."
-
-# ch/bree/events/events_office.rpy:4721
-translate russian bree_event_12o_7f1cf843:
-    "Так что очень скоро я чувствую, как срываюсь за край и теряю контроль."
-
-# ch/bree/events/events_office.rpy:4727
-translate russian bree_event_12o_908e3e59:
-    bree.say "О! Ох, ничего себе, босс, да, вот здесь! Я сейчас... я кончаю, так сильно!"
-
-# ch/bree/events/events_office.rpy:4728
-translate russian bree_event_12o_2835b814:
-    "Она размашисто подмахивает мне бёдрами и стонет так громко, что я кошусь на дверь."
-
-# ch/bree/events/events_office.rpy:4729
-translate russian bree_event_12o_ad1d86e8:
-    "Но её киска вокруг меня даже не дрогнула, а сама она поглядывает через плечо, проверяя, поверил ли я."
-
-# ch/bree/events/events_office.rpy:4738
-translate russian bree_event_12o_f94b0ae4:
-    bree.say "Б... босс... мистер... я не могу... дверь... да кому вообще есть дело до двери..."
-
-# ch/bree/events/events_office.rpy:4739
-translate russian bree_event_12o_bbb8a839:
-    "Руки у неё подгибаются, и только моя хватка в её волосах не даёт ей уткнуться лицом в ковёр: язык наружу, глаза закатились."
-
-# ch/bree/events/events_office.rpy:4740
-translate russian bree_event_12o_ad6c988b:
-    bree.say "Слишком большой... слишком много... [hero.name]... [hero.name]..."
-
-# ch/bree/events/events_office.rpy:4750
-translate russian bree_event_12o_62ea33fe:
-    "Я кончаю, пока она всё ещё разыгрывает своё маленькое представление, и презерватив принимает всё до капли."
-
-# ch/bree/events/events_office.rpy:4753
-translate russian bree_event_12o_03e1c9e1:
-    "Я кончаю с последним толчком, презерватив принимает всё до капли, и её тело тут же отвечает тем же."
-
-# ch/bree/events/events_office.rpy:4758
-translate russian bree_event_12o_70f127af:
-    "Я выхожу из неё в самую последнюю секунду."
-
-# ch/bree/events/events_office.rpy:4760
-translate russian bree_event_12o_8a4cc2ed:
-    "Быстрым движением я стягиваю презерватив."
-
-# ch/bree/events/events_office.rpy:4765
-translate russian bree_event_12o_cc037354:
-    "И выстреливаю спермой ей на попку и спину, а она для пущей убедительности добавляет последний визг."
-
-# ch/bree/events/events_office.rpy:4768
-translate russian bree_event_12o_18dac4fc:
-    "И выстреливаю спермой ей на попку и спину, и её тело тут же отвечает тем же."
-
-# ch/bree/events/events_office.rpy:4774
-translate russian bree_event_12o_70f127af_1:
-    "Я выхожу из неё в самую последнюю секунду."
-
-# ch/bree/events/events_office.rpy:4779
-translate russian bree_event_12o_0ef975e0:
-    "И выстреливаю спермой ей на попку и спину, а она довершает всё ещё одним визгом."
-
-# ch/bree/events/events_office.rpy:4783
-translate russian bree_event_12o_18dac4fc_1:
-    "И я кончаю ей на попку и спину, а её тело тут же отзывается в ответ."
-
-# ch/bree/events/events_office.rpy:4790
-translate russian bree_event_12o_89ce4701:
-    "Я кончаю глубоко в [bree.name], а она до самого конца продолжает своё маленькое представление."
-
-# ch/bree/events/events_office.rpy:4793
-translate russian bree_event_12o_19da3649:
-    "Я кончаю глубоко в [bree.name], и её тело тут же отзывается в ответ."
-
-# ch/bree/events/events_office.rpy:4802
-translate russian bree_event_12o_47116d22:
-    "Я кончаю глубоко в [bree.name], прежде чем успеваю одуматься."
-
-# ch/bree/events/events_office.rpy:4806
-translate russian bree_event_12o_1cb8ec09:
-    "Она замирает под моими руками, и взгляд, который она бросает на меня через плечо, какой угодно, только не благодарный."
-
-# ch/bree/events/events_office.rpy:4812
-translate russian bree_event_12o_d9a777a6:
-    "Я кончаю глубоко в [bree.name], а она продолжает своё маленькое представление."
-
-# ch/bree/events/events_office.rpy:4815
-translate russian bree_event_12o_19da3649_1:
-    "Я кончаю глубоко в [bree.name], и её тело тут же отзывается в ответ."
-
-# ch/bree/events/events_office.rpy:4819
-translate russian bree_event_12o_5f33fd34:
-    "А потом, совершенно опустошённый, я оседаю на пятки прямо на ковре."
-
-# ch/bree/events/events_office.rpy:4822
-translate russian bree_event_12o_f16228f8:
-    "[bree.name] перекатывается на спину рядом со мной, трусики всё ещё болтаются у щиколоток."
-
-# ch/bree/events/events_office.rpy:4824
-translate russian bree_event_12o_07175993:
-    "Она ошалело смотрит в потолочные плитки, будто забыла, на каком этаже работает."
-
-# ch/bree/events/events_office.rpy:4826
-translate russian bree_event_12o_adae3695:
-    "Она обмахивается ладонью, явно очень довольная своим представлением."
-
-# ch/bree/events/events_office.rpy:4833
-translate russian bree_event_12o_f67a28e6:
-    "Не говоря ни слова, мы торопливо приводим себя в приличный вид и заметаем следы."
-
-# ch/bree/events/events_office.rpy:4835
-translate russian bree_event_12o_e816ef69:
-    "Но каждый раз, когда наши взгляды встречаются, между нами пробегает электрическая искра."
-
-# ch/bree/events/events_office.rpy:4836
-translate russian bree_event_12o_64839790:
-    "Общая тайна наших запретных встреч там, где этому совсем не место."
 
 # ch/bree/events/events_office.rpy:4852
 translate russian bree_event_13o_3acdcab0:
@@ -10236,10 +9964,6 @@ translate russian bree_event_13o_8352c30a:
 translate russian bree_event_13o_7069bcca:
     bree.say "Но... это... это гораздо хуже."
 
-# ch/bree/events/events_office.rpy:5176
-translate russian bree_event_13o_0ca535b4:
-    bree.say "Дома можешь решать за меня, и мне это нравится. Но не это. Не мою работу."
-
 # ch/bree/events/events_office.rpy:5178
 translate russian bree_event_13o_a6e23558:
     bree.say "Потому что это ты. Будь это кто-то другой, я бы просто разозлилась."
@@ -10539,10 +10263,6 @@ translate russian bree_event_13o_eed7b41c:
 # ch/bree/events/events_office.rpy:5305
 translate russian bree_event_13o_9e6117ec:
     bree.say "Боже... мне ведь ещё и самой придётся ему всё это рассказать!"
-
-# ch/bree/events/events_office.rpy:5307
-translate russian bree_event_13o_6de19854:
-    bree.say "Разве что ты скажешь мне, что говорить? У меня гораздо лучше получается, когда ты говоришь мне, что делать."
 
 # ch/bree/events/events_office.rpy:5309
 translate russian bree_event_13o_a32b92f0:
@@ -11688,10 +11408,6 @@ translate russian bree_event_14o_e9e6cd49:
 translate russian bree_event_14o_9f657323:
     bree.say "Папа ушёл, и тебе за это никакого спасибо!"
 
-# ch/bree/events/events_office.rpy:5858
-translate russian bree_event_14o_e08bbecc:
-    bree.say "Мог бы просто сказать, чтобы я сама разобралась. Я бы послушалась."
-
 # ch/bree/events/events_office.rpy:5860
 translate russian bree_event_14o_1886dc26:
     bree.say "Я всё равно тебя люблю. Просто сейчас я на тебя ужасно злюсь."
@@ -11767,10 +11483,6 @@ translate russian bree_event_14o_84ddd326:
 # ch/bree/events/events_office.rpy:5902
 translate russian bree_event_14o_3a4317a4:
     bree.say "И платишь ты. Это тебе наказание за то, что прятался у себя в комнате."
-
-# ch/bree/events/events_office.rpy:5904
-translate russian bree_event_14o_135374eb:
-    bree.say "Посидишь со мной, поешь? Не хочу сегодня оставаться наедине со своими мыслями."
 
 # ch/bree/events/events_office.rpy:5929
 translate russian bree_event_09p_dffdc237:
@@ -14404,14 +14116,6 @@ translate russian bree_valentine_gift_male_15af82a0:
 translate russian bree_act_backout_male_27636f0a:
     bree.say "Ого... погоди."
 
-# ch/bree/reactions.rpy:520
-translate russian bree_act_backout_male_5b2ffa2e:
-    bree.say "Я-я знаю, что на это соглашалась, [hero.name]. Просто мне сейчас совсем не хочется."
-
-# ch/bree/reactions.rpy:521
-translate russian bree_act_backout_male_a973c6cf:
-    bree.say "Не после всего, что было между нами в последнее время. Прости."
-
 # ch/bree/reactions.rpy:523
 translate russian bree_act_backout_male_2874d554:
     bree.say "Ой, я ведь правда так сказала, да?"
@@ -14419,14 +14123,6 @@ translate russian bree_act_backout_male_2874d554:
 # ch/bree/reactions.rpy:524
 translate russian bree_act_backout_male_ba185c8c:
     bree.say "Просто у меня пропало настроение! Может, займёмся чем-нибудь другим? Хи-хи... прости."
-
-# ch/bree/reactions.rpy:526
-translate russian bree_act_backout_male_8ed74a62:
-    bree.say "Знаю, я говорила, что хочу, чтобы ты мной немножко покомандовал."
-
-# ch/bree/reactions.rpy:527
-translate russian bree_act_backout_male_258f126b:
-    bree.say "Но не так и не сегодня. Мне правда не хочется, [hero.name]."
 
 # ch/bree/reactions.rpy:529
 translate russian bree_act_backout_male_1b2f4503:

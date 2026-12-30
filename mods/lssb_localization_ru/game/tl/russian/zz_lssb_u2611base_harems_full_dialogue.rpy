@@ -1012,10 +1012,6 @@ translate russian kleio_anna_showdown_40ba841d:
 translate russian kleio_anna_showdown_ef7cdf96:
     kleio.say "Ты подозрительно примерно вёл себя на репетициях. Её это пугает."
 
-# ch/harems_full/band/events.rpy:2781
-translate russian kleio_anna_showdown_fbee8e4f:
-    anna.say "Ты принёс мне кофе, [hero.name]. Ты никогда не приносишь мне кофе."
-
 # ch/harems_full/band/events.rpy:2784
 translate russian kleio_anna_showdown_dacd2224:
     mike.say "Девять — это здорово! Девять — солидное число. А на каком ты, э-э, остановилась? Какой из них девятый?"
@@ -1031,14 +1027,6 @@ translate russian kleio_anna_showdown_f5da47ca:
 # ch/harems_full/band/events.rpy:2793
 translate russian kleio_anna_showdown_586082c3:
     mike.say "Ладно. Я слушаю."
-
-# ch/harems_full/band/events.rpy:3002
-translate russian kleio_anna_showdown_refused_3689257f:
-    kleio.say "Всё равно нет. И не строй такую рожу, на меня это не действует."
-
-# ch/harems_full/band/events.rpy:3006
-translate russian kleio_anna_showdown_refused_839cb781:
-    anna.say "Прости... Я хотела с этим смириться, но не вышло."
 
 # ch/harems_full/band/events.rpy:3009
 translate russian kleio_anna_showdown_refused_e96e5ef1:
@@ -1056,25 +1044,9 @@ translate russian kleio_anna_showdown_refused_c9de8561:
 translate russian kleio_anna_showdown_refused_6f71de5c:
     kleio.say "Но мне надо держать группу вместе, и ради этого я не стану делить парня пополам."
 
-# ch/harems_full/band/events.rpy:3024
-translate russian kleio_anna_showdown_refused_eb63d773:
-    kleio.say "И это у меня ребёнок на подходе, так что не смей строить обиженную мину."
-
-# ch/harems_full/band/events.rpy:3026
-translate russian kleio_anna_showdown_refused_9119edc4:
-    kleio.say "Ошейник там или нет. Я помню, что говорила, и всё равно нет."
-
 # ch/harems_full/band/events.rpy:3030
 translate russian kleio_anna_showdown_refused_e002e687:
     anna.say "Я не могу делить парня с кем-то ещё, [kleio.name]."
-
-# ch/harems_full/band/events.rpy:3031
-translate russian kleio_anna_showdown_refused_bf94e473:
-    anna.say "Даже с тобой. Может, как раз с тобой. У тебя бы это получалось куда лучше!"
-
-# ch/harems_full/band/events.rpy:3033
-translate russian kleio_anna_showdown_refused_cb2b4487:
-    anna.say "А теперь ещё и ребёнок, и я просто хочу, чтобы были только мы."
 
 # ch/harems_full/band/events.rpy:3037
 translate russian kleio_anna_showdown_refused_1f827fd8:
@@ -1083,10 +1055,6 @@ translate russian kleio_anna_showdown_refused_1f827fd8:
 # ch/harems_full/band/events.rpy:3041
 translate russian kleio_anna_showdown_refused_1dde5f0b:
     anna.say "Я бы попробовала, но если я одна, то ничего не выйдет, да?"
-
-# ch/harems_full/band/events.rpy:3043
-translate russian kleio_anna_showdown_refused_68e01f68:
-    kleio.say "Итак, вот приговор, мудак. Никто не уходит, и никто ни с кем не делится."
 
 # ch/harems_full/band/events.rpy:3046
 translate russian kleio_anna_showdown_refused_d7515c5f:
@@ -1183,10 +1151,6 @@ translate russian naked_gig_5f957a91:
 # ch/harems_full/band/events.rpy:3832
 translate russian naked_gig_a22e95e9:
     "Остаток выступления мы дотягиваем на нервах и адреналине, и никто не пропускает ни одного важного вступления."
-
-# ch/harems_full/band/events.rpy:3850
-translate russian naked_gig_cf63d0de:
-    "Мы добираемся до гримёрки с той одеждой, что успели сгрести со сцены, и никто не произносит ни слова."
 
 # ch/harems_full/band/events.rpy:3862
 translate russian band_stage_sex_1c61e614:
@@ -1688,10 +1652,6 @@ translate russian band_stage_sex_3e8c7496_2:
 translate russian band_stage_sex_319e0b68_2:
     "Девушки импровизируют, наигрывая аккорды, навеянные тем, что мы творим."
 
-# ch/harems_full/band/events.rpy:4071
-translate russian band_stage_sex_4c70b387:
-    "Всё это лишь подстёгивает меня брать Клео ещё сильнее."
-
 # ch/harems_full/band/events.rpy:4075
 translate russian band_stage_sex_a1ec435e:
     "Довольно скоро я чувствую, что приближаюсь к пределу."
@@ -1847,10 +1807,6 @@ translate russian band_stage_sex_3e8c7496_3:
 # ch/harems_full/band/events.rpy:4138
 translate russian band_stage_sex_319e0b68_3:
     "Девушки импровизируют, наигрывая аккорды, навеянные тем, что мы творим."
-
-# ch/harems_full/band/events.rpy:4139
-translate russian band_stage_sex_62bf7833:
-    "Всё это лишь подстёгивает меня брать Сашу ещё сильнее."
 
 # ch/harems_full/band/events.rpy:4140
 translate russian band_stage_sex_a1ec435e_1:
@@ -3971,10 +3927,6 @@ translate russian band_legendary_sasha_3_bcbf986f:
 # ch/harems_full/band/legendary.rpy:1172
 translate russian band_legendary_sasha_3_9e0b296e:
     "Но она, похоже, ещё не поняла, что это такое."
-
-# ch/harems_full/band/legendary.rpy:1173
-translate russian band_legendary_sasha_3_d8f8522c:
-    mike.say "Без понятия, чья это, Саша."
 
 # ch/harems_full/band/legendary.rpy:1174
 translate russian band_legendary_sasha_3_f2b2ad47:
@@ -6484,10 +6436,6 @@ translate russian college_second_experiment_38b106c2:
 translate russian college_second_experiment_fb70e919:
     bree.say "[anna.name], не в коридоре же!"
 
-# ch/harems_full/college/events.rpy:1078
-translate russian college_second_experiment_7c268ee8:
-    anna.say "Пока нет, [hero.name]. Прости. Ты мне правда очень нравишься."
-
 # ch/harems_full/college/events.rpy:1081
 translate russian college_second_experiment_f9d31a7e:
     bree.say "Всё равно нет. Спроси, когда я смогу пройти через кампус и никто не станет мне ничего напевать."
@@ -6499,14 +6447,6 @@ translate russian college_second_experiment_bc81f5f7:
 # ch/harems_full/college/events.rpy:1086
 translate russian college_second_experiment_a13f6cd8:
     anna.say "Ой, [hero.name]. Это так чертовски мило, и ты мне правда очень-очень нравишься."
-
-# ch/harems_full/college/events.rpy:1088
-translate russian college_second_experiment_5933de4d:
-    anna.say "Но у меня скоро будет ребёнок, а я только-только учусь быть хорошей для одного человека."
-
-# ch/harems_full/college/events.rpy:1090
-translate russian college_second_experiment_cdf7314d:
-    anna.say "Но я только-только учусь быть хорошей для одного человека."
 
 # ch/harems_full/college/events.rpy:1091
 translate russian college_second_experiment_39e25130:
@@ -6952,26 +6892,6 @@ translate russian goodevil_harem_event_01_ce54352f:
 translate russian goodevil_harem_event_01_5b12a60e:
     "Я выпил немало, поэтому на улицу выхожу, слегка пошатываясь."
 
-# ch/harems_full/jail/events.rpy:74
-translate russian camila_kylie_propose_male_d565dfb5:
-    kylie.say "Если бы речь шла только о нас с тобой, я бы сказала «да» раньше, чем ты договорил."
-
-# ch/harems_full/jail/events.rpy:75
-translate russian camila_kylie_propose_male_4c4ce009:
-    kylie.say "Но втроём? До конца жизни?"
-
-# ch/harems_full/jail/events.rpy:76
-translate russian camila_kylie_propose_male_abe2815a:
-    kylie.say "Я лежу на этой койке, пытаюсь это представить и не могу. Прости."
-
-# ch/harems_full/jail/events.rpy:77
-translate russian camila_kylie_propose_male_35692e05:
-    camila.say "Эй. Всё в порядке, [kylie.name]."
-
-# ch/harems_full/jail/events.rpy:78
-translate russian camila_kylie_propose_male_c6a786e7:
-    camila.say "Мы никуда не денемся."
-
 # ch/harems_full/jail/events.rpy:80
 translate russian camila_kylie_propose_male_a903f13f:
     mike.say "Всё нормально! Не спешим! Кольцо всё равно очень тяжёлое! Я его просто подержу!"
@@ -7128,17 +7048,9 @@ translate russian office_audrey_shiori_showdown_refused_777b0659:
 translate russian office_audrey_lavish_showdown_ba272054:
     "Через неделю после прошлой катастрофы мы снова в этом ресторане, и [lavish.name] сама выбрала столик."
 
-# ch/harems_full/office/events/events.rpy:3207
-translate russian office_audrey_lavish_showdown_f251e88b:
-    lavish.say "Вот этот, у стены. Я заглянула под него, прежде чем мы сели."
-
 # ch/harems_full/office/events/events.rpy:3209
 translate russian office_audrey_lavish_showdown_3ff259df:
     "Говоря это, она смеётся. Я тоже смеюсь, но чуть позже, чем следовало бы."
-
-# ch/harems_full/office/events/events.rpy:3211
-translate russian office_audrey_lavish_showdown_091351b4:
-    lavish.say "Я сказала тебе «нет» на прошлой неделе, [hero.name]. Хочу хоть один ужин, на котором об этом не зайдёт речь."
 
 # ch/harems_full/office/events/events.rpy:3214
 translate russian office_audrey_lavish_showdown_b463d142:
@@ -7172,14 +7084,6 @@ translate russian office_audrey_lavish_showdown_8e307c8e:
 translate russian office_audrey_lavish_showdown_c1787d41:
     "Под стол [lavish.name] заглянула, это точно. Видимо, [audrey.name] дождалась, пока она закончит."
 
-# ch/harems_full/office/events/events.rpy:3509
-translate russian office_audrey_lavish_showdown_refused_0521cfd6:
-    lavish.say "Я думала об этом всю неделю, [hero.name]. Даже список составила."
-
-# ch/harems_full/office/events/events.rpy:3510
-translate russian office_audrey_lavish_showdown_refused_b7821841:
-    lavish.say "Всё равно нет."
-
 # ch/harems_full/office/events/events.rpy:3513
 translate russian office_audrey_lavish_showdown_refused_76dcc916:
     mike.say "Список! А я был на хорошей стороне списка? Там вообще есть хорошая сторона?"
@@ -7207,18 +7111,6 @@ translate russian office_audrey_lavish_showdown_refused_45cac6aa:
 # ch/harems_full/office/events/events.rpy:3529
 translate russian office_audrey_lavish_showdown_refused_38cb082e:
     lavish.say "Я очень много трудилась, чтобы добиться того, что у меня есть, [hero.name]."
-
-# ch/harems_full/office/events/events.rpy:3530
-translate russian office_audrey_lavish_showdown_refused_37ce6bc5:
-    lavish.say "Я не стану половинкой чего-то вместе с ней."
-
-# ch/harems_full/office/events/events.rpy:3532
-translate russian office_audrey_lavish_showdown_refused_67a047cd:
-    lavish.say "И у меня уже заметен живот, [hero.name]. Не хочу, чтобы говорили, будто я пробилась сюда через постель."
-
-# ch/harems_full/office/events/events.rpy:3534
-translate russian office_audrey_lavish_showdown_refused_746ff92d:
-    lavish.say "Ты знаешь, что я сделала бы всё, что ты прикажешь. Поэтому прошу тебя промолчать."
 
 # ch/harems_full/office/events/events.rpy:3537
 translate russian office_audrey_lavish_showdown_refused_2f141341:
@@ -7264,10 +7156,6 @@ translate russian office_audrey_lavish_shiori_showdown_ab607a82:
 translate russian office_audrey_lavish_shiori_showdown_80d6a314:
     audrey.say "В одной постели нам было бы НАМНОГО веселее."
 
-# ch/harems_full/office/events/events.rpy:4824
-translate russian office_audrey_lavish_shiori_showdown_c6987fca:
-    lavish.say "[hero.name]? Ты что-то совсем притих."
-
 # ch/harems_full/office/events/events.rpy:4826
 translate russian office_audrey_lavish_shiori_showdown_22784905:
     "[lavish.name] и [shiori.name] устроились на осторожном расстоянии вытянутой руки от остальных."
@@ -7296,14 +7184,6 @@ translate russian office_audrey_lavish_shiori_showdown_64be3a9f:
 translate russian office_audrey_lavish_shiori_showdown_910bc2e3:
     mike.say "Но я говорил всерьёз. Я хочу попробовать, все вместе."
 
-# ch/harems_full/office/events/events.rpy:5229
-translate russian office_audrey_lavish_shiori_showdown_refused_bc22728b:
-    lavish.say "Всё равно нет, [hero.name]."
-
-# ch/harems_full/office/events/events.rpy:5230
-translate russian office_audrey_lavish_shiori_showdown_refused_52543fa6:
-    lavish.say "Я лучше сохраню своё рабочее место и достоинство, именно в таком порядке."
-
 # ch/harems_full/office/events/events.rpy:5234
 translate russian office_audrey_lavish_shiori_showdown_refused_3078c0a2:
     shiori.say "Мне так жаль, [hero.name]. Я всё ещё не могу."
@@ -7319,14 +7199,6 @@ translate russian office_audrey_lavish_shiori_showdown_refused_063c34c8:
 # ch/harems_full/office/events/events.rpy:5245
 translate russian office_audrey_lavish_shiori_showdown_refused_1d54cae7:
     mike.say "Ладно. Всё в порядке."
-
-# ch/harems_full/office/events/events.rpy:5251
-translate russian office_audrey_lavish_shiori_showdown_refused_86895a54:
-    lavish.say "Я могу с тобой работать, [hero.name]. Могу даже держать это в тайне."
-
-# ch/harems_full/office/events/events.rpy:5253
-translate russian office_audrey_lavish_shiori_showdown_refused_f14957c3:
-    lavish.say "Но я не полезу в одну большую постель со всем офисом."
 
 # ch/harems_full/office/events/events.rpy:5257
 translate russian office_audrey_lavish_shiori_showdown_refused_a87d607d:
@@ -7439,10 +7311,6 @@ translate russian office_aletta_audrey_lavish_shiori_showdown_stormout_again_1c6
 # ch/harems_full/office/events/events.rpy:6410
 translate russian office_aletta_audrey_lavish_shiori_showdown_stormout_again_4bc1b493:
     audrey.say "Осталось восемь минут, народ."
-
-# ch/harems_full/office/events/events.rpy:6413
-translate russian office_aletta_audrey_lavish_shiori_showdown_stormout_again_78a9967a:
-    lavish.say "Мы же извинились за прошлый раз."
 
 # ch/harems_full/office/events/events.rpy:6416
 translate russian office_aletta_audrey_lavish_shiori_showdown_stormout_again_9566f488:
@@ -7600,10 +7468,6 @@ translate russian ayesha_hanna_showdown_36c17239:
 translate russian ayesha_hanna_showdown_ed695619:
     ayesha.say "Мне растить твоего ребёнка. Я должна знать, кто будет жить в доме."
 
-# ch/harems_full/sporty/events.rpy:222
-translate russian ayesha_hanna_showdown_c3d542cd:
-    ayesha.say "Я долго училась понимать, кому можно доверять. А ты только что отбросил меня на несколько раундов назад."
-
 # ch/harems_full/sporty/events.rpy:225
 translate russian ayesha_hanna_showdown_8fc598e5:
     hanna.say "На меня не смотри."
@@ -7696,10 +7560,6 @@ translate russian kylie_attack_ayesha_b9b9aab5:
 translate russian kylie_attack_ayesha_69d95180:
     ayesha.say "Ответ тот же, что и в прошлый раз. Нет."
 
-# ch/harems_full/taming/events.rpy:428
-translate russian kylie_attack_ayesha_63fb05e9:
-    kylie.say "Я думала, что смогу, [hero.name]. Не могу. Не заставляй меня пробовать."
-
 # ch/harems_full/taming/events.rpy:429
 translate russian kylie_attack_ayesha_60720f98:
     "Одна идёт к гантелям, другая — к двери."
@@ -7719,22 +7579,6 @@ translate russian kylie_attack_ayesha_c21445b0:
 # ch/harems_full/taming/events.rpy:438
 translate russian kylie_attack_ayesha_b82be507:
     ayesha.say "Спроси ещё раз, когда я перестану оглядываться."
-
-# ch/harems_full/taming/events.rpy:441
-translate russian kylie_attack_ayesha_c9c20839:
-    kylie.say "Я сказала, что смогу. Я соврала."
-
-# ch/harems_full/taming/events.rpy:443
-translate russian kylie_attack_ayesha_60ab2a0f:
-    kylie.say "Я увижу её рядом с тобой и снова выйду на охоту. Я знаю, что так и будет."
-
-# ch/harems_full/taming/events.rpy:445
-translate russian kylie_attack_ayesha_8bc6a54a:
-    kylie.say "Я увижу её рядом с тобой, и всё начнётся сначала, я знаю."
-
-# ch/harems_full/taming/events.rpy:446
-translate russian kylie_attack_ayesha_91e99a75:
-    kylie.say "Я не хочу, чтобы ты это видел."
 
 # ch/harems_full/taming/events.rpy:448
 translate russian kylie_attack_ayesha_5ce147da:

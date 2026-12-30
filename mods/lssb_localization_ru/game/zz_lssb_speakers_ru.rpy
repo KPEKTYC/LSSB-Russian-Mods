@@ -49,6 +49,9 @@ init 1180 python in lssb_speakers:
         # Added for game 26.11.
         "Fan": "Поклонник", "Voice": "Голос", "Nick": "Ник", "Lavish": "Лавиш",
         "Crime Boss": "Криминальный босс", "[bree.name]'s dad": "Отец [bree.name]", "[kylie.name]'s mom": "Мама [kylie.name]",
+        # Added for game 26.12.
+        "Seller": "Продавец", "First guy": "Первый парень", "Second guy": "Второй парень", "Third guy": "Третий парень",
+        "Front desk": "Администратор",
     }
     renamed = 0
 

@@ -424,10 +424,6 @@ translate russian jack_propose_female_129f9679:
 translate russian jack_propose_female_8f9606d6:
     "Поцелуй долгий, страстный, и для нас обоих он полон чувств."
 
-# dlc_breemc/ch/jack/base.rpy:224
-translate russian jack_propose_female_9f98ddf7:
-    "А когда он заканчивается, мы так и стоим в объятиях друг друга, тяжело дыша."
-
 # dlc_breemc/ch/jack/base.rpy:225
 translate russian jack_propose_female_3e26f245:
     bree.say "Ох, Джек..."
@@ -1951,10 +1947,6 @@ translate russian jack_date_play_arcade_intro_female_ec4f9c86:
 # dlc_breemc/ch/jack/date.rpy:63
 translate russian jack_date_play_arcade_intro_female_e7101af9:
     bree.say "Да ерунда, Джек!"
-
-# dlc_breemc/ch/jack/date.rpy:64
-translate russian jack_date_play_arcade_intro_female_0afd3811:
-    bree.say "Ты любишь видеоигры. Я люблю видеоигры..."
 
 # dlc_breemc/ch/jack/date.rpy:65
 translate russian jack_date_play_arcade_intro_female_6a0f1c2d:
@@ -5636,10 +5628,6 @@ translate russian jack_female_event_02_4b07cad8:
 translate russian jack_female_event_02_9263a1aa:
     bree.say "Разве это не тот большой кот?"
 
-# dlc_breemc/ch/jack/events.rpy:1371
-translate russian jack_female_event_02_02b5a355:
-    bree.say "Который разговаривал, и у него горел хвост?"
-
 # dlc_breemc/ch/jack/events.rpy:1373
 translate russian jack_female_event_02_ba789d2e:
     jack.say "[hero.name], ты о чём вообще?"
@@ -8411,10 +8399,6 @@ translate russian jack_female_event_05_8c168b00:
 # dlc_breemc/ch/jack/events.rpy:2561
 translate russian jack_female_event_05_aee0c26e:
     "Пока жду, я бросаю взгляд вниз и вижу, что Джек смотрит на меня."
-
-# dlc_breemc/ch/jack/events.rpy:2563
-translate russian jack_female_event_05_579332a4:
-    "Он улыбается и показывает мне большой палец, мол, одобряет."
 
 # dlc_breemc/ch/jack/events.rpy:2564
 translate russian jack_female_event_05_476c5e97:
@@ -14796,14 +14780,6 @@ translate russian jack_female_event_04_bis_4cbc540b:
 translate russian jack_female_event_04_bis_c2168cfb:
     "Джек стоит в каких-то меховых штанах."
 
-# dlc_breemc/ch/jack/events.rpy:5158
-translate russian jack_female_event_04_bis_ccf23867:
-    "На голове у него что-то вроде рогатого шлема."
-
-# dlc_breemc/ch/jack/events.rpy:5159
-translate russian jack_female_event_04_bis_23421735:
-    "А в руках самый настоящий меч!"
-
 # dlc_breemc/ch/jack/events.rpy:5161
 translate russian jack_female_event_04_bis_ab937a26:
     "Что ещё страннее, он, похоже, дерётся с каким-то парнем."
@@ -14867,10 +14843,6 @@ translate russian jack_female_event_04_bis_a7350fac:
 # dlc_breemc/ch/jack/events.rpy:5184
 translate russian jack_female_event_04_bis_9e1da459:
     "И только теперь я замечаю две вещи, которые раньше упустила."
-
-# dlc_breemc/ch/jack/events.rpy:5185
-translate russian jack_female_event_04_bis_a9495e22:
-    "Во-первых, топор в руке Джека резиновый."
 
 # dlc_breemc/ch/jack/events.rpy:5186
 translate russian jack_female_event_04_bis_dbd4cc85:
@@ -15436,10 +15408,6 @@ translate russian jack_female_event_04_bis_b1e163fb:
 translate russian jack_female_event_04_bis_f7dcd937:
     bree.say "Ты стоишь тут в крошечных плавках из искусственного меха."
 
-# dlc_breemc/ch/jack/events.rpy:5401
-translate russian jack_female_event_04_bis_a38ff46f:
-    bree.say "Да ещё и с резиновым топором в руке."
-
 # dlc_breemc/ch/jack/events.rpy:5402
 translate russian jack_female_event_04_bis_330860a7:
     bree.say "Будто на Хэллоуин собрался клянчить конфеты по соседям!"
@@ -15471,10 +15439,6 @@ translate russian jack_female_event_04_bis_0a216aed:
 # dlc_breemc/ch/jack/events.rpy:5414
 translate russian jack_female_event_04_bis_190156cc:
     bree.say "Несерьёзнее и придумать сложно!"
-
-# dlc_breemc/ch/jack/events.rpy:5418
-translate russian jack_female_event_04_bis_e3bb37a3:
-    "Джек опускает взгляд, теребя свой резиновый топор."
 
 # dlc_breemc/ch/jack/events.rpy:5420
 translate russian jack_female_event_04_bis_3122e3cc:
@@ -16471,10 +16435,6 @@ translate russian jack_female_event_05_bis_bda9eda7:
 # dlc_breemc/ch/jack/events.rpy:5871
 translate russian jack_female_event_05_bis_46fb4749:
     "Наверное, мне остаётся только ждать и смотреть, как всё обернётся."
-
-# dlc_breemc/ch/jack/events.rpy:5875
-translate russian jack_female_event_06_bis_e53d72d7:
-    "Идём на Deathless Harpies"
 
 # dlc_breemc/ch/jack/events.rpy:5887
 translate russian jack_female_event_06_bis_79bb63c9:
@@ -18627,10 +18587,6 @@ translate russian jack_birthday_date_female_0df7db60:
 # dlc_breemc/ch/jack/events.rpy:6678
 translate russian jack_birthday_date_female_c5d55788_1:
     "Какое-то время игра идёт практически на равных."
-
-# dlc_breemc/ch/jack/events.rpy:6679
-translate russian jack_birthday_date_female_044ccdd9:
-    "Но понемногу Джек, кажется, начинает вырываться вперёд."
 
 # dlc_breemc/ch/jack/events.rpy:6680
 translate russian jack_birthday_date_female_671fba7e:
@@ -21436,10 +21392,6 @@ translate russian jack_hottub_sex_female_7f2ccec2:
 translate russian jack_hottub_sex_female_1dbc15ab:
     bree.say "И ещё я хочу, чтобы твои руки были повсюду."
 
-# dlc_breemc/ch/jack/fuck.rpy:213
-translate russian jack_hottub_sex_female_56df7bf3:
-    bree.say "Хочу, чтобы ты хватал меня за попку и сжимал мне грудь, ага?"
-
 # dlc_breemc/ch/jack/fuck.rpy:214
 translate russian jack_hottub_sex_female_f7a5d4de:
     "Чтобы он точно понял, я начинаю тереться о Джека, пока говорю всё это."
@@ -21583,10 +21535,6 @@ translate russian jack_hottub_sex_female_d42edc21:
 # dlc_breemc/ch/jack/fuck.rpy:255
 translate russian jack_hottub_sex_female_19aa7339:
     "Только когда силы совсем покидают нас, мы начинаем разжимать объятия."
-
-# dlc_breemc/ch/jack/fuck.rpy:256
-translate russian jack_hottub_sex_female_68cce9ed:
-    "И даже тогда остаёмся в объятиях друг друга."
 
 # dlc_breemc/ch/jack/fuck.rpy:257
 translate russian jack_hottub_sex_female_f248ea46:
@@ -21827,10 +21775,6 @@ translate russian jack_fuck_date_intro_female_c09b9115:
 # dlc_breemc/ch/jack/fuck.rpy:367
 translate russian jack_fuck_date_intro_female_63241cfd:
     "Мне даже не нужно говорить ему, что делать дальше."
-
-# dlc_breemc/ch/jack/fuck.rpy:368
-translate russian jack_fuck_date_intro_female_83765f76:
-    "Джек и сам принимается сдирать с себя одежду, чуть ли не в отчаянии."
 
 # dlc_breemc/ch/jack/fuck.rpy:369
 translate russian jack_fuck_date_intro_female_a10c2e24:
@@ -24056,10 +24000,6 @@ translate russian jack_fuck_date_doggy_8acb701e:
 translate russian jack_fuck_date_doggy_895c0c23:
     "Поначалу Джек не решается, словно боится сделать мне больно."
 
-# dlc_breemc/ch/jack/fuck.rpy:1161
-translate russian jack_fuck_date_doggy_c86dec43:
-    "Но очень скоро знакомые ощущения от фаллоимитатора берут своё."
-
 # dlc_breemc/ch/jack/fuck.rpy:1162
 translate russian jack_fuck_date_doggy_ef99c3e2:
     "Я чувствую, как киска понемногу просыпается и становится влажной и скользкой."
@@ -24167,10 +24107,6 @@ translate russian jack_fuck_date_doggy_43466d9b:
 # dlc_breemc/ch/jack/fuck.rpy:1200
 translate russian jack_fuck_date_doggy_895c0c23_1:
     "Поначалу Джек осторожничает, будто боится сделать мне больно."
-
-# dlc_breemc/ch/jack/fuck.rpy:1201
-translate russian jack_fuck_date_doggy_35084d47:
-    "Но его прикосновения очень скоро начинают на меня действовать."
 
 # dlc_breemc/ch/jack/fuck.rpy:1203
 translate russian jack_fuck_date_doggy_ef99c3e2_1:
@@ -24420,10 +24356,6 @@ translate russian jack_fuck_date_doggy_a5f2ba5a:
 translate russian jack_fuck_date_doggy_719e379d:
     "Она застаёт меня врасплох, и я совсем теряюсь."
 
-# dlc_breemc/ch/jack/fuck.rpy:1292
-translate russian jack_fuck_date_doggy_fba85876:
-    "И вместо слов из меня вырывается долгий низкий стон беспомощного удовольствия."
-
 # dlc_breemc/ch/jack/fuck.rpy:1293
 translate russian jack_fuck_date_doggy_1220ede5:
     "Но даже это не сбивает Джека с ритма."
@@ -24491,10 +24423,6 @@ translate russian jack_fuck_date_doggy_144370b8:
 # dlc_breemc/ch/jack/fuck.rpy:1334
 translate russian jack_fuck_date_doggy_2a199847:
     "Это так сильно, что я почти не чувствую, как Джек из меня выходит."
-
-# dlc_breemc/ch/jack/fuck.rpy:1336
-translate russian jack_fuck_date_doggy_c7ac8b82:
-    "И понимаю, что это произошло, только когда он изливается на меня."
 
 # dlc_breemc/ch/jack/fuck.rpy:1337
 translate russian jack_fuck_date_doggy_91124373:
@@ -24704,10 +24632,6 @@ translate russian jack_fuck_date_doggy_a5f2ba5a_1:
 translate russian jack_fuck_date_doggy_719e379d_1:
     "Она застаёт меня врасплох, и я совсем теряюсь."
 
-# dlc_breemc/ch/jack/fuck.rpy:1418
-translate russian jack_fuck_date_doggy_fba85876_1:
-    "И вместо слов из меня вырывается долгий низкий стон беспомощного удовольствия."
-
 # dlc_breemc/ch/jack/fuck.rpy:1419
 translate russian jack_fuck_date_doggy_1220ede5_1:
     "Но даже это не сбивает Джека с ритма."
@@ -24808,10 +24732,6 @@ translate russian jack_fuck_date_doggy_144370b8_1:
 translate russian jack_fuck_date_doggy_2a199847_1:
     "Это так сильно, что я почти не чувствую, как Джек из меня выходит."
 
-# dlc_breemc/ch/jack/fuck.rpy:1475
-translate russian jack_fuck_date_doggy_e03c8e01:
-    "И понимаю, что всё случилось, только когда он изливается на меня."
-
 # dlc_breemc/ch/jack/fuck.rpy:1476
 translate russian jack_fuck_date_doggy_91124373_1:
     "Горячая липкая сперма брызгает мне на попку."
@@ -24819,10 +24739,6 @@ translate russian jack_fuck_date_doggy_91124373_1:
 # dlc_breemc/ch/jack/fuck.rpy:1481
 translate russian jack_fuck_date_vip_doggy_female_5e9e5b97:
     "Мне кажется, что Джека придётся уговаривать на близость."
-
-# dlc_breemc/ch/jack/fuck.rpy:1482
-translate russian jack_fuck_date_vip_doggy_female_35c7cff6:
-    "Что его придётся всю дорогу вести за ручку."
 
 # dlc_breemc/ch/jack/fuck.rpy:1483
 translate russian jack_fuck_date_vip_doggy_female_139d2ed2:
@@ -25011,10 +24927,6 @@ translate russian jack_fuck_date_vip_doggy_female_c0596945:
 # dlc_breemc/ch/jack/fuck.rpy:1551
 translate russian jack_fuck_date_vip_doggy_female_a275121d:
     "Такое ощущение я могла бы выносить очень долго."
-
-# dlc_breemc/ch/jack/fuck.rpy:1552
-translate russian jack_fuck_date_vip_doggy_female_7042f61c:
-    "Но, поупрямившись поначалу, моё тело вскоре, похоже, передумывает."
 
 # dlc_breemc/ch/jack/fuck.rpy:1553
 translate russian jack_fuck_date_vip_doggy_female_a6c6e0bf:
@@ -25319,10 +25231,6 @@ translate russian jack_fuck_date_vip_doggy_female_c0596945_1:
 # dlc_breemc/ch/jack/fuck.rpy:1654
 translate russian jack_fuck_date_vip_doggy_female_a275121d_1:
     "Такое я могла бы терпеть очень, очень долго."
-
-# dlc_breemc/ch/jack/fuck.rpy:1656
-translate russian jack_fuck_date_vip_doggy_female_7042f61c_1:
-    "И всё же, хоть поначалу оно и упиралось, моё тело вскоре, похоже, передумывает."
 
 # dlc_breemc/ch/jack/fuck.rpy:1658
 translate russian jack_fuck_date_vip_doggy_female_d898c82b:
@@ -26720,10 +26628,6 @@ translate russian jack_gift_swimsuit_female_e016780d:
 translate russian jack_gift_swimsuit_female_d4d82b8a:
     jack.say "Ого, [hero.name]..."
 
-# dlc_breemc/ch/jack/gift.rpy:107
-translate russian jack_gift_swimsuit_female_d7dcd903:
-    jack.say "Какие же они крошечные!"
-
 # dlc_breemc/ch/jack/gift.rpy:108
 translate russian jack_gift_swimsuit_female_85c2ad75:
     bree.say "Кажется, кто-то называл такие «контрабандой для попугайчика»!"
@@ -26947,10 +26851,6 @@ translate russian jack_gift_collar_female_14fe7878:
 # dlc_breemc/ch/jack/gift.rpy:296
 translate russian jack_gift_collar_female_71ccedbf:
     jack.say "[hero.name], как ты узнала?"
-
-# dlc_breemc/ch/jack/gift.rpy:297
-translate russian jack_gift_collar_female_7536b1a8:
-    jack.say "Я всегда хотел попробовать что-то такое!"
 
 # dlc_breemc/ch/jack/gift.rpy:298
 translate russian jack_gift_collar_female_bda6a860:
@@ -28335,10 +28235,6 @@ translate russian jack_massage_intro_female_5128cef3:
 # dlc_breemc/ch/jack/reactions.rpy:433
 translate russian jack_massage_intro_female_2c616156:
     bree.say "О-о... Это когда ролевые игры вживую, да?"
-
-# dlc_breemc/ch/jack/reactions.rpy:434
-translate russian jack_massage_intro_female_393de2a3:
-    jack.say "Ага... Я осваиваю новую боевую секиру."
 
 # dlc_breemc/ch/jack/reactions.rpy:435
 translate russian jack_massage_intro_female_fa7dba17:

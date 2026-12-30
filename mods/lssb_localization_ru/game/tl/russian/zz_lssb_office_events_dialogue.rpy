@@ -4820,10 +4820,6 @@ translate russian office_audrey_shiori_showdown_333a9efc:
 translate russian office_audrey_shiori_showdown_fa8a4a25:
     "И тут я чувствую руку Одри у себя на паху."
 
-# ch/harems_full/office/events/events.rpy:2121
-translate russian office_audrey_shiori_showdown_9fae777c:
-    "Должно быть, она незаметно опустила её туда, пока смотрела мне в глаза!"
-
 # ch/harems_full/office/events/events.rpy:2122
 translate russian office_audrey_shiori_showdown_ab78eb65:
     "Я широко раскрываю глаза и ахаю — и от неожиданности, и от ощущений."
@@ -7443,10 +7439,6 @@ translate russian office_audrey_lavish_showdown_9322a917:
 # ch/harems_full/office/events/events.rpy:3066
 translate russian office_audrey_lavish_showdown_ee60f9e9:
     "К счастью, мои брюки всё ещё застёгнуты."
-
-# ch/harems_full/office/events/events.rpy:3067
-translate russian office_audrey_lavish_showdown_ce110cce:
-    "Поэтому никто не видит, что затевала Одри."
 
 # ch/harems_full/office/events/events.rpy:3068
 translate russian office_audrey_lavish_showdown_35cfc62a:
@@ -11132,10 +11124,6 @@ translate russian office_audrey_lavish_shiori_showdown_1e92fb26:
 translate russian office_audrey_lavish_shiori_showdown_80ba7274_1:
     shiori.say "Наверное, да."
 
-# ch/harems_full/office/events/events.rpy:4374
-translate russian office_audrey_lavish_shiori_showdown_e85d6422_1:
-    shiori.say "В этом вроде бы есть смысл..."
-
 # ch/harems_full/office/events/events.rpy:4376
 translate russian office_audrey_lavish_shiori_showdown_cf0499bf:
     lavish.say "О нет... ни за что!"
@@ -11636,10 +11624,6 @@ translate russian office_foursome_cumshare_b4886c64:
 translate russian office_foursome_cumshare_2a9fa813:
     "Одри ближе всех, поэтому большая часть попадает ей прямо в лицо."
 
-# ch/harems_full/office/events/events.rpy:4578
-translate russian office_foursome_cumshare_ea797711:
-    "Лавиш достаётся меньше: в момент моего оргазма она находится ниже."
-
 # ch/harems_full/office/events/events.rpy:4579
 translate russian office_foursome_cumshare_848452b5:
     "Но, хотя Сиори далеко от центра событий, шума от неё больше всего."
@@ -11787,10 +11771,6 @@ translate russian office_foursome_reverse_cowgirl_12f6c010:
 # ch/harems_full/office/events/events.rpy:4630
 translate russian office_foursome_reverse_cowgirl_c354203d:
     "Как она может не понимать, что доводит меня до такого состояния без всяких усилий?!"
-
-# ch/harems_full/office/events/events.rpy:4631
-translate russian office_foursome_reverse_cowgirl_b91c1ceb:
-    mike.say "Он весь твой, Сиори."
 
 # ch/harems_full/office/events/events.rpy:4632
 translate russian office_foursome_reverse_cowgirl_30b4b0c6:
@@ -12411,10 +12391,6 @@ translate russian office_foursome_standing_75157c17:
 # ch/harems_full/office/events/events.rpy:4857
 translate russian office_foursome_standing_e1a2c06a:
     "Я киваю, стараясь выглядеть сильным и уверенным альфа-самцом."
-
-# ch/harems_full/office/events/events.rpy:4858
-translate russian office_foursome_standing_a73b5bca:
-    "А на самом деле боюсь ответить вслух: вдруг вместо слов получится писк."
 
 # ch/harems_full/office/events/events.rpy:4859
 translate russian office_foursome_standing_61d28a1a:
@@ -14812,10 +14788,6 @@ translate russian office_fivesome_audreyfuck_aletta_lavish_shiori_cfbdd837:
 translate russian office_fivesome_audreyfuck_aletta_lavish_shiori_48da02ec:
     "И он аккуратно проскальзывает между её ягодицами, а она даже не замечает."
 
-# ch/harems_full/office/events/events.rpy:5723
-translate russian office_fivesome_audreyfuck_aletta_lavish_shiori_b152df68:
-    "Одри понимает, что происходит, лишь когда чувствует головку у своей задницы."
-
 # ch/harems_full/office/events/events.rpy:5724
 translate russian office_fivesome_audreyfuck_aletta_lavish_shiori_912924df:
     audrey.say "Эй..."
@@ -15552,10 +15524,6 @@ translate russian office_fivesome_lavishfuck_aletta_audrey_shiori_e5b33fbe:
 translate russian office_fivesome_lavishfuck_aletta_audrey_shiori_9d7d3a6b:
     "Краем глаза я замечаю Алетту, Одри и Сиори."
 
-# ch/harems_full/office/events/events.rpy:5967
-translate russian office_fivesome_lavishfuck_aletta_audrey_shiori_c6619efb:
-    "Они, кажется, так же заворожены и возбуждены, как я."
-
 # ch/harems_full/office/events/events.rpy:5968
 translate russian office_fivesome_lavishfuck_aletta_audrey_shiori_160fb2ed:
     "Сиори протягивает руку и гладит груди Лавиш."
@@ -15763,10 +15731,6 @@ translate russian office_fivesome_shiorifuck_aletta_audrey_lavish_12f6c010:
 # ch/harems_full/office/events/events.rpy:6041
 translate russian office_fivesome_shiorifuck_aletta_audrey_lavish_c354203d:
     "Как она может не понимать, что доводит меня до такого состояния без всяких усилий?!"
-
-# ch/harems_full/office/events/events.rpy:6042
-translate russian office_fivesome_shiorifuck_aletta_audrey_lavish_b91c1ceb:
-    mike.say "Он весь твой, Сиори."
 
 # ch/harems_full/office/events/events.rpy:6043
 translate russian office_fivesome_shiorifuck_aletta_audrey_lavish_30b4b0c6:
@@ -16355,10 +16319,6 @@ translate russian office_fivesome_cumshare_aletta_audrey_lavish_shiori_d360e542:
 # ch/harems_full/office/events/events.rpy:6280
 translate russian office_fivesome_cumshare_aletta_audrey_lavish_shiori_7895f8b6:
     "И я вижу, как сперма попадает на язык Лавиш!"
-
-# ch/harems_full/office/events/events.rpy:6281
-translate russian office_fivesome_cumshare_aletta_audrey_lavish_shiori_c5042261:
-    "Она хихикает, слизывая сперму."
 
 # ch/harems_full/office/events/events.rpy:6293
 translate russian office_fivesome_cumshare_aletta_audrey_lavish_shiori_6624900b:

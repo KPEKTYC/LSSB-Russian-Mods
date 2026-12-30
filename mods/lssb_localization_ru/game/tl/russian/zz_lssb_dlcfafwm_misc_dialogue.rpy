@@ -120,20 +120,8 @@ translate russian kiara_club_manager_offer_63ba4d28:
 translate russian kiara_club_manager_offer_d9fbbe81:
     kiara.say "Я весь вечер на тебя смотрю. Никак не могу с собой справиться."
 
-# dlc_fafwm/bg/stripclub/stripclub.rpy:118
-translate russian kiara_club_manager_offer_2f4a5419:
-    kiara.say "Садись, сладкий. Нет, ближе."
-
 # dlc_fafwm/bg/stripclub/stripclub.rpy:119
 translate russian kiara_club_manager_offer_1c3e37fd:
-    kiara.say "Я весь вечер за тобой наблюдаю."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:122
-translate russian kiara_club_manager_offer_8fde5ce9:
-    kiara.say "Садись, сладкий."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:123
-translate russian kiara_club_manager_offer_1c3e37fd_1:
     kiara.say "Я весь вечер за тобой наблюдаю."
 
 # dlc_fafwm/bg/stripclub/stripclub.rpy:124
@@ -160,10 +148,6 @@ translate russian kiara_club_manager_offer_e7ac3981:
 translate russian kiara_club_manager_offer_3af8d9dd:
     kiara.say "Хотя, думаю, ты и сам знаешь, что прошёл её."
 
-# dlc_fafwm/bg/stripclub/stripclub.rpy:137
-translate russian kiara_club_manager_offer_4851d5ef:
-    kiara.say "Всё на свете — проверка, сладкий."
-
 # dlc_fafwm/bg/stripclub/stripclub.rpy:138
 translate russian kiara_club_manager_offer_2dfdb87f:
     kiara.say "Тебе стоит помнить об этом сегодня вечером."
@@ -187,10 +171,6 @@ translate russian kiara_club_manager_offer_786c731a:
 # dlc_fafwm/bg/stripclub/stripclub.rpy:149
 translate russian kiara_club_manager_offer_843c6fa4:
     kiara.say "А потом ты зашёл в моё кафе, и ради кого? Ради Бри."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:152
-translate russian kiara_club_manager_offer_f25cc8dc:
-    kiara.say "Здесь он встречается ещё реже."
 
 # dlc_fafwm/bg/stripclub/stripclub.rpy:153
 translate russian kiara_club_manager_offer_c976101d:
@@ -228,10 +208,6 @@ translate russian kiara_club_manager_offer_264a9598:
 translate russian kiara_club_manager_offer_6c4e84ae:
     kiara.say "Я хочу, чтобы ты стал частью моего бизнеса, [hero.name]."
 
-# dlc_fafwm/bg/stripclub/stripclub.rpy:164
-translate russian kiara_club_manager_offer_12750cfc:
-    kiara.say "И начнётся это здесь."
-
 # dlc_fafwm/bg/stripclub/stripclub.rpy:167
 translate russian kiara_club_manager_offer_5a62952c:
     kiara.say "Скажи лишь слово, и он твой."
@@ -255,10 +231,6 @@ translate russian kiara_club_manager_offer_5cb403f7:
 # dlc_fafwm/bg/stripclub/stripclub.rpy:178
 translate russian kiara_club_manager_offer_a97c7be4:
     "Бровь Киары чуть приподнимается. Следом за ней приподнимается и уголок губ."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:180
-translate russian kiara_club_manager_offer_f64b4d44:
-    kiara.say "Осторожнее, сладкий."
 
 # dlc_fafwm/bg/stripclub/stripclub.rpy:181
 translate russian kiara_club_manager_offer_57930dec:
@@ -295,10 +267,6 @@ translate russian kiara_club_manager_offer_ec33e13b:
 # dlc_fafwm/bg/stripclub/stripclub.rpy:194
 translate russian kiara_club_manager_offer_925f5cbe:
     kiara.say "Если бы я не была уверена, мы бы сейчас не разговаривали."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:195
-translate russian kiara_club_manager_offer_f19667a4:
-    kiara.say "Я не ставлю на кон свой бизнес, [hero.name]. Только свои вечера."
 
 # dlc_fafwm/bg/stripclub/stripclub.rpy:196
 translate russian kiara_club_manager_offer_1666f2af:
@@ -384,10 +352,6 @@ translate russian kiara_club_sale_offer_8e8e8bd8:
 translate russian kiara_club_sale_offer_85bb8550:
     "Потом она поднимает два пальца в сторону кабинки, точно так же, как в тот вечер, когда вручила мне ключи."
 
-# dlc_fafwm/bg/stripclub/stripclub.rpy:248
-translate russian kiara_club_sale_offer_1b20d07b:
-    kiara.say "Присядь, сладкий. Я хочу поговорить о бухгалтерии."
-
 # dlc_fafwm/bg/stripclub/stripclub.rpy:249
 translate russian kiara_club_sale_offer_6435d788:
     mike.say "Когда мне такое говорили, хороших новостей ещё ни разу не было."
@@ -416,18 +380,6 @@ translate russian kiara_club_sale_offer_09c30781:
 translate russian kiara_club_sale_offer_01463d49:
     kiara.say "Если уж кому-то и владеть частью моего бизнеса, [hero.name], пусть лучше это будет мужчина, который владеет мной."
 
-# dlc_fafwm/bg/stripclub/stripclub.rpy:263
-translate russian kiara_club_sale_offer_5b1a1b57:
-    kiara.say "Управляющий может от меня уйти, а партнёр вложил свои деньги туда, где я их вижу."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:266
-translate russian kiara_club_sale_offer_54d7ab32:
-    kiara.say "Подумай, что мы могли бы с ним построить, ты и я. Ночь принадлежала бы нам."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:269
-translate russian kiara_club_sale_offer_28f34b4a:
-    kiara.say "Исключительно деловое предложение, сладкий."
-
 # dlc_fafwm/bg/stripclub/stripclub.rpy:282
 translate russian kiara_club_sale_deal_df429af8:
     kiara.say "У тебя вид мужчины при деньгах, [hero.name]."
@@ -439,10 +391,6 @@ translate russian kiara_club_sale_deal_ffa25230:
 # dlc_fafwm/bg/stripclub/stripclub.rpy:296
 translate russian kiara_club_sale_terms_41f17a63:
     kiara.say "Половина этого клуба. Половина того, что он приносит, и половина того, во что он обходится. За $[club_price_text]."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:299
-translate russian kiara_club_sale_terms_9a42b93a:
-    kiara.say "Это не цена, [hero.name], это подарок, на котором просто написано число."
 
 # dlc_fafwm/bg/stripclub/stripclub.rpy:302
 translate russian kiara_club_sale_terms_0e408c3e:
@@ -459,10 +407,6 @@ translate russian kiara_club_sale_terms_115048a4:
 # dlc_fafwm/bg/stripclub/stripclub.rpy:311
 translate russian kiara_club_sale_terms_d0c5e50c:
     kiara.say "Это было... быстрее, чем я рассчитывала."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:312
-translate russian kiara_club_sale_terms_8c7f0ef0:
-    kiara.say "А я ведь приготовила целую речь, сладкий."
 
 # dlc_fafwm/bg/stripclub/stripclub.rpy:316
 translate russian kiara_club_sale_terms_46fc58b2:
@@ -516,10 +460,6 @@ translate russian kiara_club_sale_terms_86b0a0fe:
 translate russian kiara_club_sale_terms_dd47131a:
     kiara.say "Конечно."
 
-# dlc_fafwm/bg/stripclub/stripclub.rpy:340
-translate russian kiara_club_sale_terms_58e24787:
-    kiara.say "Предложение в силе. Спокойной ночи, сладкий."
-
 # dlc_fafwm/bg/stripclub/stripclub.rpy:342
 translate russian kiara_club_sale_terms_e1f75779:
     "Я дважды считаю в уме, но оба раза мне позорно не хватает."
@@ -543,10 +483,6 @@ translate russian kiara_club_sale_terms_5fc20fb8:
 # dlc_fafwm/bg/stripclub/stripclub.rpy:356
 translate russian kiara_club_sale_terms_2d705b05:
     kiara.say "Половина всего, что проходит через эту дверь, теперь твоя."
-
-# dlc_fafwm/bg/stripclub/stripclub.rpy:357
-translate russian kiara_club_sale_terms_d0633444:
-    kiara.say "Как и половина всех проблем. Эту половину ты заметишь первой."
 
 # dlc_fafwm/ch/aletta/reactions.rpy:4
 translate russian aletta_flash_ass_male_6c7d5fd7:
@@ -1315,10 +1251,6 @@ translate russian camila_flash_ass_male_c57ccbd1:
 # dlc_fafwm/ch/camila/reactions.rpy:22
 translate russian camila_flash_ass_male_841663bd:
     "Я готовлюсь увидеть милые маленькие трусики."
-
-# dlc_fafwm/ch/camila/reactions.rpy:23
-translate russian camila_flash_ass_male_d4509616:
-    "Но вижу только изгиб розовых ягодиц — и больше ничего."
 
 # dlc_fafwm/ch/camila/reactions.rpy:24
 translate russian camila_flash_ass_male_3f8382ca:
@@ -2194,7 +2126,7 @@ translate russian cherie_fuck_date_sleep_24186f74:
 
 # dlc_fafwm/ch/cherie/fuck.rpy:702
 translate russian cherie_fuck_date_sleep_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # dlc_fafwm/ch/cherie/fuck.rpy:1069
 translate russian cherie_fuck_date_cunnilingus_c1cc13c5:
@@ -2994,7 +2926,7 @@ translate russian claire_fuck_date_intro_male_700f54ac:
 
 # dlc_fafwm/ch/claire/fuck.rpy:674
 translate russian claire_fuck_date_sleep_4498d9e0:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # dlc_fafwm/ch/claire/fuck.rpy:675
 translate russian claire_fuck_date_sleep_7b9f6be3:
@@ -3010,7 +2942,7 @@ translate russian claire_fuck_date_sleep_32318b76:
 
 # dlc_fafwm/ch/claire/fuck.rpy:683
 translate russian claire_fuck_date_sleep_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # dlc_fafwm/ch/claire/fuck.rpy:716
 translate russian claire_fuck_date_blowjob_8fb73da4:
@@ -3448,10 +3380,6 @@ translate russian archibald_death_event_01_de3d2299:
 translate russian archibald_death_event_01_1ad386f7:
     "А я теперь смотрю новости только фоном, пока занимаюсь чем-то другим."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:84
-translate russian archibald_death_event_01_ae57c048:
-    "Так что до меня доходят только особые слова-триггеры, и лишь тогда я отрываюсь от дел и смотрю на экран."
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:92
 translate russian archibald_death_event_01_49424c0e:
     "News anchor" "...несчастный случай на аттракционе «Демоны и полубоги»."
@@ -3560,10 +3488,6 @@ translate russian archibald_death_event_01_36945feb:
 translate russian archibald_death_event_01_7131817b:
     sasha.say "Ну, рано или поздно это должно было случиться."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:131
-translate russian archibald_death_event_01_8062beb9:
-    sasha.say "Этот аттракцион — полная развалюха, понимаешь?"
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:132
 translate russian archibald_death_event_01_995e3c3e:
     sasha.say "Его надо было разобрать ещё много лет назад."
@@ -3607,10 +3531,6 @@ translate russian archibald_death_event_01_fff98ce9:
 # dlc_fafwm/ch/gen/archibald_death.rpy:151
 translate russian archibald_death_event_01_2326bb4a:
     bree.say "Пойдём, Саша..."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:152
-translate russian archibald_death_event_01_e00476b3:
-    bree.say "Пусть [mike.name] побудет наедине со своим горем."
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:158
 translate russian archibald_death_event_01_41ed28cb:
@@ -3735,10 +3655,6 @@ translate russian archibald_death_event_01_e6be1f2c:
 # dlc_fafwm/ch/gen/archibald_death.rpy:210
 translate russian archibald_death_event_01_7131817b_1:
     sasha.say "Ну, рано или поздно это должно было случиться."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:211
-translate russian archibald_death_event_01_8062beb9_1:
-    sasha.say "Этот аттракцион — полная развалюха, понимаешь?"
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:212
 translate russian archibald_death_event_01_995e3c3e_1:
@@ -3956,10 +3872,6 @@ translate russian archibald_death_event_02_6e2d83ef:
 translate russian archibald_death_event_02_b8c7c428:
     "Похоже, Джек не уловил неоднозначности в моих словах."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:303
-translate russian archibald_death_event_02_363d84d4:
-    "Потому что он тут же куда бодрее ударяется в воспоминания."
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:305
 translate russian archibald_death_event_02_3979eb25:
     jack.say "О да, чувак..."
@@ -4088,10 +4000,6 @@ translate russian archibald_death_event_02_773ac5ca:
 translate russian archibald_death_event_02_bd2b1638:
     mike.say "Вроде помню."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:361
-translate russian archibald_death_event_02_bfe721a7:
-    mike.say "Его ведь звали «Конрад» или как-то так?"
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:362
 translate russian archibald_death_event_02_ae941010:
     mike.say "Какой-то берсерк?"
@@ -4127,10 +4035,6 @@ translate russian archibald_death_event_02_b0b4e18a:
 # dlc_fafwm/ch/gen/archibald_death.rpy:381
 translate russian archibald_death_event_02_aba55ec4:
     jack.say "И ещё он размахивал им, когда кидал на попадание в бою."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:384
-translate russian archibald_death_event_02_46326f32:
-    mike.say "Ага, с ним Коналл выглядел вполне круто."
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:389
 translate russian archibald_death_event_02_dec492f2:
@@ -5416,10 +5320,6 @@ translate russian archibald_death_greet_cassidy_f77172dc:
 translate russian archibald_death_accept_cassidy_c856e0bf:
     cassidy.say "Звучит как-то мрачновато..."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:1006
-translate russian archibald_death_accept_cassidy_da4486b3:
-    cassidy.say "Но я пойду, раз ты этого хочешь."
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:1008
 translate russian archibald_death_accept_cassidy_f9da6e43:
     mike.say "Спасибо, Кэссиди..."
@@ -5479,10 +5379,6 @@ translate russian archibald_death_greet_cherie_e84b3e3a:
 # dlc_fafwm/ch/gen/archibald_death.rpy:1035
 translate russian archibald_death_greet_cherie_a6ba3e45:
     cherie.say "Мне так жаль это слышать."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:1036
-translate russian archibald_death_greet_cherie_e093efb8:
-    cherie.say "Могу ли я чем-нибудь вам помочь?"
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:1038
 translate russian archibald_death_greet_cherie_59423522:
@@ -6056,10 +5952,6 @@ translate russian archibald_death_refuse_kleio_9562dec8:
 translate russian archibald_death_refuse_kleio_5a3698a3:
     kleio.say "Попроси ты что угодно другое, я бы сделала."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:1305
-translate russian archibald_death_refuse_kleio_97b1c645:
-    kleio.say "Но похороны — это для меня перебор."
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:1307
 translate russian archibald_death_refuse_kleio_cf8a5061:
     mike.say "Уверена?"
@@ -6508,10 +6400,6 @@ translate russian archibald_death_greet_morgan_47bfd49d:
 translate russian archibald_death_accept_morgan_ff63a121:
     morgan.say "Ох..."
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:1513
-translate russian archibald_death_accept_morgan_45397f36:
-    morgan.say "Я ТАК рада твоему приглашению."
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:1514
 translate russian archibald_death_accept_morgan_bdc84b1d:
     morgan.say "Я боялась, что придётся идти одной!"
@@ -6903,10 +6791,6 @@ translate russian archibald_death_greet_sasha_2a568e7b:
 # dlc_fafwm/ch/gen/archibald_death.rpy:1676
 translate russian archibald_death_greet_sasha_4cc27ef2:
     mike.say "Ты бы не могла..."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:1681
-translate russian archibald_death_accept_sasha_d4f679fc:
-    "Саша немного удивлена, но потом кивает."
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:1683
 translate russian archibald_death_accept_sasha_113e33df:
@@ -8276,10 +8160,6 @@ translate russian archibald_death_event_04_04901b28:
 translate russian archibald_death_event_04_bc712c4f:
     lexi.say "Эй, Земля вызывает [hero.name]!"
 
-# dlc_fafwm/ch/gen/archibald_death.rpy:2248
-translate russian archibald_death_event_04_efe248be:
-    lexi.say "Ты сейчас где-то за миллион километров от меня."
-
 # dlc_fafwm/ch/gen/archibald_death.rpy:2249
 translate russian archibald_death_event_04_b48a0671:
     lexi.say "А на чёртовых похоронах ТВОЕГО друга торчу вообще-то я!"
@@ -8863,10 +8743,6 @@ translate russian archibald_death_event_04_f98142bc:
 # dlc_fafwm/ch/gen/archibald_death.rpy:2520
 translate russian archibald_death_event_04_1577119b:
     jack.say "Я сам собрал её из разных наборов и раскрасил, Арчи..."
-
-# dlc_fafwm/ch/gen/archibald_death.rpy:2521
-translate russian archibald_death_event_04_88cdf739:
-    jack.say "Чтобы ты мог играть за Коналла в загробном мире."
 
 # dlc_fafwm/ch/gen/archibald_death.rpy:2523
 translate russian archibald_death_event_04_e36d5a24:
@@ -9539,10 +9415,6 @@ translate russian boardroom_harem_event_01_30637722:
 # dlc_fafwm/ch/harems/boardroom/event.rpy:147
 translate russian boardroom_harem_event_01_44093966:
     "Словно разрешение войти было простой формальностью."
-
-# dlc_fafwm/ch/harems/boardroom/event.rpy:148
-translate russian boardroom_harem_event_01_8891017a:
-    "Скажи я «нет», она бы, наверное, всё равно ворвалась."
 
 # dlc_fafwm/ch/harems/boardroom/event.rpy:150
 translate russian boardroom_harem_event_01_9d129604:
@@ -10228,10 +10100,6 @@ translate russian boardroom_harem_event_01_d541a0bd:
 translate russian boardroom_harem_event_01_8d59e3e0:
     "Голова у меня всё ещё кружится, а Шери уже вылетает из комнаты."
 
-# dlc_fafwm/ch/harems/boardroom/event.rpy:411
-translate russian boardroom_harem_event_01_ef2f5eab:
-    "Но тут Алетта прижимает мою голову к своей обнажённой груди, чуть не задушив меня."
-
 # dlc_fafwm/ch/harems/boardroom/event.rpy:412
 translate russian boardroom_harem_event_01_8681affc_1:
     "И вдруг потерять одну из женщин, с которыми я встречаюсь, кажется не такой уж бедой."
@@ -10488,10 +10356,6 @@ translate russian boardroom_harem_event_02_429ad422:
 translate russian boardroom_harem_event_02_5d9720ef:
     aletta.say "Это тянется уже слишком долго, [hero.name]..."
 
-# dlc_fafwm/ch/harems/boardroom/event.rpy:533
-translate russian boardroom_harem_event_02_106f19af:
-    aletta.say "И этому пора положить конец. СЕЙЧАС ЖЕ!"
-
 # dlc_fafwm/ch/harems/boardroom/event.rpy:536
 translate russian boardroom_harem_event_02_6ab44c72:
     cherie.say "Мне не нравится соглашаться с женщиной, которая считает себя моей соперницей, мон ами..."
@@ -10639,10 +10503,6 @@ translate russian boardroom_harem_event_02_ba81da61_1:
 # dlc_fafwm/ch/harems/boardroom/event.rpy:600
 translate russian boardroom_harem_event_02_a13821d5:
     "Шери поднимает руку, обрывая меня на полуслове."
-
-# dlc_fafwm/ch/harems/boardroom/event.rpy:602
-translate russian boardroom_harem_event_02_49be4eef:
-    "Затем сгребает свою стопку контрактов и вылетает из кабинета."
 
 # dlc_fafwm/ch/harems/boardroom/event.rpy:604
 translate russian boardroom_harem_event_02_9a89db38:
@@ -11527,10 +11387,6 @@ translate russian boardroom_harem_gala_e0e28b0d:
 # dlc_fafwm/ch/harems/boardroom/event.rpy:1024
 translate russian boardroom_harem_gala_fb91a488:
     "Я почти чувствую, как с каждой минутой вечера растёт цена наших акций."
-
-# dlc_fafwm/ch/harems/boardroom/event.rpy:1025
-translate russian boardroom_harem_gala_7ca8d5e8:
-    "Как компания обходит конкурентов на рынке и взлетает на самую вершину."
 
 # dlc_fafwm/ch/harems/boardroom/event.rpy:1026
 translate russian boardroom_harem_gala_bf492a34:
@@ -12724,10 +12580,6 @@ translate russian boardroom_harem_threesome_bj_cherie_0e8aa4a2:
 translate russian boardroom_harem_threesome_bj_cherie_705b5075:
     "Чтобы Шери всё проглотила или чтобы я залил ей лицо."
 
-# dlc_fafwm/ch/harems/boardroom/event.rpy:1594
-translate russian boardroom_harem_threesome_bj_cherie_a98a4fa6:
-    "Но я хочу большего, чем просто её минет."
-
 # dlc_fafwm/ch/harems/boardroom/event.rpy:1595
 translate russian boardroom_harem_threesome_bj_cherie_383dcbe9:
     "Поэтому я собираю в кулак всю силу воли и отстраняюсь."
@@ -12908,10 +12760,6 @@ translate russian boardroom_harem_threesome_bj_aletta_0e8aa4a2:
 translate russian boardroom_harem_threesome_bj_aletta_bfe2ffc9:
     "Чтобы Алетта всё проглотила или чтобы я залил ей лицо."
 
-# dlc_fafwm/ch/harems/boardroom/event.rpy:1668
-translate russian boardroom_harem_threesome_bj_aletta_a98a4fa6:
-    "Но я хочу большего, чем просто её минет."
-
 # dlc_fafwm/ch/harems/boardroom/event.rpy:1669
 translate russian boardroom_harem_threesome_bj_aletta_383dcbe9:
     "Поэтому я собираю в кулак всю силу воли и отстраняюсь."
@@ -13083,10 +12931,6 @@ translate russian boardroom_harem_threesome_bj_double_0e8aa4a2:
 # dlc_fafwm/ch/harems/boardroom/event.rpy:1737
 translate russian boardroom_harem_threesome_bj_double_7b9407cf:
     "Дать Алетте всё проглотить или залить лицо Шери."
-
-# dlc_fafwm/ch/harems/boardroom/event.rpy:1738
-translate russian boardroom_harem_threesome_bj_double_61b25c08:
-    "Но мне хочется большего, чем просто минет."
 
 # dlc_fafwm/ch/harems/boardroom/event.rpy:1741
 translate russian boardroom_harem_threesome_bj_double_383dcbe9:
@@ -16056,10 +15900,6 @@ translate russian stripclub_harem_event_01_23c7c5b2:
 translate russian stripclub_harem_event_01_cf4b2c9a:
     "По мне, это прямо один из тех моментов в кино."
 
-# dlc_fafwm/ch/harems/stripclub/events.rpy:181
-translate russian stripclub_harem_event_01_d67a5a11:
-    "Когда двое наконец целуются, а музыка делает своё дело."
-
 # dlc_fafwm/ch/harems/stripclub/events.rpy:183
 translate russian stripclub_harem_event_01_0cc4586c:
     "Но вместо пышного оркестрового крещендо раздаётся звон разбитого стекла."
@@ -16924,10 +16764,6 @@ translate russian stripclub_harem_event_02_a0029513:
 translate russian stripclub_harem_event_02_9bd81ea4:
     mike.say "Привет, Сиори..."
 
-# dlc_fafwm/ch/harems/stripclub/events.rpy:539
-translate russian stripclub_harem_event_02_3db2fc7b:
-    mike.say "Тебе вовсе не обязательно об этом говорить, понимаешь?"
-
 # dlc_fafwm/ch/harems/stripclub/events.rpy:540
 translate russian stripclub_harem_event_02_7fd707e6:
     mike.say "Мы можем просто забыть об этом, хотя бы на сегодня."
@@ -17551,10 +17387,6 @@ translate russian stripclub_harem_event_03_9d7facee:
 # dlc_fafwm/ch/harems/stripclub/events.rpy:854
 translate russian stripclub_harem_event_03_0e867266:
     "Я улыбаюсь и подставляю ей локоть, и Сиори торопливо берёт меня под руку."
-
-# dlc_fafwm/ch/harems/stripclub/events.rpy:855
-translate russian stripclub_harem_event_03_3b4d3e92:
-    "Я веду её в VIP-зону, стараясь обратить всё в шутку."
 
 # dlc_fafwm/ch/harems/stripclub/events.rpy:856
 translate russian stripclub_harem_event_03_a46dbf1a:
@@ -18955,10 +18787,6 @@ translate russian stripclub_harem_sex_1b9acbab:
 # dlc_fafwm/ch/harems/stripclub/events.rpy:1419
 translate russian stripclub_harem_sex_221207f8:
     "Когда-нибудь мне придётся подать заявку на научный грант, чтобы изучить сиськи Сиори."
-
-# dlc_fafwm/ch/harems/stripclub/events.rpy:1420
-translate russian stripclub_harem_sex_eeec36ec:
-    "Потому что в такие моменты я готов поклясться, что они обладают гипнотической силой."
 
 # dlc_fafwm/ch/harems/stripclub/events.rpy:1421
 translate russian stripclub_harem_sex_fc633441:
@@ -22598,7 +22426,7 @@ translate russian kiara_fuck_date_intro_male_a058ef3c:
 
 # dlc_fafwm/ch/kiara/fuck.rpy:781
 translate russian kiara_fuck_date_sleep_4498d9e0:
-    mike.say "Нет...мне нужно встать очень рано утром."
+    mike.say "Нет... мне нужно встать очень рано утром."
 
 # dlc_fafwm/ch/kiara/fuck.rpy:782
 translate russian kiara_fuck_date_sleep_7b9f6be3:
@@ -22610,7 +22438,7 @@ translate russian kiara_fuck_date_sleep_24186f74:
 
 # dlc_fafwm/ch/kiara/fuck.rpy:792
 translate russian kiara_fuck_date_sleep_a19d79f5:
-    "Я стараюсь не звучать слишком отчаянно и нуждающимся, но не уверен, что у меня это получается."
+    "Я стараюсь, чтобы это не прозвучало слишком отчаянно и жалобно, но не уверен, что у меня получается."
 
 # dlc_fafwm/ch/kiara/fuck.rpy:822
 translate russian kiara_fuck_date_blowjob_4c05f4e0:
@@ -23400,10 +23228,6 @@ translate russian minami_flash_ass_male_ed6b5eff:
 translate russian minami_flash_ass_male_cfdc926f:
     "А она знай себе идёт дальше и не замечает, какой хаос оставляет за собой."
 
-# dlc_fafwm/ch/minami/reactions.rpy:8
-translate russian minami_flash_ass_male_4640fc74:
-    "Но вскоре я понимаю, что в случае Минами есть одно очень важное отличие."
-
 # dlc_fafwm/ch/minami/reactions.rpy:10
 translate russian minami_flash_ass_male_49c36f8e:
     "Потому что в следующий миг она наклоняется, и штаны сползают у неё с бёдер."
@@ -23471,10 +23295,6 @@ translate russian minami_flash_ass_male_651d97de:
 # dlc_fafwm/ch/minami/reactions.rpy:38
 translate russian minami_flash_ass_male_dc70f059:
     "Я только и могу, что согласно кивнуть."
-
-# dlc_fafwm/ch/minami/reactions.rpy:39
-translate russian minami_flash_ass_male_0cc120fd:
-    "Меня совершенно загипнотизировала виляющая попка Минами."
 
 # dlc_fafwm/ch/minami/reactions.rpy:40
 translate russian minami_flash_ass_male_1a3f4f16:

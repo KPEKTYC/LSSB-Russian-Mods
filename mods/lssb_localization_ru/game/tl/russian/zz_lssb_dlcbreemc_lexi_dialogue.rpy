@@ -108,10 +108,6 @@ translate russian lexi_kiss_female_f057e312:
 translate russian lexi_kiss_female_871b4dcf:
     "Потом я решила немного осмелеть: притянула её ближе, и мои губы, целуя, медленно поднялись от её шеи к нежным щекам."
 
-# dlc_breemc/ch/lexi/base.rpy:63
-translate russian lexi_kiss_female_dee49810:
-    "Я поворачиваю её лицо к себе и вижу, как эта красивая девушка улыбается мне. Что-то подсказывает мне: она уже знает, что будет дальше, и совсем не против."
-
 # dlc_breemc/ch/lexi/base.rpy:64
 translate russian lexi_kiss_female_f435e29c:
     "Не говоря ни слова, я тянусь поцеловать эти губы, её мягкие, нежные, прекрасные губы."
@@ -3184,10 +3180,6 @@ translate russian lexi_female_event_02_7efd809a:
 translate russian lexi_female_event_02_03afe411:
     lexi.say "Так что вот так. И скажу ещё раз: мне очень жаль, что так вышло, надеюсь, ты меня простишь..."
 
-# dlc_breemc/ch/lexi/events.rpy:685
-translate russian lexi_female_event_02_226710fd:
-    "Если немного подумать, Лекси и правда искренне извиняется, а если учесть, что Дэнни, скорее всего, заставлял её быть приманкой в своих делишках, то теперь всё сходится."
-
 # dlc_breemc/ch/lexi/events.rpy:686
 translate russian lexi_female_event_02_5a00a9e8:
     "Мне кажется, ей нужно побольше хороших людей рядом. К тому же, если уж совсем честно, она ПРАВДА милая... Просто мы, по-моему, начали не с той ноги."
@@ -3231,10 +3223,6 @@ translate russian lexi_female_event_02_1249ad48:
 # dlc_breemc/ch/lexi/events.rpy:702
 translate russian lexi_female_event_02_c4222f04:
     bree.say "Э-эй, полегче! На нас люди смотрят."
-
-# dlc_breemc/ch/lexi/events.rpy:704
-translate russian lexi_female_event_02_267c6a91:
-    "Она отпускает меня и улыбается так, будто только что выиграла что-то бесценное."
 
 # dlc_breemc/ch/lexi/events.rpy:706
 translate russian lexi_female_event_02_ff752ec2:
@@ -4019,10 +4007,6 @@ translate russian lexi_female_event_04_1d3131a8:
 # dlc_breemc/ch/lexi/events.rpy:1163
 translate russian lexi_female_event_04_c2cec80a:
     "Я понимаю её сомнения. Это лишь показывает, что Лекси очень не хочет испортить... то, что между нами происходит."
-
-# dlc_breemc/ch/lexi/events.rpy:1164
-translate russian lexi_female_event_04_a7a893d3:
-    "Но я совру, если скажу, что не хочу её. Я хочу её ещё больше... и это один из тех перекрёстков, где мне дают выбор, как в RPG. И если я чему и научилась, так это тому, что кто не рискует, тот не пьёт шампанского, даже если можно и проиграть."
 
 # dlc_breemc/ch/lexi/events.rpy:1165
 translate russian lexi_female_event_04_6447299c:
@@ -14212,10 +14196,6 @@ translate russian lexi_female_ending_fb3d3ba8:
 translate russian lexi_female_ending_16eee2a4:
     "Но лучшее, что мы смогли придумать, — надрать ему задницу!"
 
-# dlc_breemc/ch/lexi/events.rpy:5189
-translate russian lexi_female_ending_4e8c109a:
-    "Так что я испытываю огромное облегчение, когда священник снова начинает говорить."
-
 # dlc_breemc/ch/lexi/events.rpy:5190
 translate russian lexi_female_ending_0f6d6f6a:
     "Priest" "Очень хорошо..."
@@ -15003,10 +14983,6 @@ translate russian lexi_female_ending_1a85ea3d:
 # dlc_breemc/ch/lexi/events.rpy:5409
 translate russian lexi_female_ending_90c03476:
     lexi.say "Но потом он заявился, и дошло до драки."
-
-# dlc_breemc/ch/lexi/events.rpy:5410
-translate russian lexi_female_ending_10ae1992:
-    lexi.say "После этого нам с [hero.name] просто пришлось смириться с тем, что главный здесь он."
 
 # dlc_breemc/ch/lexi/events.rpy:5411
 translate russian lexi_female_ending_b8c6a81d:
@@ -17220,10 +17196,6 @@ translate russian bree_licking_lexi_04ac2fe8:
 translate russian bree_licking_lexi_d70e27d6:
     "Где бы ни касался мой язык, я ощущаю и её вкус, и меня бросает в дрожь."
 
-# dlc_breemc/ch/lexi/fuck.rpy:812
-translate russian bree_licking_lexi_fd8dfc74:
-    "Странное сочетание кислинки и неодолимого наслаждения, как когда лизнёшь батарейку и тебя щёлкнет током."
-
 # dlc_breemc/ch/lexi/fuck.rpy:813
 translate russian bree_licking_lexi_a3f29f4a:
     "Сверху до меня доносятся вздохи и стоны Лекси, когда я захожу дальше и проникаю глубже."
@@ -18259,10 +18231,6 @@ translate russian lexi_pet_intro_female_fef3d641:
 # dlc_breemc/ch/lexi/reactions.rpy:165
 translate russian lexi_pet_happy_female_97f671a0:
     lexi.say "Чего это ты гладишь меня по голове, [hero.name]?"
-
-# dlc_breemc/ch/lexi/reactions.rpy:166
-translate russian lexi_pet_happy_female_c9af84d2:
-    lexi.say "Есть куча мест, где было бы куда веселее."
 
 # dlc_breemc/ch/lexi/reactions.rpy:167
 translate russian lexi_pet_happy_female_439e8712:

@@ -1688,14 +1688,6 @@ translate russian amy_date_buy_a_round_9000a996:
 translate russian amy_date_buy_a_round_6a456d0a:
     amy.say "Сейчас вернусь."
 
-# dlc_fafow/ch/amy/date.rpy:68
-translate russian amy_dance_with_342455da:
-    mike.say "Давай, Эми, потанцуем!"
-
-# dlc_fafow/ch/amy/date.rpy:69
-translate russian amy_dance_with_788fd5bc:
-    amy.say "О да, я уж думала, ты никогда не предложишь!"
-
 # dlc_fafow/ch/amy/date.rpy:70
 translate russian amy_dance_with_f5fd3239:
     "Эми выскакивает на танцпол раньше меня, и дальше её уже не остановить!"
@@ -4556,10 +4548,6 @@ translate russian amy_date_park_male_471ae59a:
 translate russian amy_date_park_male_a008d46f:
     "Вообще, за всё время, что мы здесь, мы вряд ли видели хотя бы дюжину человек."
 
-# dlc_fafow/ch/amy/date.rpy:1229
-translate russian amy_date_park_male_6cddb157:
-    "И когда мы садимся на скамейку, я чувствую, что должен сказать об этом Эми."
-
 # dlc_fafow/ch/amy/date.rpy:1237
 translate russian amy_date_amusement_park_male_1947113d:
     "Мне всегда не терпится поскорее пройти через ворота парка аттракционов."
@@ -5200,14 +5188,6 @@ translate russian amy_hottub_c3347927:
 translate russian amy_hottub_89e22e9e:
     "Подводная подсветка окрашивает её в лунный цвет, и Эми замечает, что я на неё засмотрелся."
 
-# dlc_fafow/ch/amy/date.rpy:1447
-translate russian amy_hottub_4dcc855e:
-    amy.say "Ну давай. Пошути про вампира."
-
-# dlc_fafow/ch/amy/date.rpy:1448
-translate russian amy_hottub_b32fa193:
-    amy.say "Рано или поздно про вампира шутят все, [hero.name]."
-
 # dlc_fafow/ch/amy/date.rpy:1449
 translate russian amy_hottub_2b088be5:
     "Я говорю, что собирался сказать кое-что куда приятнее."
@@ -5215,10 +5195,6 @@ translate russian amy_hottub_2b088be5:
 # dlc_fafow/ch/amy/date.rpy:1450
 translate russian amy_hottub_ae472f55:
     "Она ждёт. А когда оказывается, что я не шучу, никакая подводка не скрывает её румянца."
-
-# dlc_fafow/ch/amy/date.rpy:1451
-translate russian amy_hottub_abfa8405:
-    amy.say "Ладно. Это было... да. Это было сильно."
 
 # dlc_fafow/ch/amy/date.rpy:1452
 translate russian amy_hottub_dc6459e4:
@@ -5236,25 +5212,9 @@ translate russian amy_hottub_01d4bf8c:
 translate russian amy_hottub_b2bef5c6:
     "Эми опускается в воду с опаской, будто шагает под прямые солнечные лучи."
 
-# dlc_fafow/ch/amy/date.rpy:1457
-translate russian amy_hottub_4ad99ffe:
-    amy.say "Это, знаешь ли, совсем не в моём стиле."
-
-# dlc_fafow/ch/amy/date.rpy:1458
-translate russian amy_hottub_6bbfa905:
-    amy.say "Готам не положено кайфовать в тёплой бурлящей водичке, [hero.name]."
-
 # dlc_fafow/ch/amy/date.rpy:1459
 translate russian amy_hottub_2952247b:
     "Она держится секунд сорок, а потом её плечи окончательно расслабляются."
-
-# dlc_fafow/ch/amy/date.rpy:1460
-translate russian amy_hottub_dfdce6d6:
-    amy.say "...о нет."
-
-# dlc_fafow/ch/amy/date.rpy:1461
-translate russian amy_hottub_f5ba09e0:
-    amy.say "О нет, мне нравится. Это катастрофа для всей моей личности."
 
 # dlc_fafow/ch/amy/date.rpy:1462
 translate russian amy_hottub_5ea636e8:
@@ -8591,10 +8551,6 @@ translate russian amy_event_08_f7a3efe8:
 # dlc_fafow/ch/amy/events.rpy:1700
 translate russian amy_event_08_149d33c9:
     mike.say "И уж лучше я рискну, что ты всё испортишь."
-
-# dlc_fafow/ch/amy/events.rpy:1701
-translate russian amy_event_08_ddc1b8ec:
-    mike.say "Чем так никогда и не узнаю, получилось бы у нас или нет."
 
 # dlc_fafow/ch/amy/events.rpy:1703
 translate russian amy_event_08_7b98ad6b:
@@ -12672,10 +12628,6 @@ translate russian amy_male_ending_80acd72b:
 translate russian amy_male_ending_7c245550:
     amy.say "Так, это тот момент, когда я должна рассказать свою версию истории, да?"
 
-# dlc_fafow/ch/amy/events.rpy:3269
-translate russian amy_male_ending_b45f97ef:
-    amy.say "[hero.name] рассказывает обо всех весёлых и пикантных моментах по ходу дела."
-
 # dlc_fafow/ch/amy/events.rpy:3270
 translate russian amy_male_ending_fee136bb:
     amy.say "А я появляюсь в конце и говорю, как было здорово прокатиться с ним за компанию?"
@@ -15452,10 +15404,6 @@ translate russian amy_birthday_sex_male_3580c917:
 translate russian amy_birthday_sex_male_7ca6605b:
     amy.say "Так используй меня. Я твоя, делай со мной что хочешь."
 
-# dlc_fafow/ch/amy/events.rpy:4243
-translate russian amy_birthday_sex_male_4e6a3225:
-    amy.say "Быстрее. Пожалуйста."
-
 # dlc_fafow/ch/amy/events.rpy:4244
 translate russian amy_birthday_sex_male_ff342f99:
     amy.say "Я же сказала: МОЙ день рождения, МОЙ темп, а мой темп — на полную!"
@@ -16780,10 +16728,6 @@ translate russian amy_hottub_sex_male_5af42ed5:
 translate russian amy_hottub_sex_male_8a121bf7:
     "Громко. И примерно так же убедительно, как пластиковые летучие мыши, которых она каждый октябрь развешивает в магазине."
 
-# dlc_fafow/ch/amy/fuck.rpy:273
-translate russian amy_hottub_sex_male_a8e452ff:
-    amy.say "...Ладно, нет. Притворяться отстойно, и у меня это паршиво выходит. Притормози, я покажу тебе, где."
-
 # dlc_fafow/ch/amy/fuck.rpy:274
 translate russian amy_hottub_sex_male_05368d15:
     "Она берёт мою руку под водой и направляет её точно туда, куда ей нужно, словно показывает покупателю нужный кабель."
@@ -17680,10 +17624,6 @@ translate russian amy_fuck_date_standing_6bcdbeec:
 translate russian amy_fuck_date_standing_99155415:
     amy.say "Я твоя, ставь меня куда хочешь. К стене, на пол — без разницы."
 
-# dlc_fafow/ch/amy/fuck.rpy:818
-translate russian amy_fuck_date_standing_0f88fb0a:
-    amy.say "Сегодня решаешь ты. Я здесь именно для этого."
-
 # dlc_fafow/ch/amy/fuck.rpy:819
 translate russian amy_fuck_date_standing_787d1277:
     "В этом нет никакой игры. Каждое её слово всерьёз, и меня это немного обезоруживает."
@@ -17836,10 +17776,6 @@ translate russian amy_fuck_date_standing_ec37c077:
 translate russian amy_fuck_date_standing_4c51665e:
     "Тогда я перестаю сдерживаться, и звук, который она издаёт, стоит всей сдержанности, что я только что выбросил в окно."
 
-# dlc_fafow/ch/amy/fuck.rpy:897
-translate russian amy_fuck_date_standing_b7186e1e:
-    amy.say "Быстрее. Сбавлять нам уже давно поздно."
-
 # dlc_fafow/ch/amy/fuck.rpy:898
 translate russian amy_fuck_date_standing_473bd3e2:
     "Как будто я смог бы. Она гонит меня за собой к самой грани и прекрасно знает, что делает."
@@ -17871,10 +17807,6 @@ translate russian amy_fuck_date_standing_7b17ff64:
 # dlc_fafow/ch/amy/fuck.rpy:923
 translate russian amy_fuck_date_standing_77039a61:
     "Она всё ещё разыгрывает фантазию про магазин слово в слово, и голос у неё на каждой реплике подскакивает на октаву, будто она читает ценник с полки."
-
-# dlc_fafow/ch/amy/fuck.rpy:924
-translate russian amy_fuck_date_standing_33d09632:
-    amy.say "Уф. Прости. Это я придуриваюсь. Продолжай, только... медленнее и чуть левее."
 
 # dlc_fafow/ch/amy/fuck.rpy:927
 translate russian amy_fuck_date_standing_c0e9cf74:
@@ -18040,10 +17972,6 @@ translate russian amy_fuck_date_standing_9b47470d:
 translate russian amy_fuck_date_standing_595b76c0:
     "Звучит она так, будто подпевает песне, которой не знает."
 
-# dlc_fafow/ch/amy/fuck.rpy:1037
-translate russian amy_fuck_date_standing_5e574c2b:
-    amy.say "Знаешь что? Мы до этого дойдём. В следующий раз я принесу игрушку, а ты выложишься по полной."
-
 # dlc_fafow/ch/amy/fuck.rpy:1045
 translate russian amy_fuck_date_standing_b8a7d26c:
     "Я вхожу до самого основания и кончаю, а Эми заводит руку назад и великодушно сжимает моё бедро."
@@ -18067,10 +17995,6 @@ translate russian amy_fuck_date_standing_81d5677f:
 # dlc_fafow/ch/amy/fuck.rpy:1063
 translate russian amy_fuck_date_standing_82d43d33:
     "Раскрасневшаяся и запыхавшаяся, она отлепляется от стены и поворачивается ко мне, уже болтая, хотя ноги ещё толком её не держат."
-
-# dlc_fafow/ch/amy/fuck.rpy:1066
-translate russian amy_fuck_date_standing_7821a5ea:
-    amy.say "Ладно. Пока не первое место в списке. Но в список попало."
 
 # dlc_fafow/ch/amy/fuck.rpy:1068
 translate russian amy_fuck_date_standing_99f6a150:
@@ -18259,10 +18183,6 @@ translate russian amy_fuck_date_blowjob_b3cdd744:
 # dlc_fafow/ch/amy/fuck.rpy:1154
 translate russian amy_fuck_date_blowjob_78201696:
     amy.say "Просто скажи, как ты хочешь, [hero.name]."
-
-# dlc_fafow/ch/amy/fuck.rpy:1155
-translate russian amy_fuck_date_blowjob_2ba66fb3:
-    amy.say "Сегодня получишь всё, что захочешь, Запасной. Спорить не буду."
 
 # dlc_fafow/ch/amy/fuck.rpy:1157
 translate russian amy_fuck_date_blowjob_1346d483:
@@ -19764,10 +19684,6 @@ translate russian amy_fuck_date_cunnilingus_bf02abe2:
 translate russian amy_fuck_date_cunnilingus_c1c1c49c:
     "Прежде чем спуститься ниже, я нежно целую её чуть ниже пупка, и она затихает."
 
-# dlc_fafow/ch/amy/fuck.rpy:1695
-translate russian amy_fuck_date_cunnilingus_70c98316:
-    amy.say "...ладно. Это было почти мило. Сделаю вид, что не заметила."
-
 # dlc_fafow/ch/amy/fuck.rpy:1696
 translate russian amy_fuck_date_cunnilingus_d519348d:
     "Но её рука находит мои волосы и остаётся там, ласковая, выдавая её с головой."
@@ -20644,10 +20560,6 @@ translate russian amy_fuck_date_missionary_f0473844:
 translate russian amy_fuck_date_missionary_87e6506e:
     "Только кончив, я понимаю, что сейчас произошло."
 
-# dlc_fafow/ch/amy/fuck.rpy:2090
-translate russian amy_fuck_date_missionary_db73c7d2:
-    "Я скатываюсь с неё, радуясь импланту, о котором она не знает."
-
 # dlc_fafow/ch/amy/fuck.rpy:2092
 translate russian amy_fuck_date_missionary_2363e8d2:
     "Я скатываюсь с неё, уже боясь последствий."
@@ -20891,14 +20803,6 @@ translate russian amy_fuck_date_missionary_afeefb25:
 # dlc_fafow/ch/amy/fuck.rpy:2177
 translate russian amy_fuck_date_missionary_d60d65a4:
     "Вот только трюк с языком выглядит отрепетированным, и потом она украдкой поглядывает на меня — как оно, сработало?"
-
-# dlc_fafow/ch/amy/fuck.rpy:2178
-translate russian amy_fuck_date_missionary_bfd89cf8:
-    amy.say "Ладно, признаюсь. Это я так из вежливости. Вежливость у меня хреново выходит."
-
-# dlc_fafow/ch/amy/fuck.rpy:2179
-translate russian amy_fuck_date_missionary_64d4b9cb:
-    amy.say "Всё нормально, [hero.name]. Серьёзно. Без драмы. Просто не останавливайся."
 
 # dlc_fafow/ch/amy/fuck.rpy:2180
 translate russian amy_fuck_date_missionary_5f0dc7de:
@@ -21179,14 +21083,6 @@ translate russian amy_fuck_date_doggy_001880c6:
 # dlc_fafow/ch/amy/fuck.rpy:2395
 translate russian amy_fuck_date_doggy_c1b01696:
     "Её бёдра очень старательно виляют, но это скорее хореография, чем оргазм."
-
-# dlc_fafow/ch/amy/fuck.rpy:2396
-translate russian amy_fuck_date_doggy_1704dce0:
-    amy.say "...Это было выступление на шесть из десяти, да? Моё, в смысле. Не твоё."
-
-# dlc_fafow/ch/amy/fuck.rpy:2397
-translate russian amy_fuck_date_doggy_94ebaca0:
-    amy.say "Не то чтобы твоё было... ладно, я затыкаюсь. Продолжай."
 
 # dlc_fafow/ch/amy/fuck.rpy:2408
 translate russian amy_fuck_date_doggy_8261d981:
@@ -22195,10 +22091,6 @@ translate russian amy_fuck_date_cowgirl_1727c9c5:
 # dlc_fafow/ch/amy/fuck.rpy:3261
 translate russian amy_fuck_date_cowgirl_c0db52b1:
     "«Неплохо» Эми говорит про бутерброд."
-
-# dlc_fafow/ch/amy/fuck.rpy:3262
-translate russian amy_fuck_date_cowgirl_115860a8:
-    amy.say "Спалилась. Знаю. Дай руку и хватит так переживать, это секс, а не экзамен."
 
 # dlc_fafow/ch/amy/fuck.rpy:3267
 translate russian amy_fuck_date_cowgirl_26fc3431:
@@ -24560,10 +24452,6 @@ translate russian amy_fuck_park_992401dc:
 translate russian amy_fuck_park_af78b109:
     "Вот в чём штука, когда ловишь Эми на блефе. Она с самого начала не блефовала."
 
-# dlc_fafow/ch/amy/fuck.rpy:4685
-translate russian amy_fuck_park_2c9b6ca4:
-    "А я-то думал, что она захочет сделать всё быстро и тихо."
-
 # dlc_fafow/ch/amy/fuck.rpy:4686
 translate russian amy_fuck_park_10020bff:
     "Пользуясь моим замешательством, Эми переходит к делу."
@@ -25096,10 +24984,6 @@ translate russian amy_fuck_park_c37237b2:
 translate russian amy_fuck_park_ca4235d5:
     amy.say "Ладно, это было безрассудно даже для меня. Сердце до сих пор колотится."
 
-# dlc_fafow/ch/amy/fuck.rpy:4890
-translate russian amy_fuck_park_55b3378b:
-    amy.say "Не надумывай себе ничего только потому, что с тобой мне нравится безрассудство. Это останется между нами, [hero.name]."
-
 # dlc_fafow/ch/amy/fuck.rpy:4892
 translate russian amy_fuck_park_9acaf303:
     amy.say "Пошли. Проводи меня домой, пока я не решила испытать удачу второй раз за ночь."
@@ -25547,10 +25431,6 @@ translate russian amy_give_male_9da1e167:
 # dlc_fafow/ch/amy/gift.rpy:238
 translate russian amy_give_male_408ddde9:
     amy.say "Классные же, скажи?"
-
-# dlc_fafow/ch/amy/gift.rpy:245
-translate russian amy_give_male_403e6d3a:
-    amy.say "Без свечей, без песен. Просто торт."
 
 # dlc_fafow/ch/amy/gift.rpy:252
 translate russian amy_give_valentine_male_89336995:
@@ -26936,10 +26816,6 @@ translate russian amy_flash_ass_male_86a43c39:
 translate russian amy_flash_ass_male_b4643242:
     "Она оглядывается через плечо и медленно покачивает бёдрами."
 
-# dlc_fafow/ch/amy/reactions.rpy:537
-translate russian amy_flash_ass_male_0c629b0d:
-    amy.say "Смотри сколько влезет, [hero.name]. Снимать не буду."
-
 # dlc_fafow/ch/amy/reactions.rpy:543
 translate russian amy_flash_ass_male_b74126a7:
     "Эми наклоняется и при этом подтягивает пояс."
@@ -27024,17 +26900,9 @@ translate russian amy_stink_male_ef57d2b8:
 translate russian amy_stink_male_699c09a1:
     amy.say "Серьёзно, это ТАК мерзко. Иди в душ, потом поговорим."
 
-# dlc_fafow/ch/amy/reactions.rpy:595
-translate russian amy_act_refuse_male_c4acbf6c:
-    amy.say "Стоп. Не так."
-
 # dlc_fafow/ch/amy/reactions.rpy:596
 translate russian amy_act_refuse_male_ed3bd22a:
     amy.say "Не пойми неправильно, [hero.name]... я к этому пока не готова, ладно?"
-
-# dlc_fafow/ch/amy/reactions.rpy:597
-translate russian amy_act_refuse_male_e0a19115:
-    amy.say "Притормози, мистер. Когда — решаю я, помнишь?"
 
 # dlc_fafow/ch/amy/reactions.rpy:603
 translate russian amy_act_refuse_hard_male_5c62f2d7:
@@ -27044,17 +26912,9 @@ translate russian amy_act_refuse_hard_male_5c62f2d7:
 translate russian amy_act_refuse_hard_male_66352362:
     "Эми отстраняется от меня и начинает одеваться."
 
-# dlc_fafow/ch/amy/reactions.rpy:605
-translate russian amy_act_refuse_hard_male_9f32b358:
-    amy.say "Не-а. Не надо."
-
 # dlc_fafow/ch/amy/reactions.rpy:606
 translate russian amy_act_refuse_hard_male_8608cbbe:
     amy.say "На сегодня всё."
-
-# dlc_fafow/ch/amy/reactions.rpy:610
-translate russian amy_movie_disliked_reaction_male_f352b38f:
-    amy.say "Этот фильм был объективно ужасен."
 
 # dlc_fafow/ch/amy/reactions.rpy:611
 translate russian amy_movie_disliked_reaction_male_14f6739a:
@@ -27071,10 +26931,6 @@ translate russian amy_movie_indifferent_reaction_male_b34ab4da:
 # dlc_fafow/ch/amy/reactions.rpy:620
 translate russian amy_movie_liked_reaction_male_75300e2d:
     amy.say "Это было потрясающе, [hero.name]!"
-
-# dlc_fafow/ch/amy/reactions.rpy:622
-translate russian amy_movie_liked_reaction_male_88c530ea:
-    amy.say "Мы его обязательно пересмотрим. Это угроза, [hero.name]."
 
 # dlc_fafow/ch/amy/talk.rpy:3
 translate russian amy_talk_love_male_eb727946:

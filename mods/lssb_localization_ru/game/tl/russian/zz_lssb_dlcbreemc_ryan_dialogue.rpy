@@ -668,10 +668,6 @@ translate russian ryan_ask_date_alone_female_eaf4159a:
 translate russian ryan_ask_date_alone_female_46564993:
     ryan.say "Конечно, хочу."
 
-# dlc_breemc/ch/ryan/base.rpy:344
-translate russian ryan_ask_date_alone_female_cbec82b8:
-    ryan.say "Я бы не стал так говорить, если бы так не думал!"
-
 # dlc_breemc/ch/ryan/base.rpy:345
 translate russian ryan_ask_date_alone_female_d11b13e8:
     "Я не могу сдержать улыбку."
@@ -1155,10 +1151,6 @@ translate russian ryan_propose_female_00148d9e:
 # dlc_breemc/ch/ryan/base.rpy:517
 translate russian ryan_propose_female_d01f5296:
     ryan.say "Знаешь что, [hero.name], я как раз собирался спросить тебя о том же."
-
-# dlc_breemc/ch/ryan/base.rpy:518
-translate russian ryan_propose_female_9d74b254:
-    ryan.say "Так что ты, можно сказать, ответила на мой вопрос своим!"
 
 # dlc_breemc/ch/ryan/base.rpy:520
 translate russian ryan_propose_female_ee68e06f:
@@ -2500,10 +2492,6 @@ translate russian ryan_love_3_female_608e6825:
 translate russian ryan_love_3_female_5db5af4a:
     bree.say "Думаешь, ты меня раскусил, Райан? Как мило. Я всегда на три коварных шага впереди тебя."
 
-# dlc_breemc/ch/ryan/chat.rpy:745
-translate russian ryan_love_4_female_bd691af8:
-    ryan.say "Я знаю, мы знакомы недолго, [hero.name], но ты уже самый важный человек в моей жизни!"
-
 # dlc_breemc/ch/ryan/chat.rpy:747
 translate russian ryan_love_4_female_1259bea9:
     ryan.say "Я ещё никогда так быстро не понимал, что должен заполучить девушку, [hero.name]. Ты должна быть моей!"
@@ -3372,10 +3360,6 @@ translate russian ryan_halloween_invitation_female_c50c9612:
 translate russian ryan_halloween_invitation_female_cbb3740c:
     "Мне так хочется услышать от Райана «да», что я как бы пропускаю мимо ушей всю его снисходительность."
 
-# dlc_breemc/ch/ryan/date.rpy:113
-translate russian ryan_halloween_invitation_female_25f30e7c:
-    "И вместо этого думаю о том, что он и правда согласился прийти."
-
 # dlc_breemc/ch/ryan/date.rpy:114
 translate russian ryan_halloween_invitation_female_7c6860c5:
     bree.say "О, это отличная новость, Райан..."
@@ -4067,10 +4051,6 @@ translate russian ryan_halloween_dance_female_e2d1409f:
 # dlc_breemc/ch/ryan/date.rpy:356
 translate russian ryan_halloween_dance_female_439aed49:
     "Но тут я вижу, что Саша сама уже направляется туда."
-
-# dlc_breemc/ch/ryan/date.rpy:357
-translate russian ryan_halloween_dance_female_7b21bfba:
-    "И это, похоже, резко меняет настрой Райана."
 
 # dlc_breemc/ch/ryan/date.rpy:359
 translate russian ryan_halloween_dance_female_d198d2f3:
@@ -6784,10 +6764,6 @@ translate russian ryan_female_event_03_1217b7b1:
 translate russian ryan_female_event_03_7e766910:
     bree.say "Вы же все трое друзья, разве нет?"
 
-# dlc_breemc/ch/ryan/events.rpy:1012
-translate russian ryan_female_event_03_3aaec302:
-    bree.say "Какая разница, на чьей стороне мы сядем?"
-
 # dlc_breemc/ch/ryan/events.rpy:1014
 translate russian ryan_female_event_03_26df7654:
     "Не успеваю я договорить, как [mike.name] бросает на меня взгляд через плечо."
@@ -6991,10 +6967,6 @@ translate russian ryan_female_event_03_5dffe707:
 # dlc_breemc/ch/ryan/events.rpy:1093
 translate russian ryan_female_event_03_d2449264:
     mike.say "Но ничего не обещаю."
-
-# dlc_breemc/ch/ryan/events.rpy:1095
-translate russian ryan_female_event_03_4407c8f3:
-    "Он переводит взгляд туда, где у алтаря уже стоит Райан и непринуждённо болтает со священником."
 
 # dlc_breemc/ch/ryan/events.rpy:1097
 translate russian ryan_female_event_03_db2d1018:
@@ -8436,10 +8408,6 @@ translate russian ryan_female_event_05_146ef3e5:
 translate russian ryan_female_event_05_35a30753:
     samantha.say "Уф... Иногда ты ТАК бесишь."
 
-# dlc_breemc/ch/ryan/events.rpy:1702
-translate russian ryan_female_event_05_e92f267b:
-    samantha.say "Я уже начинаю думать, что [mike.name] был прав насчёт тебя."
-
 # dlc_breemc/ch/ryan/events.rpy:1704
 translate russian ryan_female_event_05_b5031ade:
     "Едва звучит имя «[mike.name]», как я невольно поднимаю брови."
@@ -9180,10 +9148,6 @@ translate russian ryan_gift_collar_female_e1eaf917:
 translate russian ryan_gift_collar_female_5539fe53:
     ryan.say "Как ты догадалась?"
 
-# dlc_breemc/ch/ryan/gift.rpy:125
-translate russian ryan_gift_collar_female_99491cd5:
-    "Мне остаётся только пожать плечами и покачать головой с самым беззаботным видом."
-
 # dlc_breemc/ch/ryan/gift.rpy:127
 translate russian ryan_gift_collar_female_10f72c8c:
     bree.say "Я просто послушала своё сердце..."
@@ -9524,10 +9488,6 @@ translate russian ryan_gift_swimsuit_female_3c94ad4f:
 translate russian ryan_gift_swimsuit_female_195995b6:
     ryan.say "И смелые..."
 
-# dlc_breemc/ch/ryan/gift.rpy:393
-translate russian ryan_gift_swimsuit_female_8b8344db:
-    ryan.say "Сам я бы ни за что не решился такие купить!"
-
 # dlc_breemc/ch/ryan/gift.rpy:395
 translate russian ryan_gift_swimsuit_female_53cc2992:
     ryan.say "Они довольно дерзкие, [hero.name]!"
@@ -9579,10 +9539,6 @@ translate russian ryan_gift_swimsuit_female_1bc6cc5a:
 # dlc_breemc/ch/ryan/gift.rpy:411
 translate russian ryan_gift_swimsuit_female_c7e736d9:
     ryan.say "В жизни не видел ничего настолько тесного."
-
-# dlc_breemc/ch/ryan/gift.rpy:412
-translate russian ryan_gift_swimsuit_female_a0e9e24c:
-    ryan.say "В них так тесно, что все сразу поймут, обрезан я или нет!"
 
 # dlc_breemc/ch/ryan/gift.rpy:414
 translate russian ryan_gift_swimsuit_female_dab6a430:
@@ -10036,10 +9992,6 @@ translate russian ryan_belly_listen_female_909a66e4:
 translate russian ryan_belly_listen_female_076f12fe:
     "Райан слушает малыша, а я слушаю всё, что он говорит."
 
-# dlc_breemc/ch/ryan/reactions.rpy:152
-translate russian ryan_belly_listen_female_000fa132:
-    "Может, это и звучит глупо, но я решаю считать это началом чего-то."
-
 # dlc_breemc/ch/ryan/reactions.rpy:153
 translate russian ryan_belly_listen_female_33c63fc0:
     "Чего-то большого, что скоро станет по-настоящему важным для всех нас."
@@ -10163,10 +10115,6 @@ translate russian ryan_ask_phone_female_49659853:
 # dlc_breemc/ch/ryan/reactions.rpy:205
 translate russian ryan_ask_phone_female_25480df5:
     bree.say "Эй, Райан, дашь мне свой номер?"
-
-# dlc_breemc/ch/ryan/reactions.rpy:206
-translate russian ryan_ask_phone_female_8a51365e:
-    bree.say "Сэм просила меня рассказать тебе об одной позе, от которой она тащится!"
 
 # dlc_breemc/ch/ryan/reactions.rpy:208
 translate russian ryan_ask_phone_female_2a41a4e4:
@@ -10460,10 +10408,6 @@ translate russian ryan_offer_a_drink_female_d25c0703:
 translate russian ryan_offer_a_drink_female_19f43573:
     bree.say "И у тебя не останется мозгов, чтобы отказаться хоть от чего-нибудь."
 
-# dlc_breemc/ch/ryan/reactions.rpy:325
-translate russian ryan_offer_a_drink_female_b9d77a90:
-    "Райан смотрит на меня с неприкрытым ужасом на лице."
-
 # dlc_breemc/ch/ryan/reactions.rpy:326
 translate russian ryan_offer_a_drink_female_6489ce44:
     "И ещё качает головой, чтобы подчеркнуть своё неодобрение."
@@ -10587,10 +10531,6 @@ translate russian ryan_slap_ass_happy_female_f8e0c58e:
 # dlc_breemc/ch/ryan/reactions.rpy:397
 translate russian ryan_slap_ass_happy_female_cc97b295:
     "И он прямо-таки лучится, нарочито грозя мне пальцем."
-
-# dlc_breemc/ch/ryan/reactions.rpy:399
-translate russian ryan_slap_ass_happy_female_260c5271:
-    ryan.say "Мог бы и догадаться, что это ты, [hero.name]!"
 
 # dlc_breemc/ch/ryan/reactions.rpy:400
 translate russian ryan_slap_ass_happy_female_296f975c:
@@ -11299,10 +11239,6 @@ translate russian ryan_talk_love_female_62d21fbe:
 # dlc_breemc/ch/ryan/talk.rpy:15
 translate russian ryan_talk_love_female_d60a06db:
     ryan.say "Как скучно и старомодно считать, что мужчина должен любить только одну женщину за раз."
-
-# dlc_breemc/ch/ryan/talk.rpy:17
-translate russian ryan_talk_love_female_1cd47b5f:
-    ryan.say "У людей такое узкое представление о любви. Будто можно любить только одну девушку за раз."
 
 # dlc_breemc/ch/ryan/talk.rpy:21
 translate russian ryan_talk_love_female_e137fb0b:
@@ -12047,10 +11983,6 @@ translate russian ryan_talk_tv_female_8fa4e801:
 # dlc_breemc/ch/ryan/talk.rpy:427
 translate russian ryan_talk_tv_female_b8887179:
     ryan.say "Мог бы и догадаться, что ты диванная лежебока, [hero.name]!"
-
-# dlc_breemc/ch/ryan/talk.rpy:428
-translate russian ryan_talk_tv_female_48632098:
-    ryan.say "Меня ты никогда не застанешь отупевшим перед телевизором."
 
 # dlc_breemc/ch/ryan/talk.rpy:429
 translate russian ryan_talk_tv_female_66572abb:

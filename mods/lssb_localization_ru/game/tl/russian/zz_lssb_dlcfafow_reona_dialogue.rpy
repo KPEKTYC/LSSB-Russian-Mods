@@ -120,10 +120,6 @@ translate russian reona_greet_7ea30dc6:
 translate russian reona_greet_2babe408:
     reona.say "Ну привет, жеребец. Этот живот — целиком твоя работа, [hero.name], и я с тобой ещё не закончила."
 
-# dlc_fafow/ch/reona/base.rpy:159
-translate russian reona_greet_9c689a4f:
-    reona.say "Ой, привет, [hero.name]. Я освободила для тебя весь день... Я просто хочу быть для тебя хорошей."
-
 # dlc_fafow/ch/reona/base.rpy:161
 translate russian reona_greet_a4723c86:
     reona.say "Привет, [hero.name]. Я думала только о тебе. Теперь я даже не смотрю на других."
@@ -131,14 +127,6 @@ translate russian reona_greet_a4723c86:
 # dlc_fafow/ch/reona/base.rpy:163
 translate russian reona_greet_a06778a6:
     reona.say "Вот и ты, [hero.name]. Я весь день ждала, когда ты меня захочешь."
-
-# dlc_fafow/ch/reona/base.rpy:165
-translate russian reona_greet_a207f74c:
-    reona.say "М-м-м, привет, [hero.name]. Скажи, что тебе нужно, и я стану этим для тебя."
-
-# dlc_fafow/ch/reona/base.rpy:167
-translate russian reona_greet_2c1a7226:
-    reona.say "Привет, [hero.name]. Твоя развратница весь день по тебе изнывала... используй меня как хочешь."
 
 # dlc_fafow/ch/reona/base.rpy:170
 translate russian reona_greet_85f30abf:
@@ -296,18 +284,6 @@ translate russian reona_kiss_38dcdb24:
 translate russian reona_kiss_58e11517:
     "Ведь никто из нас, похоже, не хочет его прерывать."
 
-# dlc_fafow/ch/reona/base.rpy:322
-translate russian reona_kiss_9a58ed62:
-    reona.say "Ох, [hero.name]... Я так давно этого хотела. Хочу быть той, кого стоит так целовать."
-
-# dlc_fafow/ch/reona/base.rpy:324
-translate russian reona_kiss_ed4940e0:
-    reona.say "М-м-м... делай так, когда захочешь, [hero.name]. Мои губы — твои."
-
-# dlc_fafow/ch/reona/base.rpy:326
-translate russian reona_kiss_04fc8eb8:
-    reona.say "Ого... поцелуй свою развратницу так ещё раз, [hero.name]. Я вся твоя."
-
 # dlc_fafow/ch/reona/base.rpy:329
 translate russian reona_kiss_f4c99a0f:
     reona.say "Ох... [hero.name]. Это ведь было не просто баловство, правда? Не похоже на то."
@@ -343,10 +319,6 @@ translate russian reona_kiss_ac513499:
 # dlc_fafow/ch/reona/base.rpy:348
 translate russian reona_kiss_7ee69fe5:
     reona.say "М-м-м... целуй меня, когда захочешь, [hero.name]. Я для тебя всегда готова."
-
-# dlc_fafow/ch/reona/base.rpy:356
-translate russian reona_sleep_date_fuck_d1d8aa1c:
-    reona.say "Спасибо, что оставил меня у себя, [hero.name]... Утром я тоже буду для тебя хорошей..."
 
 # dlc_fafow/ch/reona/base.rpy:358
 translate russian reona_sleep_date_fuck_21ed1f72:
@@ -484,10 +456,6 @@ translate russian reona_propose_male_fee01451:
 translate russian reona_propose_male_3acb6d10:
     reona.say "Хочешь на мне жениться?"
 
-# dlc_fafow/ch/reona/base.rpy:427
-translate russian reona_propose_male_f97d6b38:
-    "Теперь она показывает пальцем на себя."
-
 # dlc_fafow/ch/reona/base.rpy:428
 translate russian reona_propose_male_afcf92de:
     mike.say "Примерно так, Реона."
@@ -515,14 +483,6 @@ translate russian reona_propose_male_1d088baa:
 # dlc_fafow/ch/reona/base.rpy:437
 translate russian reona_propose_male_3c459ad8:
     reona.say "Да, я выйду за тебя!"
-
-# dlc_fafow/ch/reona/base.rpy:440
-translate russian reona_propose_male_d1f67276:
-    reona.say "Никогда не думала, что стану для кого-то единственной навсегда. Я буду для тебя такой хорошей, [hero.name]."
-
-# dlc_fafow/ch/reona/base.rpy:442
-translate russian reona_propose_male_4296d480:
-    reona.say "Ты правда хочешь оставить меня себе? Тогда я твоя, [hero.name], вся целиком."
 
 # dlc_fafow/ch/reona/base.rpy:444
 translate russian reona_propose_male_88883eb2:
@@ -584,33 +544,9 @@ translate russian reona_propose_male_1c72ca2b:
 translate russian reona_propose_male_cf6b125b:
     reona.say "Ох, [hero.name]..."
 
-# dlc_fafow/ch/reona/base.rpy:475
-translate russian reona_propose_male_e684d2fc:
-    reona.say "Я хочу стать достойной кольца, прежде чем его принять. Я пока до этого не доросла, [hero.name]."
-
-# dlc_fafow/ch/reona/base.rpy:476
-translate russian reona_propose_male_1c73df35:
-    reona.say "Но ты даже не спросил. Всё вертится только вокруг тебя, да?"
-
-# dlc_fafow/ch/reona/base.rpy:478
-translate russian reona_propose_male_b23f57df:
-    reona.say "Нельзя вот так меня огорошивать. Сначала спроси, чего хочу я, [hero.name]."
-
-# dlc_fafow/ch/reona/base.rpy:479
-translate russian reona_propose_male_268e2b89:
-    reona.say "Я отдам тебе всё, но сейчас ты думаешь только о себе!"
-
 # dlc_fafow/ch/reona/base.rpy:481
 translate russian reona_propose_male_5ee987d3:
     reona.say "Ты даже не спросил, готова ли я! А как же то, чего хочу я?"
-
-# dlc_fafow/ch/reona/base.rpy:482
-translate russian reona_propose_male_7c4c8c1a:
-    reona.say "Я сделаю для тебя что угодно, но тут речь только о тебе, а не обо мне!"
-
-# dlc_fafow/ch/reona/base.rpy:486
-translate russian reona_propose_male_6e556d98:
-    reona.say "Это слишком важно, чтобы торопиться. Я пытаюсь стать женщиной, которая будет к этому готова."
 
 # dlc_fafow/ch/reona/base.rpy:487
 translate russian reona_propose_male_3e93ae3d:
@@ -987,14 +923,6 @@ translate russian reona_proposal_male_02_25413c9b:
 # dlc_fafow/ch/reona/base.rpy:629
 translate russian reona_proposal_male_02_22a46c7a:
     reona.say "Конечно, выйду!"
-
-# dlc_fafow/ch/reona/base.rpy:632
-translate russian reona_proposal_male_02_0f1a03d9:
-    reona.say "Я всю жизнь буду для тебя хорошей, [hero.name]. Обещаю."
-
-# dlc_fafow/ch/reona/base.rpy:634
-translate russian reona_proposal_male_02_5e601137:
-    reona.say "Ты хочешь оставить меня себе навсегда? Тогда я твоя навсегда, [hero.name]."
 
 # dlc_fafow/ch/reona/base.rpy:636
 translate russian reona_proposal_male_02_852ab811:
@@ -1412,18 +1340,6 @@ translate russian reona_desire_2_male_d436b4dc:
 translate russian reona_desire_2_male_44f11f24:
     reona.say "Вот поэтому с тобой я могу быть собой на все сто."
 
-# dlc_fafow/ch/reona/chat.rpy:129
-translate russian reona_desire_2_male_9ebcbcf2:
-    reona.say "С тех пор как у меня от тебя этот животик, я наконец-то чувствую покой, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:130
-translate russian reona_desire_2_male_2b155d86:
-    reona.say "Будто с тобой можно просто быть тихой, честной и настоящей."
-
-# dlc_fafow/ch/reona/chat.rpy:131
-translate russian reona_desire_2_male_2c0eb30b:
-    reona.say "Без игры, без бравады. Только мы."
-
 # dlc_fafow/ch/reona/chat.rpy:134
 translate russian reona_desire_2_male_71fa80d0:
     reona.say "Некоторые парни не выдерживают меня такую, [hero.name]."
@@ -1432,61 +1348,13 @@ translate russian reona_desire_2_male_71fa80d0:
 translate russian reona_desire_2_male_428c8d2a:
     reona.say "Слишком уж я для них грязная штучка, понимаешь?"
 
-# dlc_fafow/ch/reona/chat.rpy:136
-translate russian reona_desire_2_male_d8f2e3b1:
-    reona.say "А ты? Ты просто показываешь, куда мне встать, и я встаю."
-
 # dlc_fafow/ch/reona/chat.rpy:138
 translate russian reona_desire_2_male_549ddda8:
     reona.say "Большинство парней пугаются моего напора, [hero.name]."
 
-# dlc_fafow/ch/reona/chat.rpy:140
-translate russian reona_desire_2_male_bb94185d:
-    reona.say "А ты просто взял поводок, и я никогда ещё не чувствовала себя настолько собой."
-
-# dlc_fafow/ch/reona/chat.rpy:142
-translate russian reona_desire_2_male_19fd423e:
-    reona.say "А ты просто взял всё в свои руки, и я никогда ещё не чувствовала себя настолько собой."
-
-# dlc_fafow/ch/reona/chat.rpy:143
-translate russian reona_desire_2_male_86410c36:
-    reona.say "Только когда я твоя, я по-настоящему честна."
-
 # dlc_fafow/ch/reona/chat.rpy:145
 translate russian reona_desire_2_male_8cc7a65b:
     reona.say "Раньше парни сбегали от моего напора, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:146
-translate russian reona_desire_2_male_0c23b55a:
-    reona.say "А с тобой я могу быть честной И твоей одновременно."
-
-# dlc_fafow/ch/reona/chat.rpy:147
-translate russian reona_desire_2_male_e98c489d:
-    reona.say "Для меня это всё ещё как-то непривычно."
-
-# dlc_fafow/ch/reona/chat.rpy:149
-translate russian reona_desire_2_male_16c6925a:
-    reona.say "Раньше я скрывала, как сильно хочу кому-то принадлежать."
-
-# dlc_fafow/ch/reona/chat.rpy:150
-translate russian reona_desire_2_male_680c995c:
-    reona.say "Но не с тобой, [hero.name]. С тобой можно просто сдаться."
-
-# dlc_fafow/ch/reona/chat.rpy:151
-translate russian reona_desire_2_male_6726726a:
-    reona.say "Я могу сбросить маску и всё равно чувствовать себя в безопасности."
-
-# dlc_fafow/ch/reona/chat.rpy:153
-translate russian reona_desire_2_male_dc23975b:
-    reona.say "Годами я изображала шумную и бесстыжую девчонку, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:154
-translate russian reona_desire_2_male_425cd640:
-    reona.say "Только с тобой я могу быть мягкой, настоящей и тихой."
-
-# dlc_fafow/ch/reona/chat.rpy:155
-translate russian reona_desire_2_male_d7cb158d:
-    reona.say "Твоя. И наконец-то честно это признаю."
 
 # dlc_fafow/ch/reona/chat.rpy:157
 translate russian reona_desire_2_male_9d806c7c:
@@ -1636,10 +1504,6 @@ translate russian reona_desire_3_male_c47f7e9f:
 translate russian reona_desire_3_male_7699e67f:
     reona.say "Новое, безумное... Мне даже не нужно знать, что именно."
 
-# dlc_fafow/ch/reona/chat.rpy:221
-translate russian reona_desire_3_male_7decdc08:
-    reona.say "Просто прикажи, и я твоя игрушка."
-
 # dlc_fafow/ch/reona/chat.rpy:223
 translate russian reona_desire_3_male_e8511a0a:
     reona.say "Я всё ещё хочу пробовать с тобой разное, [hero.name]..."
@@ -1748,10 +1612,6 @@ translate russian reona_desire_3_male_4f7efc3f:
 translate russian reona_desire_3_male_7ca0b63e:
     reona.say "Хотя вообще-то это ты должен пугать МЕНЯ. Ты видел, что у тебя в штанах?"
 
-# dlc_fafow/ch/reona/chat.rpy:259
-translate russian reona_desire_3_male_ece0aee4:
-    reona.say "Весь мой список — из двух пунктов: безумства — да, пожалуйста, и ничего мелкого."
-
 # dlc_fafow/ch/reona/chat.rpy:263
 translate russian reona_desire_3_male_9ba2bec7:
     mike.say "Я не по части всяких извращений."
@@ -1852,14 +1712,6 @@ translate russian reona_desire_4_male_886352a7:
 translate russian reona_desire_4_male_d7126be2:
     reona.say "Теперь у меня подкашиваются ноги, стоит тебе войти в комнату."
 
-# dlc_fafow/ch/reona/chat.rpy:304
-translate russian reona_desire_4_male_7bc45962:
-    reona.say "Ты меня заводишь И ставишь на колени. Нечестно!"
-
-# dlc_fafow/ch/reona/chat.rpy:306
-translate russian reona_desire_4_male_8a7479fd:
-    reona.say "Ты меня заводишь И заставляешь хотеть подчиняться. Нечестно!"
-
 # dlc_fafow/ch/reona/chat.rpy:308
 translate russian reona_desire_4_male_9349a0ce:
     reona.say "Ты меня так заводишь, [hero.name], и всегда заводил."
@@ -1868,33 +1720,9 @@ translate russian reona_desire_4_male_9349a0ce:
 translate russian reona_desire_4_male_51bd477b:
     reona.say "Но в последнее время, когда я на тебя смотрю, дело не только в этом."
 
-# dlc_fafow/ch/reona/chat.rpy:310
-translate russian reona_desire_4_male_517e3af8:
-    reona.say "Я хочу не просто служить тебе. Я хочу быть твоей по-настоящему."
-
 # dlc_fafow/ch/reona/chat.rpy:312
 translate russian reona_desire_4_male_7b95d10e:
     reona.say "Ты по-прежнему меня заводишь, [hero.name], не пойми неправильно."
-
-# dlc_fafow/ch/reona/chat.rpy:313
-translate russian reona_desire_4_male_49c4768a:
-    reona.say "Но теперь я таю от всего тебя, а не только от жара."
-
-# dlc_fafow/ch/reona/chat.rpy:314
-translate russian reona_desire_4_male_2d387a08:
-    reona.say "Твоя навсегда, а не просто твоя для забав."
-
-# dlc_fafow/ch/reona/chat.rpy:316
-translate russian reona_desire_4_male_0fd7b338:
-    reona.say "Когда я смотрю на тебя, это уже не просто жар, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:317
-translate russian reona_desire_4_male_db2cd628:
-    reona.say "Это такая тихая, щемящая любовь, что я сама себе удивляюсь."
-
-# dlc_fafow/ch/reona/chat.rpy:318
-translate russian reona_desire_4_male_46d7c523:
-    reona.say "Я бы отдала тебе всю себя, и только тебе. С радостью."
 
 # dlc_fafow/ch/reona/chat.rpy:320
 translate russian reona_desire_4_male_9d806c7c:
@@ -1963,14 +1791,6 @@ translate russian reona_desire_4_male_273e34ec:
 # dlc_fafow/ch/reona/chat.rpy:340
 translate russian reona_desire_4_male_e3caf178:
     reona.say "Это что-то тёплое и настоящее, и оно застало меня врасплох."
-
-# dlc_fafow/ch/reona/chat.rpy:342
-translate russian reona_desire_4_male_3b2d3183:
-    reona.say "И размер делу не вредит. Ладно, чуть-чуть больно бывает. Но приятно."
-
-# dlc_fafow/ch/reona/chat.rpy:344
-translate russian reona_desire_4_male_eccfba39:
-    reona.say "Хотя некоторые части тебя выросли меньше прочих! Шучу. Почти шучу."
 
 # dlc_fafow/ch/reona/chat.rpy:347
 translate russian reona_desire_4_male_0821e075:
@@ -2091,14 +1911,6 @@ translate russian reona_desire_5_male_e6113ae2:
 # dlc_fafow/ch/reona/chat.rpy:393
 translate russian reona_desire_5_male_32f52939:
     reona.say "Я всё ещё так распаляюсь из-за тебя, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:394
-translate russian reona_desire_5_male_2be85dfd:
-    reona.say "Разница в том, что твоё сердце мне нужно даже больше, чем тело."
-
-# dlc_fafow/ch/reona/chat.rpy:395
-translate russian reona_desire_5_male_d6b794cc:
-    reona.say "Скажи, что я твоя, и я буду самой счастливой девушкой на свете."
 
 # dlc_fafow/ch/reona/chat.rpy:397
 translate russian reona_desire_5_male_86759daf:
@@ -2476,10 +2288,6 @@ translate russian reona_love_1_male_915660f0:
 translate russian reona_love_1_male_27b7e8d7:
     reona.say "Только ни один из них меня по-настоящему не видел."
 
-# dlc_fafow/ch/reona/chat.rpy:529
-translate russian reona_love_1_male_61d0b38b:
-    reona.say "А ты видишь, и мне хочется стать той, кого стоит видеть."
-
 # dlc_fafow/ch/reona/chat.rpy:531
 translate russian reona_love_1_male_382d1085:
     reona.say "До того как ты появился, я слишком много себя раздала, [hero.name]."
@@ -2564,14 +2372,6 @@ translate russian reona_love_2_male_75fb574b:
 translate russian reona_love_2_male_7b86445d:
     reona.say "Я всё время о тебе думаю, [hero.name]."
 
-# dlc_fafow/ch/reona/chat.rpy:572
-translate russian reona_love_2_male_4ee09e91:
-    reona.say "О том, как стою перед тобой на коленях, как ты мной пользуешься..."
-
-# dlc_fafow/ch/reona/chat.rpy:574
-translate russian reona_love_2_male_9ce61ad7:
-    reona.say "О том, как ты берёшь всё в свои руки, как ты мной пользуешься..."
-
 # dlc_fafow/ch/reona/chat.rpy:575
 translate russian reona_love_2_male_ae969dd2:
     reona.say "Я вся извожусь и ёрзаю, пока тебя жду!"
@@ -2584,53 +2384,13 @@ translate russian reona_love_2_male_db9104fd:
 translate russian reona_love_2_male_d5544712:
     reona.say "Я всё гадаю, когда ты захочешь меня снова."
 
-# dlc_fafow/ch/reona/chat.rpy:579
-translate russian reona_love_2_male_226adb4f:
-    reona.say "С тех пор как я принадлежу тебе, я думаю только о тебе."
-
 # dlc_fafow/ch/reona/chat.rpy:581
 translate russian reona_love_2_male_d5b94679_1:
     reona.say "Когда мы не вместе, я постоянно думаю о тебе, [hero.name]."
 
-# dlc_fafow/ch/reona/chat.rpy:582
-translate russian reona_love_2_male_008743ce:
-    reona.say "И не только о том, как тебе служить. Это что-то новое."
-
-# dlc_fafow/ch/reona/chat.rpy:583
-translate russian reona_love_2_male_8e1e67d0:
-    reona.say "Я думаю о твоём голосе, о твоей улыбке. Просто... о тебе."
-
 # dlc_fafow/ch/reona/chat.rpy:585
 translate russian reona_love_2_male_bbf1d0f7:
     reona.say "Теперь ты всегда у меня в мыслях, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:587
-translate russian reona_love_2_male_1b327bf6:
-    reona.say "Я люблю стоять перед тобой на коленях, но когда тебя нет, я скучаю по ТЕБЕ."
-
-# dlc_fafow/ch/reona/chat.rpy:588
-translate russian reona_love_2_male_1b56ad5e:
-    reona.say "По тебе целиком, а не только по господину. Меня это немного пугает."
-
-# dlc_fafow/ch/reona/chat.rpy:590
-translate russian reona_love_2_male_508f1522:
-    reona.say "Я люблю, когда ты главный, но когда тебя нет, я скучаю по ТЕБЕ."
-
-# dlc_fafow/ch/reona/chat.rpy:591
-translate russian reona_love_2_male_a04262ab:
-    reona.say "По тебе целиком, а не только по тому, кто главный. Меня это немного пугает."
-
-# dlc_fafow/ch/reona/chat.rpy:593
-translate russian reona_love_2_male_dc7b4a32:
-    reona.say "Когда мы порознь, я тоскую по тебе, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:594
-translate russian reona_love_2_male_b4a9d535:
-    reona.say "Не так, как когда-то. Теперь это нежно и тихо."
-
-# dlc_fafow/ch/reona/chat.rpy:595
-translate russian reona_love_2_male_56ca49a0:
-    reona.say "Я просто хочу быть рядом с тем, кому себя отдала."
 
 # dlc_fafow/ch/reona/chat.rpy:597
 translate russian reona_love_2_male_0baa6dbb:
@@ -2796,10 +2556,6 @@ translate russian reona_love_3_male_311710ef:
 translate russian reona_love_3_male_33380391:
     reona.say "Твоя шлюшка, похоже, терпеть не может быть вдали от своего господина!"
 
-# dlc_fafow/ch/reona/chat.rpy:659
-translate russian reona_love_3_male_74a5ef87:
-    reona.say "Твоя шлюшка, похоже, терпеть не может быть вдали от того, кто ею командует!"
-
 # dlc_fafow/ch/reona/chat.rpy:661
 translate russian reona_love_3_male_c1505e85_1:
     reona.say "Что ты со мной сделал, [hero.name]?"
@@ -2808,21 +2564,9 @@ translate russian reona_love_3_male_c1505e85_1:
 translate russian reona_love_3_male_34963e37:
     reona.say "Когда тебя нет рядом, я места себе не нахожу и злюсь."
 
-# dlc_fafow/ch/reona/chat.rpy:664
-translate russian reona_love_3_male_2b567e18:
-    reona.say "Я просто хочу снова быть у твоих ног, где мне и место."
-
-# dlc_fafow/ch/reona/chat.rpy:666
-translate russian reona_love_3_male_51a65d39:
-    reona.say "Я просто хочу, чтобы ты вернулся и говорил мне, что делать."
-
 # dlc_fafow/ch/reona/chat.rpy:668
 translate russian reona_love_3_male_04316abd:
     reona.say "Всё хуже и хуже, [hero.name], клянусь."
-
-# dlc_fafow/ch/reona/chat.rpy:669
-translate russian reona_love_3_male_4943d711:
-    reona.say "Когда тебя нет, я скучаю не только по тому, как служу тебе."
 
 # dlc_fafow/ch/reona/chat.rpy:670
 translate russian reona_love_3_male_1d212ede:
@@ -2832,10 +2576,6 @@ translate russian reona_love_3_male_1d212ede:
 translate russian reona_love_3_male_c1505e85_2:
     reona.say "Что ты со мной сделал, [hero.name]?"
 
-# dlc_fafow/ch/reona/chat.rpy:673
-translate russian reona_love_3_male_62a3381f:
-    reona.say "Я тебе предана, это да, но теперь я ещё и сохну по тебе."
-
 # dlc_fafow/ch/reona/chat.rpy:674
 translate russian reona_love_3_male_fd0b8f6d:
     reona.say "Мне по-настоящему тоскливо, когда я не вижу твоего лица."
@@ -2843,14 +2583,6 @@ translate russian reona_love_3_male_fd0b8f6d:
 # dlc_fafow/ch/reona/chat.rpy:676
 translate russian reona_love_3_male_5f10a778:
     reona.say "Ты сделал меня совсем мягкой, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:677
-translate russian reona_love_3_male_15ea3f18:
-    reona.say "Когда мы врозь, я тоскую по тебе — тихо и глубоко."
-
-# dlc_fafow/ch/reona/chat.rpy:678
-translate russian reona_love_3_male_fcd09e59:
-    reona.say "Дело уже не в служении. Это просто любовь."
 
 # dlc_fafow/ch/reona/chat.rpy:680
 translate russian reona_love_3_male_00eb0725:
@@ -3000,10 +2732,6 @@ translate russian reona_love_4_male_35b1c3f0:
 translate russian reona_love_4_male_764b286c:
     reona.say "Да и как бы я могла, нося под сердцем твоего ребёнка?"
 
-# dlc_fafow/ch/reona/chat.rpy:734
-translate russian reona_love_4_male_b4da4b02:
-    reona.say "Мои глаза и моё сердце теперь целиком твои."
-
 # dlc_fafow/ch/reona/chat.rpy:737
 translate russian reona_love_4_male_90412c98:
     reona.say "Я всё ещё заглядываюсь на других парней, [hero.name], врать не буду."
@@ -3024,53 +2752,13 @@ translate russian reona_love_4_male_db04ca87:
 translate russian reona_love_4_male_90228114:
     reona.say "А потом вспоминаю, что я твоя, и желание просто... уходит."
 
-# dlc_fafow/ch/reona/chat.rpy:743
-translate russian reona_love_4_male_868af874:
-    reona.say "Принадлежать тебе лучше, чем быть с любым из них."
-
 # dlc_fafow/ch/reona/chat.rpy:745
 translate russian reona_love_4_male_cefae0e3:
     reona.say "Раньше я смотрела на каждого встречного парня, [hero.name]."
 
-# dlc_fafow/ch/reona/chat.rpy:747
-translate russian reona_love_4_male_98acea34:
-    reona.say "А теперь хочу только того, кому принадлежу. Только тебя."
-
-# dlc_fafow/ch/reona/chat.rpy:749
-translate russian reona_love_4_male_bde7624b:
-    reona.say "А теперь хочу только того, кто мной командует. Только тебя."
-
-# dlc_fafow/ch/reona/chat.rpy:750
-translate russian reona_love_4_male_c1b64d91:
-    reona.say "И, как ни странно, твоё сердце мне нужно даже больше, чем твои приказы."
-
 # dlc_fafow/ch/reona/chat.rpy:752
 translate russian reona_love_4_male_f3d80791:
     reona.say "Мой взгляд уже не блуждает, как раньше, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:754
-translate russian reona_love_4_male_dad86f76:
-    reona.say "И дело не только в том, что я в твоём полном распоряжении."
-
-# dlc_fafow/ch/reona/chat.rpy:756
-translate russian reona_love_4_male_eb9afac8:
-    reona.say "И дело не только в том, что мне нравится, когда ты всё решаешь."
-
-# dlc_fafow/ch/reona/chat.rpy:757
-translate russian reona_love_4_male_18406329:
-    reona.say "Дело в том, что я влюбилась в тебя. По уши."
-
-# dlc_fafow/ch/reona/chat.rpy:759
-translate russian reona_love_4_male_2683482f:
-    reona.say "Больше никого нет, [hero.name]. И быть не может."
-
-# dlc_fafow/ch/reona/chat.rpy:760
-translate russian reona_love_4_male_185850ce:
-    reona.say "Я отдала себя тебе целиком, телом и сердцем."
-
-# dlc_fafow/ch/reona/chat.rpy:761
-translate russian reona_love_4_male_d1716eec:
-    reona.say "Каждая частичка меня теперь хочет быть верной только тебе."
 
 # dlc_fafow/ch/reona/chat.rpy:763
 translate russian reona_love_4_male_8e44f645:
@@ -3220,14 +2908,6 @@ translate russian reona_love_5_male_2e2ac0c0:
 translate russian reona_love_5_male_ef56ceca:
     reona.say "Я никогда в таком не признаюсь, [hero.name]..."
 
-# dlc_fafow/ch/reona/chat.rpy:822
-translate russian reona_love_5_male_2591e59a:
-    reona.say "Но то, что я принадлежу тебе, что-то во мне изменило."
-
-# dlc_fafow/ch/reona/chat.rpy:824
-translate russian reona_love_5_male_9c27d32f:
-    reona.say "Но то, что я позволила тебе командовать, что-то во мне изменило."
-
 # dlc_fafow/ch/reona/chat.rpy:825
 translate russian reona_love_5_male_8e9154cb:
     reona.say "Я люблю тебя. Твоя грязная маленькая шлюшка правда тебя любит!"
@@ -3236,61 +2916,9 @@ translate russian reona_love_5_male_8e9154cb:
 translate russian reona_love_5_male_e782ff2c:
     reona.say "Мне никогда раньше не приходилось этого говорить, [hero.name]."
 
-# dlc_fafow/ch/reona/chat.rpy:828
-translate russian reona_love_5_male_b6f748af:
-    reona.say "Я думала, что служить тебе — это всё, что мне нужно."
-
 # dlc_fafow/ch/reona/chat.rpy:829
 translate russian reona_love_5_male_47075334:
     reona.say "Но тут нечто большее. Я люблю тебя. Правда люблю."
-
-# dlc_fafow/ch/reona/chat.rpy:831
-translate russian reona_love_5_male_c62a1e4f:
-    reona.say "Мне тяжело, [hero.name]. Признания — это не моё."
-
-# dlc_fafow/ch/reona/chat.rpy:833
-translate russian reona_love_5_male_73ef1a0e:
-    reona.say "Встать перед тобой на колени было легко. А сказать это — до жути страшно."
-
-# dlc_fafow/ch/reona/chat.rpy:834
-translate russian reona_love_5_male_0d48afea:
-    reona.say "Но я люблю тебя. Не только как своего господина. Как всё, что у меня есть."
-
-# dlc_fafow/ch/reona/chat.rpy:836
-translate russian reona_love_5_male_68857097:
-    reona.say "Позволить тебе командовать было легко. А сказать это — до жути страшно."
-
-# dlc_fafow/ch/reona/chat.rpy:837
-translate russian reona_love_5_male_ba3f6dcd:
-    reona.say "Но я люблю тебя. Не только как того, кто мной командует. Как всё, что у меня есть."
-
-# dlc_fafow/ch/reona/chat.rpy:839
-translate russian reona_love_5_male_fd5c9e9e:
-    reona.say "Раньше я никогда не позволяла себе такое чувствовать, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:841
-translate russian reona_love_5_male_f1f2e000:
-    reona.say "Я с радостью тебе подчиняюсь, ты же знаешь."
-
-# dlc_fafow/ch/reona/chat.rpy:843
-translate russian reona_love_5_male_fc85e25e:
-    reona.say "Я с радостью позволяю тебе всё решать, ты же знаешь."
-
-# dlc_fafow/ch/reona/chat.rpy:844
-translate russian reona_love_5_male_300a89be:
-    reona.say "Но ещё я просто тебя люблю. Глубоко. Всей душой."
-
-# dlc_fafow/ch/reona/chat.rpy:846
-translate russian reona_love_5_male_bc510f25:
-    reona.say "Своё тело я отдала тебе давным-давно, [hero.name]."
-
-# dlc_fafow/ch/reona/chat.rpy:847
-translate russian reona_love_5_male_169b9c39:
-    reona.say "А теперь отдаю тебе правду, которую скрывала даже от себя."
-
-# dlc_fafow/ch/reona/chat.rpy:848
-translate russian reona_love_5_male_b0b79ca9:
-    reona.say "Я люблю тебя. Целиком, преданно, до конца своих дней."
 
 # dlc_fafow/ch/reona/chat.rpy:850
 translate russian reona_love_5_male_0c7b1f14:
@@ -4167,10 +3795,6 @@ translate russian reona_date_buy_a_round_45bda228:
 # dlc_fafow/ch/reona/date.rpy:132
 translate russian reona_date_buy_a_round_478c1427:
     reona.say "Сейчас вернусь с напитками..."
-
-# dlc_fafow/ch/reona/date.rpy:140
-translate russian reona_dance_with_d0990edf:
-    reona.say "Давай, [hero.name], потанцуем!"
 
 # dlc_fafow/ch/reona/date.rpy:141
 translate russian reona_dance_with_0834c598:
@@ -5204,18 +4828,6 @@ translate russian reona_date_love_boat_male_57cf20ef:
 translate russian reona_date_love_boat_male_8670f28e:
     reona.say "Ох... ты всё ещё так обо мне думаешь, [hero.name]? А я так старалась стать для тебя лучше."
 
-# dlc_fafow/ch/reona/date.rpy:510
-translate russian reona_date_love_boat_male_0cd0042b:
-    reona.say "Ох... я больше не такая, [hero.name]. Ты правда думаешь, что я гожусь только для этого?"
-
-# dlc_fafow/ch/reona/date.rpy:512
-translate russian reona_date_love_boat_male_d82d6150:
-    reona.say "Ох... думаешь, я легкодоступная, [hero.name]? Ого. Приятно узнать, что ты на самом деле обо мне думаешь."
-
-# dlc_fafow/ch/reona/date.rpy:514
-translate russian reona_date_love_boat_male_271c6ad4:
-    reona.say "А, ясно... потому что я легкодоступная, да? Умеешь ты дать девушке почувствовать себя особенной, [hero.name]."
-
 # dlc_fafow/ch/reona/date.rpy:516
 translate russian reona_date_love_boat_male_ade09832:
     reona.say "А, ясно... решил, мне понравится, раз я твоя доступная маленькая шлюшка, [hero.name]? Ну спасибо тебе огромное!"
@@ -5688,25 +5300,9 @@ translate russian reona_halloween_invitation_33684a97:
 translate russian reona_halloween_invitation_0f5bf312:
     reona.say "Есть одна милая вещичка, которую я надену специально для тебя, [hero.name]."
 
-# dlc_fafow/ch/reona/date.rpy:681
-translate russian reona_halloween_invitation_81c896e9:
-    reona.say "Вот увидишь. Мне всё равно нужно, чтобы смотрел на меня только ты."
-
 # dlc_fafow/ch/reona/date.rpy:683
 translate russian reona_halloween_invitation_332829e8:
     reona.say "Я уже кое-что выбрала, специально для тебя, [hero.name]."
-
-# dlc_fafow/ch/reona/date.rpy:684
-translate russian reona_halloween_invitation_7926407a:
-    reona.say "Вот увидишь. Я просто хочу, чтобы ты мной гордился."
-
-# dlc_fafow/ch/reona/date.rpy:686
-translate russian reona_halloween_invitation_fbbedcf7:
-    reona.say "Я кое-что задумала, и выбирала это с мыслью о тебе, [hero.name]."
-
-# dlc_fafow/ch/reona/date.rpy:687
-translate russian reona_halloween_invitation_7f0c1a47:
-    reona.say "Увидишь, какой смелой я могу быть ради тебя."
 
 # dlc_fafow/ch/reona/date.rpy:689
 translate russian reona_halloween_invitation_6b2983d8:
@@ -5995,22 +5591,6 @@ translate russian reona_halloween_arrival_2218e2d1:
 # dlc_fafow/ch/reona/date.rpy:791
 translate russian reona_halloween_arrival_ad86ce5e:
     "Кроме этого, на ней только чёрные трусики, резиновый хвост и крылья летучей мыши."
-
-# dlc_fafow/ch/reona/date.rpy:795
-translate russian reona_halloween_arrival_e3653fa1:
-    reona.say "Ну... скажи честно, [hero.name]. Это слишком? Я нарядилась только ради тебя."
-
-# dlc_fafow/ch/reona/date.rpy:797
-translate russian reona_halloween_arrival_02df22b6:
-    reona.say "Ну... смело, я знаю. Но сегодня я хотела, чтобы на меня смотрел только ты, [hero.name]."
-
-# dlc_fafow/ch/reona/date.rpy:799
-translate russian reona_halloween_arrival_54fedd5d:
-    reona.say "Ну... я выбирала его в надежде, что тебе понравится, [hero.name]. Я просто хочу тебя порадовать."
-
-# dlc_fafow/ch/reona/date.rpy:801
-translate russian reona_halloween_arrival_1cf9e5f9:
-    reona.say "Ну... я почти ничего не надела, [hero.name], и всё ради того, чтобы потом ты захотел мной воспользоваться."
 
 # dlc_fafow/ch/reona/date.rpy:803
 translate russian reona_halloween_arrival_2553b6bd:
@@ -6532,22 +6112,6 @@ translate russian reona_halloween_party_24a41986:
 translate russian reona_halloween_party_945f6ce1:
     "Тем более когда Реона обвивается вокруг моей руки."
 
-# dlc_fafow/ch/reona/date.rpy:1014
-translate russian reona_halloween_party_059a9261:
-    reona.say "Спасибо, [hero.name]. С тобой мне гораздо спокойнее: я знаю, что ты обо мне позаботишься."
-
-# dlc_fafow/ch/reona/date.rpy:1015
-translate russian reona_halloween_party_02b23e9a:
-    reona.say "Весь остаток вечера я хочу быть только рядом с тобой. И больше ни с кем."
-
-# dlc_fafow/ch/reona/date.rpy:1017
-translate russian reona_halloween_party_8c68e401:
-    reona.say "Мой герой. Мне всё равно не нужны ничьи взгляды, кроме твоего, [hero.name]."
-
-# dlc_fafow/ch/reona/date.rpy:1018
-translate russian reona_halloween_party_93a2dba3:
-    reona.say "Держи меня рядом с собой, ладно? Там моё место."
-
 # dlc_fafow/ch/reona/date.rpy:1020
 translate russian reona_halloween_party_c325c311:
     reona.say "Спасибо, [hero.name]. Ты так обо мне заботишься."
@@ -6560,17 +6124,9 @@ translate russian reona_halloween_party_46790fa5:
 translate russian reona_halloween_party_9e57ed1c:
     reona.say "М-м-м, спасибо, [hero.name]. Нет ничего горячее, чем когда ты ставишь всяких уродов на место."
 
-# dlc_fafow/ch/reona/date.rpy:1024
-translate russian reona_halloween_party_78ac0ddd:
-    reona.say "А теперь держи меня поближе и делай со мной всё, что захочешь, да?"
-
 # dlc_fafow/ch/reona/date.rpy:1026
 translate russian reona_halloween_party_9bc61b8a:
     reona.say "Боже, это было так горячо, [hero.name], как ты заявил на меня свои права."
-
-# dlc_fafow/ch/reona/date.rpy:1027
-translate russian reona_halloween_party_3140d504:
-    reona.say "Утащи меня куда-нибудь и попользуйся мной прямо сейчас, я вся твоя!"
 
 # dlc_fafow/ch/reona/date.rpy:1030
 translate russian reona_halloween_party_7def3302:
@@ -7460,26 +7016,6 @@ translate russian reona_halloween_sex_d23ab343:
 translate russian reona_halloween_sex_87c7290e:
     reona.say "Я сберегла это всё до капли для тебя, [hero.name]..."
 
-# dlc_fafow/ch/reona/date.rpy:1379
-translate russian reona_halloween_sex_48ce5c0e:
-    reona.say "Теперь только ты. Пожалуйста, делай со мной что хочешь."
-
-# dlc_fafow/ch/reona/date.rpy:1381
-translate russian reona_halloween_sex_a8a01fdb:
-    reona.say "Скажи, как ты меня хочешь, [hero.name]..."
-
-# dlc_fafow/ch/reona/date.rpy:1382
-translate russian reona_halloween_sex_cc2141e3:
-    reona.say "Я просто хочу сегодня быть для тебя хорошей, вот и всё."
-
-# dlc_fafow/ch/reona/date.rpy:1384
-translate russian reona_halloween_sex_9a2d9c06:
-    reona.say "Пользуйся мной как хочешь, [hero.name]..."
-
-# dlc_fafow/ch/reona/date.rpy:1385
-translate russian reona_halloween_sex_5fbfa958:
-    reona.say "Бери от меня всё, что пожелаешь, я никогда не скажу «нет»."
-
 # dlc_fafow/ch/reona/date.rpy:1387
 translate russian reona_halloween_sex_90fc38a0:
     reona.say "Используй меня по полной, [hero.name], наполни меня до краёв!"
@@ -8027,10 +7563,6 @@ translate russian reona_study_help_7fa5808e_1:
 # dlc_fafow/ch/reona/events.rpy:1035
 translate russian reona_study_help_82de2c1e_1:
     "И я киваю: давай."
-
-# dlc_fafow/ch/reona/events.rpy:1037
-translate russian reona_study_help_183b8fbb:
-    "Реона послушно закрывает глаза и ждёт неизбежного."
 
 # dlc_fafow/ch/reona/events.rpy:1040
 translate russian reona_study_help_9395f018:
@@ -9684,10 +9216,6 @@ translate russian reona_event_03_1a7ea41d:
 translate russian reona_event_03_445f527f:
     reona.say "Это твоя награда, [hero.name]."
 
-# dlc_fafow/ch/reona/events.rpy:1675
-translate russian reona_event_03_bd654aff:
-    reona.say "Я вся твоя, используй меня как хочешь."
-
 # dlc_fafow/ch/reona/events.rpy:1676
 translate russian reona_event_03_c45fb999:
     reona.say "Так давай же, возьми меня!"
@@ -10567,10 +10095,6 @@ translate russian reona_event_04b_45ab6ca2:
 # dlc_fafow/ch/reona/events.rpy:2045
 translate russian reona_event_04b_1b8bce04:
     "Мысль о том, что можно гулять направо и налево, греет мне душу всё сильнее."
-
-# dlc_fafow/ch/reona/events.rpy:2046
-translate russian reona_event_04b_56ebd591:
-    "Но какая-то часть меня всё ещё думает, что это слишком хорошо, чтобы быть правдой."
 
 # dlc_fafow/ch/reona/events.rpy:2049
 translate russian reona_event_04b_c9814651:
@@ -11723,10 +11247,6 @@ translate russian reona_event_06_13910aa2:
 # dlc_fafow/ch/reona/events.rpy:2471
 translate russian reona_event_06_2cc42ab6:
     mike.say "Сильно сомневаюсь."
-
-# dlc_fafow/ch/reona/events.rpy:2474
-translate russian reona_event_06_b9664e97:
-    "И я ни за что не стану час, а то и больше, терпеть какую-то дрянь."
 
 # dlc_fafow/ch/reona/events.rpy:2475
 translate russian reona_event_06_e1d4e8ab:
@@ -13468,10 +12988,6 @@ translate russian reona_event_10_a9e13d24:
 translate russian reona_event_10_ffbd307e:
     "А заодно я в ту же секунду наглядно узнал, насколько низкого она о себе мнения."
 
-# dlc_fafow/ch/reona/events.rpy:3125
-translate russian reona_event_10_e839617b:
-    "Этого кому угодно хватит, чтобы крепко задуматься, правда?"
-
 # dlc_fafow/ch/reona/events.rpy:3126
 translate russian reona_event_10_dea34a3d:
     "Но не хватит, чтобы мне захотелось держаться от Реоны подальше, что бы она ни говорила."
@@ -15100,10 +14616,6 @@ translate russian reona_kink_03_ba1a1116:
 translate russian reona_kink_03_20e93e8b:
     reona.say "Видишь, [hero.name]?"
 
-# dlc_fafow/ch/reona/events.rpy:3759
-translate russian reona_kink_03_34d81041:
-    reona.say "Ты рассказал мне о ней всё, до последней грязной подробности, а мне от этого только сильнее хочется тебя ублажать."
-
 # dlc_fafow/ch/reona/events.rpy:3760
 translate russian reona_kink_03_7793bd4c:
     reona.say "Я ведь по-прежнему у твоих ног, так?"
@@ -15112,10 +14624,6 @@ translate russian reona_kink_03_7793bd4c:
 translate russian reona_kink_03_20e93e8b_1:
     reona.say "Видишь, [hero.name]?"
 
-# dlc_fafow/ch/reona/events.rpy:3765
-translate russian reona_kink_03_65994a5d:
-    reona.say "Ты рассказал мне о ней всё, даже про секс, а мне от этого только сильнее хочется быть твоей."
-
 # dlc_fafow/ch/reona/events.rpy:3766
 translate russian reona_kink_03_28c821a2:
     reona.say "Я ведь всё ещё здесь, так?"
@@ -15123,10 +14631,6 @@ translate russian reona_kink_03_28c821a2:
 # dlc_fafow/ch/reona/events.rpy:3770
 translate russian reona_kink_03_20e93e8b_2:
     reona.say "Видишь, [hero.name]?"
-
-# dlc_fafow/ch/reona/events.rpy:3771
-translate russian reona_kink_03_57d9ce1b:
-    reona.say "Ты доверил мне всё, и хорошее, и неприглядное, и теперь это для меня очень много значит."
 
 # dlc_fafow/ch/reona/events.rpy:3772
 translate russian reona_kink_03_38c44f1f:
@@ -15159,14 +14663,6 @@ translate russian reona_kink_03_f98923eb:
 # dlc_fafow/ch/reona/events.rpy:3789
 translate russian reona_kink_03_20e93e8b_5:
     reona.say "Видишь, [hero.name]?"
-
-# dlc_fafow/ch/reona/events.rpy:3790
-translate russian reona_kink_03_77e8e7e4:
-    reona.say "Ты рассказал мне всю историю, и я ни разу не почувствовала в ней угрозы."
-
-# dlc_fafow/ch/reona/events.rpy:3791
-translate russian reona_kink_03_f688ca93:
-    reona.say "И я ведь всё ещё здесь, правда? Потому что теперь есть ты и я."
 
 # dlc_fafow/ch/reona/events.rpy:3793
 translate russian reona_kink_03_e45728dd:
@@ -15396,10 +14892,6 @@ translate russian reona_kink_03_ba1a1116_1:
 translate russian reona_kink_03_20e93e8b_6:
     reona.say "Видишь, [hero.name]?"
 
-# dlc_fafow/ch/reona/events.rpy:3879
-translate russian reona_kink_03_34d81041_1:
-    reona.say "Ты рассказал мне о ней всё, до последней грязной подробности, и мне от этого только сильнее хочется тебя ублажать."
-
 # dlc_fafow/ch/reona/events.rpy:3880
 translate russian reona_kink_03_7793bd4c_1:
     reona.say "Я ведь всё ещё у твоих ног, правда?"
@@ -15408,10 +14900,6 @@ translate russian reona_kink_03_7793bd4c_1:
 translate russian reona_kink_03_20e93e8b_7:
     reona.say "Видишь, [hero.name]?"
 
-# dlc_fafow/ch/reona/events.rpy:3885
-translate russian reona_kink_03_65994a5d_1:
-    reona.say "Ты рассказал мне о ней всё, даже про то, как вы кувыркались, а мне от этого только сильнее хочется быть твоей."
-
 # dlc_fafow/ch/reona/events.rpy:3886
 translate russian reona_kink_03_28c821a2_1:
     reona.say "Я ведь всё ещё здесь, да?"
@@ -15419,10 +14907,6 @@ translate russian reona_kink_03_28c821a2_1:
 # dlc_fafow/ch/reona/events.rpy:3890
 translate russian reona_kink_03_20e93e8b_8:
     reona.say "Видишь, [hero.name]?"
-
-# dlc_fafow/ch/reona/events.rpy:3891
-translate russian reona_kink_03_57d9ce1b_1:
-    reona.say "Ты доверил мне всё — и хорошее, и запутанное, — и теперь это для меня значит всё."
 
 # dlc_fafow/ch/reona/events.rpy:3892
 translate russian reona_kink_03_38c44f1f_1:
@@ -15455,14 +14939,6 @@ translate russian reona_kink_03_f98923eb_1:
 # dlc_fafow/ch/reona/events.rpy:3909
 translate russian reona_kink_03_20e93e8b_11:
     reona.say "Видишь, [hero.name]?"
-
-# dlc_fafow/ch/reona/events.rpy:3910
-translate russian reona_kink_03_77e8e7e4_1:
-    reona.say "Ты рассказал мне всю историю, и я ни разу не почувствовала в ней угрозы."
-
-# dlc_fafow/ch/reona/events.rpy:3911
-translate russian reona_kink_03_f688ca93_1:
-    reona.say "И я ведь всё ещё здесь, правда? Потому что теперь есть только ты и я."
 
 # dlc_fafow/ch/reona/events.rpy:3913
 translate russian reona_kink_03_e45728dd_1:
@@ -15696,10 +15172,6 @@ translate russian reona_kink_03_ba1a1116_2:
 translate russian reona_kink_03_20e93e8b_12:
     reona.say "Видишь, [hero.name]?"
 
-# dlc_fafow/ch/reona/events.rpy:3999
-translate russian reona_kink_03_34d81041_2:
-    reona.say "Ты рассказал мне о ней всё, до последней грязной подробности, и мне от этого только сильнее хочется тебя ублажать."
-
 # dlc_fafow/ch/reona/events.rpy:4000
 translate russian reona_kink_03_7793bd4c_2:
     reona.say "Я ведь всё ещё у твоих ног, правда?"
@@ -15708,10 +15180,6 @@ translate russian reona_kink_03_7793bd4c_2:
 translate russian reona_kink_03_20e93e8b_13:
     reona.say "Видишь, [hero.name]?"
 
-# dlc_fafow/ch/reona/events.rpy:4005
-translate russian reona_kink_03_65994a5d_2:
-    reona.say "Ты рассказал мне о ней всё, даже про то, как вы кувыркались, а мне от этого только сильнее хочется быть твоей."
-
 # dlc_fafow/ch/reona/events.rpy:4006
 translate russian reona_kink_03_28c821a2_2:
     reona.say "Я ведь всё ещё здесь, да?"
@@ -15719,10 +15187,6 @@ translate russian reona_kink_03_28c821a2_2:
 # dlc_fafow/ch/reona/events.rpy:4010
 translate russian reona_kink_03_20e93e8b_14:
     reona.say "Видишь, [hero.name]?"
-
-# dlc_fafow/ch/reona/events.rpy:4011
-translate russian reona_kink_03_57d9ce1b_2:
-    reona.say "Ты доверил мне всё — и хорошее, и запутанное, — и теперь это для меня значит всё."
 
 # dlc_fafow/ch/reona/events.rpy:4012
 translate russian reona_kink_03_38c44f1f_2:
@@ -15755,14 +15219,6 @@ translate russian reona_kink_03_f98923eb_2:
 # dlc_fafow/ch/reona/events.rpy:4029
 translate russian reona_kink_03_20e93e8b_17:
     reona.say "Видишь, [hero.name]?"
-
-# dlc_fafow/ch/reona/events.rpy:4030
-translate russian reona_kink_03_77e8e7e4_2:
-    reona.say "Ты рассказал мне всю историю, и я ни разу не почувствовала в ней угрозы."
-
-# dlc_fafow/ch/reona/events.rpy:4031
-translate russian reona_kink_03_f688ca93_2:
-    reona.say "И я ведь всё ещё здесь, правда? Потому что теперь есть только ты и я."
 
 # dlc_fafow/ch/reona/events.rpy:4033
 translate russian reona_kink_03_e45728dd_2:
@@ -15855,14 +15311,6 @@ translate russian reona_kink_04_b7e7a910:
 # dlc_fafow/ch/reona/events.rpy:4074
 translate russian reona_kink_04_33a9d9dd:
     reona.say "Ну пожалуйста! Обожаю слышать это от тебя самого."
-
-# dlc_fafow/ch/reona/events.rpy:4078
-translate russian reona_kink_04_9e4e8db8:
-    reona.say "Я хочу услышать это от тебя, [hero.name]. Всё как есть."
-
-# dlc_fafow/ch/reona/events.rpy:4079
-translate russian reona_kink_04_6166ed7a:
-    reona.say "Если есть другие девушки, лучше я буду знать, чем гадать."
 
 # dlc_fafow/ch/reona/events.rpy:4081
 translate russian reona_kink_04_21427ed2:
@@ -16628,49 +16076,13 @@ translate russian reona_kink_05_637d351f:
 translate russian reona_kink_05_deaab951:
     reona.say "Не просто о тебе с другими девушками, [hero.name]."
 
-# dlc_fafow/ch/reona/events.rpy:4360
-translate russian reona_kink_05_bbb3947b:
-    reona.say "Я тоже там, в самой гуще, на коленях среди них всех."
-
-# dlc_fafow/ch/reona/events.rpy:4361
-translate russian reona_kink_05_93f1baf2:
-    reona.say "Целый гарем, и мы все грызёмся за то, кому обслужить тебя следующей..."
-
-# dlc_fafow/ch/reona/events.rpy:4362
-translate russian reona_kink_05_06f497f2:
-    reona.say "А я, чёрт возьми, слежу, чтобы именно я стояла на коленях ближе всех к тебе!"
-
 # dlc_fafow/ch/reona/events.rpy:4366
 translate russian reona_kink_05_deaab951_1:
     reona.say "Не просто о тебе с другими девушками, [hero.name]."
 
-# dlc_fafow/ch/reona/events.rpy:4367
-translate russian reona_kink_05_f1ce35f9:
-    reona.say "Я тоже там, с ними, служу тебе наравне с остальными."
-
-# dlc_fafow/ch/reona/events.rpy:4368
-translate russian reona_kink_05_be0d8505:
-    reona.say "Целый гарем, и каждая из нас хочет тебе угодить..."
-
-# dlc_fafow/ch/reona/events.rpy:4369
-translate russian reona_kink_05_9f3c20f0:
-    reona.say "Но я надеюсь, что ты всегда будешь первым тянуться ко мне!"
-
 # dlc_fafow/ch/reona/events.rpy:4373
 translate russian reona_kink_05_16661b0b:
     reona.say "Знаю, я стараюсь оставить всё это в прошлом, [hero.name]."
-
-# dlc_fafow/ch/reona/events.rpy:4374
-translate russian reona_kink_05_1b3c4ff2:
-    reona.say "И в основном получается. Но я не стану врать тебе о том, что меня до сих пор заводит."
-
-# dlc_fafow/ch/reona/events.rpy:4375
-translate russian reona_kink_05_a0453414:
-    reona.say "Мысль, что я целиком принадлежу тебе, как бы это ни выглядело..."
-
-# dlc_fafow/ch/reona/events.rpy:4376
-translate russian reona_kink_05_a02afebd:
-    reona.say "Даже если бы пришлось стоять на коленях в целой толпе девушек, лишь бы я была твоей!"
 
 # dlc_fafow/ch/reona/events.rpy:4378
 translate russian reona_kink_05_242a2c23:
@@ -16916,26 +16328,6 @@ translate russian reona_kink_06_81931cdf:
 translate russian reona_kink_06_30e26f6c:
     "Реона делает вдох и открывает мне всю душу."
 
-# dlc_fafow/ch/reona/events.rpy:4465
-translate russian reona_kink_06_0a75eaa2:
-    reona.say "Я просто хотела сказать это вслух, [hero.name]. Я твоя шлюшка, и ничему в жизни я так не радовалась."
-
-# dlc_fafow/ch/reona/events.rpy:4466
-translate russian reona_kink_06_8cf2201d:
-    reona.say "Моя жизнь стала на сто процентов лучше в тот день, когда я отдала себя тебе в пользование."
-
-# dlc_fafow/ch/reona/events.rpy:4467
-translate russian reona_kink_06_62449dce:
-    reona.say "Дело не только в том, что я тебя люблю. Ты дал мне цель, место, где стоять на коленях!"
-
-# dlc_fafow/ch/reona/events.rpy:4468
-translate russian reona_kink_06_256a6cc3:
-    reona.say "Быть твоей игрушкой, твоей дырочкой, девушкой, которая раздвигает ноги по щелчку твоих пальцев..."
-
-# dlc_fafow/ch/reona/events.rpy:4469
-translate russian reona_kink_06_d86158ed:
-    reona.say "Теперь я знаю, что это моё призвание, [hero.name]. Весь смысл моего существования!"
-
 # dlc_fafow/ch/reona/events.rpy:4471
 translate russian reona_kink_06_5420579e:
     "Я изо всех сил стараюсь сдержать обещание, данное Реоне."
@@ -16956,10 +16348,6 @@ translate russian reona_kink_06_c72f5bcc:
 translate russian reona_kink_06_9dcc6c1e:
     reona.say "И я хочу и дальше так тебе служить..."
 
-# dlc_fafow/ch/reona/events.rpy:4477
-translate russian reona_kink_06_929cbece:
-    reona.say "На коленях, в твоей постели, как только захочешь..."
-
 # dlc_fafow/ch/reona/events.rpy:4478
 translate russian reona_kink_06_fa9e9ae5:
     reona.say "Всю оставшуюся жизнь!"
@@ -16967,22 +16355,6 @@ translate russian reona_kink_06_fa9e9ae5:
 # dlc_fafow/ch/reona/events.rpy:4482
 translate russian reona_kink_06_f6bfe37d:
     reona.say "Я просто хотела сказать это, пока хватает смелости, [hero.name]. Я никогда не была так счастлива."
-
-# dlc_fafow/ch/reona/events.rpy:4483
-translate russian reona_kink_06_0e7beeec:
-    reona.say "Моя жизнь стала лучше в тот день, когда я начала принадлежать тебе."
-
-# dlc_fafow/ch/reona/events.rpy:4484
-translate russian reona_kink_06_f128ec42:
-    reona.say "Дело не только в том, что я тебя люблю. Ради тебя мне хочется вставать по утрам!"
-
-# dlc_fafow/ch/reona/events.rpy:4485
-translate russian reona_kink_06_6e68878c:
-    reona.say "Учиться доставлять тебе удовольствие, ждать, когда ты скажешь, чего хочешь, и делать это для тебя..."
-
-# dlc_fafow/ch/reona/events.rpy:4486
-translate russian reona_kink_06_24893acb:
-    reona.say "Теперь я знаю, что это моё призвание, [hero.name]. Смысл моего существования!"
 
 # dlc_fafow/ch/reona/events.rpy:4488
 translate russian reona_kink_06_5420579e_1:
@@ -17004,33 +16376,9 @@ translate russian reona_kink_06_c72f5bcc_1:
 translate russian reona_kink_06_444de298:
     reona.say "И я хочу и дальше делать это для тебя..."
 
-# dlc_fafow/ch/reona/events.rpy:4494
-translate russian reona_kink_06_826a1b6c:
-    reona.say "Посвящать себя тебе во всём, в чём только можно..."
-
 # dlc_fafow/ch/reona/events.rpy:4495
 translate russian reona_kink_06_fa9e9ae5_1:
     reona.say "До конца моей жизни!"
-
-# dlc_fafow/ch/reona/events.rpy:4499
-translate russian reona_kink_06_8091ead9:
-    reona.say "Я уже несколько недель пытаюсь подобрать для этого слова, [hero.name]."
-
-# dlc_fafow/ch/reona/events.rpy:4500
-translate russian reona_kink_06_1d43b9ed:
-    reona.say "Раньше я думала, что если тебя хотят, значит, ты чего-то стоишь. Это не так."
-
-# dlc_fafow/ch/reona/events.rpy:4501
-translate russian reona_kink_06_7b192b8d:
-    reona.say "А вот принадлежать тебе, только тебе, и позволять тебе вести меня... это так чисто."
-
-# dlc_fafow/ch/reona/events.rpy:4502
-translate russian reona_kink_06_ebe35d74:
-    reona.say "Отдавать тебе всю себя, тихо, не выставляя это напоказ..."
-
-# dlc_fafow/ch/reona/events.rpy:4503
-translate russian reona_kink_06_6edd04bb:
-    reona.say "Теперь я знаю, что это моё призвание. Ради этого я вообще здесь!"
 
 # dlc_fafow/ch/reona/events.rpy:4505
 translate russian reona_kink_06_5420579e_2:
@@ -17051,10 +16399,6 @@ translate russian reona_kink_06_c72f5bcc_2:
 # dlc_fafow/ch/reona/events.rpy:4510
 translate russian reona_kink_06_d34c79c6:
     reona.say "И я хочу и дальше вот так отдавать себя тебе..."
-
-# dlc_fafow/ch/reona/events.rpy:4511
-translate russian reona_kink_06_316b4bce:
-    reona.say "Веди меня, оставь меня себе, я твоя и больше ничья..."
 
 # dlc_fafow/ch/reona/events.rpy:4512
 translate russian reona_kink_06_fa9e9ae5_2:
@@ -17611,14 +16955,6 @@ translate russian reona_redemption_02_18fc84ca:
 # dlc_fafow/ch/reona/events.rpy:4724
 translate russian reona_redemption_02_2967248e:
     reona.say "Ну, мне это видится именно так!"
-
-# dlc_fafow/ch/reona/events.rpy:4727
-translate russian reona_redemption_02_c29b6b09:
-    reona.say "Я предлагаю тебе себя, я так стараюсь быть для тебя хорошей..."
-
-# dlc_fafow/ch/reona/events.rpy:4728
-translate russian reona_redemption_02_a4610edd:
-    reona.say "А ты меня отталкиваешь, будто меня даже брать не стоит."
 
 # dlc_fafow/ch/reona/events.rpy:4729
 translate russian reona_redemption_02_70d8e365:
@@ -18272,10 +17608,6 @@ translate russian reona_redemption_03_930969f2:
 translate russian reona_redemption_03_3435bbbb:
     "Миссис Чен радостно кивает."
 
-# dlc_fafow/ch/reona/events.rpy:4971
-translate russian reona_redemption_03_4cdfb6b6:
-    "Наверняка отчасти из-за приятных воспоминаний, которые она сейчас заново переживает."
-
 # dlc_fafow/ch/reona/events.rpy:4972
 translate russian reona_redemption_03_6b3c5636:
     "Mrs. Chen" "О да, от ожидания всё стало только слаще!"
@@ -18355,10 +17687,6 @@ translate russian reona_redemption_03_6a4a7239:
 # dlc_fafow/ch/reona/events.rpy:5014
 translate russian reona_redemption_03_af7ef1d0:
     "Я изображаю, как надеюсь, добрую улыбку."
-
-# dlc_fafow/ch/reona/events.rpy:5015
-translate russian reona_redemption_03_4d1190a1:
-    "Но при этом качаю головой."
 
 # dlc_fafow/ch/reona/events.rpy:5016
 translate russian reona_redemption_03_324f7444:
@@ -18952,10 +18280,6 @@ translate russian reona_redemption_04_0dd23df8:
 translate russian reona_redemption_04_b70963de:
     reona.say "На то, чего я больше не хочу делать. Никогда."
 
-# dlc_fafow/ch/reona/events.rpy:5251
-translate russian reona_redemption_04_4e81d78d:
-    reona.say "Мне хочется стать для тебя хорошей, [hero.name]. Такой, которую ты с гордостью оставил бы при себе."
-
 # dlc_fafow/ch/reona/events.rpy:5254
 translate russian reona_redemption_04_c3a6d46a:
     reona.say "Мне хочется быть хорошим человеком, хорошо влиять на других, понимаешь?"
@@ -19340,14 +18664,6 @@ translate russian reona_redemption_05_4ef49bb9:
 translate russian reona_redemption_05_bf65cfea:
     reona.say "Как будто от этого они сами себе больше нравились."
 
-# dlc_fafow/ch/reona/events.rpy:5405
-translate russian reona_redemption_05_5c93d018:
-    reona.say "А тебе я нравлюсь, когда я нравлюсь самой себе, [hero.name]."
-
-# dlc_fafow/ch/reona/events.rpy:5406
-translate russian reona_redemption_05_5203f9e4:
-    reona.say "И от этого мне хочется стать той, кому не жалко отдать себя."
-
 # dlc_fafow/ch/reona/events.rpy:5410
 translate russian reona_redemption_05_f83d70a5:
     reona.say "А тебе я нравлюсь, когда я нравлюсь самой себе, [hero.name]!"
@@ -19363,10 +18679,6 @@ translate russian reona_redemption_05_71097902:
 # dlc_fafow/ch/reona/events.rpy:5414
 translate russian reona_redemption_05_a4b1e6bd:
     mike.say "Я просто хочу, чтобы ты поняла, чего стоишь, Реона."
-
-# dlc_fafow/ch/reona/events.rpy:5415
-translate russian reona_redemption_05_c8aaf3b3:
-    mike.say "Не ради меня, а ради себя."
 
 # dlc_fafow/ch/reona/events.rpy:5417
 translate russian reona_redemption_05_e9b55377:
@@ -19567,10 +18879,6 @@ translate russian reona_date_forest_male_d42e75be:
 # dlc_fafow/ch/reona/events.rpy:5497
 translate russian reona_date_forest_male_c775ea95:
     reona.say "И ты ведь тоже помогаешь мне себя открывать."
-
-# dlc_fafow/ch/reona/events.rpy:5498
-translate russian reona_date_forest_male_99351540:
-    reona.say "Показываешь, что можно быть другой."
 
 # dlc_fafow/ch/reona/events.rpy:5499
 translate russian reona_date_forest_male_829af176:
@@ -19852,10 +19160,6 @@ translate russian reona_redemption_07_e10a0dac:
 translate russian reona_redemption_07_f0e56e7a:
     "С каждой секундой поцелуй становится всё жарче."
 
-# dlc_fafow/ch/reona/events.rpy:5620
-translate russian reona_redemption_07_7920902a:
-    "Вскоре в ход идут языки, а руки скользят по телам друг друга."
-
 # dlc_fafow/ch/reona/events.rpy:5621
 translate russian reona_redemption_07_06e13e81:
     "Это тот самый момент, когда я уже никак не могу нажать на тормоза."
@@ -20051,10 +19355,6 @@ translate russian reona_redemption_07_59c57992:
 # dlc_fafow/ch/reona/events.rpy:5690
 translate russian reona_redemption_07_8ae08df6:
     reona.say "Мне нужно, чтобы ты меня удерживал, даже в те ночи, когда умолять буду я."
-
-# dlc_fafow/ch/reona/events.rpy:5691
-translate russian reona_redemption_07_1cad0dae:
-    reona.say "Сделаешь это для меня, [hero.name]? Не дашь мне сорваться?"
 
 # dlc_fafow/ch/reona/events.rpy:5693
 translate russian reona_redemption_07_9c5ba921:
@@ -20592,10 +19892,6 @@ translate russian reona_jack_01_88809e75:
 translate russian reona_jack_01_2427a1c6:
     jack.say "Обращайся, чувак!"
 
-# dlc_fafow/ch/reona/events.rpy:5881
-translate russian reona_jack_01_c589663f:
-    "Джек убегает туда, куда ему нужно дальше."
-
 # dlc_fafow/ch/reona/events.rpy:5882
 translate russian reona_jack_01_a0888da2:
     "А я остаюсь стоять один и обдумываю то, что он мне сейчас рассказал."
@@ -20824,10 +20120,6 @@ translate russian reona_jack_01b_88c8437b:
 translate russian reona_jack_01b_503e3be7:
     "Лично оскорбляет Джека и напоминает мне, что и она бывает той ещё стервой."
 
-# dlc_fafow/ch/reona/events.rpy:5963
-translate russian reona_jack_01b_097dc477:
-    mike.say "Может, Джек и не самый опытный парень на свете."
-
 # dlc_fafow/ch/reona/events.rpy:5964
 translate russian reona_jack_01b_abfe2a64:
     mike.say "Но не думаю, что Джек прямо девственник, Реона!"
@@ -20911,10 +20203,6 @@ translate russian reona_jack_01b_cce1e713:
 # dlc_fafow/ch/reona/events.rpy:5996
 translate russian reona_jack_01b_d64eceb6:
     "Реона увидит, что Джек куда интереснее и смелее, чем она думала."
-
-# dlc_fafow/ch/reona/events.rpy:5997
-translate russian reona_jack_01b_60bd9cae:
-    "А Джек убедится, что Реона вовсе не против проводить с ним время."
 
 # dlc_fafow/ch/reona/events.rpy:5998
 translate russian reona_jack_01b_0ef0c0f5:
@@ -25508,10 +24796,6 @@ translate russian reona_birthday_date_male_6dd95b3e:
 translate russian reona_birthday_date_male_b4e30c9d:
     "И точно: едва учуяв меня, собака приходит в бешенство."
 
-# dlc_fafow/ch/reona/events.rpy:7842
-translate russian reona_birthday_date_male_742e5a8c:
-    "Она тявкает и рычит, скаля зубы."
-
 # dlc_fafow/ch/reona/events.rpy:7843
 translate russian reona_birthday_date_male_8c629455:
     "Клянусь, она хочет разорвать меня на куски!"
@@ -26215,10 +25499,6 @@ translate russian reona_birthday_date_male_199f3433:
 # dlc_fafow/ch/reona/events.rpy:8104
 translate russian reona_birthday_date_male_6384da75:
     "Я машу ей в ответ и стою, глядя, как она исчезает в конце улицы."
-
-# dlc_fafow/ch/reona/events.rpy:8106
-translate russian reona_birthday_date_male_ce0421be:
-    "Я был уверен, что сегодня она захочет от меня чего-то большего."
 
 # dlc_fafow/ch/reona/events.rpy:8107
 translate russian reona_birthday_date_male_548a5e4c:
@@ -27660,14 +26940,6 @@ translate russian reona_preg_talk_high_purity_41369871:
 translate russian reona_preg_talk_high_purity_f2e73cee:
     "Я едва успеваю открыть рот, чтобы поздороваться, как Реона набрасывается на меня."
 
-# dlc_fafow/ch/reona/events.rpy:8728
-translate russian reona_preg_talk_high_purity_0ce6c354:
-    reona.say "О, отлично. Ты."
-
-# dlc_fafow/ch/reona/events.rpy:8729
-translate russian reona_preg_talk_high_purity_21c0a13e:
-    reona.say "Нам надо поговорить. Прямо сейчас!"
-
 # dlc_fafow/ch/reona/events.rpy:8731
 translate russian reona_preg_talk_high_purity_7e16d87b:
     "Она подходит ко мне вплотную, с самым решительным видом."
@@ -28352,10 +27624,6 @@ translate russian reona_male_ending_ceb77c39:
 translate russian reona_male_ending_079ca933:
     reona.say "Это был жуткий шок — настоящая пощёчина."
 
-# dlc_fafow/ch/reona/events.rpy:8997
-translate russian reona_male_ending_c4e6e5b6:
-    reona.say "Конечно, я прошла через обычный ритуал: пыталась найти этому объяснение."
-
 # dlc_fafow/ch/reona/events.rpy:8998
 translate russian reona_male_ending_eb7b5af2:
     reona.say "Типа, думала, может, я недостаточно ясно дала ему понять."
@@ -28603,10 +27871,6 @@ translate russian reona_male_ending_9fb1494b:
 # dlc_fafow/ch/reona/events.rpy:9062
 translate russian reona_male_ending_f1943f3f:
     reona.say "Любой другой сказал бы мне, что вся беда во флирте и сексе."
-
-# dlc_fafow/ch/reona/events.rpy:9063
-translate russian reona_male_ending_22514461:
-    reona.say "Что мне надо притормозить, чтобы разобраться со всеми своими душевными проблемами."
 
 # dlc_fafow/ch/reona/events.rpy:9064
 translate russian reona_male_ending_af0e3345:
@@ -28919,10 +28183,6 @@ translate russian reona_redemption_ending_095412f0:
 # dlc_fafow/ch/reona/events.rpy:9174
 translate russian reona_redemption_ending_58c83231:
     "Priest" "Обращаюсь ко всем присутствующим..."
-
-# dlc_fafow/ch/reona/events.rpy:9175
-translate russian reona_redemption_ending_71effc5d:
-    "Priest" "Если кто-либо знает причину, по которой эти двое не могут сочетаться браком..."
 
 # dlc_fafow/ch/reona/events.rpy:9177
 translate russian reona_redemption_ending_97f7991a:
@@ -29872,10 +29132,6 @@ translate russian reona_hottub_sex_male_e0fc99bc:
 translate russian reona_hottub_sex_male_d5f1305a:
     "От этого ощущения и мой собственный оргазм накатывает быстрее."
 
-# dlc_fafow/ch/reona/fuck.rpy:240
-translate russian reona_hottub_sex_male_a838c271:
-    reona.say "Кончи вместе со мной, [hero.name]... Я твоя, только твоя, навсегда..."
-
 # dlc_fafow/ch/reona/fuck.rpy:242
 translate russian reona_hottub_sex_male_fe0c5c02:
     reona.say "Мне теперь никто не нужен, кроме тебя, [hero.name]... Наполни меня..."
@@ -29883,10 +29139,6 @@ translate russian reona_hottub_sex_male_fe0c5c02:
 # dlc_fafow/ch/reona/fuck.rpy:244
 translate russian reona_hottub_sex_male_846f7f34:
     reona.say "Не стоило бы мне так умолять... но, пожалуйста, [hero.name], дай мне это..."
-
-# dlc_fafow/ch/reona/fuck.rpy:246
-translate russian reona_hottub_sex_male_7d001192:
-    reona.say "Используй меня как хочешь, [hero.name]... Я вся твоя, играй со мной..."
 
 # dlc_fafow/ch/reona/fuck.rpy:248
 translate russian reona_hottub_sex_male_0f628b68:
@@ -29987,18 +29239,6 @@ translate russian reona_fuck_date_intro_male_166d4838:
 # dlc_fafow/ch/reona/fuck.rpy:334
 translate russian reona_fuck_date_intro_male_ebb264ff:
     reona.say "Если для тебя это громко, подожди, пока мы доберёмся до твоей спальни."
-
-# dlc_fafow/ch/reona/fuck.rpy:337
-translate russian reona_fuck_date_intro_male_72dd0e78:
-    reona.say "Хотя я буду вести себя так тихо, как ты скажешь, [hero.name]. Приказывай."
-
-# dlc_fafow/ch/reona/fuck.rpy:339
-translate russian reona_fuck_date_intro_male_1b9ecd43:
-    reona.say "Просто скажи, какой ты хочешь меня сегодня, [hero.name], и я буду именно такой."
-
-# dlc_fafow/ch/reona/fuck.rpy:341
-translate russian reona_fuck_date_intro_male_d8a9f15a:
-    reona.say "Как только мы зайдём, используй меня как хочешь, [hero.name]. Я хочу только угождать тебе."
 
 # dlc_fafow/ch/reona/fuck.rpy:343
 translate russian reona_fuck_date_intro_male_77c94a87:
@@ -30316,14 +29556,6 @@ translate russian reona_fuck_date_intro_male_a9571c82:
 translate russian reona_fuck_date_intro_male_051c7eca:
     reona.say "Не то чтобы я тебя торопила. Я подожду сколько скажешь, [hero.name]."
 
-# dlc_fafow/ch/reona/fuck.rpy:457
-translate russian reona_fuck_date_intro_male_2a112cba:
-    reona.say "Когда будешь готов, [hero.name]. Я просто хочу быть сегодня для тебя хорошей."
-
-# dlc_fafow/ch/reona/fuck.rpy:459
-translate russian reona_fuck_date_intro_male_b7c02bf2:
-    reona.say "И ты же знаешь, я приму тебя так, как ты только захочешь, [hero.name]."
-
 # dlc_fafow/ch/reona/fuck.rpy:461
 translate russian reona_fuck_date_intro_male_c4e5fb67:
     reona.say "И поверь, [hero.name], ты нужен мне внутри сильнее, чем тебе самому этого хочется!"
@@ -30544,14 +29776,6 @@ translate russian reona_fuck_date_intro_male_f48e4572:
 translate russian reona_fuck_date_intro_male_1bff4f09:
     reona.say "У тебя есть то, чего я хочу. Но только если ты позволишь мне это взять, [hero.name]."
 
-# dlc_fafow/ch/reona/fuck.rpy:551
-translate russian reona_fuck_date_intro_male_cd0d52b6:
-    reona.say "У тебя есть то, что мне нужно, и я буду очень хорошей, чтобы это заслужить."
-
-# dlc_fafow/ch/reona/fuck.rpy:553
-translate russian reona_fuck_date_intro_male_b774dda4:
-    reona.say "У тебя есть то, что мне нужно, и я вся твоя, делай со мной что хочешь."
-
 # dlc_fafow/ch/reona/fuck.rpy:555
 translate russian reona_fuck_date_intro_male_0d201503:
     reona.say "У тебя есть то, что мне нужно, так скажи, как ты хочешь мне это дать!"
@@ -30708,10 +29932,6 @@ translate russian reona_fuck_date_intro_male_e1ced976:
 translate russian reona_fuck_date_intro_male_83088226:
     reona.say "И я сделаю всё, о чём ты попросишь, чтобы так и оставалось, [hero.name]."
 
-# dlc_fafow/ch/reona/fuck.rpy:624
-translate russian reona_fuck_date_intro_male_5ce5ed2b:
-    reona.say "Так что бери меня как хочешь. Я счастливее всего, когда ты меня используешь."
-
 # dlc_fafow/ch/reona/fuck.rpy:626
 translate russian reona_fuck_date_intro_male_f4d44958:
     reona.say "Так что уложи меня куда хочешь и прокатись, [hero.name]!"
@@ -30839,14 +30059,6 @@ translate russian reona_fuck_date_intro_male_05e0c671:
 # dlc_fafow/ch/reona/fuck.rpy:684
 translate russian reona_fuck_date_intro_male_2ed288d6:
     reona.say "Хотя я прикроюсь в ту же секунду, как ты скажешь. Теперь я раздеваюсь только для тебя."
-
-# dlc_fafow/ch/reona/fuck.rpy:686
-translate russian reona_fuck_date_intro_male_81a25ef2:
-    reona.say "Только скажи, и я остановлюсь, [hero.name]. Тебе решать, что мне делать."
-
-# dlc_fafow/ch/reona/fuck.rpy:688
-translate russian reona_fuck_date_intro_male_86df1f9c:
-    reona.say "Я буду раздеваться так медленно или так быстро, как ты захочешь. Как тебе угодно."
 
 # dlc_fafow/ch/reona/fuck.rpy:690
 translate russian reona_fuck_date_intro_male_a45c0744:
@@ -31043,14 +30255,6 @@ translate russian reona_fuck_date_intro_male_a760d236:
 # dlc_fafow/ch/reona/fuck.rpy:764
 translate russian reona_fuck_date_intro_male_89fe788f:
     reona.say "Я пошутила!"
-
-# dlc_fafow/ch/reona/fuck.rpy:802
-translate russian reona_fuck_date_sleep_71e42e9c:
-    reona.say "Можно мне сегодня спать в твоей постели, господин? Я хочу теперь быть для тебя хорошей..."
-
-# dlc_fafow/ch/reona/fuck.rpy:804
-translate russian reona_fuck_date_sleep_fc63d561:
-    reona.say "Можно мне сегодня спать в твоей постели, господин? Пользуйся мной хоть всю ночь, если хочешь..."
 
 # dlc_fafow/ch/reona/fuck.rpy:806
 translate russian reona_fuck_date_sleep_d35d0130:
@@ -31347,22 +30551,6 @@ translate russian reona_fuck_date_cunnilingus_f5f89aff:
 # dlc_fafow/ch/reona/fuck.rpy:932
 translate russian reona_fuck_date_cunnilingus_878bf8c8:
     reona.say "Что... что ты со мной делаешь?!"
-
-# dlc_fafow/ch/reona/fuck.rpy:935
-translate russian reona_fuck_date_cunnilingus_855ba321:
-    reona.say "Я твоя, [hero.name]... и только тебе можно так меня ублажать..."
-
-# dlc_fafow/ch/reona/fuck.rpy:937
-translate russian reona_fuck_date_cunnilingus_79050dc2:
-    reona.say "Я не заслуживаю, чтобы мне было так хорошо... но, пожалуйста, не останавливайся, [hero.name]..."
-
-# dlc_fafow/ch/reona/fuck.rpy:939
-translate russian reona_fuck_date_cunnilingus_6bbb35ad:
-    reona.say "Боже, как я люблю служить тебе... даже вот так, лёжа перед тобой на спине..."
-
-# dlc_fafow/ch/reona/fuck.rpy:941
-translate russian reona_fuck_date_cunnilingus_2cb6ba17:
-    reona.say "Вот так, поработай на мне язычком, [hero.name]... Я вся твоя..."
 
 # dlc_fafow/ch/reona/fuck.rpy:943
 translate russian reona_fuck_date_cunnilingus_face0521:
@@ -31968,21 +31156,9 @@ translate russian reona_fuck_date_missionary_ecd4230a:
 translate russian reona_fuck_date_missionary_d7392f47:
     reona.say "Засунь уже в меня свой член!"
 
-# dlc_fafow/ch/reona/fuck.rpy:1200
-translate russian reona_fuck_date_missionary_7df79f21:
-    reona.say "Я серьёзно, [hero.name]... Я хочу отдать тебе всю себя, до последней капельки..."
-
 # dlc_fafow/ch/reona/fuck.rpy:1202
 translate russian reona_fuck_date_missionary_c4bf2c6d:
     reona.say "Теперь я хочу внутри только тебя, [hero.name]... и никого больше, никогда..."
-
-# dlc_fafow/ch/reona/fuck.rpy:1204
-translate russian reona_fuck_date_missionary_2f857a8e:
-    reona.say "Возьми меня, [hero.name]... Я твоя, делай со мной что хочешь..."
-
-# dlc_fafow/ch/reona/fuck.rpy:1206
-translate russian reona_fuck_date_missionary_91f955c8:
-    reona.say "Используй меня, [hero.name]... трахай меня как хочешь!"
 
 # dlc_fafow/ch/reona/fuck.rpy:1208
 translate russian reona_fuck_date_missionary_f4d1580d:
@@ -32847,14 +32023,6 @@ translate russian reona_fuck_date_cowgirl_047f53b9:
 # dlc_fafow/ch/reona/fuck.rpy:1762
 translate russian reona_fuck_date_cowgirl_05a8cd9e:
     reona.say "И, как и они, я тебя объезжу!"
-
-# dlc_fafow/ch/reona/fuck.rpy:1765
-translate russian reona_fuck_date_cowgirl_ce96d74f:
-    reona.say "Ну... если только ты не хочешь, чтобы я делала это медленно и нежно, [hero.name]. Просто скажи, как ты меня хочешь."
-
-# dlc_fafow/ch/reona/fuck.rpy:1767
-translate russian reona_fuck_date_cowgirl_aed48741:
-    reona.say "Или просто скажи слово, [hero.name], и я буду скакать на тебе так, как тебе нравится. Я твоя."
 
 # dlc_fafow/ch/reona/fuck.rpy:1769
 translate russian reona_fuck_date_cowgirl_9d00053c:
@@ -34048,14 +33216,6 @@ translate russian reona_fuck_date_reverse_cowgirl_9b4c87fa:
 translate russian reona_fuck_date_reverse_cowgirl_bbbbf061:
     "А это может означать только одно: она на грани оргазма."
 
-# dlc_fafow/ch/reona/fuck.rpy:2364
-translate russian reona_fuck_date_reverse_cowgirl_c2a98657:
-    reona.say "Я твоя, [hero.name]... доведи меня до оргазма, теперь я хочу этого только от тебя..."
-
-# dlc_fafow/ch/reona/fuck.rpy:2366
-translate russian reona_fuck_date_reverse_cowgirl_8d46b0d1:
-    reona.say "Скажи, что мне можно кончить, [hero.name]... я просто хочу быть для тебя хорошей девочкой..."
-
 # dlc_fafow/ch/reona/fuck.rpy:2368
 translate russian reona_fuck_date_reverse_cowgirl_e9ef1bae:
     reona.say "Используй моё тело, [hero.name]... заставь свою грязную шлюшку кончить на твоём члене!"
@@ -34980,14 +34140,6 @@ translate russian reona_fuck_date_doggy_d21fcee1:
 translate russian reona_fuck_date_doggy_004f6a13:
     "Если я не ошибаюсь, она уже кончает!"
 
-# dlc_fafow/ch/reona/fuck.rpy:2861
-translate russian reona_fuck_date_doggy_78cc49ee:
-    reona.say "Я вся твоя, [hero.name]... бери меня как хочешь, я сейчас кончу..."
-
-# dlc_fafow/ch/reona/fuck.rpy:2863
-translate russian reona_fuck_date_doggy_2fd51e09:
-    reona.say "Не останавливайся, [hero.name]... я просто хочу отдать тебе всё, пожалуйста..."
-
 # dlc_fafow/ch/reona/fuck.rpy:2865
 translate russian reona_fuck_date_doggy_5baa3586:
     reona.say "Обрюхать меня сзади, [hero.name]... твоя шлюшка кончает, так используй меня!"
@@ -35551,14 +34703,6 @@ translate russian reona_fuck_date_doggy_d21fcee1_1:
 # dlc_fafow/ch/reona/fuck.rpy:3240
 translate russian reona_fuck_date_doggy_004f6a13_1:
     "Если я не ошибаюсь, она уже кончает!"
-
-# dlc_fafow/ch/reona/fuck.rpy:3243
-translate russian reona_fuck_date_doggy_5f90936b:
-    reona.say "Теперь даже моя попка принадлежит тебе, [hero.name]... возьми меня всю..."
-
-# dlc_fafow/ch/reona/fuck.rpy:3245
-translate russian reona_fuck_date_doggy_b2d102f0:
-    reona.say "Я твоя, [hero.name]... вся, до последней частички, делай что хочешь..."
 
 # dlc_fafow/ch/reona/fuck.rpy:3247
 translate russian reona_fuck_date_doggy_b683fa0d:
@@ -36471,14 +35615,6 @@ translate russian whore_harem_beach_fuck_9e0ad158:
 # dlc_fafow/ch/reona/fuck.rpy:3680
 translate russian whore_harem_beach_fuck_4ea8a17c:
     "И она ничего не может поделать: её тело начинает опускаться всё ниже."
-
-# dlc_fafow/ch/reona/fuck.rpy:3683
-translate russian whore_harem_beach_fuck_45fc2674:
-    reona.say "Я твоя, [hero.name]... даже здесь, у всех на глазах, только твоя..."
-
-# dlc_fafow/ch/reona/fuck.rpy:3685
-translate russian whore_harem_beach_fuck_189e8a2c:
-    reona.say "Делай со мной что хочешь, [hero.name]... пусть все смотрят..."
 
 # dlc_fafow/ch/reona/fuck.rpy:3687
 translate russian whore_harem_beach_fuck_b3b42c51:
@@ -37608,10 +36744,6 @@ translate russian reona_gift_sexy_dress_male_404af5ba:
 translate russian reona_gift_sexy_dress_male_414cae91:
     "Реона прикладывает платье к себе."
 
-# dlc_fafow/ch/reona/gift.rpy:221
-translate russian reona_gift_sexy_dress_male_af985f37:
-    reona.say "Сексуально, но со вкусом. Ещё недавно я бы надела его сегодня же вечером."
-
 # dlc_fafow/ch/reona/gift.rpy:223
 translate russian reona_gift_sexy_dress_male_abc1662c_1:
     mike.say "Рад, что тебе нравится, Реона."
@@ -38376,10 +37508,6 @@ translate russian reona_slap_ass_happy_male_7f151b21:
 translate russian reona_slap_ass_happy_male_50a9c7ea:
     "Но через мгновение её лицо расплывается в улыбке."
 
-# dlc_fafow/ch/reona/reactions.rpy:179
-translate russian reona_slap_ass_happy_male_53f563a3:
-    reona.say "Ну... ладно, [hero.name]. Если это твоя рука, я не против. Мне как бы хочется быть для тебя хорошей."
-
 # dlc_fafow/ch/reona/reactions.rpy:181
 translate russian reona_slap_ass_happy_male_6c4b66bf:
     reona.say "М-м-м, в следующий раз предупреди, и я для тебя замру, [hero.name]."
@@ -38892,10 +38020,6 @@ translate russian reona_massage_intro_male_acd59c00:
 translate russian reona_massage_intro_male_89b0068b:
     reona.say "Твои руки на мне... То есть, чтобы боль снять. Ты ведь это имел в виду, да, [hero.name]?"
 
-# dlc_fafow/ch/reona/reactions.rpy:405
-translate russian reona_massage_intro_male_df926386:
-    reona.say "М-м-м, твои руки по всему моему телу? Смелое предложение, [hero.name]."
-
 # dlc_fafow/ch/reona/reactions.rpy:409
 translate russian reona_massage_intro_male_f288ea45:
     reona.say "Твои руки на мне, [hero.name]? Ты же прекрасно знаешь, что со мной от этого творится."
@@ -38943,10 +38067,6 @@ translate russian reona_massage_accept_male_9bcb8e10_1:
 # dlc_fafow/ch/reona/reactions.rpy:436
 translate russian reona_massage_accept_male_80f5cacd:
     reona.say "И слушай, если твои руки немного забредут куда не надо, я жаловаться не стану!"
-
-# dlc_fafow/ch/reona/reactions.rpy:440
-translate russian reona_massage_accept_male_b8708d88:
-    reona.say "О да, [hero.name]... твои руки, моё тело. Делай со мной всё, что захочешь."
 
 # dlc_fafow/ch/reona/reactions.rpy:441
 translate russian reona_massage_accept_male_a25bc599:
@@ -39040,10 +38160,6 @@ translate russian reona_piercing_nipples_reaction_male_3c0cfacd:
 translate russian reona_piercing_nipples_reaction_male_f9e54a73:
     reona.say "Ещё бы!"
 
-# dlc_fafow/ch/reona/reactions.rpy:489
-translate russian reona_piercing_nipples_reaction_male_09f9d3fe:
-    reona.say "С одной стороны, мне нравится, как они выглядят. С другой — не верится, что я это сделала, [hero.name]."
-
 # dlc_fafow/ch/reona/reactions.rpy:490
 translate russian reona_piercing_nipples_reaction_male_6452ada2:
     reona.say "Всё так запутанно, понимаешь?"
@@ -39095,22 +38211,6 @@ translate russian reona_piercing_navel_reaction_male_28c2663c:
 # dlc_fafow/ch/reona/reactions.rpy:509
 translate russian reona_piercing_navel_reaction_male_f9e54a73:
     reona.say "Ещё бы!"
-
-# dlc_fafow/ch/reona/reactions.rpy:511
-translate russian reona_piercing_navel_reaction_male_93453625:
-    reona.say "Правда, чаще всего я буду прятать его под топом, [hero.name]."
-
-# dlc_fafow/ch/reona/reactions.rpy:512
-translate russian reona_piercing_navel_reaction_male_ddd575e7:
-    reona.say "Он только для меня. И, может, для тебя."
-
-# dlc_fafow/ch/reona/reactions.rpy:514
-translate russian reona_piercing_navel_reaction_male_253a852b:
-    reona.say "Красиво, правда? Маленькая блёстка, которую не обязательно всем показывать, [hero.name]."
-
-# dlc_fafow/ch/reona/reactions.rpy:516
-translate russian reona_piercing_navel_reaction_male_88e9f620:
-    reona.say "Иногда я дам ему подмигнуть из-под топа. А иногда оставлю при себе, [hero.name]."
 
 # dlc_fafow/ch/reona/reactions.rpy:518
 translate russian reona_piercing_navel_reaction_male_bd317025:
@@ -39212,14 +38312,6 @@ translate russian reona_piercing_head_reaction_male_7ce4e938:
 translate russian reona_piercing_head_reaction_male_f9e54a73:
     reona.say "А то!"
 
-# dlc_fafow/ch/reona/reactions.rpy:557
-translate russian reona_piercing_head_reaction_male_bcb070ac:
-    reona.say "Миленько, да? Просто не хочу раздувать из этого историю, [hero.name]."
-
-# dlc_fafow/ch/reona/reactions.rpy:559
-translate russian reona_piercing_head_reaction_male_27caa69f:
-    reona.say "Мне нравится, как он тихонько щёлкает. Только не спрашивай, зачем я его на самом деле сделала, [hero.name]."
-
 # dlc_fafow/ch/reona/reactions.rpy:561
 translate russian reona_piercing_head_reaction_male_5a453158:
     reona.say "Смотрится супергорячо! А ощущается ещё лучше — и мне, И тому, с кем я целуюсь."
@@ -39268,29 +38360,9 @@ translate russian reona_piercing_nose_reaction_male_b0ed05ac:
 translate russian reona_piercing_nose_reaction_male_f9e54a73:
     reona.say "А то!"
 
-# dlc_fafow/ch/reona/reactions.rpy:580
-translate russian reona_piercing_nose_reaction_male_af65cd24:
-    reona.say "Вот этот меня даже устраивает, [hero.name]. По крайней мере, он из скромных."
-
-# dlc_fafow/ch/reona/reactions.rpy:581
-translate russian reona_piercing_nose_reaction_male_9ca52d0a:
-    reona.say "Просто маленькая блестяшка. Ничего скандального."
-
-# dlc_fafow/ch/reona/reactions.rpy:583
-translate russian reona_piercing_nose_reaction_male_adc32143:
-    reona.say "Мило, правда? Маленькая блестяшка, ничего скандального, [hero.name]."
-
-# dlc_fafow/ch/reona/reactions.rpy:585
-translate russian reona_piercing_nose_reaction_male_0459d700:
-    reona.say "Этот мне нравится. Он безобидный. Не про каждый пирсинг такое скажешь, [hero.name]."
-
 # dlc_fafow/ch/reona/reactions.rpy:587
 translate russian reona_piercing_nose_reaction_male_5474f861:
     reona.say "Смотрится супергорячо! И ощущения даже лучше, чем ты думаешь, [hero.name]."
-
-# dlc_fafow/ch/reona/reactions.rpy:588
-translate russian reona_piercing_nose_reaction_male_69c54419:
-    reona.say "Хотя он скромненький по сравнению с теми, которые мне очень хочется сделать."
 
 # dlc_fafow/ch/reona/reactions.rpy:591
 translate russian reona_piercing_nose_reaction_male_88934096:
@@ -39964,10 +39036,6 @@ translate russian reona_talk_love_male_7baa9df2:
 translate russian reona_talk_love_male_9d8607a4:
     reona.say "Можешь гулять сколько влезет, я не против."
 
-# dlc_fafow/ch/reona/talk.rpy:19
-translate russian reona_talk_love_male_65638248:
-    reona.say "Просто скажи, что я твоя игрушка, и я счастлива."
-
 # dlc_fafow/ch/reona/talk.rpy:21
 translate russian reona_talk_love_male_56fae87b:
     reona.say "Меня никогда особо не волновала любовь, [hero.name]."
@@ -40471,10 +39539,6 @@ translate russian reona_talk_sex_male_e75981be:
 # dlc_fafow/ch/reona/talk.rpy:224
 translate russian reona_talk_sex_male_110695a8:
     reona.say "Мягкие губы — они и есть мягкие губы. Мне всегда было плевать на ярлыки."
-
-# dlc_fafow/ch/reona/talk.rpy:225
-translate russian reona_talk_sex_male_5ecd954d:
-    reona.say "Просто теперь я бы хотела, чтобы это было с кем-то, кто мне дорог."
 
 # dlc_fafow/ch/reona/talk.rpy:230
 translate russian reona_talk_sex_male_6caf4a72:
