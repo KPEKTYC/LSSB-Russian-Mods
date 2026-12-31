@@ -5696,9 +5696,10 @@
     "mods/lssb_localization_ru/game/tl/russian/zz_lssb_u2612lively_misc_dialogue.rpy": "94936e85b8c1f6466bafa58ccc04501321d5d22f4f0c6794ae2e1b695b9121a9",
     "mods/lssb_localization_ru/game/zz_lssb_u2612_menus_ru.rpy": "21f7fff52f8c4e418b192806cbee83a829071c7721304d7f041c4f2ca98f5036",
     "mods/lssb_localization_ru/game/zz_lssb_u2612_ru.rpy": "9c2a932755502dc0dfe296fd223cc1cbb435a0dfea88e88f680bb327396c6205",
-    "mods/lssb_localization_ru/game/zz_lssb_u2612_story_ru.rpy": "1e1466e010fb92c61630b702347e7e5f81eac7e6fd19e4410c02d9bfc903f5f9",
+    "mods/lssb_localization_ru/game/zz_lssb_u2612_story_ru.rpy": "454a1b089517086aa404c1b2d741970fb2a74b3b56a46a028aa79e9ea628b752",
     "mods/lssb_localization_ru/game/zz_lssb_u2612_texts_ru.rpy": "302ed4c1ee7fcddf868b36c2746710da7d7660cce6d5bcb91b663b902db505ee",
     "mods/lssb_localization_ru/game/tl/russian/zz_lssb_update26120a_dialogue.rpy": "3824c861ca0462e5c8dc04548e83280a948efebe613b3d6869b0790efee5aba3",
-    "mods/lssb_localization_ru/game/tl/russian/zz_lssb_update26120a_strings.rpy": "9ffdb313dafd5f641c244d612557c05908d2b2b026c3a55aa698a991cb4e8e8a"
+    "mods/lssb_localization_ru/game/tl/russian/zz_lssb_update26120a_strings.rpy": "9ffdb313dafd5f641c244d612557c05908d2b2b026c3a55aa698a991cb4e8e8a",
+    "mods/lssb_localization_ru/game/tl/russian/zz_lssb_update26120b_dialogue.rpy": "ee5bd49f2c87fdd39276617d00f997ec480990c6f6ee8ea125897099f2fc7b6e"
   }
 }
